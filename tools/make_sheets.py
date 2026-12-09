@@ -100,6 +100,16 @@ def empty_room(t, strict=False):
         if keep: out.append("; ".join(keep).rstrip(".") + ".")
     return " ".join(out)
 
+VARIANT = next((a.split("=")[1] for a in sys.argv if a.startswith("--variant=")), "full")  # full | A (no ROOM) | B (A + scene text trimmed to this shot)
+TERMS = ["mirror", "sewing", "machine", "dressing", "cupboard", "almaari", "window", "doorway", "door", "tray", "spectacles", "glasses", "bindi",
+         "packet", "milk", "banana", "rice", "handkerchief", "drawer", "shelf", "chair", "daybed", "sofa", "counter", "tap", "curtain", "ladle", "fish", "tin"]
+def trim(text, vocab):  # keep only sentences whose people, furniture and props are all in this shot
+    out = []
+    for sent in re.split(r"(?<=[.!?])\s+", text or ""):
+        words = {t for t in TERMS + NAMES if re.search(r"\b" + re.escape(t.lower()), sent.lower())}
+        if words <= vocab: out.append(sent)
+    return " ".join(out)
+
 warn, plates, sheets, seen = [], [], [], {}
 for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
     cams = json.load(open(pf.with_name(pf.name.replace("plan_", "cameras_")))) if pf.with_name(pf.name.replace("plan_", "cameras_")).exists() else {}
@@ -169,9 +179,15 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
                 fk = who.upper()
                 if fk not in REG["faces"]: warn.append(f"{key} no face for {who}"); continue
                 add(REG["faces"][fk], f"is {title(who)}'s face, close up: match this face exactly, its age, shape and features.")
+            shot_text = " ".join([u["shot"]] + [spec.get(k, "") for k in ("camera", "frame", "mirror", "tray_surface")] + [fr["end_moment"] + " " + (fr.get("mirror_shows") or "") for fr in frames]
+                                 + [o["who"] for fr in frames for o in fr["on_screen"]]
+                                 + [p["prop"] + " " + p["state"] for fr in frames for p in fr["props"] if shown(p)]).lower()
+            vocab = {t for t in TERMS + NAMES if re.search(r"\b" + re.escape(t.lower()), shot_text)}
+            has_mirror = "mirror" in vocab
             fr_txt = []
             for j, fr in enumerate(frames):
-                on = " ".join(f"{title(o['who'])}: {positive(o['position'])} {positive(o['pose'])[:1].upper() + positive(o['pose'])[1:]}"
+                place = (lambda t: "; ".join(c for c in t.split(";") if trim(c + ".", vocab))) if VARIANT == "B" else (lambda t: t)
+                on = " ".join(f"{title(o['who'])}: {positive(place(o['position']))} {positive(o['pose'])[:1].upper() + positive(o['pose'])[1:]}"
                                + (" Hands and forearms only." if partial[o["who"]] else f" Wearing {wear(o['look'])}.") for o in fr["on_screen"])
                 props = " ".join(f"{p['prop']}: {positive(p['state'])}" for p in fr["props"] if shown(p) and positive(p["state"]))
                 mirror = positive(fr.get("mirror_shows") or "")
@@ -188,7 +204,7 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
             mirror_only = {o["who"] for fr in frames for o in fr["on_screen"] if re.match(r"\s*(?:seen )?only (?:in the mirror|as a reflection)", o["position"], re.I)}
             mirror_only -= {o["who"] for fr in frames for o in fr["on_screen"] if not re.match(r"\s*(?:seen )?only (?:in the mirror|as a reflection)", o["position"], re.I)}
             cast = ", ".join(title(w) + (" (hands and forearms only)" if partial[w] else " (only as a reflection inside the mirror glass; the real person stands outside the frame)" if w in mirror_only else "") for w, _ in people)
-            who_line = (f"The people in this image are exactly: {cast}. Each appears once, plus a reflection only where a frame's Mirror line describes one." if people
+            who_line = (f"The people in this image are exactly: {cast}. " + ("Each appears once, plus a reflection only where a frame's Mirror line describes one." if has_mirror or VARIANT == "full" else "Each appears once.") if people
                         else "The image shows the room and props only.")
             if any(re.search(r"\b(hand|shoulder|torso|forefinger|wrist)\b", p["prop"] + " " + p["state"], re.I) for fr in frames for p in fr["props"] if shown(p)):
                 who_line += " Hands named under Props enter from the frame edge, hands and forearms only."
@@ -197,10 +213,14 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
             letters = (["the chair's white stencil: Nafees Tailors, Aminabad"] if any(re.search(PROP_RE["nafees"], n) for n in names) else []) + \
                       (["the pencil note on the jamb: Press the bell hard."] if any(n.startswith("pencil note") for n in names) else [])
             prompt = (head + (" All frames are one camera setup, one continuous take of a naturalistic family drama: the same camera position, lens, framing, room, light and props, the same people in the same places with the same faces and clothes; only what each frame's moment says changes." if N > 1 else " A naturalistic family drama.")
-                      + " The furniture is exactly the furniture in the first reference image, one of each piece, and every object rests on furniture that the first reference image already shows. A mirror reflects only what stands in front of it, in line with it. "
+                      + " The furniture is exactly the furniture in the first reference image, one of each piece, and every object rests on furniture that the first reference image already shows. "
+                      + ("A mirror reflects only what stands in front of it, in line with it. " if has_mirror or VARIANT == "full" else "")
                       + "Each frame is a full-bleed film still, picture from edge to edge. " + (("The only lettering is " + " and ".join(letters)) if letters else "") + "\n\n"
                       + "REFERENCES. " + " ".join(refs) + "\n\n"
-                      + f"INTENT. {positive(B.get('INTENT',''))}\n\nLOGIC. {logic(B.get('LOGIC',''))}\n\nROOM. {room}\n\n{look_line}\n\nSTATE IN. {state_in}\n\n"
+                      + f"INTENT. {positive(B.get('INTENT',''))}\n\n"
+                      + (f"LOGIC. {logic(B.get('LOGIC',''))}\n\nROOM. {room}\n\n{look_line}\n\nSTATE IN. {state_in}\n\n" if VARIANT == "full" else
+                         f"LOGIC. {logic(B.get('LOGIC',''))}\n\n{look_line}\n\nSTATE IN. {state_in}\n\n" if VARIANT == "A" else
+                         f"LOGIC. {trim(logic(B.get('LOGIC','')), vocab)}\n\n{trim(look_line, vocab)}\n\nSTATE IN. {trim(state_in, vocab)}\n\n")
                       + f"SHOT. [CAM {u['cam']}] {u['shot']}. {cam_text}\n\n" + "\n".join(fr_txt) + "\n\nWHO APPEARS. " + who_line)
             last = frames[-1]
             sheets.append({"key": key, "ns": [fr["n"] for fr in frames], "params": {"model": "seedream_5_5", "aspect_ratio": ar, "resolution": "4k",
@@ -208,9 +228,9 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
 
 assert all("subtitle" not in s["params"]["prompt"].lower() for s in sheets), "subtitle wording leaked into a prompt"
 print("\n".join("WARN " + w for w in warn) or "no warnings")
-mode, sel = (sys.argv[1] if len(sys.argv) > 1 else "check"), set(sys.argv[2:])
+mode, sel = (sys.argv[1] if len(sys.argv) > 1 else "check"), {a for a in sys.argv[2:] if not a.startswith("--")}
 if mode in ("plates", "sheets"):
     pick = [x for x in (plates if mode == "plates" else sheets) if x["key"] in sel]
     OUT.mkdir(parents=True, exist_ok=True)
-    json.dump(pick, open(OUT / f"{mode}.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(pick, open(OUT / f"{mode}{'' if VARIANT == 'full' else '_' + VARIANT}.json", "w"), ensure_ascii=False, indent=1)
     print(mode, len(pick), [(x["key"], x["params"]["aspect_ratio"], len(x["params"]["medias"]), len(x["params"]["prompt"].split())) for x in pick])

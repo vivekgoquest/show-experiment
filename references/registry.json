@@ -35,7 +35,7 @@
    "scenes": [
     "08 before the CAM 55 handover"
    ],
-   "wear": "clean grey sari, damp hair wrapped in a towel, no spectacles (bare eyes), a small black bindi",
+   "wear": "clean grey sari, damp hair wrapped in a beige towel, no spectacles (bare eyes), a small black bindi",
    "job": "7d62d123-d7c2-4da1-a3ff-34933d15710f"
   },
   "madhavi-bath-specs": {
@@ -43,8 +43,8 @@
    "scenes": [
     "08 from the CAM 55 handover on"
    ],
-   "wear": "clean grey sari, damp hair wrapped in a towel, black rectangular spectacles on, a small black bindi",
-   "job": "61c459bc-4097-49aa-bffd-e019c80bd886"
+   "wear": "clean grey sari, damp hair wrapped in a beige towel, black rectangular spectacles on, a small black bindi",
+   "job": "a83a9e9d-f709-470f-9a8a-726ca0af04bd"
   },
   "madhavi-four": {
    "who": "MADHAVI",
@@ -379,7 +379,7 @@
  },
  "look_faces": {
   "madhavi-bath-bare": "95bb7c1c-dff7-4b0c-a2a2-ae572d8d6443",
-  "madhavi-bath-specs": "5090bad7-3fad-48c5-83fc-40bb094dba08"
+  "madhavi-bath-specs": "a9f183e1-1d29-4702-9c3a-6ee56b1b37dc"
  },
  "lineups": {
   "02": {
