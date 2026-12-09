@@ -113,7 +113,7 @@ dialog button{margin-top:8px;font:600 15px Barlow,sans-serif;background:#fff;col
 .sp-name{margin:18px 0 0 20ch}
 .sp-dialogue{margin:0 8ch 14px 9ch}
 .sp-end{text-align:right;margin:32px 0}
-@media(max-width:640px){.sp-name{margin-left:6ch}.sp-dialogue{margin:0 0 14px 3ch}}
+@media(max-width:640px){.sp-name{margin-left:6ch}.sp-dialogue{margin:0 0 14px 3ch}#eb{gap:4px 10px;padding-block:6px}#eb p span{display:none}#eb button{padding:8px 12px}}
 body.eb{padding-bottom:110px}
 #eb{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--ink);color:var(--bg);display:none;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:10px max(5vw,16px)}
 body.eb #eb{display:flex}
@@ -155,7 +155,7 @@ body.eb #eb{display:flex}
 <p class="edit-note"><b>You can edit the text here.</b> Click any line and type. Your changes stay on this computer only, marked in colour, until you press <b>Send to my AI assistant</b> at the bottom and paste what it gives you to your assistant. It saves them for everyone.</p>
 <div class="sp" id="sp"></div></section>
 </div></main>
-<div id="eb" role="region" aria-label="Your unsent changes"><p><b id="ebn"></b> kept on this computer only. Nobody else sees your changes until your AI assistant saves them.</p><button type="button" id="ebs">Send to my AI assistant</button><button type="button" class="un" id="ebu">Undo my changes</button></div>
+<div id="eb" role="region" aria-label="Your unsent changes"><p><b id="ebn"></b> kept on this computer only.<span> Nobody else sees your changes until your AI assistant saves them.</span></p><button type="button" id="ebs">Send to my AI assistant</button><button type="button" class="un" id="ebu">Undo my changes</button></div>
 <dialog id="sd" aria-labelledby="sdh"><h3 id="sdh">Paste this to your AI assistant</h3><p class="small">It lists each change, with the text before and after. Your assistant saves it to the shared page for everyone.</p><textarea id="sdt" readonly aria-label="Your changes, ready to copy"></textarea><p><button type="button" id="sdc">Copy</button> <button type="button" id="sdx">Close</button></p></dialog>
 <dialog id="z" aria-label="Enlarged picture"><img id="zi" alt=""><button type="button" id="zc">Close</button></dialog>
 <script>
@@ -208,7 +208,7 @@ const render=d=>{
   let scn='';document.getElementById('sp').innerHTML=(d.screenplay||[]).map((c,i)=>{if(c.kind==='heading')scn=c.text.split('.')[0];const lab=`Screenplay, scene ${scn||'-'}, line ${i+1} (${c.kind==='dialogue'?c.who:c.kind})`,e=ed(['screenplay',i,'text'],lab,'sp-'+c.kind);return c.kind==='dialogue'?`<p class="sp-name">${esc(c.who)}</p>${e}`:e}).join('');
   document.getElementById('board').addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const el=document.getElementById(a.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});
 };
-const show=()=>{const id=(location.hash||'#casting').slice(1);const ok=['casting','story-world','look','design','storyboard','screenplay'].includes(id)?id:'casting';document.querySelectorAll('section.tab').forEach(s=>s.classList.toggle('on',s.id==='t-'+ok));document.querySelectorAll('nav.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+ok)||a.setAttribute('aria-current','page'));document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+ok)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})};
+const show=()=>{const id=(location.hash||'#casting').slice(1);const ok=['casting','story-world','look','design','storyboard','screenplay'].includes(id)?id:'casting';document.querySelectorAll('section.tab').forEach(s=>s.classList.toggle('on',s.id==='t-'+ok));document.querySelectorAll('nav.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+ok)||a.setAttribute('aria-current','page'));document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+ok)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.querySelector('nav.tabs a[aria-current]')?.scrollIntoView({block:'nearest',inline:'nearest'})};// on a phone the tab row scrolls sideways: keep the open tab in view
 window.addEventListener('hashchange',()=>{show();window.scrollTo(0,0)});
 const dz=document.getElementById('z'),zi=document.getElementById('zi');
 document.addEventListener('click',e=>{const b=e.target.closest('.zoom');if(b){zi.src=b.dataset.src;try{dz.showModal()}catch(_){dz.setAttribute('open','')}return}if(e.target.id==='zc'||e.target===dz){dz.close?dz.close():dz.removeAttribute('open')}});
