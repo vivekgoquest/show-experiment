@@ -1,6 +1,51 @@
 # Rules for every agent working in this repo
 
-Read this whole file before you change anything. It applies to every agent and every system: Claude, Codex, Gemini, a script, or a person.
+Read this whole file before you change anything. It applies to every agent and every system: Claude, Codex, Gemini, or any other.
+
+## 0. Who you work for, and how you use git for them
+**The people on this team are not coders and have never used git or GitHub. You do all of it for them, quietly and safely.**
+- Never ask your person to run a git command, open GitHub, or learn what a branch or commit is.
+- Speak in plain words: "I saved your change and the page now shows it", not "pushed to origin/main".
+- Ask your person only about the work itself: a picture, a decision, a piece of text.
+
+**There is one line of work: `main`. No branches, no worktrees, no forks, ever.** GitHub enforces part of this: it refuses new branches, deleting `main`, and rewriting its history.
+
+**First time on a machine** (once only):
+1. Make a key for this repo:
+   `ssh-keygen -t ed25519 -f ~/.ssh/show_experiment -N "" -C "show-experiment"`
+2. Give your person the one line in `~/.ssh/show_experiment.pub` and ask them to send it to the founder. The founder adds it as a write key; no GitHub account is needed. Wait until they confirm.
+3. Tell ssh to use that key for this repo. Add to `~/.ssh/config`:
+   ```
+   Host show-experiment
+     HostName github.com
+     User git
+     IdentityFile ~/.ssh/show_experiment
+     IdentitiesOnly yes
+   ```
+4. Clone: `git clone show-experiment:vivekgoquest/show-experiment.git`
+5. Set a plain name so the history shows who saved what: `git config user.name "<your person's first name> (via <your agent's name>)"` and `git config user.email "team@show-experiment.invalid"`.
+
+**Every working session:**
+1. **Start:** `git pull --rebase` on `main`.
+2. **Claim:** add your person's name and the date to a free task in `notes/status.md`. Commit and push that one line before any other work, so two people never do the same job.
+3. **Work in small steps.** After each finished step:
+   1. `python3 tools/page_lock.py check` must pass.
+   2. `git status`, and read `git diff --stat`: only the files you meant to change, nothing secret, nothing huge.
+   3. Commit with a plain sentence saying what changed and why.
+   4. `git pull --rebase`, then `git push`.
+4. **If the push is refused because someone saved first:**
+   1. `git pull --rebase`.
+   2. Keep both people's changes. If two edits clash on the same line and you cannot tell which is right, stop and ask your person in plain words, showing both versions.
+   3. Run the check again, then push.
+5. **If the push is refused by a repository rule:** you tried to make a branch, delete `main` or rewrite history. Undo that locally and save your work on `main` as normal.
+6. **End:** after your push, the page republishes in about a minute. Open https://vivekgoquest.github.io/show-experiment/ and confirm your change shows. Then tell your person what changed, with the link.
+
+**Never:**
+- `git branch`, `git checkout -b`, `git switch -c` or `git worktree`;
+- force-push, `git push --delete`, `git reset --hard` on work that is already pushed, or rebasing pushed commits;
+- deleting or renaming files you did not create;
+- editing another person's claimed task;
+- committing secrets, `.env` files or full-size image masters (see §2).
 
 ## 1. The one rule above the others
 **The auteur script in `script/` is the only source.** Where anything disagrees with the script (a plan, a room picture, a costume, an older storyboard), the script wins. On clothes the founder has ruled explicitly: the script beats the cast book.
@@ -11,12 +56,10 @@ Read this whole file before you change anything. It applies to every agent and e
 - No full-size image masters: commit JPG previews (about 1600 px on the long side for references, 2400 px for contact sheets). Every picture can be rebuilt from its job id in `references/registry.json`.
 - Before every commit, run `git diff --cached --stat` and read what you are about to publish.
 
-## 3. How to claim and hand back work
-1. Open `notes/status.md` and pick a free scene and step. Write your name and the date next to it, then commit and push that one line before you start, so two agents never draw the same setup.
-2. Work on a branch: `scene-NN-yourname`.
-3. When you finish a step, update its row in `notes/status.md`, then open a pull request or tell the founder.
-4. Record each new decision in `notes/decisions.md` with the date and who made it. Agents propose; the founder decides.
-5. A helper's output file is final only when its report arrives. Three camera helpers revised their files after a first save; plates built from the first save were wrong.
+## 3. Tasks, decisions and helpers
+1. `notes/status.md` is the work board. Claim a task as in §0 before you start it. Mark it done only after a checker who did not do it has passed it.
+2. Record each new decision in `notes/decisions.md` with the date and who made it. Agents propose; the founder decides.
+3. A helper's output file is final only when its report arrives. Three camera helpers revised their files after a first save; plates built from the first save were wrong.
 
 ## 4. The storyboard method (follow it exactly)
 Why it looks like this is in `notes/thinking.md`.
@@ -87,5 +130,7 @@ Why it looks like this is in `notes/thinking.md`.
 
 ## 8. Files you must not edit
 - `script/`: read only.
-- Another person's claimed scene in `notes/status.md`.
+- Another person's claimed task in `notes/status.md`.
 - `docs/data.json` entries for scenes you have not claimed.
+- `docs/index.html` and `docs/structure.lock.json` (see §7).
+- Anything under `.github/` (it holds the page's lock check).

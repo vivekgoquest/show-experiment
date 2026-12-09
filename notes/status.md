@@ -1,6 +1,6 @@
 # Work board
 
-One row per script (scene). **Owner** says who has the picture work for that scene: **free** means anyone may claim it. Shot plans and their checks are done centrally. To claim a scene, put your name and date in **Owner**, then commit and push before starting. Mark each step **done** only after a checker who did not do it has passed it.
+One row per script (scene). **Owner** says who has the picture work for that scene: **free** means anyone may claim it. Shot plans and their checks are done centrally. To claim a scene, put your name and date in **Owner**, then save and publish that one line before starting (your agent does this on `main`; see AGENTS.md §0). Mark each step **done** only after a checker who did not do it has passed it.
 
 Setups and frames are counted from the shot plans. Script 09's plan is still being written; its count comes from the script.
 

@@ -16,7 +16,9 @@ It is the one dashboard the whole team aligns on: the five deliverables, with th
 - **The map of every component:** [docs/COMPONENTS.md](docs/COMPONENTS.md).
 - **The guard:** GitHub publishes the page only when `python3 tools/page_lock.py check` passes. A push that changes structure is refused, and the last good page stays live.
 
-**Public, for about one week from 9 Dec 2026, then deleted.** Nothing secret belongs here. See "Before you add anything" in [AGENTS.md](AGENTS.md).
+**Public. Kept until the founder decides otherwise.** Nothing secret belongs here. See "Before you add anything" in [AGENTS.md](AGENTS.md).
+
+**For the team:** you never need to touch git or GitHub. Your AI agent does it all, following [AGENTS.md](AGENTS.md). Tell it what you want changed in plain words.
 
 ---
 
@@ -58,11 +60,11 @@ Each step has a gate. Nothing moves on until an agent that did not do the step h
 If a sheet fails its check, redraw the whole sheet. Never patch one frame.
 
 ## 4. How to join
-
-1. Read [AGENTS.md](AGENTS.md): the rules, the method and the do-nots.
+**For a person:** open the page, then ask your AI agent to work in this repo. You never need to use git or GitHub.
+**For the agent:**
+1. Read [AGENTS.md](AGENTS.md) fully: the one-time setup, the session routine on `main` (no branches, ever), and the method.
 2. Read [notes/thinking.md](notes/thinking.md): what went wrong before and why the method looks like this.
-3. Pick a scene marked **free** on [notes/status.md](notes/status.md), write your name next to it, then commit and push before you start.
-4. Work on a branch named `scene-NN-yourname`. Open a pull request, or tell the founder when it is ready.
+3. Claim a free task on [notes/status.md](notes/status.md), commit and push that line, then start.
 
 ## 5. More
 

@@ -5,7 +5,9 @@ The founder's decisions, newest first. Follow them. To propose a change, add a l
 | Date | Decision | Why |
 |---|---|---|
 | 9 Dec 2026 | The production page is the team's single, persistent dashboard. Its structure is locked; only components (a picture or a text detail) change. The characters never change | The team aligns on one stable page |
-| 9 Dec 2026 | This repo is public for about a week, then deleted. The team works from it in parallel | One place to track changes, without giving everyone a GitHub account |
+| 9 Dec 2026 | One line of work only: `main`. No branches, no worktrees. The team are not coders; their agents do all git work and never ask them to | Nobody on the team should need to know git |
+| 9 Dec 2026 | The repo is kept past the first week; the founder decides when it ends | The page is the team's persistent dashboard |
+| 9 Dec 2026 | This repo is public. The team works from it in parallel | One place to track changes, without giving everyone a GitHub account |
 | 9 Dec 2026 | The storyboard is rebuilt from scratch: one contact sheet per camera setup, split into frames, driven by the script's own logic and state planning | Frames drawn one at a time disagreed with each other |
 | 9 Dec 2026 | Every image generation carries its scene's intent and logic | The auteur script's reasoning is what keeps shots coherent |
 | 9 Dec 2026 | The storyboard page follows a pyramid: scene, then shot, then detail. Each scene shows its characters (face and costume), locations, props, frames and auteur script lines, with white space between | The tab is dense; the team must scan it fast |
