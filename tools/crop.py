@@ -1,9 +1,10 @@
 """Split a contact sheet into its frames: equal cells, 1% inset to drop the white rules, then centre-crop each to 16:9.
 usage: python3 tools/crop.py <sheet.png> <out_dir> <n1> [n2 n3 n4]   (frame numbers in sheet order; writes 098.png etc., the names caption.py reads)
 needs ImageMagick 7 (the `magick` command)"""
-import subprocess, sys
+import os, subprocess, sys
 
 sheet, out, ns = sys.argv[1], sys.argv[2], sys.argv[3:]
+os.makedirs(out, exist_ok=True)
 W, H = map(int, subprocess.check_output(["magick", "identify", "-format", "%w %h", sheet]).split())
 cols, rows = {1: (1, 1), 2: (1, 2), 3: (2, 2), 4: (2, 2)}[len(ns)]  # 3 frames sit in a 2x2 grid; the 4th cell is thrown away
 cw, ch = W / cols, H / rows
