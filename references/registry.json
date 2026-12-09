@@ -216,8 +216,7 @@
   }
  },
  "plates": {
-  "chowk-front": "6e59054a-05b8-4e72-8df1-310320cfa0a9",
-  "chowk-reverse": "257f420d-242d-42bb-9095-4b8533a935b5",
+  "chowk-front": "80748dc1-74da-4e3f-806b-e26e2cc45244",
   "madhavi-front": "cfff5980-9238-4ea3-9d99-4918f8cf12eb",
   "madhavi-mirror": "c5e962ea-069d-4fcb-a5bb-bd88a3dbdd3b",
   "lane": "3add3677-34dc-4083-80c3-31624259d01a",
@@ -283,7 +282,6 @@
   },
   "plates": {
    "chowk-front": "plates/chowk-front.jpg",
-   "chowk-reverse": "plates/chowk-reverse.jpg",
    "madhavi-front": "plates/madhavi-front.jpg",
    "madhavi-mirror": "plates/madhavi-mirror.jpg",
    "lane": "places-old/lane.jpg",
