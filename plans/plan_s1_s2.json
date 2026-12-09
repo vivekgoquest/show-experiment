@@ -6,13 +6,13 @@
    "title": "Scene 1. EXT. RESIDENTIAL LANE NEAR AMINABAD, LUCKNOW – AFTERNOON",
    "geography": {
     "room": "Narrow residential lane near Aminabad, Lucknow (exterior), outside the Saxena house",
-    "layout": "A narrow paved lane about two metres wide between old two- and three-storey houses in chalk-cream lime plaster, iron-grey window grilles and dark wooden doors; a shallow open drain runs along the foot of each wall. The NEAR wall (the Saxena side) runs down the RIGHT of frame from the camera into the distance; the opposite houses run down the LEFT. Partway along the near wall, at middle distance in the wide view, is the Saxena doorway: a bicycle-width recess about one step deep with a dark timber door set back inside it, shut. Immediately on the camera side of the recess opening, two grey folding metal chairs stand folded and lean against the near wall, one in front of the other, backrests facing into the lane; the front chair's backrest carries white stencilled lettering. The wooden jamb of the door frame next to the chairs has a small round bell push and, just under it, a pencilled line. Beyond the doorway the near wall ends at a sharp corner where the lane makes a narrow turn to the RIGHT, behind that same wall (the same side of the lane as the door). Light: diffused afternoon sun from high left, soft shadows, no hard beams. Camera side: both setups stand on the near side of the lane and look along it toward the bend; nothing is shot from the bend back toward the camera.",
+    "layout": "A narrow paved lane about two metres wide between old two- and three-storey houses in chalk-cream lime plaster, iron-grey window grilles and dark wooden doors; a shallow open drain runs along the foot of each wall. The NEAR wall (the Saxena side) runs down the RIGHT of frame from the camera into the distance; the opposite houses run down the LEFT. Partway along the near wall, at middle distance in the wide view, is the Saxena doorway: a bicycle-width recess about one step deep with a dark timber door set back inside it, shut. Just beyond the recess, on its side toward the bend, two grey folding metal chairs stand folded and lean side by side against the near wall, backrests facing into the lane; the backrest of the chair nearer the door carries white stencilled lettering. The door's far jamb, the one next to the chairs, has a small round bell push and, just under it, a pencilled line. Beyond the doorway and the chairs the near wall ends at a sharp corner where the lane makes a narrow turn to the RIGHT, behind that same wall (the same side of the lane as the door). Light: diffused afternoon sun from high left, soft shadows, no hard beams. Camera side: both setups stand on the near side of the lane and look along it toward the bend; nothing is shot from the bend back toward the camera.",
     "seats": {
      "cam-curb": "CAM 01 camera: curb height at the near (right) edge of the lane, at the open end, looking along the lane toward the bend",
-     "cam-recess": "CAM 02 camera: standing in the lane a few steps short of the doorway, looking diagonally right into it",
+     "cam-recess": "CAM 02 camera: standing in the lane three steps short of the doorway and a long step out from the near wall, chest height, looking along the wall at a shallow diagonal into the door recess",
      "doorway": "the Saxena doorway recess with the shut timber door, middle distance on the near (right) wall",
-     "chairs": "the two folded metal chairs leaning on the near wall right beside the recess opening, on the camera side",
-     "jamb": "the door-frame jamb next to the chairs, with the bell push and the pencil note",
+     "chairs": "the two folded metal chairs leaning side by side on the near wall just beyond the doorway, on its side toward the bend",
+     "jamb": "the door's far jamb, the one next to the chairs, with the bell push and the pencil note",
      "bend": "far end of the lane, where it turns right round the end of the near wall"
     }
    },
@@ -23,7 +23,7 @@
      "frames": [
       {
        "n": 1,
-       "end_moment": "The empty lane from curb height. At the far bend a cycle rickshaw has just rolled to a full stop: only its front wheel, mudguard and the front lip of its footboard show past the corner of the near (right) wall; its seat and rider are hidden round the turn. Middle distance on the right: the Saxena doorway recess with its shut timber door and the two folded chairs leaning beside it.",
+       "end_moment": "The empty lane from curb height. At the far bend a cycle rickshaw has just rolled to a full stop: only its front wheel, mudguard and the front lip of its footboard show past the corner of the near (right) wall; its seat and rider are hidden round the turn. Middle distance on the right: the Saxena doorway recess with its shut timber door and, just beyond it, the two folded chairs leaning side by side against the wall.",
        "on_screen": [],
        "head_count": 0,
        "empty_seats_visible": [],
@@ -35,7 +35,7 @@
         },
         {
          "prop": "two folding metal chairs",
-         "state": "both folded, leaning on the near wall beside the doorway recess; lettering too small to read at this distance"
+         "state": "both folded, leaning side by side on the near wall just beyond the doorway recess; lettering too small to read at this distance"
         },
         {
          "prop": "timber door",
@@ -53,31 +53,31 @@
      "frames": [
       {
        "n": 2,
-       "end_moment": "A closer diagonal look into the Saxena doorway. The two folded chairs lean in the right foreground, soft: the white stencilled words on the front chair's backrest are out of focus now. Focus sits on the door jamb just left of them: a small bell push and, under it, the pencilled line 'Press the bell hard.' The timber door stays shut, set back in the recess at centre-left. At the far left edge, small and soft, the near wall runs on to the bend, where the rickshaw's front wheel still shows at the corner.",
+       "end_moment": "A closer diagonal look along the near wall into the Saxena doorway, from three steps short of it at chest height. From left to right: the plaster wall; the two folded chairs leaning side by side against it, soft, the white stencilled words on the backrest of the chair nearer the door out of focus now; just right of centre, the door's far jamb, where focus sits on a small bell push and, under it, the pencilled line 'Press the bell hard.'; then the timber door, shut, seen at a slant in its recess across the right third. At the far left edge, small and soft, the near wall runs on to the bend, where the rickshaw's front wheel still shows at the corner.",
        "on_screen": [],
        "head_count": 0,
        "empty_seats_visible": [],
        "mirror_shows": "nothing",
        "props": [
         {
-         "prop": "front folding chair",
-         "state": "folded, leaning on the wall; white stencil 'Nafees Tailors, Aminabad.' on its backrest, now soft"
+         "prop": "folding chair nearer the door",
+         "state": "folded, leaning on the wall just beyond the door's far jamb, at centre; white stencil 'Nafees Tailors, Aminabad.' on its backrest, now soft"
         },
         {
-         "prop": "rear folding chair",
-         "state": "folded, leaning behind the front one, plain"
+         "prop": "second folding chair",
+         "state": "folded, leaning beside the first on its far side, left of centre, plain"
         },
         {
          "prop": "pencil note on the jamb",
-         "state": "'Press the bell hard.' in grey pencil, sharp, under the bell push"
+         "state": "'Press the bell hard.' in grey pencil, sharp, under the bell push on the door's far jamb, just right of centre"
         },
         {
          "prop": "bell push",
-         "state": "small round button on the jamb above the note"
+         "state": "small round button on the door's far jamb above the note"
         },
         {
          "prop": "timber door",
-         "state": "shut"
+         "state": "shut, seen at a slant in its recess, right third"
         },
         {
          "prop": "cycle rickshaw",
@@ -93,7 +93,7 @@
    "assumptions": [
     "The near wall (the Saxena side) is frame right in both setups; the narrow turn opens to the right behind the end of that same wall, so turn and door are on the same side of the lane.",
     "The rickshaw arrives out of that turn; its front wheel stops just past the corner and the corner hides the rest of it and its rider, which keeps the rider unidentifiable.",
-    "The two chairs lean folded against the near wall right beside the recess opening, on the camera side, one in front of the other; the stencil is on the front chair's backrest.",
+    "Camera note, 9 Dec: the two chairs lean folded side by side against the near wall just beyond the door, toward the bend, as the lane picture has them. The script does not say which side of the door ('both folded chairs and adjacent jamb visible'), so the plan follows the picture. The stencil is on the chair nearer the door; the bell push and pencil line are on the door's far jamb, the one beside the chairs. From left to right CAM 02 shows chairs, jamb, door.",
     "'Press the bell hard' implies a bell push; it sits on the same jamb just above the pencil line.",
     "CAM 02 keeps a small soft view of the bend (with the same front wheel) at its left edge, so the turn and the door read on the same side in both views.",
     "The door stays shut and nobody appears in either frame; the family laughter is heard only.",
@@ -338,7 +338,7 @@
      "frames": [
       {
        "n": 6,
-       "end_moment": "Seated height from the near side, straight across the table at Nikhil's place. Madhavi has come along the aisle and stands behind the daybed at Nikhil's left shoulder. Nikhil has twisted round to look up at her, so his shoulder and the back of his turned head fill the left edge, soft; his face is not shown. Madhavi has glanced at the untouched roti on his plate, gives him a brief smile and goes on serving with the rice spoon in her right hand as she speaks. Meethi and Kabir are just past the frame edges.",
+       "end_moment": "Seated eye height from the middle of the table's near edge, tilted a little up, looking straight across the table. Madhavi has come along the aisle and stands behind the daybed, behind the gap between Nikhil and Kabir, at Nikhil's left shoulder. Nikhil has twisted round to look up at her, so his shoulder and the back of his turned head fill the left edge, soft; his face is not shown. Madhavi has glanced at the untouched roti on his plate, gives him a brief smile and goes on serving with the rice spoon in her right hand as she speaks. Kabir, next along the daybed, sits low in the right quarter, soft, eating. Meethi is just past the left edge.",
        "on_screen": [
         {
          "who": "NIKHIL",
@@ -349,11 +349,17 @@
         {
          "who": "MADHAVI",
          "look": "madhavi-lunch",
-         "position": "aisle-C; right of centre, beyond Nikhil",
+         "position": "aisle-C; centre, beyond Nikhil and Kabir, standing",
          "pose": "standing behind the daybed, three-quarter front, brief smile, eyes on his plate, rice spoon in right hand tipping rice, speaking, spectacles on"
+        },
+        {
+         "who": "KABIR",
+         "look": "kabir-lunch",
+         "position": "bed-3; right quarter, low, soft",
+         "pose": "seated, eating the torn piece of roti"
         }
        ],
-       "head_count": 2,
+       "head_count": 3,
        "empty_seats_visible": [],
        "mirror_shows": "nothing",
        "props": [
@@ -368,6 +374,10 @@
         {
          "prop": "roti tin",
          "state": "on the table in front of Nikhil, lid on, soft at frame bottom"
+        },
+        {
+         "prop": "Kabir's roti",
+         "state": "torn, a piece in his hand"
         }
        ],
        "speaker": "MADHAVI",
@@ -717,24 +727,24 @@
      "frames": [
       {
        "n": 15,
-       "end_moment": "From the near side at the courtyard end of the table, just right of Reena's chair, low, looking along the daybed toward the kitchen doorway. Meethi, nearest at the left, rests her hand on her water glass and looks down the room at her grandmother as she asks her question. Beyond her Nikhil, Kabir and Maansi sit in a row, soft, and beyond them Savitri stands at the kitchen jamb. Madhavi has stepped into the kitchen and is not in the room; Reena is just past the left edge and Vinay just past the right edge.",
+       "end_moment": "Seated eye height from the courtyard threshold at the room's near-left corner, looking diagonally across the room toward the kitchen doorway. Meethi, the nearest of the row, at the left edge, rests her hand on her water glass and looks down the room at her grandmother as she asks her question. Beyond her Nikhil, Kabir and Maansi sit in a row along the daybed, soft. At the right Vinay sits in his chair at the table's kitchen end, soft, and just beyond him, at the right edge, Savitri stands at the kitchen jamb, her head and shoulders clear above him. Madhavi has stepped into the kitchen and is not in the room; Reena is just past the left edge.",
        "on_screen": [
         {
          "who": "MEETHI",
          "look": "meethi",
-         "position": "bed-1; left, nearest",
+         "position": "bed-1; left edge, nearest",
          "pose": "seated, hand on her glass on the table, head turned right toward her grandmother, speaking"
         },
         {
          "who": "NIKHIL",
          "look": "nikhil-lunch",
-         "position": "bed-2; left of centre, just beyond Meethi, soft",
+         "position": "bed-2; left quarter, just beyond Meethi, soft",
          "pose": "seated, listening, spectacles on"
         },
         {
          "who": "KABIR",
          "look": "kabir-lunch",
-         "position": "bed-3; centre, further, soft",
+         "position": "bed-3; just left of centre, further, soft",
          "pose": "seated, the tin in his lap, listening"
         },
         {
@@ -744,13 +754,19 @@
          "pose": "seated, eating, listening, spectacles on"
         },
         {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "end-R; right, in front of the kitchen doorway, soft",
+         "pose": "seated, three-quarter front, eating, listening, spectacles on"
+        },
+        {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "jamb; right, farthest",
+         "position": "jamb; right edge, farthest, just beyond Vinay, head and shoulders clear above him",
          "pose": "standing at the kitchen jamb, looking at the table"
         }
        ],
-       "head_count": 5,
+       "head_count": 6,
        "empty_seats_visible": [],
        "mirror_shows": "nothing",
        "props": [
@@ -768,7 +784,7 @@
         },
         {
          "prop": "plates and bowls",
-         "state": "in front of the four on the daybed"
+         "state": "in front of the four on the daybed and at Vinay's place"
         }
        ],
        "speaker": "MEETHI",
@@ -776,24 +792,24 @@
       },
       {
        "n": 16,
-       "end_moment": "Same view. Savitri, at the jamb, looks at Meethi and answers her; Meethi listens, hand still on the glass. Madhavi has stepped into the kitchen and is not in the room; Reena is just past the left edge and Vinay just past the right edge.",
+       "end_moment": "Same view. Savitri, at the jamb, looks at Meethi and answers her; Meethi listens, hand still on the glass; Vinay, seated in front of Savitri, listens. Madhavi has stepped into the kitchen and is not in the room; Reena is just past the left edge.",
        "on_screen": [
         {
          "who": "MEETHI",
          "look": "meethi",
-         "position": "bed-1; left, nearest",
+         "position": "bed-1; left edge, nearest",
          "pose": "seated, hand on her glass, listening to her grandmother"
         },
         {
          "who": "NIKHIL",
          "look": "nikhil-lunch",
-         "position": "bed-2; left of centre, just beyond Meethi, soft",
+         "position": "bed-2; left quarter, just beyond Meethi, soft",
          "pose": "seated, listening, spectacles on"
         },
         {
          "who": "KABIR",
          "look": "kabir-lunch",
-         "position": "bed-3; centre, further, soft",
+         "position": "bed-3; just left of centre, further, soft",
          "pose": "seated, the tin in his lap, listening"
         },
         {
@@ -803,13 +819,19 @@
          "pose": "seated, eating, listening, spectacles on"
         },
         {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "end-R; right, in front of the kitchen doorway, soft",
+         "pose": "seated, three-quarter front, listening, spectacles on"
+        },
+        {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "jamb; right, farthest",
+         "position": "jamb; right edge, farthest, just beyond Vinay, head and shoulders clear above him",
          "pose": "standing at the kitchen jamb, looking at Meethi, speaking"
         }
        ],
-       "head_count": 5,
+       "head_count": 6,
        "empty_seats_visible": [],
        "mirror_shows": "nothing",
        "props": [
@@ -827,7 +849,7 @@
         },
         {
          "prop": "plates and bowls",
-         "state": "in front of the four on the daybed"
+         "state": "in front of the four on the daybed and at Vinay's place"
         }
        ],
        "speaker": "SAVITRI",
@@ -835,24 +857,24 @@
       },
       {
        "n": 17,
-       "end_moment": "Same view. Madhavi's voice comes from the kitchen, off frame right, with the candle story; Meethi and Savitri both smile, listening. Madhavi is not in the picture. Madhavi has stepped into the kitchen and is not in the room; Reena is just past the left edge and Vinay just past the right edge.",
+       "end_moment": "Same view. Madhavi's voice comes from inside the kitchen, through the doorway at the right edge, with the candle story; Meethi and Savitri both smile, listening. Madhavi is not in the picture; Reena is just past the left edge.",
        "on_screen": [
         {
          "who": "MEETHI",
          "look": "meethi",
-         "position": "bed-1; left, nearest",
+         "position": "bed-1; left edge, nearest",
          "pose": "seated, hand on her glass, smiling, listening"
         },
         {
          "who": "NIKHIL",
          "look": "nikhil-lunch",
-         "position": "bed-2; left of centre, just beyond Meethi, soft",
+         "position": "bed-2; left quarter, just beyond Meethi, soft",
          "pose": "seated, smiling, spectacles on"
         },
         {
          "who": "KABIR",
          "look": "kabir-lunch",
-         "position": "bed-3; centre, further, soft",
+         "position": "bed-3; just left of centre, further, soft",
          "pose": "seated, the tin in his lap, listening"
         },
         {
@@ -862,13 +884,19 @@
          "pose": "seated, eating, listening, spectacles on"
         },
         {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "end-R; right, in front of the kitchen doorway, soft",
+         "pose": "seated, three-quarter front, smiling, spectacles on"
+        },
+        {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "jamb; right, farthest",
+         "position": "jamb; right edge, farthest, just beyond Vinay, head and shoulders clear above him",
          "pose": "standing at the kitchen jamb, smiling at Meethi"
         }
        ],
-       "head_count": 5,
+       "head_count": 6,
        "empty_seats_visible": [],
        "mirror_shows": "nothing",
        "props": [
@@ -886,7 +914,7 @@
         },
         {
          "prop": "plates and bowls",
-         "state": "in front of the four on the daybed"
+         "state": "in front of the four on the daybed and at Vinay's place"
         }
        ],
        "speaker": "MADHAVI",
@@ -952,18 +980,18 @@
      "frames": [
       {
        "n": 20,
-       "end_moment": "Tight from the near side at the courtyard end, just behind Reena's right shoulder, looking past it across the table corner onto Meethi. Meethi leans toward her aunt, eager, asking about the fight and the photo; Reena's right shoulder and her right hand at her plate fill the soft left foreground. Madhavi is coming back along the aisle and is still past the right edge.",
+       "end_moment": "Tight from the near side at the courtyard end, from Reena's right side: the lens is at her shoulder height, a step out from her chair, looking over the table's near corner toward the far wall. Reena's right shoulder fills the left edge, close and soft; her right forearm runs along the bottom of the frame to her hand at her plate, lower right; her face is outside the frame. At centre, beyond the table corner, Meethi leans toward her aunt, eager, asking about the fight and the photo. Madhavi is coming back along the aisle and is still past the right edge.",
        "on_screen": [
         {
          "who": "REENA",
          "look": "reena-lunch",
-         "position": "end-L; left foreground, soft: only her right shoulder, the edge of her head and her right hand at her plate, seen from behind; face not in frame",
+         "position": "end-L; left edge, close and soft, seen from her right side: only her right shoulder and upper arm at the left edge and her right forearm and hand at her plate, lower right; face not in frame",
          "pose": "seated, right fingers in her food"
         },
         {
          "who": "MEETHI",
          "look": "meethi",
-         "position": "bed-1; centre-right, beyond the table corner",
+         "position": "bed-1; centre, beyond the table corner",
          "pose": "seated, leaning forward toward Reena, speaking"
         }
        ],
@@ -985,24 +1013,24 @@
       },
       {
        "n": 21,
-       "end_moment": "Same view. Reena's fingers have stopped in her plate. Madhavi has reached the courtyard end of the aisle, paused beside her and rests her free left hand on Reena's shoulder; only that hand, her forearm and the grey sari edge enter from the top left. Meethi, still half-leaning, has parted her lips and closed them again without speaking.",
+       "end_moment": "Same view. Reena's fingers have stopped in her plate. Madhavi has reached the courtyard end of the aisle and paused close at Reena's far shoulder, outside the left edge; her free left arm comes across Reena's back from the top left and the hand rests on top of Reena's near shoulder, the one that fills the left edge, in clear view: only that hand, her forearm and the grey sari edge are in frame. Meethi, still half-leaning, has parted her lips and closed them again without speaking.",
        "on_screen": [
         {
          "who": "MADHAVI",
          "look": "madhavi-lunch",
-         "position": "aisle-L; top-left edge: only her left hand and forearm and the grey sari edge enter from the left; face not in frame",
-         "pose": "standing at Reena's far shoulder, left hand resting on Reena's shoulder"
+         "position": "aisle-L; top-left edge: only her left hand and forearm and the grey sari edge enter from the top left; face not in frame",
+         "pose": "standing close at Reena's far shoulder, outside the left edge, left arm across Reena's back, hand resting on top of her near shoulder"
         },
         {
          "who": "REENA",
          "look": "reena-lunch",
-         "position": "end-L; left foreground, soft: only her right shoulder, the edge of her head and her right hand at her plate, seen from behind; face not in frame",
+         "position": "end-L; left edge, close and soft, seen from her right side: only her right shoulder and upper arm at the left edge and her right forearm and hand at her plate, lower right; face not in frame",
          "pose": "seated, still, right fingers stopped in her plate"
         },
         {
          "who": "MEETHI",
          "look": "meethi",
-         "position": "bed-1; centre-right, beyond the table corner",
+         "position": "bed-1; centre, beyond the table corner",
          "pose": "seated, half-leaning, lips closed, unsure"
         }
        ],
@@ -1034,7 +1062,7 @@
      "frames": [
       {
        "n": 22,
-       "end_moment": "From the near side, a few steps back, straight across to the daybed. Nikhil has glanced at Reena and now turns up to his mother, picking up the shopping joke. Kabir has set the roti tin back on the table in front of him, beside Maansi's plate. Madhavi stands behind the daybed's courtyard end, facing us, her left hand still on Reena's shoulder and the rice spoon in her right. Vinay and Savitri are just past the right edge.",
+       "end_moment": "From the near side, a few steps back, straight across to the daybed. Nikhil has glanced at Reena and now turns up to his mother, picking up the shopping joke. Kabir has set the roti tin back on the table in front of him, beside Maansi's plate. Madhavi stands behind the daybed's courtyard end, facing us, her left hand still on Reena's near shoulder and the rice spoon in her right. Vinay and Savitri are just past the right edge.",
        "on_screen": [
         {
          "who": "REENA",
@@ -1046,7 +1074,7 @@
          "who": "MADHAVI",
          "look": "madhavi-lunch",
          "position": "aisle-L; left, far, behind the daybed at Reena's far shoulder",
-         "pose": "standing, facing camera, left hand on Reena's shoulder, rice spoon in right hand, head turned toward Nikhil, spectacles on"
+         "pose": "standing, facing camera, left hand on Reena's near shoulder, rice spoon in right hand, head turned toward Nikhil, spectacles on"
         },
         {
          "who": "MEETHI",
@@ -1115,7 +1143,7 @@
          "who": "MADHAVI",
          "look": "madhavi-lunch",
          "position": "aisle-L; left, far, behind the daybed at Reena's far shoulder",
-         "pose": "standing, facing camera, head turned to Nikhil, left hand on Reena's shoulder, rice spoon in right hand, speaking, spectacles on"
+         "pose": "standing, facing camera, head turned to Nikhil, left hand on Reena's near shoulder, rice spoon in right hand, speaking, spectacles on"
         },
         {
          "who": "MEETHI",
@@ -1176,7 +1204,7 @@
          "who": "MADHAVI",
          "look": "madhavi-lunch",
          "position": "aisle-L; left, far, behind the daybed at Reena's far shoulder",
-         "pose": "standing, left hand on Reena's shoulder, rice spoon in right hand, looking at Kabir, spectacles on"
+         "pose": "standing, left hand on Reena's near shoulder, rice spoon in right hand, looking at Kabir, spectacles on"
         },
         {
          "who": "MEETHI",
@@ -1233,7 +1261,7 @@
          "who": "MADHAVI",
          "look": "madhavi-lunch",
          "position": "aisle-L; left, far, behind the daybed at Reena's far shoulder",
-         "pose": "standing, left hand on Reena's shoulder, rice spoon in right hand, looking at Meethi, spectacles on"
+         "pose": "standing, left hand on Reena's near shoulder, rice spoon in right hand, looking at Meethi, spectacles on"
         },
         {
          "who": "MEETHI",
@@ -1409,12 +1437,12 @@
      "frames": [
       {
        "n": 29,
-       "end_moment": "Seated height from the near side at the kitchen end, just beside Vinay's chair, looking down the table along the row of steel bowls on its far edge. Vinay, in the right foreground, tips his chin at the nearly empty dal degchi by his elbow and teases Nikhil; Nikhil, at the far end of the row, looks back along the table at him. Kabir and Maansi sit between them behind their bowls, soft. Madhavi has stepped to the table's far kitchen corner, just past the right edge; the kitchen doorway and Savitri are past the right edge and Meethi is past the left edge.",
+       "end_moment": "Seated eye height from the open near side, two steps out from the table's near kitchen corner, looking across the kitchen half of the table: the row of steel bowls on its far edge runs away from Vinay's end toward Nikhil at the left edge. Vinay, at the right edge and nearest, in left profile, tips his chin at the nearly empty dal degchi in front of Maansi's place and teases Nikhil; Nikhil, at the far end of the row, looks back along the table at him. Kabir and Maansi sit between them behind their bowls, soft, each seen clear of the others. Madhavi has stepped to the table's far kitchen corner, just past the right edge; the kitchen doorway and Savitri are past the right edge and Meethi is past the left edge.",
        "on_screen": [
         {
          "who": "NIKHIL",
          "look": "nikhil-lunch",
-         "position": "bed-2; left, far end of the row",
+         "position": "bed-2; left edge, far end of the row",
          "pose": "seated, turned toward Vinay, spectacles on"
         },
         {
@@ -1426,13 +1454,13 @@
         {
          "who": "MAANSI",
          "look": "maansi",
-         "position": "bed-4; centre, nearer, soft",
+         "position": "bed-4; right of centre, soft",
          "pose": "seated, smiling, spectacles on"
         },
         {
          "who": "VINAY",
          "look": "vinay",
-         "position": "end-R; right foreground, nearest",
+         "position": "end-R; right edge, nearest, in left profile",
          "pose": "seated in left profile, chin tipped toward the degchi, speaking, spectacles on"
         }
        ],
@@ -1442,7 +1470,7 @@
        "props": [
         {
          "prop": "dal degchi",
-         "state": "on the table in front of Maansi's place, at Vinay's elbow, nearly empty, dal ladle on its rest"
+         "state": "on the table in front of Maansi's place, within Vinay's reach, nearly empty, dal ladle on its rest"
         },
         {
          "prop": "Nikhil's bowl",
@@ -1463,7 +1491,7 @@
         {
          "who": "NIKHIL",
          "look": "nikhil-lunch",
-         "position": "bed-2; left, far end of the row",
+         "position": "bed-2; left edge, far end of the row",
          "pose": "seated, hand just drawn back from his slid bowl, speaking toward his mother off frame right, spectacles on"
         },
         {
@@ -1475,13 +1503,13 @@
         {
          "who": "MAANSI",
          "look": "maansi",
-         "position": "bed-4; centre, nearer, soft",
+         "position": "bed-4; right of centre, soft",
          "pose": "seated, smiling, spectacles on"
         },
         {
          "who": "VINAY",
          "look": "vinay",
-         "position": "end-R; right foreground, nearest",
+         "position": "end-R; right edge, nearest, in left profile",
          "pose": "seated in left profile, smiling, spectacles on"
         }
        ],
@@ -1509,31 +1537,31 @@
      "frames": [
       {
        "n": 31,
-       "end_moment": "From the near side, left of centre, angled right toward the kitchen doorway. Madhavi stands at the table's far kitchen corner, between the daybed's end and Vinay's chair; she and Savitri, at the kitchen jamb just beyond her, catch each other's eye and Savitri teases her about her first dal. Maansi sits on the daybed's end at the left and Vinay in his chair at the right, both soft. Kabir is just past the left edge.",
+       "end_moment": "From the open floor beside the table's near courtyard corner, at chest height, looking diagonally along the table toward the kitchen doorway. Madhavi stands left of centre at the table's far kitchen corner, between the daybed's end and Vinay's chair, the counter behind her; she and Savitri, who stands at the kitchen jamb just right of centre, farthest, catch each other's eye and Savitri teases her about her first dal. Maansi sits on the daybed's end in the left quarter and Vinay in his chair right of centre, nearer, facing down the table toward us, both soft. Kabir is just past the left edge.",
        "on_screen": [
         {
          "who": "MAANSI",
          "look": "maansi",
-         "position": "bed-4; left, far, soft",
+         "position": "bed-4; left quarter, far, soft",
          "pose": "seated, watching, spectacles on"
         },
         {
          "who": "MADHAVI",
          "look": "madhavi-lunch",
-         "position": "kitchen-corner; centre, far",
+         "position": "kitchen-corner; left of centre, far",
          "pose": "standing, three-quarter front, face turned right toward Savitri, hands free, spectacles on"
         },
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "jamb; right of centre, farthest",
+         "position": "jamb; just right of centre, farthest",
          "pose": "standing at the kitchen jamb, looking at Madhavi, speaking"
         },
         {
          "who": "VINAY",
          "look": "vinay",
-         "position": "end-R; right, nearer, soft",
-         "pose": "seated in left profile, listening, spectacles on"
+         "position": "end-R; right of centre, nearer, soft",
+         "pose": "seated, three-quarter front, listening, spectacles on"
         }
        ],
        "head_count": 4,
@@ -1559,26 +1587,26 @@
         {
          "who": "MAANSI",
          "look": "maansi",
-         "position": "bed-4; left, far, soft",
+         "position": "bed-4; left quarter, far, soft",
          "pose": "seated, watching, spectacles on"
         },
         {
          "who": "MADHAVI",
          "look": "madhavi-lunch",
-         "position": "kitchen-corner; centre, far",
+         "position": "kitchen-corner; left of centre, far",
          "pose": "standing, face turned right toward Savitri, smiling, speaking, spectacles on"
         },
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "jamb; right of centre, farthest",
+         "position": "jamb; just right of centre, farthest",
          "pose": "standing at the kitchen jamb, starting to laugh"
         },
         {
          "who": "VINAY",
          "look": "vinay",
-         "position": "end-R; right, nearer, soft",
-         "pose": "seated in left profile, listening, spectacles on"
+         "position": "end-R; right of centre, nearer, soft",
+         "pose": "seated, three-quarter front, listening, spectacles on"
         }
        ],
        "head_count": 4,
@@ -1604,26 +1632,26 @@
         {
          "who": "MAANSI",
          "look": "maansi",
-         "position": "bed-4; left, far, soft",
+         "position": "bed-4; left quarter, far, soft",
          "pose": "seated, watching the bowl fill, spectacles on"
         },
         {
          "who": "MADHAVI",
          "look": "madhavi-lunch",
-         "position": "kitchen-corner; centre, far",
+         "position": "kitchen-corner; left of centre, far",
          "pose": "standing, leaning over the table's corner, dal ladle in right hand pouring into Nikhil's bowl, spectacles on"
         },
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "jamb; right of centre, farthest",
+         "position": "jamb; just right of centre, farthest",
          "pose": "standing at the kitchen jamb, laughing openly, head back"
         },
         {
          "who": "VINAY",
          "look": "vinay",
-         "position": "end-R; right, nearer, soft",
-         "pose": "seated in left profile, smiling, spectacles on"
+         "position": "end-R; right of centre, nearer, soft",
+         "pose": "seated, three-quarter front, smiling, spectacles on"
         }
        ],
        "head_count": 4,
@@ -1661,12 +1689,13 @@
     "The roti tin: Nikhil lifts it in row 7; Kabir hides it in his lap in row 11, where only its lid rim shows above the table top; in row 22 he sets it back on the table in front of himself, beside Maansi's plate, which is where Madhavi takes a roti from it in row 27.",
     "CAM 14: Nikhil 'slides his bowl closer' is drawn as a slide along the table toward the degchi; the bowl stops between Kabir's and Maansi's places, where Madhavi refills it from the table's far kitchen corner in row 33.",
     "Small continuity choices the script leaves open: Nikhil's left hand rests by his plate once he becomes the shopkeeper (row 8); Meethi puts her glass down between rows 11 and 15; Madhavi's hand stays on Reena's shoulder through row 25; Kabir's open hand is lowered by row 25; the tin's lid is set back ajar after Madhavi takes the roti.",
-    "Frames that hold people the camera line does not name, because they sit in the line of sight: Meethi between Reena and Nikhil in CAM 06; Nikhil, Kabir and Maansi between Meethi and Savitri in CAM 09; Kabir and Maansi between Nikhil and Vinay in CAM 14; Maansi and Vinay beside the two standing women in CAM 15. Each is listed; everyone else is kept past the frame edges named in end_moment.",
+    "Frames that hold people the camera line does not name, because they sit in the line of sight: Kabir beside Nikhil in CAM 05; Meethi between Reena and Nikhil in CAM 06; Nikhil, Kabir and Maansi between Meethi and Savitri, and Vinay in front of the doorway, in CAM 09; Kabir and Maansi between Nikhil and Vinay in CAM 14; Maansi and Vinay beside the two standing women in CAM 15. Each is listed; everyone else is kept past the frame edges named in end_moment.",
     "Madhavi's 'dark glasses' are dark-framed spectacles with clear lenses (look madhavi-lunch). Madhavi, Vinay, Nikhil and Maansi keep their spectacles on all scene, and every frame that shows one of their faces says 'spectacles on', because the sheet builder draws spectacles only where a frame says so. Every place is occupied, so no empty seat appears; the folded chairs from Scene 1 stay outside.",
     "Script supervisor: this room is the one room of scripts 02, 05 and 06. Its layout sentence and seat names are shared word for word with the Scene 5 plans.",
     "Script supervisor: a dish of fried fish stands on the table just left of the rice pot. Scene 2 never names it, but scripts 05 and 06 say fish was fried and served at this lunch, so it is on the table in both scenes.",
     "Script supervisor: Meethi, Nikhil and Kabir are adults (their grown sister, the groom-to-be and a reporter). The plan text calls them by name or 'siblings', so no one is drawn as a minor.",
-    "Script supervisor: a person seen only in part (Nikhil's shoulder in CAM 05, Reena's shoulder in CAM 11, Madhavi's hand in row 21) is listed on screen with 'face not in frame' in position and counted in head_count."
+    "Script supervisor: a person seen only in part (Nikhil's shoulder in CAM 05, Reena's shoulder in CAM 11, Madhavi's hand in row 21) is listed on screen with 'face not in frame' in position and counted in head_count.",
+    "Camera notes of 9 Dec (production's camera specs), each judged against the script. CAM 05: Kabir sits next to Nikhil ('Nikhil and Kabir sit within arm's reach') and Madhavi stands behind the gap between them, so the 65 mm frame holds Kabir, low in the right quarter. CAM 09: the camera stands at the courtyard threshold, the one near-side spot where 50 mm holds Meethi and the kitchen jamb together; Vinay's chair is in that line of sight (OPENING: 'Savitri is at the kitchen jamb and Vinay sits near her'), so he is in frame, and Savitri, who speaks in row 16, stands clear above him ('Meethi foreground and Savitri behind'). CAM 11: Reena is seen from her right side, because a camera behind her has her body between the lens and Meethi; the script asks only for 'shoulder and hands in frame'. It says Madhavi 'touches her shoulder' without naming which, so from row 21 to row 25 the hand rests on her near shoulder, the one the camera sees. CAM 14: the camera steps out from Vinay's chair so his shoulder covers no one; the row of bowls still runs away from his end toward Nikhil, because the camera line says 'down the line of bowls' (the camera spec's 'level across the frame' is not used). CAM 15: the camera stands at the table's near courtyard corner ('courtyard-side diagonal toward the kitchen doorway'), so Vinay's chair does not cover the doorway; the order on screen is unchanged and Vinay is seen three-quarter front."
    ]
   }
  ]

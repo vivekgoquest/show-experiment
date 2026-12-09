@@ -225,7 +225,7 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
                       + (f"LOGIC. {logic(B.get('LOGIC',''))}\n\nROOM. {room}\n\n{look_line}\n\nSTATE IN. {state_in}\n\n" if VARIANT == "full" else
                          f"LOGIC. {logic(B.get('LOGIC',''))}\n\n{look_line}\n\nSTATE IN. {state_in}\n\n" if VARIANT == "A" else
                          f"LOGIC. {trim(logic(B.get('LOGIC','')), vocab)}\n\n{trim(look_line, vocab)}\n\nSTATE IN. {trim(state_in, vocab)}\n\n")
-                      + f"SHOT. [CAM {u['cam']}] {u['shot']}. {cam_text}\n\n" + "\n".join(fr_txt) + "\n\nWHO APPEARS. " + who_line)
+                      + f"SHOT. [CAM {u['cam']}] {re.sub(r',?\s*\d+\s?mm\b', '', u['shot']) if re.search(r'\d+\s?mm', cam_text) else u['shot']}. {cam_text}\n\n" + "\n".join(fr_txt) + "\n\nWHO APPEARS. " + who_line)
             last = frames[-1]
             sheets.append({"key": key, "ns": [fr["n"] for fr in frames], "params": {"model": "seedream_5_5", "aspect_ratio": ar, "resolution": "4k",
                            "medias": [{"role": "image", "value": m} for m in medias], "prompt": seatify(prompt, seats)}})
