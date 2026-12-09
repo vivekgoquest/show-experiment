@@ -141,8 +141,13 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
                 for o in fr["on_screen"]:
                     if (o["who"], o["look"]) not in people: people.append((o["who"], o["look"]))
                     partial[o["who"]] = partial.get(o["who"], True) and bool(PART.search(o["position"] + " " + o["pose"]))
-            # 10 pictures at most: everyone's costume first, then props, then face close-ups by prominence (speaking, then nearest)
-            for who, look in people:
+            # 10 pictures at most. Crowded setups (more than 5 people) use the scene's cast lineup (a montage of the real costume pictures)
+            # instead of one costume picture each; then props; then face close-ups by prominence (speaking, then nearest)
+            lineup = REG.get("lineups", {}).get(sid) if len(people) > 5 else None
+            if lineup:
+                add(lineup["job"], "is a lineup of this scene's people in their costumes, top row left to right: " + ", ".join(lineup["top"])
+                    + "; bottom row left to right: " + ", ".join(lineup["bottom"]) + ". Match each person's face, clothes, hair and build to it; only the people named under WHO APPEARS are in this image.")
+            for who, look in ([] if lineup else people):
                 if look not in REG["looks"] or not REG["looks"][look].get("job"): warn.append(f"{key} unknown look {look}"); continue
                 add(REG["looks"][look]["job"], f"is {title(who)}'s costume for this scene, for the sleeves and hands: only {title(who)}'s hands, forearms and cuffs are in this shot, entering from the frame edge." if partial[who]
                     else f"is {title(who)} in this scene's costume: {wear(look)}. Match the clothes, hair and build.")

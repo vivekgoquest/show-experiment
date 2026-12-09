@@ -329,6 +329,11 @@
   "look_faces": {
    "madhavi-bath-bare": "looks/madhavi-bath-bare-head.jpg",
    "madhavi-bath-specs": "looks/madhavi-bath-specs-head.jpg"
+  },
+  "lineups": {
+   "02": "lineups/lineup-02.jpg",
+   "05": "lineups/lineup-05.jpg",
+   "09": "lineups/lineup-09.jpg"
   }
  },
  "setup_plates": {
@@ -355,5 +360,57 @@
  "look_faces": {
   "madhavi-bath-bare": "95bb7c1c-dff7-4b0c-a2a2-ae572d8d6443",
   "madhavi-bath-specs": "5090bad7-3fad-48c5-83fc-40bb094dba08"
+ },
+ "lineups": {
+  "02": {
+   "job": "dd1e567c-aa2b-43c3-93f6-e556ba6f4025",
+   "top": [
+    "Reena",
+    "Madhavi",
+    "Meethi",
+    "Nikhil"
+   ],
+   "bottom": [
+    "Kabir",
+    "Maansi",
+    "Savitri",
+    "Vinay"
+   ]
+  },
+  "05": {
+   "job": "1714b022-3f06-4eda-8bce-e1a4a38562d7",
+   "top": [
+    "Maansi",
+    "Vinay",
+    "Nikhil",
+    "Kabir"
+   ],
+   "bottom": [
+    "Madhavi",
+    "Savitri",
+    "Reena",
+    "Meethi"
+   ]
+  },
+  "09": {
+   "job": "30c10145-5663-4709-b433-3c73da5573f4",
+   "top": [
+    "Vimla",
+    "Maansi",
+    "Kabir",
+    "Savitri",
+    "Reena",
+    "Nikhil",
+    "Varsha's Mother"
+   ],
+   "bottom": [
+    "Varsha's Father",
+    "Tauji",
+    "Taiji",
+    "Madhavi",
+    "Gopal",
+    "Vinay"
+   ]
+  }
  }
 }

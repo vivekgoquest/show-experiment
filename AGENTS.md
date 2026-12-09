@@ -49,7 +49,12 @@ Why it looks like this is in `notes/thinking.md`.
 2. **Never name people who are off screen or only mentioned.** End each prompt with the exact list of people in the image.
 3. **A mirror shows only what stands in front of it, in line with it.** Write each frame's mirror content explicitly.
 4. **The reference picture's camera wins.** Give each setup its own empty-room picture from its own camera. One front view for every setup failed in the pilot.
+   - Place the camera by walls, corners and distances. Furniture named as a landmark in the camera line gets drawn into the frame.
+   - Never write that the camera looks "at" a person's spot: an empty plate then gets a person in it.
+   - Never say an object lies "between" two people unless that furniture already stands between them in the plate: the model adds a table to hold it.
 5. **A full-length costume picture makes the face small.** Attach a face close-up as well.
+   - Where the scene changes the head (a towel, spectacles), use a head crop of that scene's costume picture (`look_faces` in the registry). A plain face close-up brings back the plain hair.
+   - Setups with more than 5 people use the scene's cast lineup (`lineups` in the registry), a montage of the real costume pictures. That keeps them under the 10-picture limit with props included.
 6. **Never write "subtitles", and never use tall 9:16 sheets.** Both produced made-up captions under the frames.
 7. **Lettering:** the only words allowed anywhere are the folding chair's stencil, "Nafees Tailors, Aminabad", where the script calls for it.
 8. **No children** at the Saxena lunch scenes (scripts 02 and 05).
