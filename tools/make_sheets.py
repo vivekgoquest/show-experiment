@@ -66,7 +66,7 @@ def logic(t):  # the scripts' video-model line about subtitles made the still mo
 
 def room_key(sid, cam, shot):
     s = shot.lower()
-    return {"01": "lane", "03": "chowk-exterior", "07": "courtyard"}.get(sid) or (
+    return {"01": "lane", "03": "chowklane", "07": "courtyard"}.get(sid) or (  # plate keys group by the part before the last hyphen
         ("chowk-reverse" if cam == "23" else "chowk-front") if sid == "04" else
         ("madhavi-mirror" if "mirror" in s else "madhavi-front") if sid == "08" else
         {"02": "saxena-front", "05": "saxena-front", "06": "saxena-front", "09": "sitting-courtyard"}.get(sid))

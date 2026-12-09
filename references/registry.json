@@ -221,12 +221,12 @@
   "madhavi-front": "cfff5980-9238-4ea3-9d99-4918f8cf12eb",
   "madhavi-mirror": "c5e962ea-069d-4fcb-a5bb-bd88a3dbdd3b",
   "lane": "3add3677-34dc-4083-80c3-31624259d01a",
-  "chowk-exterior": "32a62972-872f-4380-b4fb-dac51bb00848",
   "courtyard": "6bf1475f-2ea3-416f-8fa9-fc4cbd028fef",
   "saxena-front": "21f33b18-564d-4929-a291-a662c7ddef4f",
   "saxena-courtyard": "9706e43a-089a-4a22-a27b-26ac63258621",
   "sitting-courtyard": "a20aef89-e8dc-485e-8302-6330b808ed0a",
-  "sitting-kitchen": "9dd61492-7b94-43a4-8d91-da24b5d39b0b"
+  "sitting-kitchen": "9dd61492-7b94-43a4-8d91-da24b5d39b0b",
+  "chowklane": "32a62972-872f-4380-b4fb-dac51bb00848"
  },
  "props": {
   "tray": "1caceecf-3999-454e-9507-697d69f2ed63",
@@ -288,12 +288,12 @@
    "madhavi-front": "plates/madhavi-front.jpg",
    "madhavi-mirror": "plates/madhavi-mirror.jpg",
    "lane": "places-old/lane.jpg",
-   "chowk-exterior": "places-old/chowk-exterior.jpg",
    "courtyard": "places-old/courtyard.jpg",
    "saxena-front": "plates/saxena-front.jpg",
    "saxena-courtyard": "plates/saxena-courtyard.jpg",
    "sitting-courtyard": "plates/sitting-courtyard.jpg",
-   "sitting-kitchen": "plates/sitting-kitchen.jpg"
+   "sitting-kitchen": "plates/sitting-kitchen.jpg",
+   "chowklane": "places-old/chowk-exterior.jpg"
   },
   "props": {
    "tray": "props/milk-tray.jpg",
