@@ -1,0 +1,21 @@
+[
+ {
+  "key": "08:56",
+  "params": {
+   "model": "seedream_5_5",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "role": "image",
+     "value": "c5e962ea-069d-4fcb-a5bb-bd88a3dbdd3b"
+    },
+    {
+     "role": "image",
+     "value": "a7e30f40-6227-4e68-b333-063bd483ddce"
+    }
+   ],
+   "prompt": "An empty-room location plate for a naturalistic family drama, 16:9, for one camera setup. The attached reference images show this one room from different angles: keep its architecture, furniture, materials, colours and light, and change the camera to the one described here.\n\nCAMERA. Stands on the cupboard side of the sewing table, beside an empty spot on the floor at the table's outer end, at standing eye height, looking toward the camera side of the room at an empty spot on the floor, 85 mm. In frame, left to right: Left and centre: the plain pale camera-side wall, soft. Right of centre: the corner where it meets the left wall. Right edge: a strip of the mirror on the dressing table, soft.\n\nMIRROR. The strip of glass at the right edge shows plain pale grey wall.\n\nThe room is empty and still, every surface bare, the furniture exactly the reference images', one of each piece. Clean photography from edge to edge."
+  }
+ }
+]

@@ -84,6 +84,19 @@ INVIS = re.compile(r"not in frame|not visible|not seen|below the bottom of frame
 def shown(p): return not INVIS.search(p["state"].lower())
 PART = re.compile(r"\bonly\b[^;.]{0,40}\b(?:hands?|forearms?|wrists?|cuffs?|shoulders?|torso)\b|\b(?:hands?|cuffs?)\b[^;.]{0,25}\bonly\b|\bhead\b[^;.]{0,20}\bout of frame|face (?:is )?(?:not in|outside) (?:the )?frame", re.I)
 
+NAMES = sorted({w.split("_")[0].title() for w in REG["faces"]} | {"Varsha"}, key=len, reverse=True)
+def empty_room(t, strict=False):
+    """An empty plate names nobody and nothing movable: '<Name>'s mark' becomes 'a standing place'; clauses naming the tray (or, in mirror text, a person) go."""
+    t = re.sub(r"\b(?:%s)'s (?:mark|place)\b" % "|".join(NAMES), "a standing place", t or "")
+    t = re.sub(r"\b(?:%s)\b" % "|".join(NAMES), "the other standing place", t)
+    t = re.sub(r"\b(?:a|the other|the) standing place\b", "an empty spot on the floor", t)  # "looking at a standing place" drew a woman into CAM 56's empty plate
+    bad = r"\b(?:tray|people|person" + ("|his|her|faces?|shoulders?|hair|head|reflection" if strict else "") + r")\b(?!-)"
+    out = []
+    for sent in re.split(r"(?<=[.!?])\s+", t):
+        keep = [c.strip() for c in sent.split(";") if c.strip() and not re.search(bad, c, re.I)]
+        if keep: out.append("; ".join(keep).rstrip(".") + ".")
+    return " ".join(out)
+
 warn, plates, sheets, seen = [], [], [], {}
 for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
     cams = json.load(open(pf.with_name(pf.name.replace("plan_", "cameras_")))) if pf.with_name(pf.name.replace("plan_", "cameras_")).exists() else {}
@@ -106,13 +119,12 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
             # 1) the empty setup plate: this camera's view of the room, before anyone is in it
             if rk in REG["plates"]:
                 plates.append({"key": key, "params": {"model": "seedream_5_5", "aspect_ratio": "16:9", "resolution": "2k",
-                    "medias": [{"role": "image", "value": REG["plates"][rk]}],
-                    "prompt": "An empty-room location plate for a naturalistic family drama, 16:9, for one camera setup. The attached reference image is this room: keep its architecture, furniture, materials, colours and light, and change the camera to the one described here.\n\n"
-                              f"ROOM. {seatify(room, seats)}\n\nCAMERA. [CAM {u['cam']}] {u['shot']}. {cam_text}\n\n"
-                              + (f"MIRROR. {positive(spec['mirror'])}\n\n" if spec.get("mirror") else "")
-                              + (f"OPEN SPACE for the actors, kept clear: {positive(spec['marks'])}\n\n" if spec.get("marks") else "")
-                              + (f"SEWING TABLE. {positive(spec['tray_surface'])}\n\n" if spec.get("tray_surface") else "")
-                              + "The room is empty and still, every surface bare, the furniture exactly the reference image's, one of each piece. Clean photography from edge to edge."}})
+                    "medias": [{"role": "image", "value": REG["plates"][k]} for k in [rk] + [k for k in REG["plates"] if k != rk and k.rsplit("-", 1)[0] == rk.rsplit("-", 1)[0]]],
+                    "prompt": "An empty-room location plate for a naturalistic family drama, 16:9, for one camera setup. The attached reference images show this one room" + (" from different angles" if sum(k.rsplit("-", 1)[0] == rk.rsplit("-", 1)[0] for k in REG["plates"]) > 1 else "") + ": keep its architecture, furniture, materials, colours and light, and change the camera to the one described here.\n\n"
+                              f"CAMERA. {empty_room(cam_text)}\n\n"  # the front-view ROOM text fought other cameras; the spec's frame list carries the layout
+                              + (f"MIRROR. {empty_room(positive(spec['mirror']), strict=True)}\n\n" if empty_room(positive(spec.get("mirror", "")), strict=True) else "")
+                              + (f"SEWING TABLE. {empty_room(positive(spec['tray_surface']))}\n\n" if empty_room(positive(spec.get("tray_surface", ""))) else "")
+                              + "The room is empty and still, every surface bare, the furniture exactly the reference images', one of each piece. Clean photography from edge to edge."}})
             else: warn.append(f"{key} no room plate for {rk}")
 
             # 2) the contact sheet, drawn into this setup's own plate

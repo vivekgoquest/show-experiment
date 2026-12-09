@@ -296,6 +296,48 @@
    "kachori": "props/kachori-platter.jpg",
    "savitri's dal": "props/savitri-dal-cloth.jpg",
    "bell": "props/bell-note.jpg"
+  },
+  "setup_plates": {
+   "08:44": "setup-plates/08-44.jpg",
+   "08:45": "setup-plates/08-45.jpg",
+   "08:46": "setup-plates/08-46.jpg",
+   "08:47": "setup-plates/08-47.jpg",
+   "08:48": "setup-plates/08-48.jpg",
+   "08:49": "setup-plates/08-49.jpg",
+   "08:50": "setup-plates/08-50.jpg",
+   "08:51": "setup-plates/08-51.jpg",
+   "08:52": "setup-plates/08-52.jpg",
+   "08:53": "setup-plates/08-53.jpg",
+   "08:54": "setup-plates/08-54.jpg",
+   "08:55": "setup-plates/08-55.jpg",
+   "08:56": "setup-plates/08-56.jpg",
+   "08:57": "setup-plates/08-57.jpg",
+   "08:58": "setup-plates/08-58.jpg",
+   "08:59": "setup-plates/08-59.jpg",
+   "08:60": "setup-plates/08-60.jpg",
+   "08:61": "setup-plates/08-61.jpg",
+   "08:62": "setup-plates/08-62.jpg"
   }
+ },
+ "setup_plates": {
+  "08:44": "cfa38855-5ba9-4f86-b360-3d6e2e94ddc2",
+  "08:45": "9ae60862-9165-4b9f-9c3f-2334ac43511b",
+  "08:46": "9aa8f713-527b-47c6-9e3e-2c588643bd00",
+  "08:47": "91f72348-880b-4e38-a371-4671152ee9d4",
+  "08:48": "ae3fdf6e-0094-4567-8011-d558e362efea",
+  "08:49": "57c652fc-590c-41d6-84b3-54a0c40cf97e",
+  "08:50": "f2e06942-d326-4dc7-a878-a4f1b1aa0991",
+  "08:51": "505504a5-220c-4a80-8a7c-151d937827fe",
+  "08:52": "34d521ab-db07-488c-a237-79742c50dddf",
+  "08:53": "04671320-5e10-414c-ba73-3306f267be12",
+  "08:54": "49f0bbb0-14bb-4087-98ce-f03eab0c0a5d",
+  "08:55": "3499f9d7-5dd2-4ef0-8e94-ed6e66d3c13c",
+  "08:56": "77337f2e-a09c-4585-853b-e18b0ee470b3",
+  "08:57": "5d406757-9bdd-4b9d-9ade-0564c5cee6c3",
+  "08:58": "e34a8115-988b-45dc-8c57-b30ff28ef4bf",
+  "08:59": "aec0e413-416f-49fe-9fb1-b97ae6c367b0",
+  "08:60": "dce4748b-4fe0-428d-959d-95592071f124",
+  "08:61": "8b821849-87e2-4212-b292-89eff10064a2",
+  "08:62": "72445f38-9f87-491b-aa63-b17d212b282c"
  }
 }
