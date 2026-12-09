@@ -40,6 +40,9 @@ def positive(t):
         if keep: out.append("; ".join(keep).rstrip(".") + ".")
     return " ".join(out)
 
+def unquote(t):  # quoted dialogue in a moment line ("she asks 'Toh?'") made the model write it as a caption under the frame
+    return re.sub(r"\s*[‘'\"“][^‘’'\"“”]{1,60}[?!.,]?[’'\"”](?=[\s;,.]|$)", "", t or "")
+
 def wear(look):  # "no spectacles (bare eyes)" -> "bare eyes"
     items = []
     for x in REG["looks"].get(look, {}).get("wear", "").split(","):
@@ -173,7 +176,7 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
                 props = " ".join(f"{p['prop']}: {positive(p['state'])}" for p in fr["props"] if shown(p) and positive(p["state"]))
                 mirror = positive(fr.get("mirror_shows") or "")
                 empty = [short(seats.get(e, e), e) for e in fr.get("empty_seats_visible", [])]
-                fr_txt.append(f"FRAME {j+1} ({POS[N][j]}): {positive(fr['end_moment'])} "
+                fr_txt.append(f"FRAME {j+1} ({POS[N][j]}): {positive(unquote(fr['end_moment']))} "
                               + (f"In frame, {fr['head_count']} {'person' if fr['head_count']==1 else 'people'}: {on}" if fr["on_screen"] else "The frame shows the room and props.")
                               + (f" Empty seats in view: {', '.join(empty)}." if empty else "")
                               + (f" Mirror: {mirror}" if mirror else "")
@@ -195,7 +198,7 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
                       (["the pencil note on the jamb: Press the bell hard."] if any(n.startswith("pencil note") for n in names) else [])
             prompt = (head + (" All frames are one camera setup, one continuous take of a naturalistic family drama: the same camera position, lens, framing, room, light and props, the same people in the same places with the same faces and clothes; only what each frame's moment says changes." if N > 1 else " A naturalistic family drama.")
                       + " The furniture is exactly the furniture in the first reference image, one of each piece, and every object rests on furniture that the first reference image already shows. A mirror reflects only what stands in front of it, in line with it. "
-                      + (("The only lettering is " + " and ".join(letters)) if letters else "Clean photography from edge to edge.") + "\n\n"
+                      + "Each frame is a full-bleed film still, picture from edge to edge. " + (("The only lettering is " + " and ".join(letters)) if letters else "") + "\n\n"
                       + "REFERENCES. " + " ".join(refs) + "\n\n"
                       + f"INTENT. {positive(B.get('INTENT',''))}\n\nLOGIC. {logic(B.get('LOGIC',''))}\n\nROOM. {room}\n\n{look_line}\n\nSTATE IN. {state_in}\n\n"
                       + f"SHOT. [CAM {u['cam']}] {u['shot']}. {cam_text}\n\n" + "\n".join(fr_txt) + "\n\nWHO APPEARS. " + who_line)
