@@ -213,7 +213,7 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
             letters = (["the chair's white stencil: Nafees Tailors, Aminabad"] if any(re.search(PROP_RE["nafees"], n) for n in names) else []) + \
                       (["the pencil note on the jamb: Press the bell hard."] if any(n.startswith("pencil note") for n in names) else [])
             prompt = (head + (" All frames are one camera setup, one continuous take of a naturalistic family drama: the same camera position, lens, framing, room, light and props, the same people in the same places with the same faces and clothes; only what each frame's moment says changes." if N > 1 else " A naturalistic family drama.")
-                      + " The furniture is exactly the furniture in the first reference image, one of each piece, and every object rests on furniture that the first reference image already shows. "
+                      + " The furniture is exactly the furniture in the first reference image, one of each piece, and every object rests on furniture that the first reference image already shows. Each object named under Props appears exactly once in a frame. "
                       + ("A mirror reflects only what stands in front of it, in line with it. " if has_mirror or VARIANT == "full" else "")
                       + "Each frame is a full-bleed film still, picture from edge to edge. " + (("The only lettering is " + " and ".join(letters)) if letters else "") + "\n\n"
                       + "REFERENCES. " + " ".join(refs) + "\n\n"
