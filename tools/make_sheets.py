@@ -126,7 +126,7 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
                     "prompt": "An empty-room location plate for a naturalistic family drama, 16:9, for one camera setup. The attached reference images show this one room" + (" from different angles" if sum(k.rsplit("-", 1)[0] == rk.rsplit("-", 1)[0] for k in REG["plates"]) > 1 else "") + ": keep its architecture, furniture, materials, colours and light, and change the camera to the one described here.\n\n"
                               f"CAMERA. {empty_room(cam_text)}\n\n"  # the front-view ROOM text fought other cameras; the spec's frame list carries the layout
                               + (f"MIRROR. {empty_room(positive(spec['mirror']), strict=True)}\n\n" if empty_room(positive(spec.get("mirror", "")), strict=True) else "")
-                              + (f"SEWING TABLE. {empty_room(positive(spec['tray_surface']))}\n\n" if empty_room(positive(spec.get("tray_surface", ""))) else "")
+                              + (f"TABLE TOP. {empty_room(positive(spec['tray_surface']))}\n\n" if empty_room(positive(spec.get("tray_surface", ""))) else "")
                               + "The room is empty and still, every surface bare, the furniture exactly the reference images', one of each piece. Clean photography from edge to edge."}})
             else: warn.append(f"{key} no room plate for {rk}")
 
