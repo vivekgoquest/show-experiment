@@ -118,6 +118,7 @@ dialog button{margin-top:8px;font:600 15px Barlow,sans-serif;background:#fff;col
 .pic::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom left,rgba(0,0,0,.45),transparent 45%);opacity:0;transition:opacity .15s;pointer-events:none}
 .pen{position:absolute;top:8px;right:8px;z-index:1;width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;cursor:pointer;opacity:0;transition:opacity .15s}
 .pen svg{width:20px;height:20px}
+.who .pen{width:32px;height:32px;top:4px;right:4px}.who .pen svg{width:16px;height:16px}
 .pic:hover::after,.pic:hover .pen,.pen:focus-visible{opacity:1}
 .pen:focus-visible{outline:3px solid #fff}
 @media(hover:none){.pen{opacity:.85}}
@@ -238,7 +239,7 @@ document.getElementById('ebu').addEventListener('click',()=>{const n=Object.keys
 const fi=Object.assign(document.createElement('input'),{type:'file',accept:'image/*'});
 document.addEventListener('click',e=>{const b=e.target.closest('.pen');if(b){fi.dataset.p=b.dataset.p;fi.dataset.l=b.dataset.l;fi.value='';fi.click()}});
 fi.addEventListener('change',async()=>{const f=fi.files[0],src=fi.dataset.p;if(!f)return;
- const name=`episode1-${src.split('/').pop().replace(/\.\w+$/,'')}-${new Date().toISOString().slice(0,16).replace(/\D/g,'')}.${(/\.(\w+)$/.exec(f.name)?.[1]||'jpg').toLowerCase()}`;
+ const name=`episode1-${src.split('/').pop().replace(/\.\w+$/,'')}-${new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,16).replace(/\D/g,'')}.${(/\.(\w+)$/.exec(f.name)?.[1]||'jpg').toLowerCase()}`;
  Object.assign(document.createElement('a'),{href:URL.createObjectURL(f),download:name}).click();// the assistant takes this copy from the Downloads folder
  try{await pics('readwrite',s=>s.put(f,src));DR[JSON.stringify(['picture',src])]={label:'New picture: '+fi.dataset.l,was:await hash(src),now:name};saveDR();showPic(src,f)}catch(err){alert('That picture could not be kept on this page ('+err.message+'). A copy is in your Downloads folder as '+name+'; give it to your assistant.')}});
 fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{render(applyDrafts(d));wrapPics();loadPics();show()}).catch(err=>{document.querySelector('main .wrap').insertAdjacentHTML('afterbegin','<p>The page data did not load ('+esc(err.message)+'). Reload the page.</p>');show()});
