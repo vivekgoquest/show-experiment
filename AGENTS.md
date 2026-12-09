@@ -124,6 +124,13 @@ Why it looks like this is in `notes/thinking.md`.
   - Or edit a text field in `docs/data.json`; [docs/COMPONENTS.md](docs/COMPONENTS.md) lists them all.
   - Then run `python3 tools/page_lock.py check` and push only when it passes.
 - **A storyboard frame reaches the page only after its independent check passes.** Caption it with `tools/caption.py`, then overwrite `docs/img/sb-NNN.jpg`.
+- **Bring back an older version of a component** (every saved version is kept):
+  1. `git log --oneline -- docs/img/sb-102.jpg` (or the text file) lists every saved version, with dates and reasons.
+  2. `git checkout <that version's id> -- docs/img/sb-102.jpg` puts the old picture back in your copy.
+  3. Run `python3 tools/page_lock.py check`.
+  4. Commit "Restore frame 102 to the drawing of <date>: <why>" and push.
+  - This adds a new saved version. Never rewrite or delete history.
+  - Tell your person in plain words what came back, and show them the page.
 - **A structure change needs the founder's yes.**
   - Run `python3 tools/page_lock.py write` and commit the new lock.
   - Put `[structure approved by founder]` in that commit message, or GitHub refuses to publish.
