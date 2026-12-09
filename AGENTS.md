@@ -24,7 +24,7 @@ Why it looks like this is in `notes/thinking.md`.
 
 **Steps and gates** (an agent that did not do a step checks it):
 1. **Shot plan**: data in `plans/plan_s*.json` (one file per block of scenes; the README lists which scripts each holds), format in `plans/SHOTPLAN_BRIEF.md`. Each frame shows the **end** of its script row.
-2. **Camera spec**: a file beside its plan with the same ending (`plan_s7.json` → `cameras_s7.json`). Its shape is `{"<CAM>": {"plate": "front" or "mirror" (which room picture to start from), "camera": where it stands, its height, direction and lens, "frame": what the empty frame shows left to right, "mirror": what the mirror shows, "marks": where each person's mark falls in frame, "tray_surface": where the table top sits, "fix": any change from the plan and why}}`. Write every value in positive words.
+2. **Camera spec**: a file beside its plan with the same ending (`plan_s7.json` → `cameras_s7.json`). Its shape is `{"<CAM>": {"plate": which room picture to start from, the part after the room name in references/registry.json plates (front, mirror or reverse), "camera": where it stands, its height, direction and lens, "frame": what the empty frame shows left to right, "mirror": what the mirror shows, "marks": where each person's mark falls in frame, "tray_surface": where the table top sits, "fix": any change from the plan and why}}`. Write every value in positive words.
 3. **Setup plate**: `python3 tools/make_sheets.py plates <NN:CAM …>`, generate, check, then add the job id under `setup_plates` in `references/registry.json`.
 4. **Contact sheet**: `python3 tools/make_sheets.py sheets <NN:CAM …>`. One sheet per camera setup, at 4K. Layouts:
    - 1 frame: 16:9;
