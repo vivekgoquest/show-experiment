@@ -32,12 +32,18 @@
      "frames": [
       {
        "n": 141,
-       "end_moment": "The latch is freed and the street door stands open. All four visitors are at the threshold: Varsha's mother and father on the doorstep, Tauji and Taiji a step behind them in the lane, seen between their shoulders. Nikhil faces them just inside. Down the room the sheeted daybed holds Kabir, Savitri and Reena, with Maansi standing behind Kabir. Vimla, Gopal, Vinay and the folded chair are just outside frame-left.",
+       "end_moment": "Seated height from the far end of the room. The latch is freed and the street door stands open. All four visitors are at the threshold: Varsha's mother and father on the doorstep, Tauji and Taiji a step behind them in the lane, seen between their shoulders. Nikhil faces them just inside. Down the room the sheeted daybed holds Kabir, Savitri and Reena, with Maansi standing behind Kabir. In the left foreground Vimla sits in her armchair, seen from behind, and the borrowed chair leans folded against her armrest in the gap beside her, its lettered backrest facing the room. Gopal, in his armchair on the other side of that gap, is just outside frame-left; Vinay, on his chair behind the daybed, is hidden by Vimla.",
        "on_screen": [
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "arm-V; frame-left foreground, nearest, low in the frame, three-quarter back view",
+         "pose": "seated in her armchair, turned towards the street door, the folded chair leaning at her armrest, spectacles on"
+        },
         {
          "who": "MAANSI",
          "look": "maansi",
-         "position": "stand-M; frame-left edge, mid-depth, standing behind Kabir",
+         "position": "stand-M; left, mid-depth, standing behind Kabir, seen beyond Vimla's shoulder",
          "pose": "standing, hands loosely clasped, looking towards the street door"
         },
         {
@@ -89,7 +95,7 @@
          "pose": "standing, looking in"
         }
        ],
-       "head_count": 9,
+       "head_count": 10,
        "empty_seats_visible": [
         "bed-1",
         "sofa-2",
@@ -104,7 +110,7 @@
         },
         {
          "prop": "borrowed metal folding chair stencilled 'Nafees Tailors, Aminabad'",
-         "state": "not in frame"
+         "state": "folded flat, leaning against the armrest of the armchair Vimla sits in, in the gap between the two armchairs, in the left foreground at the frame edge; the white stencilled words on its backrest face the room"
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
@@ -128,12 +134,18 @@
       },
       {
        "n": 142,
-       "end_moment": "Same composition: Nikhil greets the four guests at the threshold; the family on the daybed watch the door.",
+       "end_moment": "Same composition: Nikhil greets the four guests at the threshold; the family on the daybed and Vimla in the left foreground watch the door. The folded chair still leans at Vimla's armrest.",
        "on_screen": [
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "arm-V; frame-left foreground, nearest, low in the frame, three-quarter back view",
+         "pose": "seated in her armchair, turned towards the street door, the folded chair leaning at her armrest, spectacles on"
+        },
         {
          "who": "MAANSI",
          "look": "maansi",
-         "position": "stand-M; frame-left edge, mid-depth, standing behind Kabir",
+         "position": "stand-M; left, mid-depth, standing behind Kabir, seen beyond Vimla's shoulder",
          "pose": "standing, hands loosely clasped, looking towards the street door"
         },
         {
@@ -185,7 +197,7 @@
          "pose": "standing, looking in"
         }
        ],
-       "head_count": 9,
+       "head_count": 10,
        "empty_seats_visible": [
         "bed-1",
         "sofa-2",
@@ -200,7 +212,7 @@
         },
         {
          "prop": "borrowed metal folding chair stencilled 'Nafees Tailors, Aminabad'",
-         "state": "not in frame"
+         "state": "folded flat, leaning against the armrest of the armchair Vimla sits in, in the gap between the two armchairs, in the left foreground at the frame edge; the white stencilled words on its backrest face the room"
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
@@ -1136,7 +1148,7 @@
      "frames": [
       {
        "n": 157,
-       "end_moment": "Vimla and Gopal listen in their armchairs, the opened borrowed chair standing empty between them; Nikhil sits on the daybed corner beside his grandmother. Varsha's mother speaks from outside this frame. The frame's right edge falls just past Nikhil: Kabir, and Vinay behind the daybed, are outside it.",
+       "end_moment": "Vimla and Gopal listen in their armchairs, the opened borrowed chair standing empty between them; Nikhil sits on the daybed corner beside his grandmother. Varsha's mother speaks from outside the frame and is not drawn. The frame's right edge falls just past Nikhil: Kabir, and Vinay behind the daybed, are outside it.",
        "on_screen": [
         {
          "who": "GOPAL",
@@ -1193,7 +1205,7 @@
       },
       {
        "n": 158,
-       "end_moment": "Savitri, out of frame, has drawn everyone's eyes to the grandparents; Vimla and Gopal look up towards her, Vimla smiling at Nikhil. The frame's right edge falls just past Nikhil: Kabir, and Vinay behind the daybed, are outside it.",
+       "end_moment": "Savitri, out of frame, has drawn everyone's eyes to the grandparents; Vimla and Gopal look up towards her, Vimla smiling at Nikhil. Savitri speaks from outside the frame and is not drawn. The frame's right edge falls just past Nikhil: Kabir, and Vinay behind the daybed, are outside it.",
        "on_screen": [
         {
          "who": "GOPAL",
@@ -1966,15 +1978,15 @@
     "Axis: no setup looks down the room from the street-door end. Frames that look down the room look toward the street door, with the sofa screen-right and the daybed screen-left.",
     "Seat order is chosen from the beats: Nikhil next to Vimla (shoulder press), Kabir next to Nikhil (kachori hand-off), Savitri next to Kabir (catches his hand) and next to Reena (two-shot). Varsha's father sits opposite Nikhil (CAM 69) and Varsha's mother sits beside him (CAM 70), under the fan (Reena's line).",
     "'Vimla and Gopal sit together': their two armchairs stand side by side with a one-chair gap between them. The borrowed chair leans folded in that gap against Vimla's armrest, so it is 'beside Vimla'. Vimla opens it into the gap at row 149, and it stays open and empty to the fade.",
-    "Script supervisor: the white stencil 'Nafees Tailors, Aminabad' is the only lettering in this scene. It runs across the folding chair's backrest. That it reads from both sides (the front in CAM 67 and 71, the back in CAM 75, where focus shifts to it) is a choice: neither this script nor Scene 1 says which face carries it. No calendar, newspaper or other writing is in the room.",
-    "Script supervisor: the folded chair is out of frame in every row before Vimla opens it (rows 141-148), so the 'arrives folded' state of LOGIC is never drawn. This is left as the plan had it; CAM 63 could take in Vimla's corner at its left edge if the folded chair should be seen.",
-    "Script supervisor, CAM 63: all four visitors are drawn at the threshold (OPENING: 'The four visitors are outside'; row 141: 'Varsha's family is at the threshold'). Tauji and Taiji stand a step back in the lane and are seen between and beside Varsha's parents. Vimla, Gopal, Vinay and the folded chair are just outside frame-left. Madhavi is still in the kitchen.",
-    "Script supervisor, CAM 65: row 145's blocking puts 'Nikhil settles on a corner of the daybed' in this wide, and in row 146 Savitri gestures to him, so the frame holds Savitri, Kabir and Nikhil from behind, the four guests and Madhavi (8 people). It is drawn from standing height over the family's heads, a little wider than 32 mm gives. The cost: Reena, whose guiding opens row 145, is just past the left edge, back in her place. The first plan chose the other way (Reena in, Nikhil out). Maansi and Vinay are beside the camera.",
+    "Script supervisor: the white stencil 'Nafees Tailors, Aminabad' is the only lettering in this scene. It runs across the folding chair's backrest. That it reads from both sides (the front in CAM 67 and 71, the back in CAM 75, where focus shifts to it) is a choice: neither this script nor Scene 1 says which face carries it. No calendar, newspaper or other writing is in the room. Production ruling, 9 Dec: accepted.",
+    "Production ruling, 9 Dec: the folded chair must be seen before Vimla opens it (OPENING: 'The labelled folding chair rests folded beside Vimla'; CAM 67: 'Vimla unfolds the labelled borrowed chair beside her'). No frame before row 149 showed Vimla's armchair, so CAM 63 (rows 141-142) now takes in Vimla's corner at its left edge: Vimla seated, seen from behind, and the chair folded flat against her armrest in the gap between her armchair and Gopal's, stencil facing the room. Rows 143-148 do not show her armchair, so the chair stays out of those frames. At row 149 it stands open in that same gap.",
+    "Script supervisor, CAM 63: all four visitors are drawn at the threshold (OPENING: 'The four visitors are outside'; row 141: 'Varsha's family is at the threshold'). Tauji and Taiji stand a step back in the lane and are seen between and beside Varsha's parents. The frame is at seated height and a little wider than 35 mm gives, so it holds the street door at the right and Vimla's corner at the left (10 people). Gopal is just outside frame-left; Vinay is hidden by Vimla. Madhavi is still in the kitchen.",
+    "Script supervisor, CAM 65: row 145's blocking puts 'Nikhil settles on a corner of the daybed' in this wide, and in row 146 Savitri gestures to him, so the frame holds Savitri, Kabir and Nikhil from behind, the four guests and Madhavi (8 people). It is drawn from standing height over the family's heads, a little wider than 32 mm gives. The cost: Reena, whose guiding opens row 145, is just past the left edge, back in her place. The first plan chose the other way (Reena in, Nikhil out). Maansi and Vinay are beside the camera. Production ruling, 9 Dec: accepted (Nikhil in, Reena out).",
     "CAM 75: the camera sits at seated height behind the open chair, so Gopal is just outside frame-right and Kabir, Savitri, Reena, Maansi and Vinay are outside frame-left. Seven people are visible. From this angle the kitchen doorway appears between Varsha's mother and father.",
     "Reena walks from her place to the street door during row 143 (not in CAM 64's frame until row 144), and after guiding the guests to the sofa she sits back in her place by the end of row 145.",
     "Nikhil pushes the street door shut behind the guests in row 145; from then on it is shut (seen in CAM 70).",
     "Madhavi never comes past the sofa: rows 145-148 she stands in the kitchen doorway; at row 149 she has gone back into the kitchen. Script supervisor: the stove is out of sight to one side inside the kitchen, so she is not seen through the doorway in any frame from row 149 to row 167 and 'appears' at row 168 with the platter, as the script says.",
-    "Script supervisor: in CAM 71 Varsha's mother (row 157) and Savitri (row 158) speak with no '(O.S.)' in the script, and row 158 also gives Savitri an action ('includes the maternal grandparents with a look'). But the camera line points 'across the daybed towards Vimla and Gopal'; holding Savitri as well needs a diagonal view with about seven people. The camera line is followed: the two are heard, not drawn, and the grandparents are shown answering her look. This is the one place in the nine scripts where an unmarked speaker is outside the frame. Open for the lead to rule.",
+    "Script supervisor: in CAM 71 Varsha's mother (row 157) and Savitri (row 158) speak with no '(O.S.)' in the script, and row 158 also gives Savitri an action ('includes the maternal grandparents with a look'). But the camera line points 'across the daybed towards Vimla and Gopal'; holding Savitri as well needs a diagonal view with about seven people. The camera line is followed: the two are heard, not drawn, and the grandparents are shown answering her look. This is the one place in the nine scripts where an unmarked speaker is outside the frame. Production ruling, 9 Dec: accepted; both frames say the speaker speaks from outside the frame.",
     "Script supervisor: Vinay's wooden chair is behind the join between Nikhil's and Kabir's places, so he is seen between the two brothers in CAM 74 ('two brothers in foreground and Vinay beyond'). Maansi stands behind Kabir's other shoulder, a full place from Vinay's chair. In CAM 72 her torso is behind Kabir (listed on screen, face not in frame); in CAM 73 and 74 her face is in frame.",
     "Nikhil's plate stays on the table in front of his place; Kabir puts the kachori on it there with his right hand (row 167). The serving plate stays in front of Kabir.",
     "Row 169 (fade to black) is drawn as the last picture before black, the same as row 168.",
