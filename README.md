@@ -16,10 +16,7 @@ It is the one dashboard the whole team aligns on: the five deliverables, with th
   - every picture's file name.
 - **A component** is one picture (a casting face, a place, a prop, a storyboard frame) or one text detail (a character's profile line, a frame's dialogue). Change it by overwriting the picture file under the same name, or by editing that text field in `docs/data.json`.
 - **The map of every component:** [docs/COMPONENTS.md](docs/COMPONENTS.md).
-- **The guard:** GitHub publishes the page only when `python3 tools/page_lock.py check` passes.
-  - A save that changes structure is still stored in the history, but it is never published. The page stays on its last good version until the save is undone.
-  - Agents run the same check before every save, so this should not happen.
-  - The founder's approval phrase for a structure change is typed by hand; GitHub cannot verify who typed it. Every save is kept and can be undone.
+- **The guard:** GitHub checks every save. A save that changes the structure is not published, and the page stays as it was. Every save is kept, so any change can be undone.
 
 **Public. Kept until the founder decides otherwise.** Nothing secret belongs here. See "Before you add anything" in [AGENTS.md](AGENTS.md).
 
