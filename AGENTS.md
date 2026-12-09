@@ -31,6 +31,12 @@ Why it looks like this is in `notes/thinking.md`.
    - 2 frames: 1:1, stacked;
    - 3 or 4 frames: 16:9, 2 by 2. With 3 frames the fourth cell is thrown away.
 5. **Check**: a different agent compares each frame with the plan, using the six fault kinds below. A failed sheet is redrawn whole.
+
+**Submitting a batch without retyping prompts:**
+1. Write the requests as `{"requests": [{"index": <CAM>, "params": {...}}]}` in a file under `storyboard/v3/requests/`. Commit and push it.
+2. In the Higgsfield sandbox (`sandbox_exec`), fetch the file from GitHub at that commit:
+   `curl -sSf -o ~/wo/order.json https://raw.githubusercontent.com/vivekgoquest/show-experiment/<commit>/storyboard/v3/requests/<file>.json`
+3. Call `generate_image_batch` with `requests: {"ref": "sandbox:~/wo/order.json#/requests"}`. The reply gives the checksum of what it read.
 6. **Frames**:
    - split the sheet: `python3 tools/crop.py <sheet> <frames_dir> <n1> <n2> …` (writes `098.png` and so on);
    - write the dialogue under each frame: `python3 tools/caption.py storyboard/dialogue.json <frames_dir> <out_dir>`, in Roman script, never in speech balloons.
