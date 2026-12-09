@@ -1,0 +1,19 @@
+[INTENT]
+Create a warm naturalistic family drama entrance in a residential lane near Aminabad, where an ordinary household doorway, its borrowed chairs and laughter from inside establish the Saxena home before we meet the family.
+
+[LOGIC]
+The house sits directly on the lane. Both chairs are folded at the start. Keep the narrow turn and the door on the same side of the lane in both views. Keep the rickshaw driver outside identifiable framing. Spoken language: Hindi. No subtitles.
+
+[AESTHETIC]
+Medium: Naturalistic single-camera family drama, 16:9.
+Palette: chalk cream, iron grey, dark wood.
+Lighting: diffused afternoon sun.
+Location: Near Aminabad, Lucknow. A narrow residential lane, bicycle-width recess and inset timber door.
+Audio: rickshaw hub and voices behind the door.
+
+[OPENING]
+Wide, 28 mm, curb-height locked view. The rickshaw's front wheel is at the bend. The Saxena doorway and the folded chairs lie farther along the near wall.
+
+[EXECUTION]
+[CAM 01] Wide, 28 mm, curb-height locked view -> [ACT] A cycle rickshaw rolls to a full stop at the bend. -> [AUDIO] cycle freewheel ticks.
+[CAM 02] Medium detail, 65 mm, shallow diagonal into the doorway, both folded chairs and adjacent jamb visible -> [FOCUS] Hold the white lettering on one folded metal chair: “Nafees Tailors, Aminabad.” -> [FOCUS] Shift to the pencil instruction on the jamb: “Press the bell hard.” -> [AUDIO] family laughter through the door.

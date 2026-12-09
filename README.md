@@ -1,0 +1,60 @@
+# show-experiment: Episode 1 pre-production package
+
+**What this is:** everything needed to see and continue the pre-production of Episode 1: casting, story world, look and feel, locations and props, and a storyboard drawn as a graphic novel. It is built only from the auteur script.
+
+**Open the page:** https://vivekgoquest.github.io/show-experiment/
+It shows the five deliverables, with the storyboard organised scene → shot → frame.
+
+**Public, for about one week from 9 Dec 2026, then deleted.** Nothing secret belongs here. See "Before you add anything" in [AGENTS.md](AGENTS.md).
+
+---
+
+## 1. The five deliverables and where each stands
+
+| # | Deliverable | What it means | State on 9 Dec |
+|---|---|---|---|
+| 1 | Casting | A face, costume and profile for every character, chosen so the viewer feels the character | 16 characters done; 8 faces revised after review |
+| 2 | Story world | Who these people are, how the two houses live, what the episode is about | On the page |
+| 3 | Look and feel | The palette, light and mood of the episode and of each scene | On the page; 22 scene costume looks done |
+| 4 | Production design | Locations and hero props | 8 hero props done. Empty room pictures done for 2 of 4 rooms; Saxena dining room and sitting room still to make |
+| 5 | Storyboard | One frame per line of the script (169 frames, 76 camera setups), dialogue written under each frame in Roman script, no speech balloons | Old version on the page, with known faults. A rebuild is in progress; see section 3 |
+
+## 2. Where things are (folder map)
+
+Folders are split by the part each plays in the work: source, decisions as data, picture inputs, code, outputs, the page, and the written guide.
+
+| Folder | What is in it | Who changes it |
+|---|---|---|
+| `script/` | The 9 auteur scripts, `r1-01.txt` … `r1-09.txt`. **The only source of truth.** | Nobody. Read only |
+| `plans/` | Shot plans: for every frame, who is on screen and where, which seats are empty, what the mirror shows, and each prop's state. Camera specs per setup. `SHOTPLAN_BRIEF.md` defines the format | The plan writer for that scene, then a separate checker |
+| `references/` | `registry.json`: the Higgsfield job id of every face, costume look, room picture and prop. Preview JPGs of each. Cast profiles and casting prompts | Whoever makes a new reference picture adds its id |
+| `tools/` | `make_sheets.py` builds the image prompts from the plans. `crop.py` splits a sheet into frames. `caption.py` writes dialogue under a frame | Anyone, with care: every scene depends on it |
+| `storyboard/` | Contact sheets, cropped frames, request files, and checker reports | The person working that scene |
+| `docs/` | The public page: `index.html` reads `data.json` and `img/` | Whoever publishes finished frames |
+| `notes/` | Goals, thinking, decisions, and the work board | Anyone adding a decision or claiming work |
+
+## 3. How a storyboard frame gets made
+
+Each step has a gate. Nothing moves on until an agent that did not do the step has checked it.
+
+1. **Shot plan** (`plans/plan_sN.json`): from the auteur script, written as data. Gate: a separate checker compares it with the script.
+2. **Camera spec** (`plans/cameras_sN.json`): for each setup, where the camera stands and what an empty frame shows, left to right.
+3. **Setup plate**: one picture of the empty room from that exact camera. Gate: right camera, right furniture, one of each piece.
+4. **Contact sheet**: all frames of one camera setup drawn in a single picture, so faces, room and props stay the same. Gate: a checker compares every frame with the plan.
+5. **Frames**: `tools/crop.py` splits the sheet; `tools/caption.py` writes the dialogue under each frame.
+6. **Publish**: copy the frames into `docs/img/` and update `docs/data.json`.
+
+If a sheet fails its check, redraw the whole sheet. Never patch one frame.
+
+## 4. How to join
+
+1. Read [AGENTS.md](AGENTS.md): the rules, the method and the do-nots.
+2. Read [notes/thinking.md](notes/thinking.md): what went wrong before and why the method looks like this.
+3. Pick a scene that is free on [notes/status.md](notes/status.md), write your name next to it, then commit and push before you start.
+4. Work on a branch named `scene-NN-yourname`. Open a pull request, or tell the founder when it is ready.
+
+## 5. More
+
+- [notes/goals.md](notes/goals.md): what good looks like for each deliverable.
+- [notes/decisions.md](notes/decisions.md): the founder's decisions, dated. Follow them.
+- [notes/thinking.md](notes/thinking.md): the reasoning, the faults found, and the lessons from the pilot.

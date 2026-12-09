@@ -1,0 +1,2254 @@
+{
+ "scene_block": "Scene 5, Scene 5 (continued) and Scene 6: scripts draft-chiroshokha-r1-05, -06, -07 (rows 56-97)",
+ "scenes": [
+  {
+   "script_id": "draft-chiroshokha-r1-05",
+   "title": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "geography": {
+    "room": "Saxena house dining room off the courtyard (same room and axis as Scene 2)",
+    "layout": "Plain lime-washed dining room seen from its courtyard side. CAMERA LEFT: the wide open doorway to the courtyard at the near-left; afternoon daylight bounces in from frame left and is the key light; the kitchen side is a little dimmer. BACK WALL (far): bare plaster. CENTRE: a rectangular wooden four-seater dining table, long sides parallel to the back wall. A long low wooden daybed (takht with a thin cotton mattress and a pale cover) stands flush along the table's far long side and is the far bench; it has four places, DB-1 at the courtyard end to DB-4 at the kitchen end, all facing the camera side. Four wooden chairs: E-CY at the courtyard (left) end facing right down the table, C-L and C-R on the near side with their backs to camera, E-KT at the kitchen (right) end facing left down the table. Between the near chairs and the camera runs an open aisle (AISLE) the length of the table and daybed. CAMERA RIGHT (right wall), from near to far: a brass wall tap over a low stone ledge (TAP) in the near-right corner; right beside it the open kitchen doorway (steel vessels and stove visible inside; its jamb nearer the table is JAMB); plain wall; then in the back-right corner, just past the daybed's kitchen end, a waist-high bare stone counter (COUNTER). A round wall clock hangs high on the left wall beside the courtyard doorway, outside the coverage. No mirror in the room. AXIS: every setup stands on the courtyard (near) side of the table's long axis, looking toward the daybed and back wall or angled left/right along the table; no setup looks from behind the daybed. The tap ledge holds an upturned steel glass.",
+    "seats": {
+     "DB-1": "daybed place at the courtyard (left) end, far side of the table, facing camera side",
+     "DB-2": "daybed place second from the courtyard end, far side, facing camera side",
+     "DB-3": "daybed place third from the courtyard end, far side, facing camera side",
+     "DB-4": "daybed place at the kitchen (right) end, far side, nearest the corner counter",
+     "E-CY": "chair at the table's courtyard (left) end, facing right down the table",
+     "C-L": "chair on the near (camera) side, left half, back to camera",
+     "C-R": "chair on the near (camera) side, right half, back to camera",
+     "E-KT": "chair at the table's kitchen (right) end, facing left down the table"
+    }
+   },
+   "setups": [
+    {
+     "cam": "26",
+     "shot": "Medium close, 58 mm, pot in foreground",
+     "frames": [
+      {
+       "n": 56,
+       "end_moment": "Vinay, on the daybed's kitchen end, has tilted the nearly empty dal pot to pool the last spoonful at its edge and now sets it level in front of him, both hands on its sides. Maansi, close at frame left, watches.",
+       "on_screen": [
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "C-R; left, near (soft)",
+         "pose": "seated, turned right in profile toward Vinay, spectacles on"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "DB-4; centre-right, far",
+         "pose": "seated, both hands on the sides of the level pot, eyes down into it, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "E-KT"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "dal pot (steel degchi)",
+         "state": "foreground on the table before Vinay, set level, nearly empty with the last spoonful in its bottom, serving spoon resting inside"
+        },
+        {
+         "prop": "Vinay's used plate",
+         "state": "beside the pot, eaten"
+        },
+        {
+         "prop": "yoghurt bowl",
+         "state": "steel katori of set curd on the table near Vinay's plate"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the table's far-right corner beside DB-4"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "small covered steel bowl with its own small ladle, kept apart at the table's kitchen end in front of E-KT"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      },
+      {
+       "n": 57,
+       "end_moment": "Same frame: Vinay, hands still on the level pot, looks up across the table as he speaks; Maansi listens in profile.",
+       "on_screen": [
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "C-R; left, near (soft)",
+         "pose": "seated, profile turned to Vinay, listening, spectacles on"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "DB-4; centre-right, far",
+         "pose": "seated, hands on the pot, looking up across the table, speaking, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "E-KT"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "dal pot (steel degchi)",
+         "state": "foreground, level, nearly empty, serving spoon inside"
+        },
+        {
+         "prop": "yoghurt bowl",
+         "state": "near Vinay's plate"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the table's far-right corner beside DB-4"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "small covered steel bowl with its own small ladle, kept apart at the table's kitchen end in front of E-KT"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 58,
+       "end_moment": "Vinay's right hand has taken the serving spoon and scrapes it against the pot's rim; Maansi, turned to him, answers.",
+       "on_screen": [
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "C-R; left, near (soft)",
+         "pose": "seated, profile turned to Vinay, speaking, spectacles on"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "DB-4; centre-right, far",
+         "pose": "seated, right hand scraping the serving spoon on the pot rim, left hand steadying the pot, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "E-KT"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "dal pot (steel degchi)",
+         "state": "foreground, level, nearly empty"
+        },
+        {
+         "prop": "serving spoon",
+         "state": "in Vinay's right hand, touching the pot's rim"
+        },
+        {
+         "prop": "yoghurt bowl",
+         "state": "near Vinay's plate"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the table's far-right corner beside DB-4"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "small covered steel bowl with its own small ladle, kept apart at the table's kitchen end in front of E-KT"
+        }
+       ],
+       "speaker": "MAANSI",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "27",
+     "shot": "Medium wide, 40 mm, bench and kitchen doorway",
+     "frames": [
+      {
+       "n": 59,
+       "end_moment": "Medium wide on the daybed and the kitchen doorway: all four on the daybed at lunch; Kabir's eyes follow the spoon in Vinay's hand while Savitri watches from the kitchen jamb.",
+       "on_screen": [
+        {
+         "who": "MEETHI",
+         "look": "meethi",
+         "position": "DB-1; left, far",
+         "pose": "seated on the daybed facing camera"
+        },
+        {
+         "who": "NIKHIL",
+         "look": "nikhil-lunch",
+         "position": "DB-2; left of centre, far",
+         "pose": "seated facing camera, spectacles on"
+        },
+        {
+         "who": "KABIR",
+         "look": "kabir-lunch",
+         "position": "DB-3; centre, far",
+         "pose": "seated, eyes on the spoon in Vinay's hand, speaking"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "DB-4; right of centre, far",
+         "pose": "seated, right hand holding the serving spoon with the last spoonful above the pot, spectacles on"
+        },
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "C-R; right foreground, near",
+         "pose": "seated, back three-quarter to camera, turned toward Vinay"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "JAMB; frame right, standing in the kitchen doorway",
+         "pose": "standing at the jamb, hands folded, watching the table"
+        }
+       ],
+       "head_count": 6,
+       "empty_seats_visible": [
+        "C-L",
+        "E-KT"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "dal pot",
+         "state": "in front of Vinay, nearly empty"
+        },
+        {
+         "prop": "serving spoon",
+         "state": "in Vinay's right hand, last spoonful of dal on it"
+        },
+        {
+         "prop": "diners' used steel plates and glasses",
+         "state": "at each diner's place with remnants"
+        },
+        {
+         "prop": "serving dishes",
+         "state": "steel rice dish with the rice spoon on its rest, fish dish with a few fried pieces left, lidded roti tin, all mid-table"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "small covered steel bowl with its own small ladle, kept apart at the table's kitchen end in front of E-KT"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the table's far-right corner beside DB-4"
+        },
+        {
+         "prop": "C-L",
+         "state": "empty chair in the left foreground"
+        },
+        {
+         "prop": "counter",
+         "state": "bare, in the back-right corner"
+        },
+        {
+         "prop": "tap and ledge",
+         "state": "brass tap, shut, over the stone ledge in the near-right corner; an upturned steel glass on the ledge"
+        }
+       ],
+       "speaker": "KABIR",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 60,
+       "end_moment": "Savitri, at the kitchen jamb, points toward the clock high on the courtyard-side wall off frame left, speaking to Nikhil.",
+       "on_screen": [
+        {
+         "who": "MEETHI",
+         "look": "meethi",
+         "position": "DB-1; left, far",
+         "pose": "seated on the daybed facing camera"
+        },
+        {
+         "who": "NIKHIL",
+         "look": "nikhil-lunch",
+         "position": "DB-2; left of centre, far",
+         "pose": "seated facing camera, looking at Savitri, spectacles on"
+        },
+        {
+         "who": "KABIR",
+         "look": "kabir-lunch",
+         "position": "DB-3; centre, far",
+         "pose": "seated, glancing at Vinay's spoon"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "DB-4; right of centre, far",
+         "pose": "seated, right hand holding the serving spoon with the last spoonful above the pot, spectacles on"
+        },
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "C-R; right foreground, near",
+         "pose": "seated, back three-quarter to camera, turned toward Vinay"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "JAMB; frame right, standing in the kitchen doorway",
+         "pose": "standing at the jamb, right arm raised pointing off frame left toward the clock, speaking"
+        }
+       ],
+       "head_count": 6,
+       "empty_seats_visible": [
+        "C-L",
+        "E-KT"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "dal pot",
+         "state": "in front of Vinay, nearly empty"
+        },
+        {
+         "prop": "serving spoon",
+         "state": "in Vinay's right hand, last spoonful of dal on it"
+        },
+        {
+         "prop": "diners' used steel plates and glasses",
+         "state": "at each diner's place with remnants"
+        },
+        {
+         "prop": "serving dishes",
+         "state": "steel rice dish with the rice spoon on its rest, fish dish with a few fried pieces left, lidded roti tin, all mid-table"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "small covered steel bowl with its own small ladle, kept apart at the table's kitchen end in front of E-KT"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the table's far-right corner beside DB-4"
+        },
+        {
+         "prop": "C-L",
+         "state": "empty chair in the left foreground"
+        },
+        {
+         "prop": "counter",
+         "state": "bare, in the back-right corner"
+        },
+        {
+         "prop": "tap and ledge",
+         "state": "brass tap, shut, over the stone ledge in the near-right corner; an upturned steel glass on the ledge"
+        }
+       ],
+       "speaker": "SAVITRI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 61,
+       "end_moment": "Nikhil turns his head up and off frame left toward the clock, startled at the time; Savitri's arm still points that way.",
+       "on_screen": [
+        {
+         "who": "MEETHI",
+         "look": "meethi",
+         "position": "DB-1; left, far",
+         "pose": "seated on the daybed facing camera"
+        },
+        {
+         "who": "NIKHIL",
+         "look": "nikhil-lunch",
+         "position": "DB-2; left of centre, far",
+         "pose": "seated, head turned up toward frame left (the clock), speaking, spectacles on"
+        },
+        {
+         "who": "KABIR",
+         "look": "kabir-lunch",
+         "position": "DB-3; centre, far",
+         "pose": "seated, glancing at Vinay's spoon"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "DB-4; right of centre, far",
+         "pose": "seated, right hand holding the serving spoon with the last spoonful above the pot, spectacles on"
+        },
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "C-R; right foreground, near",
+         "pose": "seated, back three-quarter to camera, turned toward Vinay"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "JAMB; frame right, standing in the kitchen doorway",
+         "pose": "standing at the jamb, right arm still pointing off frame left"
+        }
+       ],
+       "head_count": 6,
+       "empty_seats_visible": [
+        "C-L",
+        "E-KT"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "dal pot",
+         "state": "in front of Vinay, nearly empty"
+        },
+        {
+         "prop": "serving spoon",
+         "state": "in Vinay's right hand, last spoonful of dal on it"
+        },
+        {
+         "prop": "diners' used steel plates and glasses",
+         "state": "at each diner's place with remnants"
+        },
+        {
+         "prop": "serving dishes",
+         "state": "steel rice dish with the rice spoon on its rest, fish dish with a few fried pieces left, lidded roti tin, all mid-table"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "small covered steel bowl with its own small ladle, kept apart at the table's kitchen end in front of E-KT"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the table's far-right corner beside DB-4"
+        },
+        {
+         "prop": "C-L",
+         "state": "empty chair in the left foreground"
+        },
+        {
+         "prop": "counter",
+         "state": "bare, in the back-right corner"
+        },
+        {
+         "prop": "tap and ledge",
+         "state": "brass tap, shut, over the stone ledge in the near-right corner; an upturned steel glass on the ledge"
+        }
+       ],
+       "speaker": "NIKHIL",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "28",
+     "shot": "Medium two-shot, 50 mm, Madhavi with Vinay",
+     "frames": [
+      {
+       "n": 62,
+       "end_moment": "Two-shot across the table's kitchen end: Vinay is half-risen from the daybed's kitchen end, palms on the table edge; Madhavi stands at the near-right corner facing him, hands empty.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "AISLE at the table's near-right corner; left, near",
+         "pose": "standing, three-quarter back to camera, face in profile toward Vinay, hands empty, spectacles on"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "DB-4; right, far",
+         "pose": "half-risen, palms pressing the table edge, speaking, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "E-KT"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "yoghurt bowl",
+         "state": "on the table near Vinay's plate"
+        },
+        {
+         "prop": "dal pot",
+         "state": "before Vinay, serving spoon inside"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the table's far-right corner beside DB-4"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "small covered steel bowl with its own small ladle, kept apart at the table's kitchen end in front of E-KT"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 63,
+       "end_moment": "Madhavi holds the steel katori of set yoghurt out toward Vinay in her right hand; he is still half-risen.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "AISLE at the table's near-right corner; left, near",
+         "pose": "standing, right arm extended offering the yoghurt bowl, speaking, spectacles on"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "DB-4; right, far",
+         "pose": "half-risen, palms on the table edge, looking at the bowl, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "E-KT"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "yoghurt bowl",
+         "state": "in Madhavi's right hand, held out over the table's kitchen end"
+        },
+        {
+         "prop": "dal pot",
+         "state": "before Vinay"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the table's far-right corner beside DB-4"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "small covered steel bowl with its own small ladle, kept apart at the table's kitchen end in front of E-KT"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 64,
+       "end_moment": "Same: Madhavi still holds the yoghurt out; Vinay, half-risen, declines with a smile.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "AISLE at the table's near-right corner; left, near",
+         "pose": "standing, still holding the yoghurt bowl out, spectacles on"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "DB-4; right, far",
+         "pose": "half-risen, palms on the table edge, smiling, speaking, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "E-KT"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "yoghurt bowl",
+         "state": "in Madhavi's right hand, held out"
+        },
+        {
+         "prop": "dal pot",
+         "state": "before Vinay"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the table's far-right corner beside DB-4"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "small covered steel bowl with its own small ladle, kept apart at the table's kitchen end in front of E-KT"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "29",
+     "shot": "Wide, 32 mm, fixed from the courtyard side",
+     "frames": [
+      {
+       "n": 65,
+       "end_moment": "Fixed wide of the whole room from the courtyard threshold: the family still at the table; Reena, at the courtyard end, rolls one shoulder back as she speaks; Vinay stands at the daybed's kitchen end; Madhavi stands at the near-right corner; Savitri at the kitchen jamb.",
+       "on_screen": [
+        {
+         "who": "REENA",
+         "look": "reena-lunch",
+         "position": "E-CY; left, mid",
+         "pose": "seated, rolling her right shoulder back in a stretch, speaking"
+        },
+        {
+         "who": "MEETHI",
+         "look": "meethi",
+         "position": "DB-1; left of centre, far",
+         "pose": "seated on the daybed"
+        },
+        {
+         "who": "NIKHIL",
+         "look": "nikhil-lunch",
+         "position": "DB-2; centre, far",
+         "pose": "seated on the daybed, spectacles on"
+        },
+        {
+         "who": "KABIR",
+         "look": "kabir-lunch",
+         "position": "DB-3; centre-right, far",
+         "pose": "seated on the daybed"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "beside DB-4 at the daybed's kitchen end; right, far",
+         "pose": "standing, fully risen"
+        },
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "C-R; centre-right, near",
+         "pose": "seated, back to camera, spectacles on"
+        },
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "AISLE at the table's near-right corner; right, near",
+         "pose": "standing, hands empty, spectacles on"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "JAMB; frame right",
+         "pose": "standing at the kitchen doorway"
+        }
+       ],
+       "head_count": 8,
+       "empty_seats_visible": [
+        "C-L",
+        "E-KT",
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "diners' used steel plates and glasses",
+         "state": "at each diner's place with remnants"
+        },
+        {
+         "prop": "serving dishes",
+         "state": "steel rice dish with the rice spoon on its rest, fish dish with a few fried pieces left, lidded roti tin, all mid-table"
+        },
+        {
+         "prop": "dal pot",
+         "state": "nearly empty, at DB-4's place, serving spoon inside"
+        },
+        {
+         "prop": "yoghurt bowl",
+         "state": "set down at DB-4's place for Vinay"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the table's far-right corner beside DB-4"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "small covered steel bowl with its own small ladle, kept apart at the table's kitchen end in front of E-KT"
+        },
+        {
+         "prop": "courtyard doorway",
+         "state": "frame-left edge, bright daylight"
+        },
+        {
+         "prop": "counter",
+         "state": "bare, in the back-right corner"
+        },
+        {
+         "prop": "tap and ledge",
+         "state": "brass tap, shut, over the stone ledge in the near-right corner; an upturned steel glass on the ledge"
+        }
+       ],
+       "speaker": "REENA",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 66,
+       "end_moment": "The room has emptied: chairs pushed back, the diners gone. Madhavi bends at the daybed's kitchen end wiping its seat with the damp cloth in her left hand; Maansi stands by her pushed-back chair; Savitri still at the jamb.",
+       "on_screen": [
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "beside C-R; centre, near",
+         "pose": "standing by her pushed-back chair, watching Madhavi, spectacles on"
+        },
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "at the daybed's kitchen end by DB-4; right, far",
+         "pose": "bending over the daybed, wiping its seat with the damp cloth in her left hand, spectacles on"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "JAMB; frame right",
+         "pose": "standing at the kitchen doorway, watching"
+        }
+       ],
+       "head_count": 3,
+       "empty_seats_visible": [
+        "E-CY",
+        "C-L",
+        "C-R",
+        "E-KT",
+        "DB-1",
+        "DB-2",
+        "DB-3",
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "chairs",
+         "state": "E-CY and C-R pushed back from the table; C-L and E-KT untouched and empty"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "in Madhavi's left hand, folded, wiping the daybed"
+        },
+        {
+         "prop": "daybed",
+         "state": "loose rice gathered off it; seat being wiped"
+        },
+        {
+         "prop": "diners' used plates",
+         "state": "still at the vacated places; the loose rice pushed onto one of them; Nikhil's glass gone"
+        },
+        {
+         "prop": "serving dishes",
+         "state": "steel rice dish with the rice spoon on its rest, fish dish with a few fried pieces left, lidded roti tin, all mid-table"
+        },
+        {
+         "prop": "dal pot and yoghurt bowl",
+         "state": "at DB-4's place"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "small covered steel bowl with its own small ladle, kept apart at the table's kitchen end in front of E-KT"
+        },
+        {
+         "prop": "counter",
+         "state": "bare, in the back-right corner"
+        },
+        {
+         "prop": "tap and ledge",
+         "state": "brass tap, shut, over the stone ledge in the near-right corner; an upturned steel glass on the ledge"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      }
+     ]
+    },
+    {
+     "cam": "30",
+     "shot": "Medium, 50 mm, down the partly cleared table",
+     "frames": [
+      {
+       "n": 67,
+       "end_moment": "Looking down the partly cleared table from the courtyard end: Savitri, standing at the kitchen jamb, counts the preparations on her fingers; Madhavi stands at the daybed's kitchen end with the folded damp cloth, listening.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "at the daybed's kitchen end by the counter; centre-left, far",
+         "pose": "standing, folded damp cloth in her left hand, facing Savitri, spectacles on"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "JAMB; right, far",
+         "pose": "standing, counting on the fingers of her left hand with her right forefinger, speaking"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "C-L",
+        "C-R",
+        "E-KT",
+        "DB-2",
+        "DB-3",
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "table",
+         "state": "partly cleared: used plates and glasses gone; rice dish with spoon on its rest, nearly empty dal pot with its serving spoon and the yoghurt bowl at DB-4's place, fish dish, lidded roti tin, Savitri's separate covered dal with its own ladle at the E-KT end"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded in Madhavi's left hand"
+        },
+        {
+         "prop": "chairs",
+         "state": "E-KT empty at the far end; C-L and C-R empty along the near edge"
+        },
+        {
+         "prop": "daybed",
+         "state": "wiped clean"
+        },
+        {
+         "prop": "counter",
+         "state": "bare, in the back-right corner"
+        },
+        {
+         "prop": "tap and ledge",
+         "state": "brass tap, shut, over the stone ledge in the near-right corner; an upturned steel glass on the ledge"
+        }
+       ],
+       "speaker": "SAVITRI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 68,
+       "end_moment": "Same: Madhavi answers Savitri, cloth still in her left hand; Savitri's counting hand pauses.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "at the daybed's kitchen end by the counter; centre-left, far",
+         "pose": "standing, cloth in left hand, speaking to Savitri, spectacles on"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "JAMB; right, far",
+         "pose": "standing, fingers held mid-count, listening"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "C-L",
+        "C-R",
+        "E-KT",
+        "DB-2",
+        "DB-3",
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "table",
+         "state": "partly cleared: used plates and glasses gone; rice dish with spoon on its rest, nearly empty dal pot with its serving spoon and the yoghurt bowl at DB-4's place, fish dish, lidded roti tin, Savitri's separate covered dal with its own ladle at the E-KT end"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded in Madhavi's left hand"
+        },
+        {
+         "prop": "chairs",
+         "state": "E-KT empty at the far end; C-L and C-R empty along the near edge"
+        },
+        {
+         "prop": "daybed",
+         "state": "wiped clean"
+        },
+        {
+         "prop": "counter",
+         "state": "bare, in the back-right corner"
+        },
+        {
+         "prop": "tap and ledge",
+         "state": "brass tap, shut, over the stone ledge in the near-right corner; an upturned steel glass on the ledge"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "31",
+     "shot": "Close two-shot, 65 mm, hands foreground then faces",
+     "frames": [
+      {
+       "n": 69,
+       "end_moment": "Close two-shot by the daybed's kitchen end, back wall behind: Vinay, back at the table, has taken the folded damp cloth from Madhavi's left hand into his right hand.",
+       "on_screen": [
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "beside DB-4; left, near",
+         "pose": "standing, right hand holding the damp cloth just taken, looking at Madhavi, spectacles on"
+        },
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "by the counter; right, near",
+         "pose": "standing, left hand just let go of the cloth, looking at Vinay, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "damp cloth",
+         "state": "in Vinay's right hand, foreground"
+        },
+        {
+         "prop": "counter",
+         "state": "bare, at the frame-right edge"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      },
+      {
+       "n": 70,
+       "end_moment": "Same: Vinay, cloth in his right hand, tells Madhavi to sit while he lays the two plates.",
+       "on_screen": [
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "beside DB-4; left, near",
+         "pose": "standing, cloth in right hand, speaking, spectacles on"
+        },
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "by the counter; right, near",
+         "pose": "standing, hands empty, listening, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "damp cloth",
+         "state": "in Vinay's right hand"
+        },
+        {
+         "prop": "counter",
+         "state": "bare, at the frame-right edge"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 71,
+       "end_moment": "Same: both hold still as Savitri calls Vinay from off screen; the cloth stays in his right hand.",
+       "on_screen": [
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "beside DB-4; left, near",
+         "pose": "standing, cloth in right hand, glancing off frame right toward the kitchen doorway, spectacles on"
+        },
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "by the counter; right, near",
+         "pose": "standing, hands empty, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "damp cloth",
+         "state": "in Vinay's right hand"
+        },
+        {
+         "prop": "counter",
+         "state": "bare, at the frame-right edge"
+        }
+       ],
+       "speaker": "SAVITRI",
+       "speaker_on_screen": false
+      }
+     ]
+    },
+    {
+     "cam": "32",
+     "shot": "Medium, 50 mm, Vinay flanked by the wiped seat and Madhavi",
+     "frames": [
+      {
+       "n": 72,
+       "end_moment": "Vinay stands between the wiped kitchen end of the daybed and Madhavi, damp cloth in his right hand, his open left hand gesturing across the short gap to the table.",
+       "on_screen": [
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "between the daybed's kitchen end and the counter; centre",
+         "pose": "standing, cloth in right hand, open left hand gesturing toward the table, speaking off frame right to Savitri, spectacles on"
+        },
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "by the counter; right",
+         "pose": "standing, hands empty, watching him, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "DB-3",
+        "DB-4",
+        "E-KT"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "damp cloth",
+         "state": "in Vinay's right hand"
+        },
+        {
+         "prop": "daybed",
+         "state": "wiped clean, frame left"
+        },
+        {
+         "prop": "counter",
+         "state": "bare, frame right"
+        },
+        {
+         "prop": "table",
+         "state": "kitchen end with E-KT, frame left foreground"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 73,
+       "end_moment": "Vinay has returned the cloth to Madhavi's outstretched left hand and she has laid it folded on the bare counter; both stand with empty hands.",
+       "on_screen": [
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "between the daybed's kitchen end and the counter; centre",
+         "pose": "standing, hands empty, spectacles on"
+        },
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "by the counter; right",
+         "pose": "standing, left hand just leaving the cloth on the counter, speaking to Vinay, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "DB-3",
+        "DB-4",
+        "E-KT"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter"
+        },
+        {
+         "prop": "daybed",
+         "state": "wiped clean, frame left"
+        },
+        {
+         "prop": "table",
+         "state": "kitchen end with E-KT, frame left foreground"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "33",
+     "shot": "Medium three-shot, 50 mm, across Maansi towards Vinay and Savitri",
+     "frames": [
+      {
+       "n": 74,
+       "end_moment": "Low along the table past Maansi: Savitri now sits in her chair at the far kitchen end with Vinay standing behind it; Maansi looks from Vinay to the fish dish.",
+       "on_screen": [
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "DB-1; left foreground",
+         "pose": "seated on the daybed, turned right, eyes on the fish dish, speaking, spectacles on"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre-right, far",
+         "pose": "seated, facing down the table toward camera-left"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "standing just behind Savitri's chair at the kitchen end; right, far",
+         "pose": "standing, hands at his sides, looking at Maansi, spectacles on"
+        }
+       ],
+       "head_count": 3,
+       "empty_seats_visible": [
+        "C-L",
+        "C-R",
+        "DB-2",
+        "DB-3",
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "table",
+         "state": "partly cleared: used plates and glasses gone; rice dish with spoon on its rest, nearly empty dal pot with its serving spoon and the yoghurt bowl at DB-4's place, fish dish, lidded roti tin, Savitri's separate covered dal with its own ladle at the E-KT end"
+        },
+        {
+         "prop": "fish dish",
+         "state": "mid-table, a few fried pieces left"
+        },
+        {
+         "prop": "chairs",
+         "state": "C-L and C-R empty along the near edge"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter in the back-right corner (soft, background)"
+        }
+       ],
+       "speaker": "MAANSI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 75,
+       "end_moment": "Same: Savitri answers for Vinay; Maansi looks to her.",
+       "on_screen": [
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "DB-1; left foreground",
+         "pose": "seated, looking at Savitri, spectacles on"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre-right, far",
+         "pose": "seated, speaking, glancing up at Vinay"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "standing just behind Savitri's chair at the kitchen end; right, far",
+         "pose": "standing, hands at his sides, spectacles on"
+        }
+       ],
+       "head_count": 3,
+       "empty_seats_visible": [
+        "C-L",
+        "C-R",
+        "DB-2",
+        "DB-3",
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "table",
+         "state": "partly cleared: used plates and glasses gone; rice dish with spoon on its rest, nearly empty dal pot with its serving spoon and the yoghurt bowl at DB-4's place, fish dish, lidded roti tin, Savitri's separate covered dal with its own ladle at the E-KT end"
+        },
+        {
+         "prop": "fish dish",
+         "state": "mid-table, a few fried pieces left"
+        },
+        {
+         "prop": "chairs",
+         "state": "C-L and C-R empty along the near edge"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter in the back-right corner (soft, background)"
+        }
+       ],
+       "speaker": "SAVITRI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 76,
+       "end_moment": "Same: Vinay answers Maansi directly, arms at his sides and kurta sleeves down; no rash is shown.",
+       "on_screen": [
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "DB-1; left foreground",
+         "pose": "seated, looking at Vinay, spectacles on"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre-right, far",
+         "pose": "seated, listening"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "standing just behind Savitri's chair at the kitchen end; right, far",
+         "pose": "standing, arms at his sides, looking straight at Maansi, speaking, spectacles on"
+        }
+       ],
+       "head_count": 3,
+       "empty_seats_visible": [
+        "C-L",
+        "C-R",
+        "DB-2",
+        "DB-3",
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "table",
+         "state": "partly cleared: used plates and glasses gone; rice dish with spoon on its rest, nearly empty dal pot with its serving spoon and the yoghurt bowl at DB-4's place, fish dish, lidded roti tin, Savitri's separate covered dal with its own ladle at the E-KT end"
+        },
+        {
+         "prop": "fish dish",
+         "state": "mid-table, a few fried pieces left"
+        },
+        {
+         "prop": "chairs",
+         "state": "C-L and C-R empty along the near edge"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter in the back-right corner (soft, background)"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "34",
+     "shot": "High medium detail, 60 mm, down at the women’s places with Madhavi’s torso and hands visible",
+     "frames": [
+      {
+       "n": 77,
+       "end_moment": "High view down onto the two women's places: Madhavi has set out both plates, served Savitri's dal with the separate ladle, put that ladle back in its own bowl, and now sits at the courtyard end.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "E-CY; left, near",
+         "pose": "seen from above, just seated, torso and hands over her plate, hands resting beside it, spectacles on"
+        },
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "DB-1; top-left",
+         "pose": "seated on the daybed, seen from above, watching, spectacles on"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; right",
+         "pose": "seated, seen from above, hands in her lap"
+        }
+       ],
+       "head_count": 3,
+       "empty_seats_visible": [
+        "C-L",
+        "C-R",
+        "DB-2",
+        "DB-3",
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's plate",
+         "state": "steel plate at E-CY with rice and the last spoonful of the family dal, unmixed"
+        },
+        {
+         "prop": "Savitri's plate",
+         "state": "steel plate at E-KT with rice and a small steel katori filled with her separate dal"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "its own bowl, its own small ladle returned into it"
+        },
+        {
+         "prop": "other serving dishes",
+         "state": "nearly empty dal pot and yoghurt bowl at DB-4's place, rice dish, fish dish, roti tin"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      },
+      {
+       "n": 78,
+       "end_moment": "Madhavi has mixed rice and dal with her right fingertips and lifts her first mouthful toward her lips; her left hand rests beside the plate.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "E-CY; left, near",
+         "pose": "seated, right fingertips lifting a small mouthful of rice and dal toward her lips, left hand beside plate, spectacles on"
+        },
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "DB-1; top-left",
+         "pose": "seated, watching, spectacles on"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; right",
+         "pose": "seated, hands in her lap, eyes on Madhavi"
+        }
+       ],
+       "head_count": 3,
+       "empty_seats_visible": [
+        "C-L",
+        "C-R",
+        "DB-2",
+        "DB-3",
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's plate",
+         "state": "steel plate at E-CY with rice and the last spoonful of the family dal, rice and dal mixed where her fingers worked"
+        },
+        {
+         "prop": "Savitri's plate",
+         "state": "steel plate at E-KT with rice and a small steel katori filled with her separate dal"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "its own bowl, its own small ladle returned into it"
+        },
+        {
+         "prop": "other serving dishes",
+         "state": "nearly empty dal pot and yoghurt bowl at DB-4's place, rice dish, fish dish, roti tin"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      }
+     ]
+    },
+    {
+     "cam": "35",
+     "shot": "Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth",
+     "frames": [
+      {
+       "n": 79,
+       "end_moment": "Seated-height close down the table: Madhavi's raised right fingertips with the mouthful and her plate fill the foreground; in depth Savitri, at the kitchen end, watches the mouthful and asks her question.",
+       "on_screen": [
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre-right, far (sharp)",
+         "pose": "seated, eyes on Madhavi's mouthful, speaking"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's right hand and plate (hand only; her face is outside frame left, she speaks O.S. in this setup; look madhavi-lunch, grey sari edge)",
+         "state": "right fingertips holding the first mouthful rising toward her lips, plate below"
+        },
+        {
+         "prop": "Vinay's white kurta torso and right hand (standing in depth behind Savitri's chair; head above the top edge; look vinay)",
+         "state": "standing behind the chair, hands at his sides"
+        },
+        {
+         "prop": "Savitri's plate",
+         "state": "rice and her katori of dal, untouched"
+        },
+        {
+         "prop": "E-KT chair back",
+         "state": "behind Savitri"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "its own covered steel bowl with its own small ladle in it, on the table beside Savitri's plate at the E-KT end"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter in the back-right corner (soft, background)"
+        }
+       ],
+       "speaker": "SAVITRI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 80,
+       "end_moment": "Madhavi's fingertips stop short of her lips and hold; behind Savitri, Vinay's right hand comes to rest on her chair back. The table is silent.",
+       "on_screen": [
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre-right, far",
+         "pose": "seated, facing Madhavi, waiting"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's right hand and plate (hand only; her face is outside frame left, she speaks O.S. in this setup; look madhavi-lunch, grey sari edge)",
+         "state": "right fingertips holding the mouthful just below her lips, stopped; left hand beside the plate; nothing eaten"
+        },
+        {
+         "prop": "Vinay's white kurta torso and right hand (standing in depth behind Savitri's chair; head above the top edge; look vinay)",
+         "state": "right hand resting on the top of Savitri's chair back"
+        },
+        {
+         "prop": "Savitri's plate",
+         "state": "rice and her katori of dal, untouched"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "its own covered steel bowl with its own small ladle in it, on the table beside Savitri's plate at the E-KT end"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter in the back-right corner (soft, background)"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      }
+     ]
+    }
+   ],
+   "assumptions": [
+    "No geography was attached to the brief, so the room is built from Scene 2's [LOGIC]/[AESTHETIC]/[OPENING] and Scene 5's [LOGIC]/[AESTHETIC]. The script fixes: courtyard at camera left with daylight from there, kitchen doorway at camera right, tap on the kitchen side, a low daybed against one side of a four-seater table, the children on the far bench, and coverage only from the courtyard side. Everything else is my choice: chair positions, the clock on the courtyard-side wall, the counter in the back-right corner, and the tap beside the kitchen doorway at the near end of the right wall.",
+    "Opening seats (rows 56-65), inferred to match the end of Scene 2: Meethi DB-1, Nikhil DB-2, Kabir DB-3, Vinay DB-4, Reena E-CY, Maansi C-R; C-L is Madhavi's empty chair; Savitri's chair E-KT is empty while she stands at the kitchen JAMB; Madhavi stands in the AISLE. These satisfy Scene 2's constraints (Meethi next to Nikhil and to Reena, Nikhil within reach of Kabir, Vinay near Savitri at the jamb). If the Scene 2 plan seats people differently, re-map rows 56-66.",
+    "Vinay's lunch place is the daybed's kitchen end (DB-4). At row 73 Madhavi calls the daybed she just wiped his sitting place, and Scene 2 has him sitting near Savitri at the kitchen jamb.",
+    "Madhavi stands in the aisle behind C-L, out of frame, during rows 56-61. She steps to the table's near-right corner at the cut to CAM 28.",
+    "Row 58's audio, 'spoon catches the rim', is drawn as Vinay's right hand scraping the serving spoon on the pot. In rows 59-61 he holds the spoon with the last spoonful.",
+    "The clock hangs high on the courtyard-side wall, outside the coverage. Savitri points and Nikhil looks off frame left.",
+    "Madhavi puts the yoghurt bowl down at Vinay's place on the cut from CAM 28 to CAM 29, as he asks ('Katori rakhiye'). It stays there to the end.",
+    "At row 66 Vinay leaves the room with the other diners. The script later has him 'return to the table' and promise to eat on his return, so he is not drawn in rows 66-68.",
+    "The damp cloth lies folded on the table's far-right corner from the opening. It is in Madhavi's left hand from row 66 (she keeps her right hand for food), in Vinay's right hand in rows 69-72, and on the counter from row 73.",
+    "The used plates and glasses stay at the empty places at row 66 (Nikhil's glass is gone). They are cleared away before row 67, which is the script's 'partly cleared' table. The serving dishes and Savitri's separate covered dal stay on the table.",
+    "Maansi moves from C-R to the wiped daybed's courtyard end (DB-1) on the cut from CAM 29 to CAM 30, and stays there through Scene 5 (continued). That keeps her within speaking distance and beside Madhavi's seat.",
+    "Savitri stays standing at the kitchen jamb through row 73: she is O.S. at row 71, and the wiped seat beside Vinay is empty in rows 72-73. On the cut from CAM 32 to CAM 33 she sits in her own chair, E-KT. Vinay answers her 'idhar aa' by standing just behind her chair.",
+    "Madhavi steps into the kitchen during rows 74-76 to fetch the two plates, so she is not drawn there.",
+    "The women's places are Madhavi at E-CY and Savitri at E-KT, facing each other down the table. This fits every camera line in CAM 35, 36, 37 and 39, and leaves C-L and C-R empty as the clear line to the tap.",
+    "'The chair back' that Vinay's right hand rests on from row 80 is Savitri's chair, E-KT. The CAM 35 line 'Savitri and Vinay's chair back' is read as the chair back Vinay holds.",
+    "Madhavi's plate holds rice and the last spoonful of the family dal. Savitri's plate holds rice and a small katori filled from her separate dal; that katori is 'her bowl' in Scene 5 (continued).",
+    "on_screen lists only people whose head is in frame. A hand or torso fragment goes into props, with its owner and look named. CAM 35 puts Madhavi's hand in the foreground while she speaks O.S. in row 82, so her hand is a prop in every CAM 35 frame. Vinay's torso, head above the frame, is a prop there too.",
+    "Close shots on Savitri (CAM 38, 41) and the medium close CAM 36 keep Vinay, who stands behind her chair, just outside frame right. CAM 31 and 32 face the back-right corner, so the kitchen doorway and Savitri stay outside frame right.",
+    "Spectacles stay on throughout for Madhavi, Vinay, Maansi and Nikhil. No one takes them off.",
+    "Frame edges where close neighbours are left out: in CAM 26 Kabir (DB-3, beside Vinay) is hidden behind Maansi's head. In CAM 28, Kabir is outside frame left behind Madhavi, and Maansi (C-R) sits just outside frame left at Madhavi's side. CAM 33 aims at the back-right corner, so the tap in the near-right corner is outside frame right.",
+    "The tap ledge holds an upturned steel glass from the opening onward. Madhavi uses it at row 96."
+   ]
+  },
+  {
+   "script_id": "draft-chiroshokha-r1-06",
+   "title": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "geography": {
+    "room": "Saxena house dining room off the courtyard (same room and axis as Scene 2)",
+    "layout": "Plain lime-washed dining room seen from its courtyard side. CAMERA LEFT: the wide open doorway to the courtyard at the near-left; afternoon daylight bounces in from frame left and is the key light; the kitchen side is a little dimmer. BACK WALL (far): bare plaster. CENTRE: a rectangular wooden four-seater dining table, long sides parallel to the back wall. A long low wooden daybed (takht with a thin cotton mattress and a pale cover) stands flush along the table's far long side and is the far bench; it has four places, DB-1 at the courtyard end to DB-4 at the kitchen end, all facing the camera side. Four wooden chairs: E-CY at the courtyard (left) end facing right down the table, C-L and C-R on the near side with their backs to camera, E-KT at the kitchen (right) end facing left down the table. Between the near chairs and the camera runs an open aisle (AISLE) the length of the table and daybed. CAMERA RIGHT (right wall), from near to far: a brass wall tap over a low stone ledge (TAP) in the near-right corner; right beside it the open kitchen doorway (steel vessels and stove visible inside; its jamb nearer the table is JAMB); plain wall; then in the back-right corner, just past the daybed's kitchen end, a waist-high bare stone counter (COUNTER). A round wall clock hangs high on the left wall beside the courtyard doorway, outside the coverage. No mirror in the room. AXIS: every setup stands on the courtyard (near) side of the table's long axis, looking toward the daybed and back wall or angled left/right along the table; no setup looks from behind the daybed. The tap ledge holds an upturned steel glass.",
+    "seats": {
+     "DB-1": "daybed place at the courtyard (left) end, far side of the table, facing camera side",
+     "DB-2": "daybed place second from the courtyard end, far side, facing camera side",
+     "DB-3": "daybed place third from the courtyard end, far side, facing camera side",
+     "DB-4": "daybed place at the kitchen (right) end, far side, nearest the corner counter",
+     "E-CY": "chair at the table's courtyard (left) end, facing right down the table",
+     "C-L": "chair on the near (camera) side, left half, back to camera",
+     "C-R": "chair on the near (camera) side, right half, back to camera",
+     "E-KT": "chair at the table's kitchen (right) end, facing left down the table"
+    }
+   },
+   "setups": [
+    {
+     "cam": "35",
+     "shot": "Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth",
+     "frames": [
+      {
+       "n": 81,
+       "end_moment": "No time jump: a drop of dal falls from Madhavi's held fingertips back onto her plate; Savitri waits, Vinay's hand stays on her chair back.",
+       "on_screen": [
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre-right, far",
+         "pose": "seated, facing Madhavi, waiting"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's right hand and plate (hand only; her face is outside frame left, she speaks O.S. in this setup; look madhavi-lunch, grey sari edge)",
+         "state": "fingertips still holding the mouthful below her lips; a fresh drop of yellow dal on the plate"
+        },
+        {
+         "prop": "Vinay's white kurta torso and right hand (standing in depth behind Savitri's chair; head above the top edge; look vinay)",
+         "state": "right hand on the top of Savitri's chair back"
+        },
+        {
+         "prop": "Savitri's plate",
+         "state": "rice and her katori of dal, untouched"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "its own covered steel bowl with its own small ladle in it, on the table beside Savitri's plate at the E-KT end"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter in the back-right corner (soft, background)"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      },
+      {
+       "n": 82,
+       "end_moment": "Same frame held while Madhavi answers off screen; her fingertips stay raised with the rice.",
+       "on_screen": [
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre-right, far",
+         "pose": "seated, listening, eyes on Madhavi"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's right hand and plate (hand only; her face is outside frame left, she speaks O.S. in this setup; look madhavi-lunch, grey sari edge)",
+         "state": "fingertips raised with the mouthful below her lips"
+        },
+        {
+         "prop": "Vinay's white kurta torso and right hand (standing in depth behind Savitri's chair; head above the top edge; look vinay)",
+         "state": "right hand on the top of Savitri's chair back"
+        },
+        {
+         "prop": "Savitri's plate",
+         "state": "rice and her katori of dal, untouched"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "its own covered steel bowl with its own small ladle in it, on the table beside Savitri's plate at the E-KT end"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter in the back-right corner (soft, background)"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": false
+      }
+     ]
+    },
+    {
+     "cam": "36",
+     "shot": "Medium close, 65 mm, across Madhavi towards Savitri",
+     "frames": [
+      {
+       "n": 83,
+       "end_moment": "Over Madhavi's soft right shoulder toward Savitri: Savitri looks straight at her and asks again.",
+       "on_screen": [
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre-right",
+         "pose": "seated, looking directly at Madhavi (toward camera-left), speaking"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's right shoulder and raised right hand (soft foreground, lower-left edge; her head is outside frame left, she speaks O.S. in this setup; look madhavi-lunch)",
+         "state": "right hand raised with the mouthful below her lips"
+        },
+        {
+         "prop": "Savitri's katori",
+         "state": "on her plate, full of dal"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "its own covered steel bowl with its own small ladle in it, on the table beside Savitri's plate at the E-KT end"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter in the back-right corner (soft, background)"
+        }
+       ],
+       "speaker": "SAVITRI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 84,
+       "end_moment": "Same: Savitri listens to Madhavi's answer from off screen.",
+       "on_screen": [
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre-right",
+         "pose": "seated, listening, gaze on Madhavi"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's right shoulder and raised right hand (soft foreground, lower-left edge; her head is outside frame left, she speaks O.S. in this setup; look madhavi-lunch)",
+         "state": "right hand still raised with the mouthful"
+        },
+        {
+         "prop": "Savitri's katori",
+         "state": "on her plate, full of dal"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "its own covered steel bowl with its own small ladle in it, on the table beside Savitri's plate at the E-KT end"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter in the back-right corner (soft, background)"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": false
+      },
+      {
+       "n": 85,
+       "end_moment": "Savitri lifts her katori of dal in her left hand and wipes a drop from its base with her right fingertips; Madhavi's raised fingertips still hold the rice at the frame edge.",
+       "on_screen": [
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre-right",
+         "pose": "seated, katori held in her left hand at chest height, right fingertips just wiping its base"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's right shoulder and raised right hand (soft foreground, lower-left edge; her head is outside frame left, she speaks O.S. in this setup; look madhavi-lunch)",
+         "state": "right hand still raised with the mouthful"
+        },
+        {
+         "prop": "Savitri's katori",
+         "state": "in her left hand, full of dal"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "its own covered steel bowl with its own small ladle in it, on the table beside Savitri's plate at the E-KT end"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter in the back-right corner (soft, background)"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      }
+     ]
+    },
+    {
+     "cam": "37",
+     "shot": "Medium group, 50 mm, courtyard-side diagonal across the seated women toward Vinay and the route to the tap",
+     "frames": [
+      {
+       "n": 86,
+       "end_moment": "Diagonal across the seated women toward the kitchen end: Madhavi's right hand stays raised below her lips; Savitri holds her katori; Vinay, right hand on Savitri's chair back, leans slightly forward and speaks; the empty near chairs lead the eye to the tap.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "E-CY; left, near",
+         "pose": "seated, three-quarter back to camera, right fingertips raised with the mouthful below her lips, spectacles on"
+        },
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "DB-1; left, far",
+         "pose": "seated on the daybed, looking between Madhavi and Vinay, spectacles on"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre-right, far",
+         "pose": "seated, katori in her left hand"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "standing behind Savitri's chair at the kitchen end; right, far",
+         "pose": "standing, right hand on the chair back, leaning slightly forward, speaking to Savitri, spectacles on"
+        }
+       ],
+       "head_count": 4,
+       "empty_seats_visible": [
+        "C-L",
+        "C-R",
+        "DB-2",
+        "DB-3",
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's plate",
+         "state": "at E-CY, rice and dal, the mouthful held above it"
+        },
+        {
+         "prop": "Savitri's katori",
+         "state": "in her left hand"
+        },
+        {
+         "prop": "Savitri's plate",
+         "state": "rice, untouched"
+        },
+        {
+         "prop": "E-KT chair back",
+         "state": "Vinay's right hand on it"
+        },
+        {
+         "prop": "near aisle",
+         "state": "empty C-L and C-R leave a clear line to the tap and kitchen doorway at frame right"
+        },
+        {
+         "prop": "table",
+         "state": "rice dish with spoon on its rest, fish dish, lidded roti tin mid-table; nearly empty dal pot and the yoghurt bowl at DB-4's place"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "its own covered steel bowl with its own small ladle in it, on the table beside Savitri's plate at the E-KT end"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter in the back-right corner (soft, background)"
+        },
+        {
+         "prop": "steel glass",
+         "state": "upturned on the tap ledge"
+        },
+        {
+         "prop": "tap and ledge",
+         "state": "brass tap, shut, over the stone ledge at frame right beside the kitchen doorway"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "38",
+     "shot": "Close, 75 mm, seated eye-level on Savitri",
+     "frames": [
+      {
+       "n": 87,
+       "end_moment": "Close on Savitri at seated eye-level: she holds her katori close in her left hand and answers Vinay, eyes lifted toward him off frame right.",
+       "on_screen": [
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre",
+         "pose": "seated, katori held close to her chest in her left hand, eyes up toward frame right, speaking"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Savitri's katori",
+         "state": "in her left hand, held close"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter, soft behind Savitri's left shoulder"
+        }
+       ],
+       "speaker": "SAVITRI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 88,
+       "end_moment": "Same: Savitri listens, katori held close, while Vinay answers from off screen.",
+       "on_screen": [
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre",
+         "pose": "seated, katori close in her left hand, listening, mouth set"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Savitri's katori",
+         "state": "in her left hand, held close"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter, soft behind Savitri's left shoulder"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": false
+      }
+     ]
+    },
+    {
+     "cam": "39",
+     "shot": "Medium close, 70 mm, Savitri with Madhavi in profile",
+     "frames": [
+      {
+       "n": 89,
+       "end_moment": "Savitri with Madhavi in profile at frame left: Savitri's left fingers tighten round the katori as she speaks; Madhavi's right hand stays raised with the rice.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "E-CY; left",
+         "pose": "seated, in profile facing right, right fingertips raised with the mouthful below her lips, spectacles on"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; right",
+         "pose": "seated, left fingers tightened round the katori, speaking to Vinay off frame right"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "DB-2",
+        "DB-3",
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Savitri's katori",
+         "state": "gripped in her left hand"
+        },
+        {
+         "prop": "Madhavi's plate",
+         "state": "rice and dal before her, mouthful held above"
+        },
+        {
+         "prop": "table",
+         "state": "rice dish with spoon on its rest, fish dish, lidded roti tin mid-table; nearly empty dal pot and the yoghurt bowl at DB-4's place"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "its own covered steel bowl with its own small ladle in it, on the table beside Savitri's plate at the E-KT end"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter in the back-right corner (soft, background)"
+        }
+       ],
+       "speaker": "SAVITRI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 90,
+       "end_moment": "Madhavi has lowered her right fingers to her plate and let the mouthful go; she has not eaten. Savitri still holds the katori in her left hand.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "E-CY; left",
+         "pose": "seated, in profile, right fingers resting at the plate beside the released rice, eyes down, spectacles on"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; right",
+         "pose": "seated, katori in her left hand"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "DB-2",
+        "DB-3",
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's plate",
+         "state": "the mouthful returned to the plate, uneaten"
+        },
+        {
+         "prop": "Savitri's katori",
+         "state": "in her left hand"
+        },
+        {
+         "prop": "table",
+         "state": "rice dish with spoon on its rest, fish dish, lidded roti tin mid-table; nearly empty dal pot and the yoghurt bowl at DB-4's place"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "its own covered steel bowl with its own small ladle in it, on the table beside Savitri's plate at the E-KT end"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter in the back-right corner (soft, background)"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      }
+     ]
+    },
+    {
+     "cam": "40",
+     "shot": "Medium two-shot, 55 mm, at Madhavi's seat",
+     "frames": [
+      {
+       "n": 91,
+       "end_moment": "At Madhavi's seat: she has shifted forward onto the edge of her chair and speaks to Savitri off frame right; Maansi sits beside her across the table's corner.",
+       "on_screen": [
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "DB-1; left",
+         "pose": "seated on the daybed, watching Madhavi, spectacles on"
+        },
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "E-CY; right, near",
+         "pose": "perched on the front edge of her chair, dal-stained right fingers held clear of her sari, looking off frame right, speaking, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "C-L"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's plate",
+         "state": "rice and dal, the released mouthful on it, uneaten"
+        },
+        {
+         "prop": "serving dishes",
+         "state": "rice dish and fish dish mid-table at the frame-right edge"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 92,
+       "end_moment": "Maansi leans in across the corner toward Madhavi, coaxing her to eat.",
+       "on_screen": [
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "DB-1; left",
+         "pose": "leaning toward Madhavi, speaking, spectacles on"
+        },
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "E-CY; right, near",
+         "pose": "still on the edge of her chair, looking down at her plate, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "C-L"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's plate",
+         "state": "rice and dal, uneaten"
+        },
+        {
+         "prop": "serving dishes",
+         "state": "rice dish and fish dish mid-table at the frame-right edge"
+        }
+       ],
+       "speaker": "MAANSI",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "41",
+     "shot": "Close, 85 mm, held on Savitri",
+     "frames": [
+      {
+       "n": 93,
+       "end_moment": "Held close on Savitri, katori in her left hand; her voice trails off at her son's name.",
+       "on_screen": [
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre",
+         "pose": "seated, katori in her left hand, eyes lowered, speaking"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Savitri's katori",
+         "state": "in her left hand"
+        }
+       ],
+       "speaker": "SAVITRI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 94,
+       "end_moment": "Savitri has gone silent, the katori still in her left hand.",
+       "on_screen": [
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre",
+         "pose": "seated, silent, katori in her left hand, eyes down"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Savitri's katori",
+         "state": "in her left hand"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      }
+     ]
+    },
+    {
+     "cam": "37",
+     "shot": "Medium group, 50 mm, courtyard-side diagonal across the seated women toward Vinay and the route to the tap",
+     "frames": [
+      {
+       "n": 95,
+       "end_moment": "Back on the diagonal: Madhavi has risen with her plate in both hands and walked the empty near aisle to the tap at frame right; Vinay, right hand still on Savitri's chair back, follows her hands with his eyes.",
+       "on_screen": [
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "DB-1; left, far",
+         "pose": "seated, watching Madhavi go, spectacles on"
+        },
+        {
+         "who": "SAVITRI",
+         "look": "savitri",
+         "position": "E-KT; centre-right, far",
+         "pose": "seated, katori in her left hand"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "standing behind Savitri's chair at the kitchen end; right, far",
+         "pose": "standing, right hand on the chair back, eyes on Madhavi's hands, spectacles on"
+        },
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-lunch",
+         "position": "AISLE at the tap; frame right, near",
+         "pose": "standing, back three-quarter to camera, plate held in both hands, spectacles on"
+        }
+       ],
+       "head_count": 4,
+       "empty_seats_visible": [
+        "E-CY",
+        "C-L",
+        "C-R",
+        "DB-2",
+        "DB-3",
+        "DB-4"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's plate",
+         "state": "in both her hands, rice and dal uneaten"
+        },
+        {
+         "prop": "E-CY chair",
+         "state": "pushed back, empty"
+        },
+        {
+         "prop": "Savitri's katori",
+         "state": "in her left hand"
+        },
+        {
+         "prop": "E-KT chair back",
+         "state": "Vinay's right hand on it"
+        },
+        {
+         "prop": "table",
+         "state": "rice dish with spoon on its rest, fish dish, lidded roti tin mid-table; nearly empty dal pot and the yoghurt bowl at DB-4's place"
+        },
+        {
+         "prop": "Savitri's separate dal",
+         "state": "its own covered steel bowl with its own small ladle in it, on the table beside Savitri's plate at the E-KT end"
+        },
+        {
+         "prop": "damp cloth",
+         "state": "folded on the counter in the back-right corner (soft, background)"
+        },
+        {
+         "prop": "steel glass",
+         "state": "upturned on the tap ledge"
+        },
+        {
+         "prop": "tap and ledge",
+         "state": "brass tap, shut, over the stone ledge at frame right beside the kitchen doorway"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      }
+     ]
+    },
+    {
+     "cam": "42",
+     "shot": "Close insert, 65 mm, oblique from the dining-room side toward the tap, plate and glass visible",
+     "frames": [
+      {
+       "n": 96,
+       "end_moment": "Close insert at the tap: Madhavi's plate sits on the stone ledge flooded with water from the glass; the yellow dal has spread to the plate's edges.",
+       "on_screen": [],
+       "head_count": 0,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Madhavi's plate",
+         "state": "on the stone ledge under the brass tap, rice drowned in water, yellow dal spread to the rim"
+        },
+        {
+         "prop": "steel glass",
+         "state": "in Madhavi's right hand (hand and forearm only, face outside frame; look madhavi-lunch), tilted, just emptied over the plate"
+        },
+        {
+         "prop": "brass tap",
+         "state": "shut, a last drop at its mouth"
+        },
+        {
+         "prop": "Madhavi's left hand",
+         "state": "resting on the ledge beside the plate (hand only)"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      }
+     ]
+    }
+   ],
+   "assumptions": [
+    "This scene picks up the room, seats and ledger exactly where row 80 leaves them: Madhavi at E-CY, Savitri at E-KT, Vinay standing behind Savitri's chair with his right hand on its back, Maansi on DB-1. C-L, C-R, DB-2, DB-3 and DB-4 are empty.",
+    "Madhavi speaks O.S. in CAM 35 (row 82) and CAM 36 (row 84), yet both camera lines put her in the foreground. So her hand (CAM 35) and her shoulder with raised hand (CAM 36) are listed as props in every frame of those setups, with no head in frame.",
+    "Vinay speaks O.S. in CAM 38 (row 88). He stands behind Savitri's chair, outside frame right, in every close on Savitri (CAM 36, 38, 41) and in CAM 39.",
+    "Savitri's katori is in her left hand from row 85 through row 95. Madhavi's right hand is raised with the mouthful from row 78 through row 89 and comes down at row 90. Vinay's right hand stays on the chair back from row 80 through row 95.",
+    "Madhavi's route to the tap runs along the near aisle behind the empty C-L and C-R chairs, the 'clear line to the kitchen', and ends at the brass tap in the near-right corner beside the kitchen doorway. The row 95 frame shows her arriving there with the plate.",
+    "CAM 37 appears twice in the setup list, as row 86 and as the return at row 95, so every row stays in script order. Both entries are the same camera setup.",
+    "The glass at the tap is an upturned steel glass kept on the ledge. At row 96 the tap is shut after she filled the glass, and only Madhavi's hands are in frame.",
+    "Maansi is outside the frame in CAM 35, 36, 38, 39 and 41. She is in frame in CAM 37 and CAM 40."
+   ]
+  },
+  {
+   "script_id": "draft-chiroshokha-r1-07",
+   "title": "Scene 6. EXT. SAXENA HOUSE – COURTYARD – LATE AFTERNOON",
+   "geography": {
+    "room": "Saxena house courtyard, open to the sky",
+    "layout": "Open-to-sky courtyard paved in worn stone, enclosed by the house's plain plastered walls and shaded doorways (one of them the dining room's courtyard doorway, in shadow). A cotton clothesline is strung wall to wall across the frame at head height. Directly beneath it a woven cotton rug (durrie), sun-bleached ochre, lies flat on the floor. The courtyard is in late-afternoon shade except for one small square of low sun falling on the rug. The camera is low, a still medium wide looking across the rug toward the hanging sari. No seats, no mirror, no people.",
+    "seats": {}
+   },
+   "setups": [
+    {
+     "cam": "43",
+     "shot": "Low medium wide, 40 mm, still courtyard composition",
+     "frames": [
+      {
+       "n": 97,
+       "end_moment": "Still, low view of the empty courtyard: the wet grey sari hangs motionless over the clothesline above the woven rug, dripping onto the bare floor at the rug's edge; one small square of low sun lies on the rug amid shade.",
+       "on_screen": [],
+       "head_count": 0,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "wet sari",
+         "state": "Madhavi's grey cotton lunch sari, soaked dark grey, hanging still over the line, water dripping from its hem"
+        },
+        {
+         "prop": "clothesline",
+         "state": "taut across the frame above the rug"
+        },
+        {
+         "prop": "woven rug (cotton durrie)",
+         "state": "sun-bleached ochre, flat on the courtyard floor"
+        },
+        {
+         "prop": "sunlight",
+         "state": "one small square of low sun on the rug; everything else in shade"
+        },
+        {
+         "prop": "courtyard floor",
+         "state": "dark wet spot spreading where the drips land beside the rug"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      }
+     ]
+    }
+   ],
+   "assumptions": [
+    "No people: the script names no [REFERENCES] and says 'Hold the empty courtyard'. on_screen is empty and seats is {}.",
+    "The wet sari is the grey cotton sari Madhavi wore at lunch (madhavi-lunch), washed after her second bath.",
+    "The sari's hem hangs just past the rug's edge, so the drips land on the bare courtyard floor beside the rug (the script's 'drops against the courtyard floor'). The small square of sun sits on the rug, clear of the drips.",
+    "Courtyard layout, my choice: an open-to-sky paved courtyard with shaded house walls and doorways around it. The clothesline is strung wall to wall across the frame, with the rug laid flat beneath it. The low camera looks across the rug."
+   ]
+  }
+ ]
+}

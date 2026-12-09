@@ -1,0 +1,40 @@
+[REFERENCES]
+@image1 as MADHAVI, widowed mother of Nikhil, Kabir and Meethi; quietly funny.
+@image2 as VINAY, Shekhar’s childhood friend; honorary uncle who notices small things.
+@image3 as SAVITRI, Madhavi’s mother-in-law; exacting at the table and proud of her grandchildren.
+@image8 as MAANSI, Kabir’s friend; notices the work behind lunch.
+
+[INTENT]
+Create a continuous domestic drama in the Saxena dining room, where Madhavi, Savitri, Vinay and Maansi negotiate conflicting obligations around the interrupted meal and Madhavi quietly withdraws without eating from her plate.
+
+[LOGIC]
+Pick up the terminal composition and hand positions from Part One without a time jump. Keep the bowl in Savitri's hand once lifted. Vinay stays by the chair as Madhavi carries her own plate to the tap. The meal ends uneaten. Spoken language: Hindi. No subtitles.
+
+[AESTHETIC]
+Medium: Naturalistic single-camera family drama, 16:9.
+Palette: steel, grey, pale sage, dal yellow.
+Lighting: unchanged afternoon bounce from the courtyard.
+Location: Saxena dining room and adjacent tap. The empty chairs leave a clear line to the kitchen.
+Wardrobe: Madhavi — grey cotton sari, low bun, dark glasses, black bindi; Vinay — white cotton kurta, salt-and-pepper beard and rectangular glasses; Savitri — pale sage sari, silver-streaked centre part; Maansi — white floral kurta and dark glasses.
+Audio: long silences, water against steel.
+
+[OPENING]
+Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth. Madhavi seated, right fingertips holding first mouthful below lips, left hand beside plate; Vinay standing, right hand on chair back; Savitri faces Madhavi; no food enters Madhavi’s mouth.
+
+[EXECUTION]
+[CAM 35] Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth -> [STATE IN] Madhavi seated, right fingertips holding first mouthful below lips, left hand beside plate; Vinay standing, right hand on chair back; Savitri faces Madhavi; no food enters Madhavi’s mouth. -> [PROP] A drop of dal falls from Madhavi’s right fingertips to the same plate. -> [AUDIO] Faint wet tap on steel.
+[CAM 35] -> [DIAL] MADHAVI (O.S.): "Subah nahaakar hi rasoi mein gayi thi, Amma. Aapki daal pehle utaarkar dhak di thi. Machhli ke baad chauka bhi dhoya, Gangajal bhi chhidka."
+[CAM 36] Medium close, 65 mm, across Madhavi towards Savitri -> [ACT] Savitri waits until Madhavi looks at her. -> [DIAL] SAVITRI: "Main chauke ki nahin poochh rahi, bahu. Tum nahaai thi?"
+[CAM 36] -> [DIAL] MADHAVI (O.S.): "Nahin. Haath-munh dho liye the. Socha mehmaanon ke aane se pehle kapde badloongi, tab naha loongi."
+[CAM 36] -> [ACT] Savitri lifts her bowl in her left hand and wipes a drop from its base with her right fingertips. -> [STATE OUT] Savitri retains bowl in left hand; Madhavi’s right fingertips remain raised with rice.
+[CAM 37] Medium group, 50 mm, courtyard-side diagonal across the seated women toward Vinay and the route to the tap -> [ACT] Vinay leans slightly forward, right hand still on chair back; Madhavi’s raised hand remains below her lips. -> [DIAL] VINAY: "Mausi, Bhabhi ko subah se zukaam hai. Parson aapko aspataal kaun le jaayega agar inka bhi gala baith gaya?"
+[CAM 38] Close, 75 mm, seated eye-level on Savitri -> [ACT] Savitri holds the bowl in her left hand, close to herself. -> [DIAL] SAVITRI: "Tum meri dawa aur gaadi ki fikr karo. Mera khaana mujhe dekhne do. Machhli tumne apne man se chhod di toh koi tumhaare peechhe pada? Phir meri thaali mein main apne man ki bhi na karoon?"
+[CAM 38] -> [DIAL] VINAY (O.S.): "Aapke liye alag bana hai. Kal maine galti se aapki kalchhi machhli ki taraf rakh di thi, Bhabhi ne use bhi dobaara dhulwaaya tha."
+[CAM 39] Medium close, 70 mm, Savitri with Madhavi in profile -> [ACT] Savitri’s left fingers tighten around the bowl; Madhavi’s right hand remains raised. -> [DIAL] SAVITRI: "Tumhein in baaton se dar nahin lagta hoga. Mujhe lagta hai. Kal ko Bhagwan ke saamne tumhein thode hi jawaab dena hai meri jagah."
+[CAM 39] -> [ACT] Madhavi gently lowers her right fingers to her plate and releases the mouthful. -> [STATE OUT] Rice returned to plate; Madhavi has not eaten; Savitri retains bowl in left hand.
+[CAM 40] Medium two-shot, 55 mm, at Madhavi's seat -> [ACT] Madhavi shifts on the edge of her chair. -> [DIAL] MADHAVI: "Achha Amma. Aap thoda thehar jaaiye. Main nahaakar aapki doosri thaali laga deti hoon."
+[CAM 40] -> [ACT] Maansi leans towards her. -> [DIAL] MAANSI: "Chachi, do kaur kha toh leejiye. Aapki daal bhi thandi ho rahi hai."
+[CAM 41] Close, 85 mm, held on Savitri -> [ACT] Savitri keeps the bowl in her left hand; her voice trails off at the final phrase. -> [DIAL] SAVITRI: "Tum rehne do, bitiya. Jab se ye byaahkar aayi hai, ise maaloom hai mere yahaan kaise hota hai. Mera Shekhar hota toh…"
+[CAM 41] -> [ACT] Savitri goes silent, bowl still in left hand.
+[CAM 37] -> [ACT] Madhavi rises with her plate held in both hands and walks toward the kitchen-side tap; Vinay follows her hands with his eyes, right hand on chair back.
+[CAM 42] Close insert, 65 mm, oblique from the dining-room side toward the tap, plate and glass visible -> [ACT] Madhavi sets the plate on the ledge, fills a glass with her right hand and pours the water over the rice. -> [PROP] Yellow dal spreads to the edges of the plate. -> [AUDIO] tap and water on steel.

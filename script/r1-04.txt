@@ -1,0 +1,45 @@
+[REFERENCES]
+@image9 as VIMLA, Madhavi’s mother, alert to her daughter’s empty place.
+@image10 as GOPAL, Madhavi’s father, who understands Vimla’s refusal.
+@image11 as AVINASH, Madhavi’s brother, protective when gossip starts.
+@image12 as RASHMI, Avinash’s wife; observant, insinuating and outwardly helpful.
+
+[INTENT]
+Create a naturalistic family lunch in Chowk, where Rashmi, Vimla, Gopal and Avinash discuss Madhavi’s former fondness for fish and confront a socially awkward insinuation about Vinay without resolving his private motives.
+
+[LOGIC]
+Vimla and Gopal occupy the near corner, Avinash sits across, Rashmi serves from the window side. Maintain the same ladle and piece of fish from offer to rejection. The ladle can rest in a shallow serving dish beside Vimla’s plate without spilling the piece; maintain that placement after Rashmi sets it down. All coverage stays on the serving-side half of the table axis. Madhavi's home and Vinay's upstairs room are never visualised here. Spoken language: Hindi. No subtitles.
+
+[AESTHETIC]
+Medium: Naturalistic single-camera family drama, 16:9.
+Palette: green paint, blue cotton, red gravy.
+Lighting: striped daylight through green shutters.
+Location: Chowk dining room. One window opens to the lane behind Rashmi; four places around a small wooden table.
+Wardrobe: Vimla — blue sari and glasses; Gopal — pale rose shirt and wire glasses; Avinash — small-print kurta and square glasses; Rashmi — cream print sari and brick-red blouse.
+Audio: serving ladle, ordinary eating, softened street noise.
+
+[OPENING]
+Medium detail, 65 mm, table-height oblique on Rashmi’s ladle and Vimla’s place, Gopal and Avinash visible in depth. Rashmi holds the curry ladle in her right hand near the pot. Vimla's bowl sits beside her rice, Gopal and Avinash within arm's reach across the table.
+
+[EXECUTION]
+[CAM 17] Medium detail, 65 mm, table-height oblique on Rashmi’s ladle and Vimla’s place, Gopal and Avinash visible in depth -> [ACT] Rashmi lifts a choice piece of fish in the ladle with her right hand over Vimla’s plate. -> [ACT] Vimla nudges her bowl aside with one finger; Gopal and Avinash continue eating.
+[CAM 17] -> [ACT] Rashmi holds the ladle steady. -> [DIAL] RASHMI: "Amma, beech ka tukda hai. Ismein kaanta bhi kam hai." -> [AUDIO] the bowl scrapes briefly.
+[CAM 18] Medium two-shot, 50 mm, table-height across the serving side -> [ACT] Vimla turns her palm down; the ladle remains suspended above her place. -> [DIAL] VIMLA: "Rehne de, bahu. Mujhe zara-si tari de de." -> [ACT] Rashmi tilts the ladle to let a little gravy run into Vimla’s bowl, retaining the fish.
+[CAM 18] -> [ACT] Rashmi looks from the bowl to Vimla, keeping the ladle in her right hand. -> [DIAL] RASHMI: "Har baar yahi. Machhli wale se tukde bhi main aapke hisaab se katwaaun, phir sabke hisse mein baantti phiroon."
+[CAM 19] Medium two-shot, 55 mm, over the near edge -> [ACT] Avinash leans forward over his plate. -> [DIAL] AVINASH: "Amma, thoda dhang se kha liya karo. Phir kahogi seedhi chadhte ghutne kaanpte hain."
+[CAM 19] -> [DIAL] VIMLA: "Mere ghutnon ko chhod. Apni thaali dekh."
+[CAM 20] Medium close, 65 mm, across Vimla's shoulder onto Gopal -> [ACT] Gopal glances from the fish to his wife. -> [DIAL] GOPAL: "Is tukde ka kisko shauq tha, woh bhool gaye tum log. Ye kaise kha le?"
+[CAM 20] -> [DIAL] VIMLA: "Madhavi ko toh machhli ke bina chaawal hi nahin suhaate the. Ab sabke liye apne haath se banaati hai. Apni katori mein daal."
+[CAM 21] Medium group, 40 mm, seated side of the table -> [ACT] Avinash looks up from his plate toward Vimla. -> [DIAL] AVINASH: "Aaj wahaan pahunchkar ye baat mat chhed dena. Nikhil ka rishta tay karne log aa rahe hain. Chaar baje bulaaya hai. Chaar bajkar do minute hue ki samdhanji ghadi dekhne lagengi."
+[CAM 21] -> [DIAL] VIMLA: "Aane de Nikhil ki bahu ko. Kahoongi, kisi din apni saas ki thaali mein ek tukda rakh dena. Shaayad tere haath se kha le."
+[CAM 21] -> [DIAL] GOPAL: "Vinay ki nahin chali us ghar mein, nayi bachchi ki kya chalegi?"
+[CAM 22] Medium, 50 mm, fixed serving-side diagonal with Rashmi, window and serving dish in frame -> [ACT] Rashmi turns her head toward the window, keeping the fish in the ladle.
+[CAM 22] -> [DIAL] RASHMI: "Mauli ne kaha tha college se jaldi lautegi. Ab tak pata nahin kahaan hai."
+[CAM 22] -> [PROP] Rashmi rests the ladle, with the fish still inside it, in the shallow serving dish beside Vimla’s place. -> [ACT] She turns her head back toward Vimla.
+[CAM 22] -> [ACT] Rashmi looks toward Vimla and speaks in the same conversational register as her earlier remarks. -> [DIAL] RASHMI: "Waise Amma, Didi ki saas ke saath zara na-insaafi bhi karti hain aap. Vinay Bhaiya ko dekhiye. Unke liye oopar ka kamra hamesha taiyaar. Tauliya tak Didi ko maaloom hai kaun-sa chahiye. Kitni saasein itna karne deti hain?" -> [AUDIO] ladle settles on its rest.
+[CAM 23] Over-shoulder, 65 mm, Rashmi foreground facing Vimla and Avinash -> [ACT] Vimla looks over her lenses. -> [DIAL] VIMLA: "Tujhe oopar ke kamre ki badi fikr ho gayi aaj?"
+[CAM 23] -> [DIAL] RASHMI: "Mujhe kya fikr hogi? Unka apna ghar hai, phir bhi din-raat wahin rehte hain. Hum toh jaante hain puraane dost the. Baahar kis-kisko samjhaayenge?"
+[CAM 23] -> [ACT] Avinash sets his spoon down and looks directly at Rashmi. -> [DIAL] AVINASH: "Kisi ne poochha bhi hai tumse?"
+[CAM 24] Close, 85 mm, fixed on Rashmi -> [ACT] Rashmi opens her mouth.
+[CAM 24] -> [DIAL] AVINASH (O.S.): "Toh phir rehne do, Rashmi. Amma ko khaana khaane do."
+[CAM 25] Insert, 85 mm, overhead detail -> [FOCUS] Hold on the thin line of gravy in Vimla's rice. -> [PROP] The piece of fish rests in the ladle beside it. -> [AUDIO] ordinary chewing resumes.

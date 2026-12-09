@@ -1,0 +1,183 @@
+"""Build Seedream 5.5 requests from the shot plans: one empty setup plate, then one contact sheet, per camera setup.
+
+usage:
+  python3 tools/make_sheets.py plates 08:44 08:45   -> storyboard/v3/requests/plates.json  (empty room from each setup's camera)
+  python3 tools/make_sheets.py sheets 08:44 08:45   -> storyboard/v3/requests/sheets.json  (the contact sheets)
+  python3 tools/make_sheets.py check                -> warnings only (missing plates, looks, camera specs)
+A setup is <script number>:<CAM number>, e.g. 08:44 = script r1-08, CAM 44.
+"""
+import json, re, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SCRIPTS = {"draft-chiroshokha-" + f.stem: f.read_text() for f in (ROOT / "script").glob("r1-*.txt")}
+REG = json.load(open(ROOT / "references" / "registry.json"))
+OUT = ROOT / "storyboard" / "v3" / "requests"
+
+# prop pictures are matched on the NAME of a prop the camera can see, never on state text ("fish curry" must not pull in the ladle)
+PROP_RE = {"tray": r"^tray$", "spectacles": r"^madhavi's spectacles", "roti tin": r"^roti tin$", "nafees": r"folding (metal )?chairs?|nafees",
+           "ladle": r"^ladle$", "kachori": r"kachori", "savitri's dal": r"^savitri's separate dal$", "bell": r"^bell push$|^pencil note"}
+ORD = ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth"]
+# 3 frames go in a 2x2 grid (the 4th cell repeats frame 3 and is thrown away): a tall 9:16 sheet invited phone-style captions
+LAYOUT = {1: ("16:9", "A single film frame."),
+          2: ("1:1", "A storyboard contact sheet: two wide film frames stacked one above the other (top, bottom), separated by a thin white line; each frame's people and action sit in its central area."),
+          3: ("16:9", "A storyboard contact sheet: four film frames in a 2 by 2 grid (top left, top right, bottom left, bottom right), separated by thin white lines; the bottom-right frame is the same moment as the bottom-left one."),
+          4: ("16:9", "A storyboard contact sheet: four film frames in a 2 by 2 grid (top left, top right, bottom left, bottom right), separated by thin white lines.")}
+POS = {1: ["the frame"], 2: ["top", "bottom"], 3: ["top left", "top right", "bottom left"], 4: ["top left", "top right", "bottom left", "bottom right"]}
+
+# Seedream draws whatever is named, even after "no" or "not": plan text keeps only its positive clauses
+NEG = re.compile(r"\b(?:no|not|never|nothing|nobody|none|without|neither|nor|cannot)\b|n't\b", re.I)
+def positive(t):
+    t = re.sub(r"\s*\([^()]*\)", lambda m: "" if NEG.search(m.group()) else m.group(), t or "")
+    out = []
+    for sent in re.split(r"(?<=[.!?])\s+", t):
+        keep = []
+        for clause in sent.split(";"):
+            parts = [p for p in re.split(r"\s+—\s+", clause) if not NEG.search(p) or "," in p]
+            parts = [", ".join(x for x in p.split(",") if not NEG.search(x)) if NEG.search(p) else p for p in parts]
+            parts = [p.strip(" ,") for p in parts if p.strip(" ,.")]
+            if parts: keep.append(" — ".join(parts))
+        if keep: out.append("; ".join(keep).rstrip(".") + ".")
+    return " ".join(out)
+
+def wear(look):  # "no spectacles (bare eyes)" -> "bare eyes"
+    items = []
+    for x in REG["looks"].get(look, {}).get("wear", "").split(","):
+        m = re.search(r"\(([^)]*)\)", x)
+        items.append(m.group(1) if NEG.search(x) and m else ("" if NEG.search(x) else x.strip()))
+    return ", ".join(i for i in items if i)
+
+def blocks(raw):
+    out, cur = {}, None
+    for line in raw.split("\n"):
+        m = re.match(r"^\[(REFERENCES|INTENT|LOGIC|AESTHETIC|OPENING|EXECUTION)\]\s*$", line.strip())
+        if m: cur = m.group(1); out[cur] = []; continue
+        if cur: out[cur].append(line)
+    return {k: "\n".join(v).strip() for k, v in out.items()}
+
+def aes(text):
+    return {m.group(1).lower(): m.group(2) for m in (re.match(r"^(\w+):\s*(.*)$", l.strip()) for l in text.split("\n")) if m}
+
+def logic(t):  # the scripts' video-model line about subtitles made the still model write captions
+    return positive(re.sub(r"\s*Spoken language:[^.]*\.\s*No subtitles\.", "", t))
+
+def room_key(sid, cam, shot):
+    s = shot.lower()
+    return {"01": "lane", "03": "chowk-exterior", "07": "courtyard"}.get(sid) or (
+        ("chowk-reverse" if cam == "23" else "chowk-front") if sid == "04" else
+        ("madhavi-mirror" if "mirror" in s else "madhavi-front") if sid == "08" else
+        {"02": "saxena-front", "05": "saxena-front", "06": "saxena-front", "09": "sitting-front"}.get(sid))
+
+def title(w): return w.replace("’", "'").title().replace("'S", "'s")
+
+def short(desc, key=""):
+    m = re.match(r"seat_([a-z]+)$", key)
+    if m: return m.group(1).title() + "'s place"
+    return re.split(r"[,;:]", re.sub(r"^standing mark, not a seat:\s*", "", desc))[0].strip()
+
+def seatify(text, seats):  # plan-internal ids (DB-2, seat_vimla, stand-M1) -> the words they stand for
+    for k in sorted((k for k in seats if re.search(r"[-_0-9]", k)), key=len, reverse=True):
+        text = re.sub(r"(?<![\w-])" + re.escape(k) + r"(?![\w-])", short(seats[k], k), text)
+    return re.sub(r"\(\s*\)", "", text)
+
+INVIS = re.compile(r"not in frame|not visible|not seen|below the bottom of frame|out of frame|off frame|hidden behind")
+def shown(p): return not INVIS.search(p["state"].lower())
+PART = re.compile(r"\bonly\b[^;.]{0,40}\b(?:hands?|forearms?|wrists?|cuffs?|shoulders?|torso)\b|\b(?:hands?|cuffs?)\b[^;.]{0,25}\bonly\b|\bhead\b[^;.]{0,20}\bout of frame|face (?:is )?(?:not in|outside) (?:the )?frame", re.I)
+
+warn, plates, sheets = [], [], []
+for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
+    cams = json.load(open(pf.with_name(pf.name.replace("plan_", "cameras_")))) if pf.with_name(pf.name.replace("plan_", "cameras_")).exists() else {}
+    for sc in json.load(open(pf))["scenes"]:
+        sid = sc["script_id"][-2:]; seats = sc["geography"].get("seats", {})
+        B = blocks(SCRIPTS[sc["script_id"]]); A = aes(B.get("AESTHETIC", ""))
+        room = positive(re.sub(r"\s*Mirror rule:.*", "", sc["geography"]["layout"], flags=re.S))  # each frame carries its own mirror line
+        look_line = f"LOOK. {A.get('medium','')} Palette: {A.get('palette','')} Lighting: {A.get('lighting','')}"
+        last = None
+        for u in sc["setups"]:
+            key = f"{sid}:{u['cam']}"; frames = u["frames"]; N = len(frames)
+            spec = cams.get(u["cam"], {})
+            rk = room_key(sid, u["cam"], u["shot"])
+            if spec.get("plate") and rk: rk = rk.rsplit("-", 1)[0] + "-" + spec["plate"]
+            cam_text = positive(" ".join(x for x in (spec.get("camera"), "In frame, left to right: " + spec["frame"] if spec.get("frame") else "") if x))
+            if not spec: warn.append(f"{key} no camera spec")
+
+            # 1) the empty setup plate: this camera's view of the room, before anyone is in it
+            if rk in REG["plates"]:
+                plates.append({"key": key, "params": {"model": "seedream_5_5", "aspect_ratio": "16:9", "resolution": "2k",
+                    "medias": [{"role": "image", "value": REG["plates"][rk]}],
+                    "prompt": "An empty-room location plate for a naturalistic family drama, 16:9, for one camera setup. The attached reference image is this room: keep its architecture, furniture, materials, colours and light, and change the camera to the one described here.\n\n"
+                              f"ROOM. {seatify(room, seats)}\n\nCAMERA. [CAM {u['cam']}] {u['shot']}. {cam_text}\n\n"
+                              + (f"MIRROR. {positive(spec['mirror'])}\n\n" if spec.get("mirror") else "")
+                              + (f"OPEN SPACE for the actors, kept clear: {positive(spec['marks'])}\n\n" if spec.get("marks") else "")
+                              + (f"SEWING TABLE. {positive(spec['tray_surface'])}\n\n" if spec.get("tray_surface") else "")
+                              + "The room is empty and still, every surface bare, the furniture exactly the reference image's, one of each piece. Clean photography from edge to edge."}})
+            else: warn.append(f"{key} no room plate for {rk}")
+
+            # 2) the contact sheet, drawn into this setup's own plate
+            medias, refs = [], []
+            def add(mid, text):
+                if len(medias) >= 10: warn.append(f"{key} reference cap, dropped: {text[:50]}"); return
+                medias.append(mid); refs.append(f"The {ORD[len(medias)-1]} attached reference image {text}")
+            sp = REG.get("setup_plates", {}).get(key)
+            if sp: add(sp, "is this shot's exact camera view of the empty room: keep its camera position, angle, lens, framing, architecture, furniture and light exactly, and place the people and props into it.")
+            elif rk in REG["plates"]:
+                warn.append(f"{key} no setup plate yet, using the room plate"); add(REG["plates"][rk], "is the room: keep its architecture, furniture, materials and light.")
+            people, partial = [], {}
+            for fr in frames:
+                for o in fr["on_screen"]:
+                    if (o["who"], o["look"]) not in people: people.append((o["who"], o["look"]))
+                    partial[o["who"]] = partial.get(o["who"], True) and bool(PART.search(o["position"] + " " + o["pose"]))
+            for who, look in people:
+                if look not in REG["looks"] or not REG["looks"][look].get("job"): warn.append(f"{key} unknown look {look}"); continue
+                if partial[who]:
+                    add(REG["looks"][look]["job"], f"is {title(who)}'s costume for this scene, for the sleeves and hands: only {title(who)}'s hands, forearms and cuffs are in this shot, entering from the frame edge.")
+                    continue
+                fk = "MADHAVI_BATH" if look.startswith("madhavi-bath") else who.upper()
+                if fk in REG["faces"]: add(REG["faces"][fk], f"is {title(who)}'s face, close up: match this face exactly, its age, shape and features.")
+                else: warn.append(f"{key} no face for {who}")
+                add(REG["looks"][look]["job"], f"is {title(who)} in this scene's costume: {wear(look)}. Match the clothes, hair and build.")
+            names = {p["prop"].lower() for fr in frames for p in fr["props"] if shown(p)}
+            for k, rx in PROP_RE.items():
+                if any(re.search(rx, n) for n in names) and k in REG["props"]: add(REG["props"][k], f"is a prop in this shot ({k}): match that exact object.")
+
+            fr_txt = []
+            for j, fr in enumerate(frames):
+                on = " ".join(f"{title(o['who'])}: {positive(o['position'])} {positive(o['pose'])[:1].upper() + positive(o['pose'])[1:]}"
+                               + (" Hands and forearms only." if partial[o["who"]] else f" Wearing {wear(o['look'])}.") for o in fr["on_screen"])
+                props = " ".join(f"{p['prop']}: {positive(p['state'])}" for p in fr["props"] if shown(p) and positive(p["state"]))
+                mirror = positive(fr.get("mirror_shows") or "")
+                empty = [short(seats.get(e, e), e) for e in fr.get("empty_seats_visible", [])]
+                fr_txt.append(f"FRAME {j+1} ({POS[N][j]}): {positive(fr['end_moment'])} "
+                              + (f"In frame, {fr['head_count']} {'person' if fr['head_count']==1 else 'people'}: {on}" if fr["on_screen"] else "The frame shows the room and props.")
+                              + (f" Empty seats in view: {', '.join(empty)}." if empty else "")
+                              + (f" Mirror: {mirror}" if mirror else "")
+                              + (f" Props: {props}" if props else ""))
+            if last is None: state_in = positive(B.get("OPENING", ""))
+            else:
+                st = [f"{p['prop']}: {positive(re.split(r'\s+—\s+', p['state'])[0])}" for p in last["props"] if p["prop"].lower() in names]
+                state_in = "Where things stand as this shot begins: " + (" ".join(st) if st else "as the previous shot ended.")
+            cast = ", ".join(title(w) + (" (hands and forearms only)" if partial[w] else "") for w, _ in people)
+            who_line = (f"The people in this image are exactly: {cast}. Each appears once, plus a reflection only where a frame's Mirror line describes one." if people
+                        else "The image shows the room and props only.")
+            if any(re.search(r"\b(hand|shoulder|torso|forefinger|wrist)\b", p["prop"] + " " + p["state"], re.I) for fr in frames for p in fr["props"] if shown(p)):
+                who_line += " Hands named under Props enter from the frame edge, hands and forearms only."
+            ar, head = LAYOUT[N]
+            stencil = any(re.search(PROP_RE["nafees"], n) for n in names)
+            prompt = (head + (" All frames are one camera setup, one continuous take of a naturalistic family drama: the same camera position, lens, framing, room, light and props, the same people in the same places with the same faces and clothes; only what each frame's moment says changes." if N > 1 else " A naturalistic family drama.")
+                      + " The furniture is exactly the furniture in the first reference image, one of each piece. A mirror reflects only what stands in front of it, in line with it. "
+                      + ("The only lettering is the chair's white stencil: Nafees Tailors, Aminabad." if stencil else "Clean photography from edge to edge.") + "\n\n"
+                      + "REFERENCES. " + " ".join(refs) + "\n\n"
+                      + f"INTENT. {positive(B.get('INTENT',''))}\n\nLOGIC. {logic(B.get('LOGIC',''))}\n\nROOM. {room}\n\n{look_line}\n\nSTATE IN. {state_in}\n\n"
+                      + f"SHOT. [CAM {u['cam']}] {u['shot']}. {cam_text}\n\n" + "\n".join(fr_txt) + "\n\nWHO APPEARS. " + who_line)
+            last = frames[-1]
+            sheets.append({"key": key, "ns": [fr["n"] for fr in frames], "params": {"model": "seedream_5_5", "aspect_ratio": ar, "resolution": "4k",
+                           "medias": [{"role": "image", "value": m} for m in medias], "prompt": seatify(prompt, seats)}})
+
+assert all("subtitle" not in s["params"]["prompt"].lower() for s in sheets), "subtitle wording leaked into a prompt"
+print("\n".join("WARN " + w for w in warn) or "no warnings")
+mode, sel = (sys.argv[1] if len(sys.argv) > 1 else "check"), set(sys.argv[2:])
+if mode in ("plates", "sheets"):
+    pick = [x for x in (plates if mode == "plates" else sheets) if x["key"] in sel]
+    OUT.mkdir(parents=True, exist_ok=True)
+    json.dump(pick, open(OUT / f"{mode}.json", "w"), ensure_ascii=False, indent=1)
+    print(mode, len(pick), [(x["key"], x["params"]["aspect_ratio"], len(x["params"]["medias"]), len(x["params"]["prompt"].split())) for x in pick])

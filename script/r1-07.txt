@@ -1,0 +1,18 @@
+[INTENT]
+Create a quiet naturalistic courtyard transition at the Saxena house in late afternoon, where Madhavi’s wet sari and the remaining sunlight on the woven rug establish the consequence of her second bath.
+
+[LOGIC]
+Hold the empty courtyard. Water falls from the sari to the ground. Afternoon sunlight occupies only a small patch on the rug. Spoken language: Hindi. No subtitles.
+
+[AESTHETIC]
+Medium: Naturalistic single-camera family drama, 16:9.
+Palette: wet grey, sun-bleached ochre.
+Lighting: a small square of low sun amid shade.
+Location: Saxena house courtyard. Clothesline crosses above a woven rug.
+Audio: drops against the courtyard floor.
+
+[OPENING]
+Low medium wide, 40 mm, still courtyard composition. A wet sari hangs still above the rug. One small square of sunlight lies on the woven rug below.
+
+[EXECUTION]
+[CAM 43] Low medium wide, 40 mm, still courtyard composition -> [ENV] Water drips from the wet sari; the small square of sunlight remains on the woven rug. -> [AUDIO] water hitting the courtyard floor.

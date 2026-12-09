@@ -1,0 +1,49 @@
+[
+ {
+  "key": "04:17",
+  "ns": [
+   35,
+   36
+  ],
+  "params": {
+   "model": "seedream_5_5",
+   "aspect_ratio": "1:1",
+   "resolution": "4k",
+   "medias": [
+    {
+     "role": "image",
+     "value": "6a2e5431-2ae2-4f41-8f1f-7894dae565fe"
+    },
+    {
+     "role": "image",
+     "value": "dc6fb1e6-8ef4-4906-85df-5af80f4e1a92"
+    },
+    {
+     "role": "image",
+     "value": "3e082b0b-abe3-4671-8c65-fba4e532151e"
+    },
+    {
+     "role": "image",
+     "value": "dd521192-a0e1-4431-a3e8-f6a6331828db"
+    },
+    {
+     "role": "image",
+     "value": "4c9f3728-9a29-4e61-9989-8c57bf50bc77"
+    },
+    {
+     "role": "image",
+     "value": "bd06acd9-87b4-4e6f-a550-51f8c5d37f1d"
+    },
+    {
+     "role": "image",
+     "value": "bf11ae19-ecc7-4613-aa99-f3d2f19d490d"
+    },
+    {
+     "role": "image",
+     "value": "0c6894cc-91eb-4304-ab1e-94788aba1681"
+    }
+   ],
+   "prompt": "A storyboard contact sheet: two wide film frames stacked one above the other (top, bottom), separated by a thin white line; each frame's people and action sit in its central area. All frames are one camera setup, one continuous take of a naturalistic family drama: the same camera position, lens, framing, room, light and props, the same people in the same places with the same faces and clothes; only what each frame's moment says changes. The furniture is exactly the furniture in the first reference image, one of each piece. A mirror reflects only what stands in front of it, in line with it. Clean photography from edge to edge.\n\nREFERENCES. The first attached reference image is the room: keep its architecture, furniture, materials and light. The second attached reference image is Rashmi's costume for this scene, for the sleeves and hands: only Rashmi's hands, forearms and cuffs are in this shot, entering from the frame edge. The third attached reference image is Avinash's face, close up: match this face exactly, its age, shape and features. The fourth attached reference image is Avinash in this scene's costume: small-print kurta, square spectacles. Match the clothes, hair and build. The fifth attached reference image is Gopal's face, close up: match this face exactly, its age, shape and features. The sixth attached reference image is Gopal in this scene's costume: pale rose shirt, wire-rimmed spectacles. Match the clothes, hair and build. The seventh attached reference image is Vimla's costume for this scene, for the sleeves and hands: only Vimla's hands, forearms and cuffs are in this shot, entering from the frame edge. The eighth attached reference image is a prop in this shot (ladle): match that exact object.\n\nINTENT. Create a naturalistic family lunch in Chowk,  where Rashmi,  Vimla.\n\nLOGIC. Vimla and Gopal occupy the near corner, Avinash sits across, Rashmi serves from the window side. Maintain the same ladle and piece of fish from offer to rejection. maintain that placement after Rashmi sets it down. All coverage stays on the serving-side half of the table axis.\n\nROOM. A small upper-storey dining room with green-painted walls, a plain stone floor and a small square wooden table in the middle, four places, one on each side. WINDOW WALL: one wooden window onto the side lane (the same window and lane seen from outside in Scene 3) with two green louvred shutters standing open, angled outward; afternoon sun comes through their slats in stripes across the table and the back of whoever stands by it. Rashmi's place (Rashmi's place) is the table side nearest this wall; her chair is pulled back toward the Avinash end and stands empty, her clean plate unused, because she stands at the serving corner, the window-side corner next to Vimla, with the window behind her. VIMLA-SIDE WALL: on Rashmi's right as she faces the table; Vimla (Vimla's place) sits with her back to it. DOORWAY WALL: opposite the window; Gopal (Gopal's place) sits with his back to it, so Vimla and Gopal share the corner nearest the cameras; a plain open doorway to a dim passage is in this wall toward the Avinash end, so it is just behind Gopal's chair on his left-hand side; the stretch of this wall behind the near corner and the whole Vimla-side wall are plain green. AVINASH-SIDE WALL: opposite the Vimla-side wall, plain green with a wooden wall shelf of steel utensils; Avinash (Avinash's place) sits with his back to it, across from Vimla. TABLE TOP: steel plates of rice at each place; Gopal's and Avinash's have fish curry on them; Vimla has plain white rice with her small empty steel bowl on the window side of her plate; an empty shallow steel serving dish sits at the serving corner beside Vimla's plate; a steel pot of red fish curry stands on the window side of the table in front of Rashmi's empty place. CAMERA SIDE: the table axis runs from the window through the table centre to Gopal's place; every camera stays on Vimla's half of it (the serving side: serving corner,  serving dish,  Vimla,  the near corner),  along the Vimla-side wall or in its window corner. Screen order, left to right, whenever they share a frame, for every camera on the Vimla-side wall (CAM 17-22, 24): Rashmi, Avinash, Vimla, Gopal; the window and daylight are on the left of frame or behind Rashmi, the doorway in the right background just beyond Gopal. CAM 23 is the one reverse angle, from the window corner behind Rashmi: Rashmi, Avinash, Gopal, Vimla, with daylight from behind the camera; from here the same doorway shows in the far background just right of centre, between Avinash and Gopal (behind Gopal's shoulder on the Avinash side), and the wall behind Vimla is plain. Rashmi always reads left of Vimla and Avinash always left of Vimla.\n\nLOOK. Naturalistic single-camera family drama, 16:9. Palette: green paint, blue cotton, red gravy. Lighting: striped daylight through green shutters.\n\nSTATE IN. Medium detail, 65 mm, table-height oblique on Rashmi’s ladle and Vimla’s place, Gopal and Avinash visible in depth. Rashmi holds the curry ladle in her right hand near the pot. Vimla's bowl sits beside her rice, Gopal and Avinash within arm's reach across the table.\n\nSHOT. [CAM 17] Medium detail, 65 mm, table-height oblique on Rashmi’s ladle and Vimla’s place, Gopal and Avinash visible in depth. \n\nFRAME 1 (top): Table-height close view of Vimla's place: Rashmi's right hand, coming in from the left edge, holds the ladle level over Vimla's rice with one choice middle piece of fish in red gravy; Vimla's left forefinger, coming in from the right edge, has just pushed her empty bowl a little aside. Across the table Avinash and Gopal keep eating. In frame, 4 people: Rashmi: serving corner, out of frame left; only her right hand, wrist and forearm (brick-red blouse sleeve, cream sari edge) reach in from the left edge. Right hand holding the ladle level over Vimla's rice, one piece of fish in it. Hands and forearms only. Avinash: Avinash's place; left of centre, far, across the table. Seated, eating with a steel spoon in his right hand, eyes on his plate, spectacles on. Wearing small-print kurta, square spectacles. Gopal: Gopal's place; right of centre, far. Seated, eating rice with his right hand, eyes on his plate, spectacles on. Wearing pale rose shirt, wire-rimmed spectacles. Vimla: Vimla's place, out of frame right; only her left hand and forefinger (blue sari edge) reach in from the right edge. Left forefinger on the rim of her bowl, having just pushed it aside. Hands and forearms only. Props: ladle: in Rashmi's right hand at the left edge of frame, held level over Vimla's rice, one choice middle piece of fish in red gravy in it. Vimla's bowl (small steel katori): empty, just nudged a few centimetres aside toward the window corner; Vimla's left forefinger still on its rim. Vimla's plate: steel thali of plain white rice,  untouched. shallow serving dish: empty steel dish at the serving corner, beside Vimla's plate. Avinash's plate: rice and fish curry, half eaten. Avinash's spoon: steel spoon in his right hand. Gopal's plate: rice and fish curry, half eaten.\nFRAME 2 (bottom): Same frame: Rashmi's hand holds the ladle steady over Vimla's rice, the fish still in it; the bowl stays where Vimla pushed it and her finger has left it. Avinash and Gopal eat on. In frame, 3 people: Rashmi: serving corner, out of frame left; only her right hand, wrist and forearm (brick-red blouse sleeve, cream sari edge) reach in from the left edge. Right hand holding the ladle steady over Vimla's rice, the fish still in it. Hands and forearms only. Avinash: Avinash's place; left of centre, far, across the table. Seated, eating with a steel spoon in his right hand, eyes on his plate, spectacles on. Wearing small-print kurta, square spectacles. Gopal: Gopal's place; right of centre, far. Seated, eating rice with his right hand, eyes on his plate, spectacles on. Wearing pale rose shirt, wire-rimmed spectacles. Props: ladle: in Rashmi's right hand at the left edge of frame, held steady over Vimla's rice, the piece of fish still in it. Vimla's bowl (small steel katori): empty, nudged a few centimetres aside toward the window corner, beside her rice. Vimla's plate: steel thali of plain white rice,  untouched. shallow serving dish: empty steel dish at the serving corner, beside Vimla's plate. Avinash's plate: rice and fish curry, half eaten. Avinash's spoon: steel spoon in his right hand. Gopal's plate: rice and fish curry, half eaten.\n\nWHO APPEARS. The people in this image are exactly: Rashmi (hands and forearms only), Avinash, Gopal, Vimla (hands and forearms only). Each appears once, plus a reflection only where a frame's Mirror line describes one. Hands named under Props enter from the frame edge, hands and forearms only."
+  }
+ }
+]

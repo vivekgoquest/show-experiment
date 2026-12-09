@@ -1,0 +1,1200 @@
+{
+ "scene_block": "Scenes 3-4 (rows 34-55): Chowk lane exterior; lunch at Madhavi's parents' house",
+ "scenes": [
+  {
+   "script_id": "draft-chiroshokha-r1-03",
+   "title": "Scene 3. EXT. MADHAVI’S PARENTS’ HOUSE – A LANE IN CHOWK – SAME TIME",
+   "geography": {
+    "room": "Exterior: a narrow side lane in Chowk below the upper storey of Madhavi's parents' house",
+    "layout": "A quiet, narrow side lane in Chowk, Lucknow, empty of people and vehicles. The camera stands low at street level in the lane and tilts up at the upper storey of the parents' old house: lime-plastered wall in ochre with terracotta brick showing where the plaster has worn. In the upper storey is one wooden window with two green louvred shutters standing open; the room behind it is in deep shadow and nothing inside can be read. Afternoon sun rakes across the upper storey from frame left; the lane below is in shade. This is the same window that sits behind Rashmi in Scene 4.",
+    "seats": {}
+   },
+   "setups": [
+    {
+     "cam": "16",
+     "shot": "Wide, 40 mm, low street angle on upper storey",
+     "frames": [
+      {
+       "n": 34,
+       "end_moment": "Low view up from the empty lane: in the sunlit upper storey, the two open green shutters are sharp; the room behind them is dark and nothing inside can be made out.",
+       "on_screen": [],
+       "head_count": 0,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "upper-storey window",
+         "state": "wooden frame, two green louvred shutters standing open, sharp in afternoon side light from frame left"
+        },
+        {
+         "prop": "room behind the window",
+         "state": "in shadow, unreadable; no figure, no object visible"
+        },
+        {
+         "prop": "lane",
+         "state": "empty, in shade at the bottom of frame"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      }
+     ]
+    }
+   ],
+   "assumptions": [
+    "The upper-storey window is the Scene 4 dining-room window: same two green louvred shutters, standing open.",
+    "The lane is empty: the scene names no people, so none are drawn at the window or in the lane.",
+    "Afternoon sun comes from frame left onto the upper storey; the lane itself is in shade.",
+    "The ladle-on-steel-bowl sound comes from inside; no ladle, bowl or person is visible.",
+    "'Louvred' is my addition (the script says only 'green shutters'), so the same shutters can stripe the light inside in Scene 4."
+   ]
+  },
+  {
+   "script_id": "draft-chiroshokha-r1-04",
+   "title": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+   "geography": {
+    "room": "Upper-storey dining room of Madhavi's parents' house in Chowk",
+    "layout": "A small upper-storey dining room with green-painted walls, a plain stone floor and a small square wooden table in the middle, four places, one on each side. WINDOW WALL: one wooden window onto the side lane (the same window and lane seen from outside in Scene 3) with two green louvred shutters standing open, angled outward; afternoon sun comes through their slats in stripes across the table and the back of whoever stands by it. Rashmi's place (seat_rashmi) is the table side nearest this wall; her chair is pulled back toward the Avinash end and stands empty, her clean plate unused, because she stands at the serving corner, the window-side corner next to Vimla, with the window behind her. VIMLA-SIDE WALL: on Rashmi's right as she faces the table; Vimla (seat_vimla) sits with her back to it. DOORWAY WALL: opposite the window; Gopal (seat_gopal) sits with his back to it, so Vimla and Gopal share the corner nearest the cameras; a plain open doorway to a dim passage is in this wall toward the Avinash end, so it is just behind Gopal's chair on his left-hand side; the stretch of this wall behind the near corner and the whole Vimla-side wall are plain green, with no door. AVINASH-SIDE WALL: opposite the Vimla-side wall, plain green with a wooden wall shelf of steel utensils; Avinash (seat_avinash) sits with his back to it, across from Vimla. TABLE TOP: steel plates of rice at each place; Gopal's and Avinash's have fish curry on them; Vimla has plain white rice with her small empty steel bowl on the window side of her plate; an empty shallow steel serving dish sits at the serving corner beside Vimla's plate; a steel pot of red fish curry stands on the window side of the table in front of Rashmi's empty place. CAMERA SIDE: the table axis runs from the window through the table centre to Gopal's place; every camera stays on Vimla's half of it (the serving side: serving corner, serving dish, Vimla, the near corner), along the Vimla-side wall or in its window corner, never on Avinash's side. Screen order, left to right, whenever they share a frame, for every camera on the Vimla-side wall (CAM 17-22, 24): Rashmi, Avinash, Vimla, Gopal; the window and daylight are on the left of frame or behind Rashmi, the doorway in the right background just beyond Gopal. CAM 23 is the one reverse angle, from the window corner behind Rashmi: Rashmi, Avinash, Gopal, Vimla, with daylight from behind the camera; from here the same doorway shows in the far background just right of centre, between Avinash and Gopal (behind Gopal's shoulder on the Avinash side), and the wall behind Vimla is plain. Rashmi always reads left of Vimla and Avinash always left of Vimla.",
+    "seats": {
+     "seat_vimla": "the table side on Rashmi's right as she faces the table from the window; back to the Vimla-side wall; Vimla faces Avinash",
+     "seat_gopal": "the table side opposite the window, back to the doorway wall; makes the near corner with seat_vimla",
+     "seat_avinash": "the table side opposite seat_vimla, back to the Avinash-side wall",
+     "seat_rashmi": "the window-side place, back to the window; Rashmi's own chair, pulled back and empty all scene because she stands at the serving corner to serve"
+    }
+   },
+   "setups": [
+    {
+     "cam": "17",
+     "shot": "Medium detail, 65 mm, table-height oblique on Rashmi’s ladle and Vimla’s place, Gopal and Avinash visible in depth",
+     "frames": [
+      {
+       "n": 35,
+       "end_moment": "Table-height close view of Vimla's place: Rashmi's right hand, coming in from the left edge, holds the ladle level over Vimla's rice with one choice middle piece of fish in red gravy; Vimla's left forefinger, coming in from the right edge, has just pushed her empty bowl a little aside. Across the table Avinash and Gopal keep eating.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner, out of frame left; only her right hand, wrist and forearm (brick-red blouse sleeve, cream sari edge) reach in from the left edge; face not in frame",
+         "pose": "right hand holding the ladle level over Vimla's rice, one piece of fish in it"
+        },
+        {
+         "who": "AVINASH",
+         "look": "avinash",
+         "position": "seat_avinash; left of centre, far, across the table",
+         "pose": "seated, eating with a steel spoon in his right hand, eyes on his plate, spectacles on"
+        },
+        {
+         "who": "GOPAL",
+         "look": "gopal",
+         "position": "seat_gopal; right of centre, far",
+         "pose": "seated, eating rice with his right hand, eyes on his plate, spectacles on"
+        },
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "seat_vimla, out of frame right; only her left hand and forefinger (blue sari edge) reach in from the right edge; face not in frame",
+         "pose": "left forefinger on the rim of her bowl, having just pushed it aside"
+        }
+       ],
+       "head_count": 4,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "in Rashmi's right hand at the left edge of frame, held level over Vimla's rice, one choice middle piece of fish in red gravy in it"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "empty, just nudged a few centimetres aside toward the window corner; Vimla's left forefinger still on its rim"
+        },
+        {
+         "prop": "Vimla's plate",
+         "state": "steel thali of plain white rice, untouched, no gravy on it"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "empty steel dish at the serving corner, beside Vimla's plate"
+        },
+        {
+         "prop": "Avinash's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "Avinash's spoon",
+         "state": "steel spoon in his right hand"
+        },
+        {
+         "prop": "Gopal's plate",
+         "state": "rice and fish curry, half eaten"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      },
+      {
+       "n": 36,
+       "end_moment": "Same frame: Rashmi's hand holds the ladle steady over Vimla's rice, the fish still in it; the bowl stays where Vimla pushed it and her finger has left it. Avinash and Gopal eat on.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner, out of frame left; only her right hand, wrist and forearm (brick-red blouse sleeve, cream sari edge) reach in from the left edge; face not in frame",
+         "pose": "right hand holding the ladle steady over Vimla's rice, the fish still in it"
+        },
+        {
+         "who": "AVINASH",
+         "look": "avinash",
+         "position": "seat_avinash; left of centre, far, across the table",
+         "pose": "seated, eating with a steel spoon in his right hand, eyes on his plate, spectacles on"
+        },
+        {
+         "who": "GOPAL",
+         "look": "gopal",
+         "position": "seat_gopal; right of centre, far",
+         "pose": "seated, eating rice with his right hand, eyes on his plate, spectacles on"
+        }
+       ],
+       "head_count": 3,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "in Rashmi's right hand at the left edge of frame, held steady over Vimla's rice, the piece of fish still in it"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "empty, nudged a few centimetres aside toward the window corner, beside her rice"
+        },
+        {
+         "prop": "Vimla's plate",
+         "state": "steel thali of plain white rice, untouched, no gravy on it"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "empty steel dish at the serving corner, beside Vimla's plate"
+        },
+        {
+         "prop": "Avinash's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "Avinash's spoon",
+         "state": "steel spoon in his right hand"
+        },
+        {
+         "prop": "Gopal's plate",
+         "state": "rice and fish curry, half eaten"
+        }
+       ],
+       "speaker": "RASHMI",
+       "speaker_on_screen": false
+      }
+     ]
+    },
+    {
+     "cam": "18",
+     "shot": "Medium two-shot, 50 mm, table-height across the serving side",
+     "frames": [
+      {
+       "n": 37,
+       "end_moment": "From low beside the near corner, looking back toward the window: Rashmi, standing at the serving corner with the window behind her, has tipped a little red gravy from the ladle into Vimla's bowl and levelled it again, the fish still in it. A thin line of gravy has dripped across the edge of Vimla's rice. Vimla, in the right foreground, has lowered her left hand palm down on the table.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner (window-side corner beside seat_vimla); left of centre, mid-ground, the open window behind her",
+         "pose": "standing, facing Vimla (toward camera right), right hand holding the ladle level just above Vimla's bowl, eyes on the bowl"
+        },
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "seat_vimla; right foreground, near, seen three-quarter from behind over her left shoulder",
+         "pose": "seated, turned toward Rashmi, left hand palm down on the table beside her plate, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "seat_rashmi"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "in Rashmi's right hand, held level just above Vimla's bowl, the one choice middle piece of fish still in it"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "Vimla's plate",
+         "state": "steel thali of white rice, untouched except a thin line of red gravy across the edge nearest the bowl"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "empty steel dish at the serving corner, beside Vimla's plate"
+        },
+        {
+         "prop": "curry pot",
+         "state": "steel pot of red fish curry on the window side of the table, in front of Rashmi's empty place"
+        },
+        {
+         "prop": "window",
+         "state": "behind Rashmi: two green louvred shutters standing open, sun through their slats in stripes across her back and the table"
+        },
+        {
+         "prop": "Rashmi's place",
+         "state": "chair pulled back and empty, her clean steel plate unused"
+        }
+       ],
+       "speaker": "VIMLA",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 38,
+       "end_moment": "Rashmi has lifted her eyes from the bowl to Vimla's face; the ladle, fish still in it, stays in her right hand just above the bowl. Vimla looks up at her.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner (window-side corner beside seat_vimla); left of centre, mid-ground, the open window behind her",
+         "pose": "standing, facing Vimla, right hand holding the ladle level just above Vimla's bowl, looking at Vimla"
+        },
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "seat_vimla; right foreground, near, seen three-quarter from behind over her left shoulder",
+         "pose": "seated, turned toward Rashmi and looking up at her, left hand palm down on the table beside her plate, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [
+        "seat_rashmi"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "in Rashmi's right hand, held level just above Vimla's bowl, the one choice middle piece of fish still in it"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "Vimla's plate",
+         "state": "steel thali of white rice, untouched except a thin line of red gravy across the edge nearest the bowl"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "empty steel dish at the serving corner, beside Vimla's plate"
+        },
+        {
+         "prop": "curry pot",
+         "state": "steel pot of red fish curry on the window side of the table, in front of Rashmi's empty place"
+        },
+        {
+         "prop": "window",
+         "state": "behind Rashmi: two green louvred shutters standing open, sun through their slats in stripes across her back and the table"
+        },
+        {
+         "prop": "Rashmi's place",
+         "state": "chair pulled back and empty, her clean steel plate unused"
+        }
+       ],
+       "speaker": "RASHMI",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "19",
+     "shot": "Medium two-shot, 55 mm, over the near edge",
+     "frames": [
+      {
+       "n": 39,
+       "end_moment": "Over the near edge of the table: Avinash, across, leans forward over his plate toward his mother, spoon in hand; Vimla, right foreground, looks at him. At the left edge Rashmi's hand still holds the ladle with the fish just above Vimla's bowl.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner, out of frame left; only her right hand, wrist and forearm (brick-red blouse sleeve, cream sari edge) reach in from the left edge; face not in frame",
+         "pose": "right hand holding the ladle level just above Vimla's bowl, the fish still in it"
+        },
+        {
+         "who": "AVINASH",
+         "look": "avinash",
+         "position": "seat_avinash; left of centre, far, across the table",
+         "pose": "seated, leaning forward over his plate, steel spoon in his right hand, looking at Vimla, spectacles on"
+        },
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "seat_vimla; right foreground, near, seen three-quarter from behind over her left shoulder",
+         "pose": "seated, looking across the table at Avinash, spectacles on"
+        }
+       ],
+       "head_count": 3,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "in Rashmi's right hand at the left edge of frame, held level just above Vimla's bowl, the one choice middle piece of fish still in it"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "Vimla's plate",
+         "state": "steel thali of white rice, untouched except a thin line of red gravy across the edge nearest the bowl"
+        },
+        {
+         "prop": "Avinash's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "Avinash's spoon",
+         "state": "steel spoon in his right hand"
+        }
+       ],
+       "speaker": "AVINASH",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 40,
+       "end_moment": "Vimla answers him; Avinash stays leaning forward over his plate, spoon in hand, eyes on her. Rashmi's hand and the ladle are unchanged at the left edge.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner, out of frame left; only her right hand, wrist and forearm (brick-red blouse sleeve, cream sari edge) reach in from the left edge; face not in frame",
+         "pose": "right hand holding the ladle level just above Vimla's bowl, the fish still in it"
+        },
+        {
+         "who": "AVINASH",
+         "look": "avinash",
+         "position": "seat_avinash; left of centre, far, across the table",
+         "pose": "seated, leaning forward over his plate, steel spoon in his right hand, looking at Vimla, spectacles on"
+        },
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "seat_vimla; right foreground, near, seen three-quarter from behind over her left shoulder",
+         "pose": "seated, speaking to Avinash, looking at him, spectacles on"
+        }
+       ],
+       "head_count": 3,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "in Rashmi's right hand at the left edge of frame, held level just above Vimla's bowl, the one choice middle piece of fish still in it"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "Vimla's plate",
+         "state": "steel thali of white rice, untouched except a thin line of red gravy across the edge nearest the bowl"
+        },
+        {
+         "prop": "Avinash's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "Avinash's spoon",
+         "state": "steel spoon in his right hand"
+        }
+       ],
+       "speaker": "VIMLA",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "20",
+     "shot": "Medium close, 65 mm, across Vimla's shoulder onto Gopal",
+     "frames": [
+      {
+       "n": 41,
+       "end_moment": "Across Vimla's shoulder in the left foreground: Gopal, at the near corner with the doorway wall behind him, has moved his eyes from the fish in the ladle (out of frame left) to his wife.",
+       "on_screen": [
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "seat_vimla; left foreground, near, soft: back of her head, shoulder and spectacle arm",
+         "pose": "seated, facing Gopal"
+        },
+        {
+         "who": "GOPAL",
+         "look": "gopal",
+         "position": "seat_gopal; right of centre, mid-ground, the doorway wall behind him",
+         "pose": "seated, right hand resting on his plate, looking at Vimla (toward frame left), spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Gopal's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "doorway",
+         "state": "open doorway to a dim passage, right background"
+        }
+       ],
+       "speaker": "GOPAL",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 42,
+       "end_moment": "Vimla, her back to camera, answers Gopal; he keeps his eyes on her, hand still on his plate.",
+       "on_screen": [
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "seat_vimla; left foreground, near, soft: back of her head, shoulder and spectacle arm",
+         "pose": "seated, facing Gopal, speaking to him"
+        },
+        {
+         "who": "GOPAL",
+         "look": "gopal",
+         "position": "seat_gopal; right of centre, mid-ground, the doorway wall behind him",
+         "pose": "seated, right hand resting on his plate, looking at Vimla, spectacles on"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Gopal's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "doorway",
+         "state": "open doorway to a dim passage, right background"
+        }
+       ],
+       "speaker": "VIMLA",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "21",
+     "shot": "Medium group, 40 mm, seated side of the table",
+     "frames": [
+      {
+       "n": 43,
+       "end_moment": "The three seated diners from the Vimla-side wall: Avinash, across, has looked up from his plate to his mother; Vimla, near, faces him; Gopal, at the right, eats. At the left edge Rashmi's hand still holds the ladle with the fish above Vimla's bowl.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner, out of frame left; only her right hand, wrist and forearm (brick-red blouse sleeve, cream sari edge) reach in from the left edge; face not in frame",
+         "pose": "right hand holding the ladle level just above Vimla's bowl, the fish still in it"
+        },
+        {
+         "who": "AVINASH",
+         "look": "avinash",
+         "position": "seat_avinash; left of centre, far, across the table",
+         "pose": "seated upright, spoon in his right hand over his plate, looking up at Vimla, spectacles on"
+        },
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "seat_vimla; just right of centre, near, seen three-quarter from behind",
+         "pose": "seated, facing Avinash, spectacles on"
+        },
+        {
+         "who": "GOPAL",
+         "look": "gopal",
+         "position": "seat_gopal; right, mid-ground",
+         "pose": "seated, eating rice with his right hand, eyes on his plate, spectacles on"
+        }
+       ],
+       "head_count": 4,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "in Rashmi's right hand at the left edge of frame, held level just above Vimla's bowl, the one choice middle piece of fish still in it"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "Vimla's plate",
+         "state": "steel thali of white rice, untouched except a thin line of red gravy across the edge nearest the bowl"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "empty steel dish at the serving corner, beside Vimla's plate"
+        },
+        {
+         "prop": "Avinash's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "Avinash's spoon",
+         "state": "steel spoon in his right hand"
+        },
+        {
+         "prop": "Gopal's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "doorway",
+         "state": "open doorway to a dim passage, right background"
+        }
+       ],
+       "speaker": "AVINASH",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 44,
+       "end_moment": "Vimla answers Avinash, still facing him; Avinash listens, spoon in hand; Gopal eats. Rashmi's hand and the ladle are unchanged at the left edge.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner, out of frame left; only her right hand, wrist and forearm (brick-red blouse sleeve, cream sari edge) reach in from the left edge; face not in frame",
+         "pose": "right hand holding the ladle level just above Vimla's bowl, the fish still in it"
+        },
+        {
+         "who": "AVINASH",
+         "look": "avinash",
+         "position": "seat_avinash; left of centre, far, across the table",
+         "pose": "seated upright, spoon in his right hand, listening, looking at Vimla, spectacles on"
+        },
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "seat_vimla; just right of centre, near, seen three-quarter from behind",
+         "pose": "seated, facing Avinash, speaking to him, spectacles on"
+        },
+        {
+         "who": "GOPAL",
+         "look": "gopal",
+         "position": "seat_gopal; right, mid-ground",
+         "pose": "seated, eating rice with his right hand, eyes on his plate, spectacles on"
+        }
+       ],
+       "head_count": 4,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "in Rashmi's right hand at the left edge of frame, held level just above Vimla's bowl, the one choice middle piece of fish still in it"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "Vimla's plate",
+         "state": "steel thali of white rice, untouched except a thin line of red gravy across the edge nearest the bowl"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "empty steel dish at the serving corner, beside Vimla's plate"
+        },
+        {
+         "prop": "Avinash's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "Avinash's spoon",
+         "state": "steel spoon in his right hand"
+        },
+        {
+         "prop": "Gopal's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "doorway",
+         "state": "open doorway to a dim passage, right background"
+        }
+       ],
+       "speaker": "VIMLA",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 45,
+       "end_moment": "Gopal has looked up from his plate to Vimla and speaks, his hand resting on his plate; Vimla and Avinash listen. Rashmi's hand and the ladle are unchanged at the left edge.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner, out of frame left; only her right hand, wrist and forearm (brick-red blouse sleeve, cream sari edge) reach in from the left edge; face not in frame",
+         "pose": "right hand holding the ladle level just above Vimla's bowl, the fish still in it"
+        },
+        {
+         "who": "AVINASH",
+         "look": "avinash",
+         "position": "seat_avinash; left of centre, far, across the table",
+         "pose": "seated upright, spoon in his right hand, looking at Gopal, spectacles on"
+        },
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "seat_vimla; just right of centre, near, seen three-quarter from behind",
+         "pose": "seated, facing Avinash, listening, spectacles on"
+        },
+        {
+         "who": "GOPAL",
+         "look": "gopal",
+         "position": "seat_gopal; right, mid-ground",
+         "pose": "seated, right hand resting on his plate, looking at Vimla (toward frame left), spectacles on"
+        }
+       ],
+       "head_count": 4,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "in Rashmi's right hand at the left edge of frame, held level just above Vimla's bowl, the one choice middle piece of fish still in it"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "Vimla's plate",
+         "state": "steel thali of white rice, untouched except a thin line of red gravy across the edge nearest the bowl"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "empty steel dish at the serving corner, beside Vimla's plate"
+        },
+        {
+         "prop": "Avinash's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "Avinash's spoon",
+         "state": "steel spoon in his right hand"
+        },
+        {
+         "prop": "Gopal's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "doorway",
+         "state": "open doorway to a dim passage, right background"
+        }
+       ],
+       "speaker": "GOPAL",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "22",
+     "shot": "Medium, 50 mm, fixed serving-side diagonal with Rashmi, window and serving dish in frame",
+     "frames": [
+      {
+       "n": 46,
+       "end_moment": "Diagonal view up the room to the serving corner: Rashmi, standing with the open window behind her at left, has turned her head over her right shoulder toward the window; the ladle, fish still in it, stays in her right hand above Vimla's bowl at the right. Her own chair stands empty behind her.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner (window-side corner beside seat_vimla); centre, mid-ground, the open window behind her to the left",
+         "pose": "standing, body toward Vimla (out of frame right), head turned over her right shoulder toward the window (frame left), right hand holding the ladle"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [
+        "seat_rashmi"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "in Rashmi's right hand, held level just above Vimla's bowl, the one choice middle piece of fish still in it"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "empty steel dish at the serving corner, beside Vimla's plate"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "curry pot",
+         "state": "steel pot of red fish curry on the window side of the table, in front of Rashmi's empty place"
+        },
+        {
+         "prop": "window",
+         "state": "behind Rashmi: two green louvred shutters standing open, sun through their slats in stripes across her back and the table"
+        },
+        {
+         "prop": "Rashmi's place",
+         "state": "chair pulled back and empty, her clean steel plate unused"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      },
+      {
+       "n": 47,
+       "end_moment": "Rashmi, head still turned toward the window and the lane, speaks; the ladle with the fish stays in her right hand above Vimla's bowl.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner (window-side corner beside seat_vimla); centre, mid-ground, the open window behind her to the left",
+         "pose": "standing, body toward Vimla (out of frame right), head turned toward the window (frame left), right hand holding the ladle, speaking"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [
+        "seat_rashmi"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "in Rashmi's right hand, held level just above Vimla's bowl, the one choice middle piece of fish still in it"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "empty steel dish at the serving corner, beside Vimla's plate"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "curry pot",
+         "state": "steel pot of red fish curry on the window side of the table, in front of Rashmi's empty place"
+        },
+        {
+         "prop": "window",
+         "state": "behind Rashmi: two green louvred shutters standing open, sun through their slats in stripes across her back and the table"
+        },
+        {
+         "prop": "Rashmi's place",
+         "state": "chair pulled back and empty, her clean steel plate unused"
+        }
+       ],
+       "speaker": "RASHMI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 48,
+       "end_moment": "Rashmi has laid the ladle, the piece of fish still in it, to rest in the shallow serving dish beside Vimla's place in the right foreground, and turned her head back toward Vimla, out of frame right. Her hands are empty.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner (window-side corner beside seat_vimla); centre, mid-ground, the open window behind her to the left",
+         "pose": "standing, hands empty at her sides, head turned back toward Vimla (frame right)"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [
+        "seat_rashmi"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "resting in the shallow serving dish, the piece of fish still in it, nothing spilled"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "at the serving corner beside Vimla's plate; the ladle rests in it"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "curry pot",
+         "state": "steel pot of red fish curry on the window side of the table, in front of Rashmi's empty place"
+        },
+        {
+         "prop": "window",
+         "state": "behind Rashmi: two green louvred shutters standing open, sun through their slats in stripes across her back and the table"
+        },
+        {
+         "prop": "Rashmi's place",
+         "state": "chair pulled back and empty, her clean steel plate unused"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      },
+      {
+       "n": 49,
+       "end_moment": "Rashmi faces Vimla (out of frame right) and talks to her in an easy, everyday way; the ladle lies at rest in the serving dish with the fish in it.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner (window-side corner beside seat_vimla); centre, mid-ground, the open window behind her to the left",
+         "pose": "standing, hands empty at her sides, facing toward Vimla (frame right), speaking"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [
+        "seat_rashmi"
+       ],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "resting in the shallow serving dish, the piece of fish still in it, nothing spilled"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "at the serving corner beside Vimla's plate; the ladle rests in it"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "curry pot",
+         "state": "steel pot of red fish curry on the window side of the table, in front of Rashmi's empty place"
+        },
+        {
+         "prop": "window",
+         "state": "behind Rashmi: two green louvred shutters standing open, sun through their slats in stripes across her back and the table"
+        },
+        {
+         "prop": "Rashmi's place",
+         "state": "chair pulled back and empty, her clean steel plate unused"
+        }
+       ],
+       "speaker": "RASHMI",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "23",
+     "shot": "Over-shoulder, 65 mm, Rashmi foreground facing Vimla and Avinash",
+     "frames": [
+      {
+       "n": 50,
+       "end_moment": "Over Rashmi's right shoulder from the window corner: Vimla, at right, has dipped her chin to look at Rashmi over the top of her spectacles; Avinash and Gopal, across the table, eat. The ladle rests in the serving dish with the fish in it.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner; left foreground, near, soft: back of her head and right shoulder",
+         "pose": "standing, facing into the table toward Vimla and Avinash, hands empty"
+        },
+        {
+         "who": "AVINASH",
+         "look": "avinash",
+         "position": "seat_avinash; left of centre, far, across the table",
+         "pose": "seated, eating with his spoon, eyes on his plate, spectacles on"
+        },
+        {
+         "who": "GOPAL",
+         "look": "gopal",
+         "position": "seat_gopal; right of centre, far, across the table between Avinash and Vimla, doorway behind him",
+         "pose": "seated, eating rice with his right hand, eyes on his plate, spectacles on"
+        },
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "seat_vimla; right, mid-ground, facing camera three-quarter",
+         "pose": "seated, turned up toward Rashmi, chin lowered, looking at her over the top of her spectacles (spectacles on)"
+        }
+       ],
+       "head_count": 4,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "resting in the shallow serving dish, the piece of fish still in it, nothing spilled"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "at the serving corner beside Vimla's plate; the ladle rests in it"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "Vimla's plate",
+         "state": "steel thali of white rice, untouched except a thin line of red gravy across the edge nearest the bowl"
+        },
+        {
+         "prop": "Avinash's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "Avinash's spoon",
+         "state": "steel spoon in his right hand"
+        },
+        {
+         "prop": "Gopal's plate",
+         "state": "rice and fish curry, half eaten"
+        }
+       ],
+       "speaker": "VIMLA",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 51,
+       "end_moment": "Rashmi, in the foreground, answers; Vimla keeps looking at her over her lenses; Avinash and Gopal still eat.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner; left foreground, near, soft: back of her head and right shoulder",
+         "pose": "standing, facing Vimla, speaking, hands empty"
+        },
+        {
+         "who": "AVINASH",
+         "look": "avinash",
+         "position": "seat_avinash; left of centre, far, across the table",
+         "pose": "seated, eating with his spoon, eyes on his plate, spectacles on"
+        },
+        {
+         "who": "GOPAL",
+         "look": "gopal",
+         "position": "seat_gopal; right of centre, far, across the table between Avinash and Vimla, doorway behind him",
+         "pose": "seated, eating rice with his right hand, eyes on his plate, spectacles on"
+        },
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "seat_vimla; right, mid-ground, facing camera three-quarter",
+         "pose": "seated, looking at Rashmi over the top of her spectacles (spectacles on)"
+        }
+       ],
+       "head_count": 4,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "resting in the shallow serving dish, the piece of fish still in it, nothing spilled"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "at the serving corner beside Vimla's plate; the ladle rests in it"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "Vimla's plate",
+         "state": "steel thali of white rice, untouched except a thin line of red gravy across the edge nearest the bowl"
+        },
+        {
+         "prop": "Avinash's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "Avinash's spoon",
+         "state": "steel spoon in his right hand"
+        },
+        {
+         "prop": "Gopal's plate",
+         "state": "rice and fish curry, half eaten"
+        }
+       ],
+       "speaker": "RASHMI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 52,
+       "end_moment": "Avinash has set his spoon down on his plate and looks straight at Rashmi; Gopal eats; Vimla still watches Rashmi over her lenses.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner; left foreground, near, soft: back of her head and right shoulder",
+         "pose": "standing, facing into the table, turned toward Avinash, hands empty"
+        },
+        {
+         "who": "AVINASH",
+         "look": "avinash",
+         "position": "seat_avinash; left of centre, far, across the table",
+         "pose": "seated upright, hands off the spoon, looking straight at Rashmi (toward frame left), spectacles on"
+        },
+        {
+         "who": "GOPAL",
+         "look": "gopal",
+         "position": "seat_gopal; right of centre, far, across the table between Avinash and Vimla, doorway behind him",
+         "pose": "seated, eating rice with his right hand, eyes on his plate, spectacles on"
+        },
+        {
+         "who": "VIMLA",
+         "look": "vimla",
+         "position": "seat_vimla; right, mid-ground, facing camera three-quarter",
+         "pose": "seated, looking at Rashmi over the top of her spectacles (spectacles on)"
+        }
+       ],
+       "head_count": 4,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "ladle",
+         "state": "resting in the shallow serving dish, the piece of fish still in it, nothing spilled"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "at the serving corner beside Vimla's plate; the ladle rests in it"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "Vimla's plate",
+         "state": "steel thali of white rice, untouched except a thin line of red gravy across the edge nearest the bowl"
+        },
+        {
+         "prop": "Avinash's plate",
+         "state": "rice and fish curry, half eaten"
+        },
+        {
+         "prop": "Avinash's spoon",
+         "state": "set down on his plate"
+        },
+        {
+         "prop": "Gopal's plate",
+         "state": "rice and fish curry, half eaten"
+        }
+       ],
+       "speaker": "AVINASH",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "24",
+     "shot": "Close, 85 mm, fixed on Rashmi",
+     "frames": [
+      {
+       "n": 53,
+       "end_moment": "Close on Rashmi from low beside Vimla's chair: her lips have parted to answer, her eyes off frame right toward Avinash. Behind her at the left is the edge of the open green-shuttered window with its stripes of light; the rest is green wall.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner; centre, close (head and shoulders)",
+         "pose": "standing, face three-quarter toward frame right, lips parted, eyes on Avinash off frame right"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "window",
+         "state": "left background: edge of the open green louvred shutters, striped sunlight"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      },
+      {
+       "n": 54,
+       "end_moment": "Rashmi's lips are still parted, the answer unspoken; her eyes stay on Avinash off frame right.",
+       "on_screen": [
+        {
+         "who": "RASHMI",
+         "look": "rashmi",
+         "position": "serving corner; centre, close (head and shoulders)",
+         "pose": "standing, face three-quarter toward frame right, lips parted and silent, eyes on Avinash off frame right"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "window",
+         "state": "left background: edge of the open green louvred shutters, striped sunlight"
+        }
+       ],
+       "speaker": "AVINASH",
+       "speaker_on_screen": false
+      }
+     ]
+    },
+    {
+     "cam": "25",
+     "shot": "Insert, 85 mm, overhead detail",
+     "frames": [
+      {
+       "n": 55,
+       "end_moment": "Straight down on Vimla's place: white rice with a thin line of red gravy across its edge, her steel bowl beside it holding a little gravy, and next to them the ladle resting in the shallow serving dish with the piece of fish still in it. No hands in frame.",
+       "on_screen": [],
+       "head_count": 0,
+       "empty_seats_visible": [],
+       "mirror_shows": "nothing",
+       "props": [
+        {
+         "prop": "Vimla's plate",
+         "state": "steel thali of white rice, untouched except a thin line of red gravy across the edge nearest the bowl"
+        },
+        {
+         "prop": "Vimla's bowl (small steel katori)",
+         "state": "a little red gravy in it, in its nudged-aside spot beside her rice"
+        },
+        {
+         "prop": "ladle",
+         "state": "resting in the shallow serving dish, the piece of fish still in it, nothing spilled"
+        },
+        {
+         "prop": "shallow serving dish",
+         "state": "at the serving corner beside Vimla's plate; the ladle rests in it"
+        },
+        {
+         "prop": "piece of fish",
+         "state": "the same choice middle piece, whole, in the ladle"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": false
+      }
+     ]
+    }
+   ],
+   "assumptions": [
+    "Seating follows LOGIC with one place per side: Rashmi's own place on the window side, Vimla on Rashmi's right (she serves with her right hand), Gopal opposite the window so he and Vimla share the near corner, Avinash across from Vimla.",
+    "The fourth of the four places is Rashmi's own, empty while she serves. No place or chair is set for Madhavi; 'her daughter's empty place' is read as Madhavi's absence.",
+    "The table axis is read as the line from the window through the table to Gopal's place; the serving-side half is Vimla's half. Camera spots: CAM 17 in the window corner of the Vimla-side wall, looking across Vimla's place; CAM 18 low by the near corner, looking back across the serving corner to the window; CAM 19 just behind Vimla's left shoulder; CAM 20 directly behind Vimla, looking past her shoulder; CAM 21 on the Vimla-side wall between Vimla and the window corner; CAM 22 on the Vimla-side wall level with the near corner, looking diagonally up to the serving corner and window; CAM 23 in the window corner behind Rashmi's right shoulder; CAM 24 low beside Vimla's chair; CAM 25 straight above Vimla's place.",
+    "Cast per frame follows each camera line: CAM 18 holds two people and CAM 19 two faces plus Rashmi's hand; Avinash and Gopal are framed out of CAM 18, Gopal out of CAM 19, Vimla just past the right edge of CAM 22. CAM 23 looks down the table toward Gopal's side, so Gopal is in it, far, between Avinash and Vimla.",
+    "Striped light comes from the two open louvred shutters, angled outward so the sun passes through their slats; the window is the same one shown open in Scene 3.",
+    "Vimla's bowl starts on the window side of her plate and is nudged a few centimetres toward the window corner; the shallow serving dish sits just beyond it at the serving corner; the curry pot is in front of Rashmi's empty place.",
+    "Row 37 puts gravy in the bowl and row 55 shows a line in the rice: the tilt in row 37 also drips a thin line across the edge of the rice. Every later frame that shows her plate carries that line and a little gravy in the bowl.",
+    "From row 37 to row 47 Rashmi holds the ladle level just above Vimla's bowl at the serving corner. Where only her hand reaches into frame (CAM 17, 19, 21) she is listed on screen as 'only her right hand, wrist and forearm ... face not in frame' and counted in head_count, so her blouse sleeve is drawn from her costume; the same for Vimla's forefinger in row 35. (Script supervisor: was listed under props.)",
+    "Rashmi stays standing at the serving corner for the whole scene; her hands are empty from row 48. Vimla uses her left hand for the nudge and the palm-down gesture; Gopal eats with his right hand; Avinash eats with a steel spoon until row 52.",
+    "Gaze where the script is silent: listeners look at the speaker; Vimla's 'Apni katori mein daal' is read as said to Gopal, and no action follows, so the fish stays in the ladle. Vimla keeps looking over her lenses from row 50 through row 52; all three keep their spectacles on throughout.",
+    "Set dressing the script does not give: plain open doorway in the doorway wall, wooden shelf of steel utensils on the Avinash-side wall, stone floor. Nothing with writing on it is in the room.",
+    "At this small table CAM 23 holds Rashmi's shoulder, Avinash, Gopal and Vimla only with a slightly wider view than 65 mm gives; draw the composition as described.",
+    "Doorway (script supervisor's ruling; the script names no door): one plain open doorway in the wall opposite the window, toward the Avinash end, just behind Gopal's chair on his left-hand side. From the Vimla-side cameras it is the right background beyond Gopal; from CAM 23's reverse angle it is the far background just right of centre, between Avinash and Gopal. No other wall has a door."
+   ]
+  }
+ ]
+}

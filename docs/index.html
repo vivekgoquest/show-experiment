@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Episode 1 production bible</title>
+<meta name="claude:search" content="A production bible for one episode of a Hindi family drama, in five tabs: casting with each person's face, clothes per scene and profile; the story world of the three families; the look and feel of each scene; production design with the locations and hero props; and a graphic-novel storyboard of every shot with its dialogue under the picture.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* VOICE work: the production bible a director hands the crew
+   IDEA a tabbed ring binder: casting, story world, look, design, storyboard
+   PICTURE each tab opens on its own picture wall: faces, families, scene looks, rooms and props, the graphic novel
+   COLOUR white page, ink, sindoor red for tabs and scene numbers only
+   TYPE Barlow Condensed for headings and tabs, Barlow for text
+   LAYOUT title band, sticky tab row, one tab visible at a time; phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#151515,#ececea);--mute:light-dark(#5c5c58,#a4a49f);--panel:light-dark(#f2f2ef,#1d1d1c);--rule:light-dark(#dcdcd7,#32322e);--acc:light-dark(#c8321c,#ff6a4d);--gut:#111}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(22px,3vw,40px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:700 clamp(32px,4.4vw,50px)/1.04 "Barlow Condensed",sans-serif;margin:0 0 8px;text-wrap:balance}
+h2{font:700 clamp(24px,2.8vw,32px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 12px}
+h3{font:700 20px/1.2 "Barlow Condensed",sans-serif;margin:0 0 6px}
+p{margin:0 0 10px}
+.lede{font-size:17px;max-width:74ch}
+.counts{display:flex;flex-wrap:wrap;gap:6px 22px;margin:12px 0 0;padding:0;list-style:none;color:var(--mute);font-size:15px}
+.counts b{color:var(--ink)}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);display:flex;gap:4px;overflow-x:auto;padding:8px max(5vw,16px)}
+nav.tabs a{flex:none;font:600 17px "Barlow Condensed",sans-serif;color:var(--ink);text-decoration:none;padding:9px 14px;border-radius:3px;min-height:40px}
+nav.tabs a[aria-current=page]{background:var(--acc);color:#fff}
+nav.tabs a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+section.tab{display:none}section.tab.on{display:block}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:var(--panel);border-radius:4px;overflow:hidden}
+.card .body{padding:10px 12px 12px}
+.card img{width:100%;display:block;background:var(--panel)}
+.face img{aspect-ratio:3/4;object-fit:cover}
+.tag{display:inline-block;font:600 12px Barlow,sans-serif;background:var(--acc);color:#fff;border-radius:2px;padding:1px 6px;margin-left:6px;vertical-align:middle}
+.small{font-size:14px;color:var(--mute)}
+dl.w{margin:6px 0 0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 10px;font-size:14px}
+dl.w dt{color:var(--mute)}dl.w dd{margin:0}
+details{margin-top:8px}summary{cursor:pointer;font-weight:600;font-size:14px;min-height:32px}
+.house{margin-bottom:26px}
+.chip{display:inline-block;background:var(--panel);border:1px solid var(--rule);border-radius:3px;padding:2px 8px;margin:2px 4px 2px 0;font-size:14px}
+.look{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:start;margin-bottom:26px}
+.sc{color:var(--acc);font:700 16px "Barlow Condensed",sans-serif;letter-spacing:.02em}
+.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 32px;padding:8px 0 12px}
+.pan{background:var(--bg);display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:6px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.slate{background:var(--panel);color:var(--ink);font:600 15px/1.35 "Barlow Condensed",sans-serif;padding:10px 14px}
+.cam{background:var(--acc);color:#fff;padding:1px 6px;margin-right:6px;border-radius:2px}
+.pan img{width:100%;display:block}
+.pan .miss{aspect-ratio:16/9;display:grid;place-items:center;background:var(--panel);color:var(--mute);font-size:14px}
+.zoom{all:unset;cursor:zoom-in;display:block}.zoom:focus-visible{outline:3px solid var(--acc)}
+.scene-h{margin:72px 0 14px;padding-top:28px;border-top:2px solid var(--ink);font-size:24px}
+#board .scene-h:first-child{margin-top:28px}
+.aline{padding:14px 16px 18px;font:13px/1.6 ui-monospace,Menlo,monospace;color:var(--mute);overflow-wrap:anywhere;border-top:1px solid var(--rule)}
+details.aut{margin:0 0 28px;background:var(--panel);border-radius:6px;padding:10px 16px}
+details.aut summary{font:600 15px Barlow,sans-serif;min-height:36px;display:flex;align-items:center}
+.ablk{white-space:pre-wrap;font:13px/1.5 ui-monospace,Menlo,monospace;margin:8px 0;overflow-wrap:anywhere}
+.scn{margin:64px 0 0;padding-top:32px;border-top:2px solid var(--ink)}
+#board .scn:first-child{margin-top:24px}
+.scn-t{font:700 clamp(24px,2.8vw,32px)/1.1 "Barlow Condensed",sans-serif;margin:2px 0 14px}
+.gov{font:500 21px/1.45 Barlow,sans-serif;max-width:68ch;margin:0 0 22px}
+.brief{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;background:var(--panel);border-radius:8px;padding:20px 24px;margin-bottom:22px}
+.brief h4{font:700 16px "Barlow Condensed",sans-serif;margin:0 0 6px;color:var(--acc)}
+.brief p{font-size:15px;margin:0}
+.castl{margin:0;padding-left:18px;font-size:15px}
+.key{font:600 17px "Barlow Condensed",sans-serif;margin:0 0 8px}
+.sidx{margin:0 0 8px;padding-left:22px;font-size:14px;color:var(--mute);columns:2;column-gap:32px}
+.sidx li{break-inside:avoid;margin-bottom:4px}
+.sidx a{font-weight:600;color:var(--acc);text-decoration:none}
+.setup{margin-top:48px}
+.setup-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;padding-bottom:10px;border-bottom:1px solid var(--rule);margin-bottom:12px}
+.setup-h .st{font:600 18px/1.3 "Barlow Condensed",sans-serif}
+details.gen{margin:0 0 18px;border:1px solid var(--rule);border-radius:6px;padding:8px 16px}
+details.gen summary{font:600 15px Barlow,sans-serif;min-height:36px;display:flex;align-items:center;cursor:pointer}
+dl.gb{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 16px;margin:8px 0 6px;font-size:14px}
+dl.gb dt{color:var(--mute);font-weight:600}dl.gb dd{margin:0}
+dl.gb dl.gb{margin:0}
+.fl{margin:0;padding-left:20px}.fl li{margin-bottom:8px}
+.bt{display:inline-block;font:600 11px Barlow,sans-serif;letter-spacing:.03em;color:var(--acc);min-width:58px}
+@media(max-width:700px){.brief{grid-template-columns:minmax(0,1fr)}.sidx{columns:1}}
+.assets{margin:0 0 26px}
+.assets h4{font:700 16px "Barlow Condensed",sans-serif;margin:18px 0 10px;color:var(--acc)}
+.castrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:18px}
+.who{background:var(--panel);border-radius:8px;padding:10px;display:grid;grid-template-columns:1fr 1fr;gap:6px;align-content:start}
+.who .wf{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;display:block}
+.who .wl{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:4px;display:block}
+.who .wn{grid-column:1/-1;font:700 16px "Barlow Condensed",sans-serif;margin:4px 0 0}
+.who .ww{grid-column:1/-1;font-size:13px;color:var(--mute);margin:0}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.strip.props{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.strip figure{margin:0}.strip img{width:100%;display:block;border-radius:6px;aspect-ratio:16/9;object-fit:cover}
+.strip.props img{aspect-ratio:4/3}
+.strip figcaption{font-size:13px;color:var(--mute);margin-top:4px}
+.rebuild{border-left:3px solid var(--acc);background:var(--panel);padding:8px 12px;font-size:15px;max-width:80ch}
+dialog{border:0;padding:0;background:transparent;max-width:96vw}
+dialog::backdrop{background:rgba(0,0,0,.86)}
+dialog img{max-width:96vw;max-height:86vh;display:block}
+dialog button{margin-top:8px;font:600 15px Barlow,sans-serif;background:#fff;color:#111;border:0;border-radius:3px;padding:10px 16px;min-height:44px;cursor:pointer}
+@media(max-width:1000px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.look{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.g4,.g3,.g2,.board{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>Episode 1: the production bible</h1>
+<p class="lede">Everything the team needs to see the episode before video: who plays whom, the families and their world, how each scene looks, the rooms and the hero props, and every shot as a graphic-novel panel with its dialogue. Story, shots, clothes and looks come only from the episode's auteur script in ScriptFlow (the nine R1 scene scripts).</p>
+<ul class="counts" id="counts"></ul>
+</div></header>
+<nav class="tabs" aria-label="Sections">
+<a href="#casting">Casting</a><a href="#story-world">Story world</a><a href="#look">Look and feel</a><a href="#design">Production design</a><a href="#storyboard">Storyboard</a>
+</nav>
+<main class="band"><div class="wrap">
+<section class="tab" id="t-casting"><h2>Casting: sixteen people, each read for feel as well as looks</h2>
+<p class="lede">Faces marked <span class="tag">revised</span> were reworked on 9 Dec after a casting review found warm characters reading cold at rest. Clothes are the script's, scene by scene; the script wins wherever it disagrees with earlier costume tests.</p>
+<div class="grid g4" id="cast"></div></section>
+<section class="tab" id="t-story-world"><h2>Story world: three households, one afternoon in Lucknow</h2><div id="world"></div></section>
+<section class="tab" id="t-look"><h2>Look and feel: naturalistic, single camera, lived-in homes</h2><div id="looks"></div></section>
+<section class="tab" id="t-design"><h2>Production design: locations and hero props</h2>
+<p class="lede">Every room is a real-looking home, made from the original shot stills of the earlier storyboard and the script's look lines. These pictures and the props are the references every storyboard panel copies, so rooms and objects stay the same from shot to shot.</p>
+<h3>Locations</h3><div class="grid g3" id="places"></div>
+<h3 style="margin-top:26px">Hero props</h3><div class="grid g4" id="props"></div></section>
+<section class="tab" id="t-storyboard"><h2>Storyboard: every shot, in order, with its dialogue</h2>
+<p class="lede">Read it the way the auteur script is built. Each scene opens with its intent, the one thing the scene must do, then its logic, look, opening state and cast. Under it come the camera set-ups, each with what its generation is given. Under each set-up come its frames: one panel per script line, with the dialogue written under the picture and the exact script line below. Click a panel to enlarge it.</p>
+<p class="rebuild"><b>Being rebuilt.</b> These are first-pass panels. An independent check found 43 of 169 with continuity faults (invented people, spectacles too early, the chair label, mirror reflections), and the same camera set-up drawn differently from row to row. The storyboard is being redrawn one camera set-up at a time as a single contact sheet, from a checked shot plan, scene costume references and clean room plates. Under each panel is the exact auteur script line it draws; each scene's set-up blocks open above its panels.</p>
+<div id="board"></div></section>
+</div></main>
+<dialog id="z" aria-label="Enlarged picture"><img id="zi" alt=""><button type="button" id="zc">Close</button></dialog>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const HOUSES=[["The Saxena house, near Aminabad","The groom's family and the people closest to it",["Savitri","Madhavi","Nikhil","Kabir","Meethi","Reena","Vinay","Maansi"]],
+["Madhavi's parents' house, Chowk","Her mother, father, brother and his wife, at their own lunch",["Vimla","Gopal","Avinash","Rashmi"]],
+["The bride's family, visiting at four o'clock","Varsha's parents and her father's elder brother and his wife",["Varsha Ki Maa","Varsha Ke Papa","Tauji","Taiji"]]];
+const render=d=>{
+  const panels=d.board.filter(b=>b.img).length;
+  document.getElementById('counts').innerHTML=`<li><b>16</b> cast</li><li><b>${d.scenes.length}</b> scene scripts</li><li><b>${d.places.length}</b> location pictures</li><li><b>${d.props.length}</b> hero props</li><li><b>${panels}</b> of ${d.board.length} storyboard panels</li><li>Seedream 5.5, 2K</li>`;
+  document.getElementById('cast').innerHTML=d.cast.map(c=>`<article class="card face" id="c-${esc(c.slug)}"><button class="zoom" data-src="${esc(c.face)}" aria-label="Enlarge ${esc(c.name)}"><img src="${esc(c.face)}" alt="${esc(c.name)}" loading="lazy"></button><div class="body"><h3>${esc(c.name)}${c.revised?'<span class="tag">revised</span>':''}</h3><p class="small">${esc(c.card.age||'')}</p><p>${esc(c.card.one_line||'')}</p><p class="small">${esc(c.card.role_in_family||'')}</p>${c.wardrobe.length?`<dl class="w">${c.wardrobe.map(w=>`<dt>${esc(w.scene)}</dt><dd>${esc(w.wear)}</dd>`).join('')}</dl>`:''}<details><summary>Profile and face facts</summary><p class="small">${esc(c.who)}</p>${c.wants?`<p class="small"><b>Wants:</b> ${esc(c.wants)}</p>`:''}<ul class="small">${(c.card.three_traits||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul><ul class="small">${c.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></details></div></article>`).join('');
+  const byName=Object.fromEntries(d.cast.map(c=>[c.name,c]));
+  document.getElementById('world').innerHTML=`<p class="lede">One Sunday afternoon. At the Saxena house the family laughs over lunch while Madhavi serves and does not eat; across the city in Chowk her parents notice her empty place; at four o'clock the bride's family arrives to fix Nikhil's match, and the chair offered to Madhavi stays empty.</p>`+HOUSES.map(([h,sub,names])=>`<div class="house"><h3>${esc(h)}</h3><p class="small">${esc(sub)}</p><div class="grid g4">${names.map(n=>byName[n]).filter(Boolean).map(c=>`<div class="card"><img src="${esc(c.face)}" alt="${esc(c.name)}" loading="lazy" style="aspect-ratio:1;object-fit:cover;object-position:top"><div class="body"><h3>${esc(c.name)}</h3><p class="small">${esc(c.card.role_in_family||'')}</p><p>${esc(c.card.recognise_them_by||'')}</p></div></div>`).join('')}</div></div>`).join('')+`<h3>The scenes</h3>${d.scenes.map(s=>`<p><span class="sc">${esc(s.title.split('.')[0])}</span> ${esc(s.title.split('. ').slice(1).join('. '))}<br><span class="small">${esc(s.intent)}</span></p>`).join('')}`;
+  const placeFor={'01':'The lane near Aminabad','02':'Saxena dining room','03':"Parents' house from the lane, Chowk",'04':"Parents' dining room, Chowk",'05':'Saxena dining room','06':'Saxena dining room','07':'Saxena courtyard','08':"Madhavi's room, wide",'09':'Saxena sitting room'};
+  const pl=Object.fromEntries(d.places.map(p=>[p.name,p]));
+  document.getElementById('looks').innerHTML=`<p class="lede">Every scene is a naturalistic single-camera family drama in 16:9: real homes, soft daylight, no stylised colour. Each scene's own palette and light, from the script:</p>`+d.scenes.map(s=>{const p=pl[placeFor[s.id]];return `<div class="look">${p?`<button class="zoom" data-src="${esc(p.img)}" aria-label="Enlarge"><img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" style="width:100%;display:block;border-radius:3px"></button>`:'<div></div>'}<div><p class="sc">${esc(s.title.split('.')[0])}</p><h3>${esc(s.title.split('. ').slice(1).join('. '))}</h3><p><b>Palette</b><br>${(s.aes.palette||'').replace(/\.$/,'').split(/,\s*/).map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</p><p><b>Light</b><br>${esc(s.aes.lighting||'')}</p><p><b>Place</b><br>${esc(s.aes.location||'')}</p><p><b>Sound</b><br>${esc(s.aes.audio||'')}</p></div></div>`}).join('');
+  document.getElementById('places').innerHTML=d.places.map(p=>`<div class="card"><button class="zoom" data-src="${esc(p.img)}" aria-label="Enlarge ${esc(p.name)}"><img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" style="aspect-ratio:16/9;object-fit:cover"></button><div class="body"><h3>${esc(p.name)}</h3><p class="small">${esc(p.scenes)}</p></div></div>`).join('');
+  document.getElementById('props').innerHTML=d.props.map(p=>`<div class="card"><button class="zoom" data-src="${esc(p.img)}" aria-label="Enlarge ${esc(p.name)}"><img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" style="aspect-ratio:4/3;object-fit:cover"></button><div class="body"><h3>${esc(p.name)}</h3><p class="small">${esc(p.use)}</p></div></div>`).join('');
+  // Minto hierarchy: scene (governing thought = intent) -> camera set-ups -> frames (beats and dialogue)
+  const SB=d.scene_blocks||{};
+  const scenes=[];d.board.forEach(b=>{let s=scenes[scenes.length-1];if(!s||s.title!==b.scene){s={title:b.scene,setups:[]};scenes.push(s)}let u=s.setups[s.setups.length-1];if(!u||u.cam!==b.cam){u={cam:b.cam,shot:b.shot,frames:[]};s.setups.push(u)}u.frames.push(b)});
+  const beats=line=>String(line||'').split(' -> ').slice(1).map(x=>{const m=x.match(/^\[([A-Z ]+)\]\s*(.*)$/);return m?{tag:m[1],text:m[2]}:{tag:'',text:x}});
+  const kv=t=>String(t||'').split('\n').map(l=>l.match(/^(\w+):\s*(.*)$/)).filter(Boolean);
+  const cast=t=>String(t||'').split('\n').map(l=>l.replace(/^@image\d+\s+as\s+/,'').trim()).filter(Boolean);
+  const dlLook=a=>`<dl class="gb">${kv(a).map(m=>`<dt>${esc(m[1])}</dt><dd>${esc(m[2])}</dd>`).join('')}</dl>`;
+  const beatList=fs=>`<ol class="fl">${fs.map(f=>`<li>${beats(f.auteur).map(b=>`<span class="bt">${esc(b.tag)}</span> ${esc(b.text)}`).join('<br>')}</li>`).join('')}</ol>`;
+  document.getElementById('board').innerHTML=scenes.map((s,si)=>{const B=SB[s.title]||{};const sid='scene-'+si;let prevCam=null;
+   const setups=s.setups.map((u,ui)=>{const all=u.frames.flatMap(f=>beats(f.auteur));const sin=all.filter(b=>b.tag==='STATE IN').map(b=>b.text);const sout=all.filter(b=>b.tag==='STATE OUT').map(b=>b.text);
+    const stateIn=sin.length?sin.join(' '):(ui===0?'The scene opening (above).':`Continues from CAM ${prevCam}.`);prevCam=u.cam;
+    return `<div class="setup" id="${sid}-${ui}"><div class="setup-h"><span class="cam">CAM ${esc(u.cam)}</span><span class="st">${esc(u.shot)}</span><span class="small">${u.frames.length} frame${u.frames.length>1?'s':''}</span></div>
+     <details class="gen"><summary>What this generation is given</summary><dl class="gb"><dt>Intent</dt><dd>${esc(B.INTENT||'')}</dd><dt>Logic</dt><dd>${esc(B.LOGIC||'')}</dd><dt>Look</dt><dd>${dlLook(B.AESTHETIC)}</dd><dt>State in</dt><dd>${esc(stateIn)}</dd><dt>Camera</dt><dd>[CAM ${esc(u.cam)}] ${esc(u.shot)}</dd><dt>Frames</dt><dd>${beatList(u.frames)}</dd><dt>State out</dt><dd>${esc(sout.join(' ')||'Not stated; the last frame holds.')}</dd></dl></details>
+     <div class="board">${u.frames.map((f,fi)=>`<figure class="pan" style="margin:0" id="p${f.n}"><div class="slate">Frame ${fi+1} of ${u.frames.length} · panel ${f.n}</div>${f.img?`<button class="zoom" data-src="${esc(f.img)}" aria-label="Enlarge panel ${f.n}"><img src="${esc(f.img)}" alt="Panel ${f.n}, CAM ${esc(u.cam)}" loading="lazy"></button>`:'<div class="miss">Panel still being made</div>'}<figcaption class="aline">${beats(f.auteur).map(b=>`<span class="bt">${esc(b.tag)}</span> ${esc(b.text)}`).join('<br>')}</figcaption></figure>`).join('')}</div></div>`}).join('');
+   return `<section class="scn" id="${sid}"><p class="sc">${esc(s.title.split('.')[0])}</p><h3 class="scn-t">${esc(s.title.split('. ').slice(1).join('. '))}</h3>
+    <p class="gov">${esc(B.INTENT||'')}</p>
+    <div class="brief"><div><h4>Logic</h4><p>${esc(B.LOGIC||'')}</p></div><div><h4>Look</h4>${dlLook(B.AESTHETIC)}</div>${B.OPENING?`<div><h4>Opening state</h4><p>${esc(B.OPENING)}</p></div>`:''}${B.REFERENCES?`<div><h4>Cast, as the script names them</h4><ul class="castl">${cast(B.REFERENCES).map(c=>`<li>${esc(c)}</li>`).join('')}</ul></div>`:''}</div>
+    ${(()=>{const A=(d.scene_assets||{})[s.title]||{cast:[],places:[],props:[]};return `<div class="assets">${A.cast.length?`<h4>Characters in this scene</h4><div class="castrow">${A.cast.map(p=>`<div class="who">${p.face?`<button class="zoom" data-src="${esc(p.face)}" aria-label="Enlarge ${esc(p.name)}"><img class="wf" src="${esc(p.face)}" alt="${esc(p.name)}, face" loading="lazy"></button>`:''}${p.looks.map(l=>`<button class="zoom" data-src="${esc(l.img)}" aria-label="Enlarge ${esc(p.name)} costume"><img class="wl" src="${esc(l.img)}" alt="${esc(p.name)} in this scene's costume" loading="lazy"></button>`).join('')}<p class="wn">${esc(p.name)}</p><p class="ww">${p.looks.map(l=>esc(l.wear)).join('<br><br>')}</p></div>`).join('')}</div>`:''}${A.places.length?`<h4>Locations</h4><div class="strip">${A.places.map(p=>`<figure><button class="zoom" data-src="${esc(p.img)}" aria-label="Enlarge ${esc(p.name)}"><img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy"></button><figcaption>${esc(p.name)}</figcaption></figure>`).join('')}</div>`:''}${A.props.length?`<h4>Hero props</h4><div class="strip props">${A.props.map(p=>`<figure><button class="zoom" data-src="${esc(p.img)}" aria-label="Enlarge ${esc(p.name)}"><img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy"></button><figcaption>${esc(p.name)}</figcaption></figure>`).join('')}</div>`:''}</div>`})()}
+    <p class="key">${s.setups.length} camera set-up${s.setups.length>1?'s':''} · ${s.setups.reduce((a,u)=>a+u.frames.length,0)} frames</p>
+    <ol class="sidx">${s.setups.map((u,ui)=>`<li><a href="#storyboard" data-jump="${sid}-${ui}">CAM ${esc(u.cam)}</a> ${esc(u.shot)}</li>`).join('')}</ol>${setups}</section>`}).join('');
+  document.getElementById('board').addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const el=document.getElementById(a.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});
+};
+const show=()=>{const id=(location.hash||'#casting').slice(1);const ok=['casting','story-world','look','design','storyboard'].includes(id)?id:'casting';document.querySelectorAll('section.tab').forEach(s=>s.classList.toggle('on',s.id==='t-'+ok));document.querySelectorAll('nav.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+ok)||a.setAttribute('aria-current','page'));document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+ok)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})};
+window.addEventListener('hashchange',()=>{show();window.scrollTo(0,0)});
+const dz=document.getElementById('z'),zi=document.getElementById('zi');
+document.addEventListener('click',e=>{const b=e.target.closest('.zoom');if(b){zi.src=b.dataset.src;try{dz.showModal()}catch(_){dz.setAttribute('open','')}return}if(e.target.id==='zc'||e.target===dz){dz.close?dz.close():dz.removeAttribute('open')}});
+fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{render(d);show()}).catch(err=>{document.querySelector('main .wrap').insertAdjacentHTML('afterbegin','<p>The page data did not load ('+esc(err.message)+'). Reload the page.</p>');show()});
+show();
+}
+</script>
+</body>
+</html>

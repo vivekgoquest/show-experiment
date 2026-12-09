@@ -1,0 +1,62 @@
+[REFERENCES]
+@image1 as MADHAVI, widowed mother of Nikhil, Kabir and Meethi; quietly funny.
+@image2 as VINAY, Shekhar’s childhood friend; honorary uncle who notices small things.
+@image3 as SAVITRI, Madhavi’s mother-in-law; exacting at the table and proud of her grandchildren.
+@image4 as REENA, Shekhar’s sister; quick-witted aunt with a painful memory.
+@image5 as NIKHIL, eldest son and prospective groom; affectionate mimic.
+@image6 as KABIR, younger son, city reporter and singer.
+@image8 as MAANSI, Kabir’s friend; notices the work behind lunch.
+@image9 as VIMLA, Madhavi’s mother, alert to her daughter’s empty place.
+@image10 as GOPAL, Madhavi’s father, who understands Vimla’s refusal.
+@image13 as VARSHA’S MOTHER, prospective bride’s mother and spokesperson for her household.
+@image14 as VARSHA’S FATHER, prospective bride’s father; the first guest to laugh.
+@image15 as TAUJI, elder brother of Varsha’s father.
+@image16 as TAIJI, wife of the elder brother.
+
+[INTENT]
+Create a warm Hindi family marriage gathering in the Saxena sitting room, where the visiting relatives and proud family celebrate Nikhil’s prospective match while the seat offered to Madhavi remains empty.
+
+[LOGIC]
+The kitchen door is beyond the visiting party, the daybed faces the sofa, Vimla and Gopal sit together. Varsha is discussed and stays off screen. Her mother, father, father's elder brother and his wife attend. The labelled folding chair is opened beside Vimla and stays empty through the fade. The first kachori travels from the serving plate to Nikhil’s plate via Kabir’s hand. Keep the guest group together and the daybed/sofa axis stable. The labelled chair arrives folded beside Vimla before she opens it; its transport from the entrance occurs in the elapsed time between scenes. Spoken language: Hindi. No subtitles.
+
+[AESTHETIC]
+Medium: Naturalistic single-camera family drama, 16:9.
+Palette: indigo, white, pink, ochre.
+Lighting: four-o’clock light from the courtyard.
+Location: Saxena sitting room near the entrance, courtyard and kitchen visible in depth.
+Wardrobe: Madhavi — clean grey sari, dry hair in low bun, glasses and straight black bindi; Vinay — white cotton kurta, salt-and-pepper beard and rectangular glasses; Savitri — pale sage sari, silver-streaked centre part; Reena — pink sari; Nikhil — blue kurta, short beard and glasses; Kabir — green checked shirt, tousled hair; Maansi — white floral kurta and dark glasses; Vimla — blue sari and glasses; Gopal — pale rose shirt and wire glasses; Varsha’S Mother — deep blue sari and small gold earrings; Varsha’S Father — ivory printed kurta, moustache, black glasses; Tauji — dusty rose kurta, rimless glasses; Taiji — cream-and-burgundy sari, hair in a bun.
+Audio: ceiling fan, doorbell, seated voices, laughter.
+
+[OPENING]
+Medium wide, 35 mm, looking out from sitting room. Nikhil in blue is just inside the latched door. The four visitors are outside; the latch is closed. Crisp kachoris already sit on the table. The labelled folding chair rests folded beside Vimla. Vimla and Gopal are seated; Maansi stands behind Kabir.
+
+[EXECUTION]
+[CAM 63] Medium wide, 35 mm, looking out from sitting room -> [AUDIO] A half-ring, then a full doorbell. -> [PROP] Nikhil frees the sticking latch with his right hand and opens the door. -> [BLOCK] Varsha's family is at the threshold, the clean sheet covers the daybed, and Maansi stands behind Kabir.
+[CAM 63] -> [DIAL] NIKHIL: "Namaste. Aaiye. Gali ka mod mil gaya tha?"
+[CAM 64] Medium reverse, 50 mm, past Nikhil towards Varsha's mother -> [ACT] Varsha’s mother smiles back at Nikhil. -> [DIAL] VARSHA’S MOTHER: "Haan beta. Tumne kaha tha jahaan rickshaw na mud paaye, wahin utar jaaiyega. Ekdum sahi bataaya."
+[CAM 64] -> [DIAL] REENA: "Idhar aaiye, Bhabhiji. Pankhe ke neeche jagah hai."
+[CAM 65] Wide, 32 mm, courtyard-side of the room -> [ACT] Reena guides the four visiting elders in; they take their seats. -> [BLOCK] Nikhil settles on a corner of the daybed; Madhavi stands at the doorway. -> [ACT] Madhavi folds her palms to greet the guests.
+[CAM 65] -> [ACT] Savitri gestures toward Madhavi, then toward Nikhil. -> [DIAL] SAVITRI: "Ye hamaari bahu Madhavi hai. Nikhil ki maa. Aur ye hain Nikhil Babu. Phone par toh kayi baar baat hui aapse, aaj shakl dekhkar baat ho rahi hai."
+[CAM 66] Medium two-shot, 55 mm, across the meeting towards the doorway -> [ACT] Varsha’s mother turns to the woman at the kitchen door. -> [DIAL] VARSHA’S MOTHER: "Namaste. Varsha keh rahi thi, Nikhil ki maa se meri ban jaayegi. Usko sabse zyaada fikr isi baat ki hai."
+[CAM 66] -> [DIAL] MADHAVI: "Usse kahiye, kisi din akeli chali aaye. Aaj toh aap logon ke liye kadhaai chadhi hai. Main bas abhi aayi."
+[CAM 67] Medium low, 50 mm, eye-level with Vimla seated -> [PROP] Vimla unfolds the labelled borrowed chair beside her. -> [AUDIO] Chair hinge clicks into place. -> [ACT] Vimla beckons toward Madhavi, who is already walking toward the kitchen.
+[CAM 67] -> [DIAL] SAVITRI (O.S.): "Haan bahu, dekh le. Ji, main ye keh rahi thi ki aap logon ko koi aitraaz toh…"
+[CAM 68] Medium two-shot, 55 mm, facing Reena and Savitri -> [ACT] Reena settles more firmly into her seat. -> [DIAL] REENA: "Amma, pehle inhein saans toh le lene do. Ladke ki bua bhi baithi hai yahaan. Thodi-si baat mere hisse ki chhod do."
+[CAM 68] -> [DIAL] SAVITRI: "Lo bhai, tumhi kar lo. Nikhil, tujhe toh koi aitraaz nahin hai na ki teri bua baat kare?"
+[CAM 69] Medium reverse, 55 mm, Varsha's father in focus beyond Nikhil -> [ACT] Nikhil looks to his aunt for the laugh. -> [DIAL] NIKHIL: "Bua ne kabhi mere haan kehne ka intezaar kiya hai, Dadi?"
+[CAM 69] -> [ACT] Varsha's father laughs first. -> [ACT] The other visitors settle back in their seats; laughter spreads to the family. -> [AUDIO] one laugh spreads around the room.
+[CAM 70] Medium wide, 40 mm, along the visitors' seats -> [ACT] Varsha’s mother indicates her husband and his relatives; Tauji and Taiji fold their palms. -> [DIAL] VARSHA’S MOTHER: "Ye mere jeth-jethaani hain aur ye Varsha ke papa. Ghar mein hum sab saath rehte hain. Amma-Babuji ko bhi aana tha. Seedhiyaan utarne mein Babuji ko aaj zara takleef thi. Donon ne apni taraf se haan kehkar bheja hai."
+[CAM 70] -> [DIAL] SAVITRI: "Agli baar hum unke paas baith lenge. Bachchon ki baat mein buzurgon ki aawaaz bhi toh padni chahiye."
+[CAM 71] Medium group, 45 mm, across the daybed towards Vimla and Gopal -> [DIAL] VARSHA’S MOTHER: "Zaroor aaiyega. Bachchon ne ek-doosre ko pasand kar hi liya, ab baaki cheezein hum log aaraam se baithkar tay kar lenge."
+[CAM 71] -> [ACT] Savitri includes the maternal grandparents with a look. -> [DIAL] SAVITRI: "Ji. Aur ye hamaare Nikhil ke nana-nani. Samdhinji, dekh rahi hain apne naati ko? Kal tak aapki god mein pair sametkar baithta tha."
+[CAM 71] -> [DIAL] VIMLA: "Ab bhi baithe, toh main mana thode hi karoongi."
+[CAM 71] -> [ACT] Nikhil presses his shoulder to Vimla's.
+[CAM 72] Medium close, 65 mm, Kabir's hand and face on one diagonal -> [ACT] Savitri catches Kabir reaching with his right hand toward a kachori; he draws his empty hand back.
+[CAM 72] -> [ACT] Savitri turns the room’s gaze onto Kabir. -> [DIAL] SAVITRI: "Aur ye chhota hai hamaara. Kabir. Akhbaar mein hai. Ab aage tu hi bata beta. Pichhli baar maine kaha tha akhbaar nikaalta hai, toh ghar aakar poore raaste samjhaata raha."
+[CAM 73] Medium two-shot, 55 mm, towards Kabir and his proud grandmother -> [ACT] Kabir reluctantly looks up from the pastries. -> [DIAL] KABIR: "Patrakaar hoon, Dadi. Shehar ki khabrein likhta hoon."
+[CAM 73] -> [ACT] Savitri’s eyes brighten at the thought of his song. -> [DIAL] SAVITRI: "Likhta bhi hai, gaata bhi hai. Iski apni dhunein hain. Woh jo pichhle hafte sunaai thi… zara-si sunaayega inhein?"
+[CAM 73] -> [DIAL] KABIR: "Dadi, aaj Bhaiya ka rishta tay ho raha hai. Meri naukri aur gaane ka hisaab aaj hi dena hai?"
+[CAM 74] Medium, 50 mm, two brothers in foreground and Vinay beyond -> [ACT] Vinay tilts his chin towards the waiting plate. -> [DIAL] VINAY: "Aaj ise khasta kha lene do, Mausi. Gaane laga toh Nikhil ka bhi isi ke hisse aa jaayega."
+[CAM 74] -> [PROP] Kabir takes the first kachori from the serving plate with his right hand and places it on Nikhil’s plate. -> [AUDIO] Family laughter continues.
+[CAM 75] Wide, 35 mm, seated height through the empty chair towards kitchen -> [ACT] Madhavi appears from the kitchen carrying a platter of hot kachoris with both hands while the family laughs. -> [FOCUS] Shift to the empty Nafees Tailors chair beside Vimla, keeping Madhavi recognisable in depth. -> [AUDIO] Family laughter continues.
+[CAM 75] -> [TRANS] Fade to black.

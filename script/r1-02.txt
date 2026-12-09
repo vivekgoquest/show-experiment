@@ -1,0 +1,59 @@
+[REFERENCES]
+@image1 as MADHAVI, widowed mother of Nikhil, Kabir and Meethi; quietly funny.
+@image2 as VINAY, Shekhar’s childhood friend; honorary uncle who notices small things.
+@image3 as SAVITRI, Madhavi’s mother-in-law; exacting at the table and proud of her grandchildren.
+@image4 as REENA, Shekhar’s sister; quick-witted aunt with a painful memory.
+@image5 as NIKHIL, eldest son and prospective groom; affectionate mimic.
+@image6 as KABIR, younger son, city reporter and singer.
+@image7 as MEETHI, youngest daughter; curious about the Kashmir trip.
+@image8 as MAANSI, Kabir’s friend; notices the work behind lunch.
+
+[INTENT]
+Create an affectionate Hindi family lunch in the Saxena dining room, where Madhavi, Vinay, Savitri, Reena, Nikhil, Kabir, Meethi and Maansi share familiar jokes, briefly encounter a painful memory and return to warmth.
+
+[LOGIC]
+Keep the cooking doorway to camera right and the courtyard to camera left. From the courtyard side, the children occupy the far bench; Madhavi can walk its length. The roti tin is the only object in the imitation. All conversational coverage remains on the courtyard side of the principal table axis, including the angle directed toward the kitchen. Nikhil and Kabir sit within arm’s reach. Reena sits within Madhavi’s serving reach; Meethi is adjacent to Nikhil and can address Reena. Kashmir and the sweater stay in the telling. Spoken language: Hindi. No subtitles.
+
+[AESTHETIC]
+Medium: Naturalistic single-camera family drama, 16:9.
+Palette: mustard, turquoise, sage, steel.
+Lighting: daylight from the courtyard on camera left.
+Location: Saxena dining room. A low daybed against one side of a four-seater table, open kitchen at the right, courtyard at the left.
+Wardrobe: Madhavi — grey cotton sari, low bun, dark glasses, black bindi; Vinay — white cotton kurta, salt-and-pepper beard and rectangular glasses; Savitri — pale sage sari, silver-streaked centre part; Reena — mustard blouse, indigo printed sari; Nikhil — mustard polo, glasses and short beard; Kabir — broad-striped casual shirt, tousled hair; Meethi — turquoise kurti, shoulder-length waves; Maansi — white floral kurta and dark glasses.
+Audio: shared laughter, tin lids, steel bowls.
+
+[OPENING]
+Wide, 28 mm, eye-level from courtyard threshold. A set plate at every place, rice and dal in reach. Madhavi stands in the aisle with the rice spoon in her right hand; Savitri is at the kitchen jamb and Vinay sits near her. The children, Reena and Maansi are already at lunch.
+
+[EXECUTION]
+[CAM 03] Wide, 28 mm, eye-level from courtyard threshold -> [ACT] Madhavi serves rice with her right hand beside the daybed, moving within reach of the seated diners. -> [AUDIO] soft overlap of steel dishes.
+[CAM 04] Medium group, 50 mm, courtyard-side diagonal along the children's bench, Nikhil and Meethi prominent with Kabir, Reena and Maansi in depth -> [ACT] Nikhil leans towards Meethi. -> [ACT] Kabir tears off a piece of roti beside Maansi and Reena.
+[CAM 04] -> [ACT] Nikhil tilts towards his little sister. -> [DIAL] NIKHIL: "Meethi, abhi tum Maa se keh rahi thi na ki wahi tumhara sweater khareedengi? Pehle inse Kashmir wala kissa sun lo." -> [AUDIO] roti tears.
+[CAM 05] Medium close, 65 mm, over Nikhil's soft shoulder -> [ACT] Madhavi glances at Nikhil’s roti, gives him a brief smile and continues serving with the spoon in her right hand. -> [DIAL] MADHAVI: "Haan, sunao. Pehli roti thandi ho gayi tumhari, doosri bhi ho jaane do."
+[CAM 06] Medium, 50 mm, seated eye-level on Nikhil, Reena at edge of composition -> [ACT] Nikhil extends his left hand like his mother. -> [ACT] He lifts the roti tin with his right hand as the sweater. -> [STATE OUT] Tin held in Nikhil’s right hand, left hand extended.
+[CAM 06] -> [ACT] He changes his posture from customer to shopkeeper, keeping the tin in his right hand. -> [DIAL] NIKHIL: "Maa ne hare wale par haath rakha. Boleen, “Bhaiya, ye rakh deejiye.” Usne teh ki, waapas almaari mein rakh diya. Maa boleen, “Arey, wahi toh chahiye tha!” Bechaara phir se utaar laaya."
+[CAM 06] -> [DIAL] REENA: "Aur Bhabhi ne phir wahi kaha. Bade pyaar se. “Bas, ye wala rakh deejiye.”" -> [AUDIO] a tin lid shifts.
+[CAM 07] Medium three-shot, 40 mm, bench-side -> [ACT] Nikhil hugs the tin to his chest with both hands. -> [DIAL] NIKHIL: "Is baar usne sweater seene se laga liya. Bola, “Behenji, rakhoon kahaan? Ye bhar bata deejiye.”"
+[CAM 07] -> [ACT] Kabir takes the tin from Nikhil’s hands and hides it in his lap. Meethi catches her tipping glass as she laughs. -> [STATE OUT] Tin in Kabir’s lap; Meethi’s glass upright in her hand. -> [AUDIO] glass base taps wood.
+[CAM 08] Medium two-shot, 50 mm, facing mother and son -> [ACT] Madhavi catches his eye across the food, pauses her serving for the punchline, then resumes. -> [DIAL] MADHAVI: "Itna sab yaad hai toh ye bhi bata do, sweater pehenkar sota kaun tha? May mein bhi almaari mein nahin rakhne deta tha."
+[CAM 08] -> [ACT] Nikhil drops the shopkeeper voice. -> [DIAL] NIKHIL: "Achha sweater tha. Ab bhi hoga kahin."
+[CAM 08] -> [DIAL] MADHAVI: "Kahin nahin. Meri sandookchi mein hai. Kuhni wala chhed bhi waisa hi hai."
+[CAM 09] Medium two-shot, 50 mm, Meethi foreground and Savitri behind -> [ACT] Meethi steadies her water glass. -> [DIAL] MEETHI: "Aur mujhe kuchh yaad kyun nahin hai us dukaan ka?"
+[CAM 09] -> [ACT] Savitri looks at her granddaughter. -> [DIAL] SAVITRI: "Tu teen saal ki thi, bitiya. Kashmir le gaya tha Vinay hum sabko. Tere janamdin par wahaan barf padi thi."
+[CAM 09] -> [DIAL] MADHAVI (O.S.): "Teen mombattiyaan thi. Phoonk maarne ki jagah isne ek ko chutki se bujha diya tha."
+[CAM 10] Medium close, 65 mm, seated profile on Reena -> [ACT] Reena’s smile softens as she mentions her brother; she continues without stopping the conversation. -> [DIAL] REENA: "Bhaiya ke jaane ke baad pehli baar ghar se nikle the hum. Bhabhi ne toh kapde bhi nahin baandhe the. Vinay ne gaadi bula li, tab jaake maaneen."
+[CAM 10] -> [DIAL] SAVITRI (O.S.): "Do baras se bakse ke oopar bistar rakhe the. Kahin jaana hi kise tha?"
+[CAM 11] Tight two-shot, 85 mm, shoulder and hands in frame -> [ACT] Meethi leans towards her aunt. -> [DIAL] MEETHI: "Bua, Bablu Bhaiya se wahin meri ladaai hui thi na? Unki topi pehne meri ek tasveer hai."
+[CAM 11] -> [ACT] Reena’s fingers stop in her plate. -> [ACT] Madhavi pauses beside Reena and touches her shoulder with her free left hand; Meethi parts her lips then closes them without speaking. -> [AUDIO] Laughter falls away; faint room and eating sounds continue.
+[CAM 12] Medium wide, 35 mm, across the children's bench -> [ACT] Nikhil glances toward Reena, then turns to Madhavi and picks up the shopping joke. Kabir returns the roti tin to the table. -> [DIAL] NIKHIL: "Maa, is baar Nainital chalenge toh sweater ki dukaan mein main tumhare saath chaloonga."
+[CAM 12] -> [DIAL] MADHAVI: "Wahaan bhi dukaan? Diwali par Aminabad ki kaun-si dukaan chhod di thi tum logon ne?"
+[CAM 12] -> [ACT] Kabir volunteers with an open hand. -> [DIAL] KABIR: "Arey, tum apne liye kuchh lena is baar. Paise main doonga."
+[CAM 12] -> [DIAL] MEETHI: "Haan, bas ye pehle bata dena ki rakhna kahaan hai."
+[CAM 13] Medium, 50 mm, across Maansi's place -> [ACT] Maansi looks up from her plate. -> [DIAL] MAANSI: "Chachi, aap mere saath chaliyega. In teenon ko dukaan ke baahar bhutta pakda denge. Aaraam se khareedenge."
+[CAM 13] -> [ACT] Madhavi sets the rice spoon on its serving rest, takes a roti from the tin and slips it onto Maansi’s plate.
+[CAM 13] -> [ACT] Maansi turns her gaze from Madhavi to the children. -> [DIAL] MAANSI: "Aur suno, tum logon se Chachi ki nakal toh jab chaaho karwa lo. Koi ye bhi bataayega ki aaj ki daal kaisi bani hai?"
+[CAM 14] Medium two-shot, 55 mm, down the line of bowls -> [ACT] Vinay tips his chin towards the emptied pot. -> [DIAL] VINAY: "Nikhil Babu? Aadhi degchi tumhari taraf gayi hai. Kuchh kahoge?"
+[CAM 14] -> [ACT] Nikhil slides his bowl closer. -> [DIAL] NIKHIL: "Itna toh main baahar paise dekar bhi nahin khaata. Maa, katori idhar kar dena zara." -> [AUDIO] steel bowl slides.
+[CAM 15] Medium two-shot, 50 mm, courtyard-side diagonal toward the kitchen doorway -> [ACT] Savitri and Madhavi catch each other’s eye. -> [DIAL] SAVITRI: "Ab badi achhi banaati hai. Pehle din ki daal yaad hai, bahu? Paani oopar tair raha tha, daal neeche baithi thi."
+[CAM 15] -> [DIAL] MADHAVI: "Aur aapne kaha tha, “Apne sasur ko mat dena abhi. Pehle mujhe sambhaal lene de.” Mere maayke mein toh Maa aanch ke paas bhi nahin phatakne deti thi."
+[CAM 15] -> [ACT] Savitri bursts out laughing. -> [ACT] Madhavi takes the dal ladle from its rest and quietly refills Nikhil’s bowl. -> [AUDIO] Savitri's open laugh.

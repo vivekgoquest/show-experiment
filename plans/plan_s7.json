@@ -1,0 +1,2786 @@
+{
+ "scene_block": "Scene 7 (draft-chiroshokha-r1-08): Madhavi's room, the mirror and the spectacles",
+ "scenes": [
+  {
+   "script_id": "draft-chiroshokha-r1-08",
+   "title": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+   "geography": {
+    "room": "Madhavi's room, upstairs in the Saxena house: a small bedroom, about 2.8 m wide and 3.4 m deep, with the camera on its open side",
+    "layout": "Camera side: every setup keeps Madhavi screen-left of Vinay and the door screen-right. SCREEN-LEFT WALL, from the camera outward: plain wall; Madhavi's tobacco-wood dressing table against the wall, with one wide top drawer under its dressing surface and an upright mirror (about 70 cm wide, its lower edge a hand's span above the surface, its top just above head height) standing on its back edge, facing straight across the room toward the screen-right wall; immediately beyond it, the treadle sewing-machine table, machine folded down under a flat wooden cover, standing with its short end against the wall so it juts about a metre into the room; above that end, a window in the screen-left wall gives soft daylight that falls sideways across the sewing table and the face of the mirror. FAR WALL (facing the camera in a front view): at left, a built-in wooden cupboard (almaari) set flush into the wall; right of centre, the open doorway to a dim landing, its single wooden door leaf open at about 90 degrees, standing out into the room on the right-hand side of the doorway. SCREEN-RIGHT WALL: plain pale grey, bare. CAMERA-SIDE WALL: plain pale grey, bare; seen only in reverse angles and in the mirror. Madhavi stands at the right-hand end of the dressing table, her right hip by the corner of the sewing table; Vinay stands on the far side of the sewing table, so the table and the tray on it lie between them; the doorway is one long step from Vinay's mark. Light: daylight only, from the window in the screen-left wall; it is side light on the mirror, the sewing table and anything held over the tray. Mirror rule: the mirror faces the doorway side of the room. From the camera's front-right mirror angle (CAM 44, 61) it shows Madhavi's own face, then the folded door leaf, then the right half of the doorway, and never the camera. From the screen-right side of the room (CAM 46, 50, 52, 53, 55, 57) it sits almost wholly behind Madhavi; the narrow strips beside her head show only plain wall and the back of her own head. Its lower edge is above the dressing surface, so the surface, its props and the tray are never reflected from standing height.",
+    "seats": {
+     "stand-M1": "standing mark, not a seat: in front of the right-hand end of the dressing table, about half a metre out from the screen-left wall, beside the corner of the sewing table (Madhavi, whole scene)",
+     "stand-V1": "standing mark, not a seat: on the far side of the sewing table from Madhavi, near its outer end, about a metre from her (Vinay, rows 100-129)",
+     "stand-D1": "standing mark, not a seat: the threshold of the open doorway, right of centre in the far wall",
+     "stand-D2": "standing mark, not a seat: one step inside the doorway, beside its right-hand jamb"
+    }
+   },
+   "setups": [
+    {
+     "cam": "44",
+     "shot": "Medium, 50 mm, mirror angle with open door reflected",
+     "frames": [
+      {
+       "n": 98,
+       "end_moment": "At the mirror, Madhavi has just pressed a black bindi on, slightly crooked, her right hand coming down; she has no spectacles on. In the mirror, Vinay has stopped in the open doorway holding a tray in both hands and taps the folded door leaf with his left elbow.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; right-centre of frame, near; her real body seen from behind her left shoulder, her face seen only in the mirror",
+         "pose": "standing, facing the mirror, right hand lowering from her forehead; eyes on Vinay's reflection"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "seen only in the mirror, at its right edge, on the threshold stand-D1 (the real doorway is out of frame right); far",
+         "pose": "standing in the doorway holding the tray level in both hands, left elbow out against the folded door leaf, looking toward her"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Inside the mirror, left to right: a sliver of the plain screen-right wall; then Madhavi's own face (three-quarter, bare eyes, towel-wrapped hair, the bindi just placed and slightly off-centre, right hand lowering); then a strip of the folded-back door leaf on the far wall; then, at the mirror's right edge beside her real head, the right half of the open doorway with Vinay standing on the threshold holding the tray, left elbow against the leaf. These are reflections of the same two people, not extra people. The camera is not reflected, and the dressing surface sits below the mirror's lower edge so nothing on it is reflected.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — not visible: hidden behind her body from this angle, and below the mirror's lower edge so not reflected"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — seen in the mirror"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "open, on the dressing surface in front of Madhavi, left of centre — visible at the bottom of frame, centre"
+        },
+        {
+         "prop": "tray",
+         "state": "held level in Vinay's two hands — seen only in the mirror, in Vinay's hands"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — seen only in the mirror, in Vinay's hands"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — seen only in the mirror, in Vinay's hands"
+        },
+        {
+         "prop": "banana slices",
+         "state": "eight round slices of one banana on a small steel plate on the tray — seen only in the mirror, in Vinay's hands"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "open door leaf",
+         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+        },
+        {
+         "prop": "open doorway",
+         "state": "seen only in the mirror; the landing beyond is dim"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": null
+      },
+      {
+       "n": 99,
+       "end_moment": "Madhavi, still facing the mirror, speaks to Vinay's reflection; in the mirror he stands in the doorway with the tray, elbow back at his side.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; right-centre of frame, near; real body from behind her left shoulder, face seen only in the mirror",
+         "pose": "standing, facing the mirror, talking to his reflection"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "seen only in the mirror, at its right edge, on the threshold stand-D1; far",
+         "pose": "standing in the doorway holding the tray in both hands, listening, looking toward her"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Same as row 98: a sliver of plain wall; her own reflected face (bare eyes, crooked bindi) looking toward the reflected doorway; the folded door leaf; Vinay on the threshold with the tray, both hands on it. Same two people only; no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — not visible: hidden behind her body from this angle, and below the mirror's lower edge so not reflected"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — seen in the mirror"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "open, on the dressing surface in front of Madhavi, left of centre — visible at the bottom of frame, centre"
+        },
+        {
+         "prop": "tray",
+         "state": "held level in Vinay's two hands — seen only in the mirror, in Vinay's hands"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — seen only in the mirror, in Vinay's hands"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — seen only in the mirror, in Vinay's hands"
+        },
+        {
+         "prop": "banana slices",
+         "state": "eight round slices of one banana on a small steel plate on the tray — seen only in the mirror, in Vinay's hands"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "open door leaf",
+         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+        },
+        {
+         "prop": "open doorway",
+         "state": "seen only in the mirror"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "45",
+     "shot": "Insert, 60 mm, side view at sewing-machine height",
+     "frames": [
+      {
+       "n": 100,
+       "end_moment": "Side-on at sewing-machine height: Vinay's hands have just set the tray down on the flat wooden cover; the milk glass, the bowl of flattened rice and the plate of banana slices all stand upright.",
+       "on_screen": [
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1, beyond the sewing table; only his hands, forearms and white kurta cuffs enter from frame right; face not in frame",
+         "pose": "both hands on the tray's two short sides, having just lowered it"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "Not in frame.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — not in frame (just past the left edge)"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "open, on the dressing surface in front of Madhavi, left of centre — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible, centre"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — visible, centre"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible, centre"
+        },
+        {
+         "prop": "banana slices",
+         "state": "eight round slices of one banana on a small steel plate on the tray — visible, centre"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles) — not in frame: only his hands are in this shot"
+        },
+        {
+         "prop": "window",
+         "state": "daylight in the top of frame, in the screen-left wall above the table"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": null
+      },
+      {
+       "n": 101,
+       "end_moment": "The tray rests on the cover; Vinay's hands are lifting off its rims while Madhavi speaks off screen.",
+       "on_screen": [
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1, beyond the sewing table; only his hands, forearms and white kurta cuffs enter from frame right; face not in frame",
+         "pose": "hands just lifting off the tray's rims"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "Not in frame.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — not in frame (just past the left edge)"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "open, on the dressing surface in front of Madhavi, left of centre — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible, centre"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — visible, centre"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible, centre"
+        },
+        {
+         "prop": "banana slices",
+         "state": "eight round slices of one banana on a small steel plate on the tray — visible, centre"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles) — not in frame: only his hands are in this shot"
+        },
+        {
+         "prop": "window",
+         "state": "daylight in the top of frame"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": false
+      }
+     ]
+    },
+    {
+     "cam": "46",
+     "shot": "Medium two-shot, 50 mm, sewing machine between the two",
+     "frames": [
+      {
+       "n": 102,
+       "end_moment": "Two-shot across the sewing table: Madhavi at left by the dressing table, Vinay at right beyond the table, the tray and window between them; Vinay has looked at the banana and back to her and speaks.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; left of frame, mid-ground",
+         "pose": "standing at the dressing table, turned to her right toward Vinay (right three-quarter), hands at her sides, listening"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right of frame, a little further than Madhavi, beyond the sewing table",
+         "pose": "standing upright, eyes back on Madhavi after a glance at the banana, speaking"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Almost wholly hidden behind Madhavi. A narrow strip just right of her head reflects the back of her own towel-wrapped head (the same Madhavi, not another person). No Vinay, no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — visible at frame left, on the dressing surface beside her right hip"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "open, on the dressing surface in front of Madhavi, left of centre — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible at the sewing table's outer end, centre"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — visible at the sewing table's outer end, centre"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible at the sewing table's outer end, centre"
+        },
+        {
+         "prop": "banana slices",
+         "state": "eight round slices of one banana on a small steel plate on the tray — visible at the sewing table's outer end, centre"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "window",
+         "state": "visible in the screen-left wall behind the table, between them; soft daylight"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 103,
+       "end_moment": "Same two-shot; Madhavi answers Vinay across the tray.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; left of frame, mid-ground",
+         "pose": "standing, turned toward Vinay, speaking"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right of frame, beyond the sewing table",
+         "pose": "standing upright, listening, looking at her"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Almost wholly hidden behind Madhavi. A narrow strip just right of her head reflects the back of her own towel-wrapped head (the same Madhavi, not another person). No Vinay, no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — visible at frame left, on the dressing surface beside her right hip"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "open, on the dressing surface in front of Madhavi, left of centre — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible at the sewing table's outer end, centre"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — visible at the sewing table's outer end, centre"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible at the sewing table's outer end, centre"
+        },
+        {
+         "prop": "banana slices",
+         "state": "eight round slices of one banana on a small steel plate on the tray — visible at the sewing table's outer end, centre"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "window",
+         "state": "visible between them; soft daylight"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "47",
+     "shot": "Medium close, 65 mm, held on Madhavi over Vinay's shoulder",
+     "frames": [
+      {
+       "n": 104,
+       "end_moment": "Medium close on Madhavi over Vinay's shoulder: the soft edge of his left shoulder and upper arm in white fills the right edge of frame, seen from behind, his face not shown; she looks down toward the tray as he speaks.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; centre-left of frame, mid-ground",
+         "pose": "standing, eyes down toward the tray at screen-right, a smile starting, listening"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right edge of frame, nearest, soft foreground: only his left shoulder and upper arm in the white kurta, seen from behind; face not in frame",
+         "pose": "standing with his back to camera, facing Madhavi, speaking; no part of his face in frame"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "A strip at frame right, between Madhavi and Vinay's foreground shoulder, reflects only the bare camera-side wall. Vinay stands beside the camera, not in front of the mirror, so it does not show him. No person, not the camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — not in frame"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "open, on the dressing surface in front of Madhavi, left of centre — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — below the bottom of frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — below the bottom of frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — below the bottom of frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "eight round slices of one banana on a small steel plate on the tray — below the bottom of frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "wall cupboard",
+         "state": "not in frame"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": false
+      },
+      {
+       "n": 105,
+       "end_moment": "Madhavi has laughed, taken one banana slice with her right hand and eaten it; she is still chewing, smiling. Vinay's shoulder stays soft at the right edge; he has looked aside, his face still not shown.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; centre-left of frame, mid-ground",
+         "pose": "standing, smiling, chewing, right hand lowering from her mouth"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right edge of frame, nearest, soft foreground: only his left shoulder and upper arm in the white kurta, seen from behind; face not in frame",
+         "pose": "standing with his back to camera, head turned aside out of frame; no part of his face in frame"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "A strip at frame right, between Madhavi and Vinay's foreground shoulder, reflects only the bare camera-side wall. Vinay stands beside the camera, not in front of the mirror, so it does not show him. No person, not the camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — not in frame"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "open, on the dressing surface in front of Madhavi, left of centre — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — below the bottom of frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — below the bottom of frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — below the bottom of frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices left on the plate (she has eaten one) — below the bottom of frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": null
+      }
+     ]
+    },
+    {
+     "cam": "48",
+     "shot": "Medium close, 65 mm, slightly off Vinay's eyeline",
+     "frames": [
+      {
+       "n": 106,
+       "end_moment": "Medium close on Vinay: having glanced at the plate missing one slice, he looks at Madhavi off frame left and speaks.",
+       "on_screen": [
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; centre, mid-ground (medium close)",
+         "pose": "standing, looking toward Madhavi off frame left, speaking"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "Not in frame.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — not in frame"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "open, on the dressing surface in front of Madhavi, left of centre — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — not in frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — not in frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices left on the plate (she has eaten one) — not in frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "wall cupboard",
+         "state": "its flush wooden doors in the far wall behind him"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 107,
+       "end_moment": "Vinay listens, eyes on Madhavi off frame left, as she answers off screen.",
+       "on_screen": [
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; centre, mid-ground",
+         "pose": "standing, listening, eyes toward screen-left"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "Not in frame.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — not in frame"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "open, on the dressing surface in front of Madhavi, left of centre — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — not in frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — not in frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices left on the plate (she has eaten one) — not in frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "wall cupboard",
+         "state": "flush wooden doors behind him"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": false
+      }
+     ]
+    },
+    {
+     "cam": "49",
+     "shot": "Medium, 55 mm, straight across the tray on Madhavi",
+     "frames": [
+      {
+       "n": 108,
+       "end_moment": "Straight across the tray: Madhavi's right fingertips have nudged the remaining banana slices to one side of the plate; Vinay's answering smile happens just off frame right.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; centre of frame, beyond the tray (tray in the near foreground)",
+         "pose": "standing, right arm reaching to the plate, fingertips resting by the slices she has pushed aside, small smile"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "Visible at frame right beyond her right shoulder: it reflects only the bare camera-side wall of the room. No person, not the camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — visible at frame right, on the dressing surface beside her right hip"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "open, on the dressing surface in front of Madhavi, left of centre — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible in the near foreground, right of centre"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — visible in the near foreground, right of centre"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible in the near foreground, right of centre"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — visible in the near foreground, right of centre"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": null
+      },
+      {
+       "n": 109,
+       "end_moment": "Madhavi has let the banana pieces lie and, hand withdrawn, speaks across the tray toward Vinay just off frame right.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; centre of frame, beyond the tray",
+         "pose": "standing, hands at her sides, looking across the tray at Vinay (screen-right), speaking"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "Visible at frame right: it reflects only the bare camera-side wall. No person, not the camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — visible at frame right, on the dressing surface beside her right hip"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "open, on the dressing surface in front of Madhavi, left of centre — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible in the near foreground, right of centre"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — visible in the near foreground, right of centre"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible in the near foreground, right of centre"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — visible in the near foreground, right of centre"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "50",
+     "shot": "Medium two-shot, 50 mm, level with the dressing table",
+     "frames": [
+      {
+       "n": 110,
+       "end_moment": "Low two-shot at dressing-table height: Vinay leans across the far side of the sewing table toward the dressing table and asks his question; Madhavi listens at left.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; left of frame, mid-ground",
+         "pose": "standing at the dressing table, turned toward Vinay, listening"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right of frame, beyond the sewing table",
+         "pose": "leaning forward over the far side of the sewing table toward the dressing table, hands near the tray, speaking"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Almost wholly hidden behind Madhavi. A sliver just left of her head reflects only the plain screen-right wall; a narrow strip just right of her head reflects the back of her own towel-wrapped head (the same Madhavi, not another person). No Vinay, no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — visible left of centre, on the dressing surface beside her right hip"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "open, on the dressing surface in front of Madhavi, left of centre — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible, right of centre"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — visible, right of centre"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible, right of centre"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — visible, right of centre"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "window",
+         "state": "visible above the table at right of centre; daylight"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 111,
+       "end_moment": "Same low two-shot; Madhavi answers, Vinay still leaning in.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; left of frame, mid-ground",
+         "pose": "standing, turned toward Vinay, speaking"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right of frame, beyond the sewing table",
+         "pose": "leaning in over the table, listening"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Almost wholly hidden behind Madhavi. A sliver just left of her head reflects only the plain screen-right wall; a narrow strip just right of her head reflects the back of her own towel-wrapped head (the same Madhavi, not another person). No Vinay, no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — visible left of centre, on the dressing surface beside her right hip"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "open, on the dressing surface in front of Madhavi, left of centre — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible, right of centre"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — visible, right of centre"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible, right of centre"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — visible, right of centre"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "window",
+         "state": "visible above the table; daylight"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 112,
+       "end_moment": "Madhavi has closed the bindi packet, put it in the top drawer and shut the drawer; her right hand is leaving the drawer handle. Vinay watches, still leaning in.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; left of frame, mid-ground",
+         "pose": "turned to the dressing table, right hand just leaving the handle of the shut drawer"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right of frame, beyond the sewing table",
+         "pose": "leaning in over the table, watching her"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Almost wholly hidden behind Madhavi. A sliver just left of her head reflects only the plain screen-right wall; a narrow strip just right of her head reflects the back of her own towel-wrapped head (the same Madhavi, not another person). No Vinay, no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — visible left of centre, on the dressing surface beside her right hip"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible, right of centre"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — visible, right of centre"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible, right of centre"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — visible, right of centre"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "dressing-table drawer",
+         "state": "shut, with the packet inside"
+        },
+        {
+         "prop": "window",
+         "state": "visible above the table; daylight"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": null
+      }
+     ]
+    },
+    {
+     "cam": "51",
+     "shot": "Close, 85 mm, fixed on Madhavi's face",
+     "frames": [
+      {
+       "n": 113,
+       "end_moment": "Close on Madhavi's face, three-quarter: eyes down on the drawer she has just shut, she speaks.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; centre, near (close on her face)",
+         "pose": "head bowed, eyes on the shut drawer below frame, speaking"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "Its edge, soft and out of focus at frame left: it reflects only plain pale wall and the edge of the folded door leaf at the room's far right corner. No person, not the camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — not visible (hidden behind her)"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — not in frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — not in frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — not in frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 114,
+       "end_moment": "Same close; Madhavi keeps her eyes on the drawer while Vinay speaks off screen.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; centre, near",
+         "pose": "head bowed, eyes on the drawer, listening"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "Its edge at frame left, out of focus: plain pale wall and the edge of the folded door leaf only. No person.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — not visible (hidden behind her)"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — not in frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — not in frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — not in frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": false
+      }
+     ]
+    },
+    {
+     "cam": "52",
+     "shot": "Medium two-shot, 55 mm, her profile and his hands",
+     "frames": [
+      {
+       "n": 115,
+       "end_moment": "Madhavi, in right profile, has turned to look at Vinay; he has met her eyes and pushed the tray a little further onto the sewing-machine cover, hands still on its far rim.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; left of frame, mid-ground",
+         "pose": "standing in right profile, head turned to Vinay"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right edge of frame, beyond the sewing table; his hands and forearms on the tray are clear, his face partly cut by the frame edge",
+         "pose": "leaning over the table, both hands on the tray's far rim, eyes on her"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Almost wholly hidden behind Madhavi. A sliver just left of her head reflects only the plain screen-right wall; a narrow strip just right of her head reflects the back of her own towel-wrapped head (the same Madhavi, not another person). No Vinay, no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — visible just right of her, on the dressing surface beside her right hip"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — visible, centre-right, under Vinay's hands"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — visible, centre-right, under Vinay's hands"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible, centre-right, under Vinay's hands"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — visible, centre-right, under Vinay's hands"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "window",
+         "state": "visible above the tray; daylight"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": null
+      },
+      {
+       "n": 116,
+       "end_moment": "Madhavi turns slightly away from Vinay's eyes toward the wall cupboard beyond him, speaking of Shekhar; his hands rest on the tray rim.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; left of frame, mid-ground",
+         "pose": "standing, head turned a little further right, past Vinay, toward the cupboard (off frame right), speaking"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right edge of frame, face partly cut",
+         "pose": "leaning on the far side of the table, hands resting on the tray rim, listening"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Almost wholly hidden behind Madhavi. A sliver just left of her head reflects only the plain screen-right wall; a narrow strip just right of her head reflects the back of her own towel-wrapped head (the same Madhavi, not another person). No Vinay, no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — visible just right of her, on the dressing surface beside her right hip"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — visible, centre-right, under Vinay's hands"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — visible, centre-right, under Vinay's hands"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible, centre-right, under Vinay's hands"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — visible, centre-right, under Vinay's hands"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "wall cupboard",
+         "state": "off frame right, in the far wall"
+        },
+        {
+         "prop": "window",
+         "state": "visible above the tray; daylight"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "53",
+     "shot": "Medium close, 65 mm, two faces on one plane",
+     "frames": [
+      {
+       "n": 117,
+       "end_moment": "Both faces side by side at the same distance: Vinay, leaning over the far side of the table, catches Madhavi's eye over the tray and speaks; the window glows between them.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; left of frame, mid-ground, same distance as Vinay",
+         "pose": "standing, face in right three-quarter, meeting his eyes"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right of frame, mid-ground, same distance as Madhavi",
+         "pose": "leaning in over the table, face in left three-quarter, catching her eye, speaking"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Almost wholly hidden behind Madhavi. A sliver just left of her head reflects only the plain screen-right wall; a narrow strip just right of her head reflects the back of her own towel-wrapped head (the same Madhavi, not another person). No Vinay, no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — not visible (the dressing surface is below the bottom of frame)"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — just below the bottom of frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — just below the bottom of frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — just below the bottom of frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — just below the bottom of frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "window",
+         "state": "in the background between their faces; daylight"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 118,
+       "end_moment": "Same framing; Madhavi answers him, faces still level.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; left of frame, mid-ground",
+         "pose": "standing, looking at Vinay, speaking"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right of frame, mid-ground",
+         "pose": "leaning in, listening, a smile"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Almost wholly hidden behind Madhavi. A sliver just left of her head reflects only the plain screen-right wall; a narrow strip just right of her head reflects the back of her own towel-wrapped head (the same Madhavi, not another person). No Vinay, no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "folded, lenses up, on the right-hand end of the dressing surface beside Madhavi's right hip; her right-eye lens carries a faint floury thumbprint; NOT on her face — not visible (the dressing surface is below the bottom of frame)"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — just below the bottom of frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — just below the bottom of frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — just below the bottom of frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — just below the bottom of frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "window",
+         "state": "in the background between them; daylight"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "54",
+     "shot": "Medium close, 85 mm, Vinay in three-quarter view with Madhavi visible at frame edge",
+     "frames": [
+      {
+       "n": 119,
+       "end_moment": "Madhavi laughs freely at frame edge; Vinay has picked her spectacles off the dressing surface with his left hand and holds them up toward the window light, peering over his own glasses.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; left edge of frame, near, soft; seen from behind her right shoulder (towel, cheek line)",
+         "pose": "standing, laughing, shoulders lifted"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; centre of frame, further, three-quarter view facing screen-left",
+         "pose": "leaning toward the dressing table's corner, her spectacles raised in his left hand toward the window at screen-left, peering at them over his own glasses"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Not in frame.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "in Vinay's left hand, raised toward the window light at his eye level; he peers at them over his own glasses — visible, centre, in his raised left hand"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — not visible (her face is turned away from camera and mirror)"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — hidden behind Madhavi"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — hidden behind Madhavi"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — hidden behind Madhavi"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — hidden behind Madhavi"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "wall cupboard",
+         "state": "flush wooden doors in the far wall behind Vinay"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": null
+      },
+      {
+       "n": 120,
+       "end_moment": "Vinay tilts the lens toward the daylight and asks if she can even see him clearly; the flour thumbprint shows on one lens.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; left edge of frame, near, soft, from behind her right shoulder",
+         "pose": "standing, smiling, watching the spectacles"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; centre, further, three-quarter facing screen-left",
+         "pose": "holding her spectacles up in his left hand, lens tilted toward the window light, speaking"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Not in frame.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "in Vinay's left hand, the smudged lens tilted toward the window daylight — visible, centre, in his raised left hand"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — not visible (her face is turned away from camera and mirror)"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — hidden behind Madhavi"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — hidden behind Madhavi"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — hidden behind Madhavi"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — hidden behind Madhavi"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "wall cupboard",
+         "state": "behind Vinay"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "55",
+     "shot": "Medium close, 65 mm, side view across both hands",
+     "frames": [
+      {
+       "n": 121,
+       "end_moment": "Side view at hand height: Vinay holds her spectacles up between their faces; Madhavi smiles at his blurred face behind the smudged lens and answers.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-bare",
+         "position": "stand-M1; left of frame, mid-ground, profile facing right",
+         "pose": "standing, smiling at the raised lens, speaking"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right of frame, mid-ground, profile facing left",
+         "pose": "leaning in, holding her spectacles up at face height in his left hand"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Almost wholly hidden behind Madhavi. A sliver just left of her head reflects only the plain screen-right wall; a narrow strip just right of her head reflects the back of her own towel-wrapped head (the same Madhavi, not another person). No Vinay, no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "in Vinay's left hand, held up at face height between their two faces; the smudged lens blurs his face for her — visible between them"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — visible at the bottom of frame between them"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — visible at the bottom of frame between them"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible at the bottom of frame between them"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — visible at the bottom of frame between them"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "window",
+         "state": "visible in the background between them; daylight"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 122,
+       "end_moment": "Vinay has polished the lenses with his handkerchief, pocketed it and handed the spectacles across; Madhavi has put them on with both hands and now looks straight at him through clean lenses.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; left of frame, mid-ground, profile facing right",
+         "pose": "standing, wearing her spectacles, both hands just lowering from the frame's arms, looking straight at Vinay"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right of frame, mid-ground, profile facing left",
+         "pose": "arms lowering from the open-handed hand-over, own glasses on, looking at her"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Almost wholly hidden behind Madhavi. A sliver just left of her head reflects only the plain screen-right wall; a narrow strip just right of her head reflects the back of her own towel-wrapped head (the same Madhavi, not another person). No Vinay, no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses just polished clean — visible on her face"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — visible at the bottom of frame between them"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — visible at the bottom of frame between them"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible at the bottom of frame between them"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — visible at the bottom of frame between them"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket, just used to polish her lenses and put back (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "window",
+         "state": "visible in the background between them; daylight"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": null
+      }
+     ]
+    },
+    {
+     "cam": "56",
+     "shot": "Close, 85 mm, on Madhavi through the corrected eyeline",
+     "frames": [
+      {
+       "n": 123,
+       "end_moment": "Close on Madhavi from near Vinay's eyeline: she looks straight at him through her clean spectacles and speaks.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; centre, near (close)",
+         "pose": "looking just off the lens toward screen-right (Vinay), speaking"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "A soft strip at frame right, beyond her right shoulder, reflects only the bare camera-side wall. No person, not the camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — visible on her face"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — not in frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — not in frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — not in frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 124,
+       "end_moment": "Same close; Madhavi listens as Vinay answers off screen.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; centre, near",
+         "pose": "looking toward screen-right at Vinay, listening"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "A soft strip at frame right, beyond her right shoulder, reflects only the bare camera-side wall. No person, not the camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — visible on her face"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — not in frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "clear glass, full of milk, upright on the tray — not in frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — not in frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": false
+      },
+      {
+       "n": 125,
+       "end_moment": "Same close; Madhavi's right hand has drawn the milk glass closer, her forearm reaching to the lower right of frame.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; centre, near",
+         "pose": "looking toward Vinay, right forearm reaching down to frame lower right, hand on the glass"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "A soft strip at frame right, beyond her right shoulder, reflects only the bare camera-side wall. No person, not the camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — visible on her face"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — not in frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full; Madhavi's right hand has just drawn it to the tray's near corner, closest to her — glass visible at the lower right edge of frame, under her hand"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — not in frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": null
+      }
+     ]
+    },
+    {
+     "cam": "57",
+     "shot": "Medium two-shot, 50 mm, sewing machine foreground",
+     "frames": [
+      {
+       "n": 126,
+       "end_moment": "Low two-shot with the sewing table's end in the foreground: Madhavi rests her right fingertips on the milk glass and speaks; Vinay stands beyond the table, the window between them.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; left of frame, mid-ground, beyond the table's near corner",
+         "pose": "standing in her spectacles, right fingertips on the glass, speaking"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right of frame, mid-ground, beyond the table",
+         "pose": "standing upright, listening"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Almost wholly hidden behind Madhavi. A sliver just left of her head reflects only the plain screen-right wall; a narrow strip just right of her head reflects the back of her own towel-wrapped head (the same Madhavi, not another person). No Vinay, no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — visible on her face"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — visible in the foreground, centre"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full, at the tray's near corner, Madhavi's right fingertips resting on it — visible in the foreground, centre"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible in the foreground, centre"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — visible in the foreground, centre"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "window",
+         "state": "in the background between them; daylight"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 127,
+       "end_moment": "Vinay has glanced down briefly and back up, and answers; Madhavi's fingertips stay on the glass.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; left of frame, mid-ground",
+         "pose": "fingertips on the glass, listening"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right of frame, mid-ground",
+         "pose": "standing upright, eyes back on her after a short downward glance, speaking"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Almost wholly hidden behind Madhavi. A sliver just left of her head reflects only the plain screen-right wall; a narrow strip just right of her head reflects the back of her own towel-wrapped head (the same Madhavi, not another person). No Vinay, no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — visible on her face"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — visible in the foreground, centre"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full, at the tray's near corner, Madhavi's right fingertips resting on it — visible in the foreground, centre"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible in the foreground, centre"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — visible in the foreground, centre"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "window",
+         "state": "between them; daylight"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 128,
+       "end_moment": "Madhavi replies; Vinay stands across the table from her.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; left of frame, mid-ground",
+         "pose": "fingertips on the glass, speaking"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; right of frame, mid-ground",
+         "pose": "standing upright, listening"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Almost wholly hidden behind Madhavi. A sliver just left of her head reflects only the plain screen-right wall; a narrow strip just right of her head reflects the back of her own towel-wrapped head (the same Madhavi, not another person). No Vinay, no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — visible on her face"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — visible in the foreground, centre"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full, at the tray's near corner, Madhavi's right fingertips resting on it — visible in the foreground, centre"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — visible in the foreground, centre"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — visible in the foreground, centre"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "window",
+         "state": "between them; daylight"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "58",
+     "shot": "Medium, 55 mm, fixed towards the threshold",
+     "frames": [
+      {
+       "n": 129,
+       "end_moment": "Looking toward the doorway past Madhavi's right shoulder: Vinay, by the sewing table, asks whether he should go and check.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; left edge of frame, near; seen from behind her right shoulder (towel, right arm of her spectacles)",
+         "pose": "standing, facing Vinay, hands at her sides"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-V1; centre-left, mid-ground, beyond the sewing table",
+         "pose": "standing upright facing her, speaking"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Not in frame.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — visible on her face"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — not visible (her face is turned away from camera and mirror)"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — hidden behind Madhavi"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full, standing alone at the tray's near corner — hidden behind Madhavi"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — hidden behind Madhavi"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — hidden behind Madhavi"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "open doorway",
+         "state": "right of centre in the far wall; the landing beyond is dim"
+        },
+        {
+         "prop": "open door leaf",
+         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+        },
+        {
+         "prop": "wall cupboard",
+         "state": "flush in the far wall behind Vinay"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 130,
+       "end_moment": "Vinay has turned to the doorway, taken a step to it and rests his right hand on its right-hand jamb; Madhavi watches from frame left.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; left edge of frame, near, from behind her right shoulder",
+         "pose": "standing, turned toward the doorway, watching him"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-D1 (in the doorway); right of centre, far",
+         "pose": "standing on the threshold facing out to the landing, back three-quarter to camera, right hand resting on the right-hand jamb"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Not in frame.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — visible on her face"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — not visible (her face is turned away from camera and mirror)"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — hidden behind Madhavi"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full, standing alone at the tray's near corner — hidden behind Madhavi"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — hidden behind Madhavi"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — hidden behind Madhavi"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "open doorway",
+         "state": "right of centre, Vinay in it"
+        },
+        {
+         "prop": "open door leaf",
+         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+        },
+        {
+         "prop": "wall cupboard",
+         "state": "flush in the far wall at left of centre"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": null
+      },
+      {
+       "n": 131,
+       "end_moment": "Madhavi calls Vinay back and asks about his white clothes; he has stopped in the doorway, right hand still on the jamb, head turned back toward her.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; left edge of frame, near, from behind her right shoulder",
+         "pose": "standing, turned toward the doorway, calling to him"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-D1; right of centre, far",
+         "pose": "stopped on the threshold, right hand on the right-hand jamb, head turned back over his left shoulder toward her"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Not in frame.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — visible on her face"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — not visible (her face is turned away from camera and mirror)"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — hidden behind Madhavi"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full, standing alone at the tray's near corner — hidden behind Madhavi"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — hidden behind Madhavi"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — hidden behind Madhavi"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "open doorway",
+         "state": "right of centre, Vinay in it"
+        },
+        {
+         "prop": "open door leaf",
+         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+        },
+        {
+         "prop": "wall cupboard",
+         "state": "flush in the far wall at left of centre"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "59",
+     "shot": "Close, 75 mm, low three-quarter angle on Vinay",
+     "frames": [
+      {
+       "n": 132,
+       "end_moment": "Low three-quarter close on Vinay: he has stepped one step back into the room, eyes down on his white sleeve, right hand held near the doorframe without touching it.",
+       "on_screen": [
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-D2; centre, close, seen from below",
+         "pose": "body turned toward the screen-left wall, head bowed to his left sleeve, right hand hovering by the right-hand jamb"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "Not in frame.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — with her, out of frame"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — not in frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full, standing alone at the tray's near corner — not in frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — not in frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "doorframe",
+         "state": "the right-hand jamb at frame right behind his right shoulder; the dim landing beyond"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": null
+      },
+      {
+       "n": 133,
+       "end_moment": "Same close; eyes still on the white sleeve, Vinay remembers the maroon kurta aloud.",
+       "on_screen": [
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-D2; centre, close, from below",
+         "pose": "eyes on his sleeve, speaking, right hand near the jamb"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "Not in frame.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — with her, out of frame"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — not in frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full, standing alone at the tray's near corner — not in frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — not in frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "doorframe",
+         "state": "right-hand jamb behind his right shoulder"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "60",
+     "shot": "Over-shoulder close, 85 mm, past Madhavi to Vinay",
+     "frames": [
+      {
+       "n": 134,
+       "end_moment": "Close on Vinay over Madhavi's shoulder: the soft edge of her right shoulder and towel-wrapped hair fills the left edge of frame, seen from behind, her face not shown; she asks 'Toh?'; his eyes are still on his sleeve.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; left edge of frame, nearest, soft foreground: only her right shoulder in the grey sari and the edge of the towel round her hair, seen from behind; face not in frame",
+         "pose": "standing with her back to camera, facing Vinay, speaking; no part of her face in frame"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-D2; centre-right, close, beyond Madhavi's shoulder",
+         "pose": "standing beside the doorway, eyes still down on his sleeve, right hand near the jamb"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Not in frame (behind the camera).",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — with her, out of frame"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — not in frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full, standing alone at the tray's near corner — not in frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — not in frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "doorframe",
+         "state": "right-hand jamb and the dim landing behind him"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": false
+      },
+      {
+       "n": 135,
+       "end_moment": "Vinay has lifted his eyes toward Madhavi and answers softly; his right hand rests on the doorframe. Her shoulder stays soft at the left edge.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; left edge of frame, nearest, soft foreground: only her right shoulder in the grey sari and the edge of the towel round her hair, seen from behind; face not in frame",
+         "pose": "standing with her back to camera, facing Vinay, still; no part of her face in frame"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-D2; centre-right, close, beyond Madhavi's shoulder",
+         "pose": "looking toward Madhavi off frame left, speaking softly, right hand resting on the right-hand jamb"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Not in frame (behind the camera).",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — with her, out of frame"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — not in frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full, standing alone at the tray's near corner — not in frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — not in frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "doorframe",
+         "state": "right-hand jamb, his right hand on it"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 136,
+       "end_moment": "A chair scrapes downstairs; Vinay has taken his right hand off the doorframe. Madhavi's shoulder stays soft at the left edge.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; left edge of frame, nearest, soft foreground: only her right shoulder in the grey sari and the edge of the towel round her hair, seen from behind; face not in frame",
+         "pose": "standing with her back to camera, facing Vinay, still; no part of her face in frame"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "stand-D2; centre-right, close, beyond Madhavi's shoulder",
+         "pose": "standing, right hand lowered to his side, attention drawn downstairs"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Not in frame (behind the camera).",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — with her, out of frame"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — not in frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full, standing alone at the tray's near corner — not in frame"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — not in frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "doorframe",
+         "state": "right-hand jamb, now untouched"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": null
+      }
+     ]
+    },
+    {
+     "cam": "61",
+     "shot": "Medium mirror shot, 55 mm, Madhavi and reflected doorway, Vinay initially at threshold",
+     "frames": [
+      {
+       "n": 137,
+       "end_moment": "Mirror shot: Vinay, back on the threshold, says he will check downstairs and tells her to drink the milk; Madhavi has turned toward the doorway to watch him.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; right-centre of frame, near; real body seen from behind",
+         "pose": "standing, turned toward the real doorway off frame right, watching Vinay"
+        },
+        {
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "seen only in the mirror, at its right edge, on the threshold stand-D1 (the real doorway is out of frame right); far",
+         "pose": "half-turned back toward the room, hands at his sides, speaking"
+        }
+       ],
+       "head_count": 2,
+       "empty_seats_visible": [],
+       "mirror_shows": "Inside the mirror, left to right: a sliver of the plain screen-right wall; then the back of Madhavi's own towel-wrapped head and her left shoulder, with the left arm of her spectacles at her ear (she has turned away from the mirror); then the folded door leaf on the far wall; then, at the mirror's right edge, the open doorway with Vinay on the threshold, half-turned toward her. Same two people only; the camera is not reflected.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — visible on her face"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, slightly off-centre toward her left brow (crooked) — not visible (her face is turned away from camera and mirror)"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — not in frame and not reflected"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full, standing alone at the tray's near corner — not in frame and not reflected"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame and not reflected"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — not in frame and not reflected"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "Vinay's own glasses",
+         "state": "on his face (clear-lens rectangular spectacles)"
+        },
+        {
+         "prop": "open door leaf",
+         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+        },
+        {
+         "prop": "open doorway",
+         "state": "seen only in the mirror, Vinay in it"
+        }
+       ],
+       "speaker": "VINAY",
+       "speaker_on_screen": true
+      },
+      {
+       "n": 138,
+       "end_moment": "Vinay has gone. Madhavi held her gaze on the empty doorway, turned back to the mirror, saw the crooked bindi through her glasses and, smiling, has just straightened it.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; right-centre of frame, near; real body from behind her left shoulder, face seen in the mirror",
+         "pose": "standing, facing the mirror, smiling, right fingertip just leaving the now-centred bindi"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "Inside the mirror, left to right: a sliver of the plain screen-right wall; then Madhavi's own face, three-quarter, smiling, wearing her black spectacles, the bindi now straight and centred, right fingertip just leaving it; then the folded door leaf; then the empty open doorway at the mirror's right edge with the dim landing beyond. No one else; the camera is not reflected.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — visible on her face"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, now straightened and centred — seen in the mirror"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — not in frame and not reflected"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full, standing alone at the tray's near corner — not in frame and not reflected"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame and not reflected"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — not in frame and not reflected"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "open door leaf",
+         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+        },
+        {
+         "prop": "open doorway",
+         "state": "seen only in the mirror, empty"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": null
+      },
+      {
+       "n": 139,
+       "end_moment": "Madhavi, facing the mirror, says to herself what a man he is; the doorway in the mirror stays empty.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; right-centre of frame, near; real body from behind her left shoulder, face seen in the mirror",
+         "pose": "standing, facing the mirror, smiling, speaking"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "A sliver of plain wall; her own reflected face in spectacles with the straight bindi, speaking; the folded door leaf; the empty doorway. No one else; no camera.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — visible on her face"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, now straightened and centred — seen in the mirror"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — not in frame and not reflected"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "full, standing alone at the tray's near corner — not in frame and not reflected"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — not in frame and not reflected"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — not in frame and not reflected"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        },
+        {
+         "prop": "open door leaf",
+         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+        },
+        {
+         "prop": "open doorway",
+         "state": "seen only in the mirror, empty"
+        }
+       ],
+       "speaker": "MADHAVI",
+       "speaker_on_screen": true
+      }
+     ]
+    },
+    {
+     "cam": "62",
+     "shot": "Close, 75 mm, side light through glass",
+     "frames": [
+      {
+       "n": 140,
+       "end_moment": "Close in side light: Madhavi, turned toward the window and the sewing table, lifts the glass in her right hand and drinks; daylight from frame right shines through the milk glass.",
+       "on_screen": [
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-bath-specs",
+         "position": "stand-M1; centre, near (close)",
+         "pose": "right profile to camera, turned toward the window, drinking from the glass in her right hand"
+        }
+       ],
+       "head_count": 1,
+       "empty_seats_visible": [],
+       "mirror_shows": "Its edge, out of focus at frame right behind her shoulder: it reflects only the bare camera-side wall. No person.",
+       "props": [
+        {
+         "prop": "Madhavi's spectacles (her only pair)",
+         "state": "on Madhavi's face, lenses clean — visible on her face"
+        },
+        {
+         "prop": "bindi",
+         "state": "black bindi on her forehead, now straightened and centred — visible"
+        },
+        {
+         "prop": "bindi packet",
+         "state": "closed and put away inside the top drawer of the dressing table, drawer shut — not visible"
+        },
+        {
+         "prop": "tray",
+         "state": "pushed a little further onto the cover, now centred on it — below the bottom of frame"
+        },
+        {
+         "prop": "glass of milk",
+         "state": "lifted in Madhavi's right hand to her lips; she is drinking, milk level a little lower — visible at her lips, lit through by the window light from frame right"
+        },
+        {
+         "prop": "bowl of flattened rice",
+         "state": "untouched, upright on the tray — below the bottom of frame"
+        },
+        {
+         "prop": "banana slices",
+         "state": "seven slices, nudged together to one side of the plate — below the bottom of frame"
+        },
+        {
+         "prop": "handkerchief",
+         "state": "Vinay's own white handkerchief, folded in his right kurta pocket (not seen)"
+        }
+       ],
+       "speaker": null,
+       "speaker_on_screen": null
+      }
+     ]
+    }
+   ],
+   "assumptions": [
+    "Head count: each distinct person seen in the frame counts once, whether seen directly, partly (hands only, shoulder from behind) or only as a mirror reflection. A person seen both directly and in the mirror is one person; the reflection is never an extra person.",
+    "There is no chair, stool or bed in the playing area; both people stand throughout. The 'seats' entries are standing marks only, so no frame lists an empty seat.",
+    "Geography the script leaves open: the sewing table juts out from the screen-left wall (short end to the wall) so it can stand 'between the two' and the camera can look 'straight across the tray' without crossing the line; the cupboard is set flush into the far wall's left side, just past Vinay's shoulder from Madhavi, so her turn to it is 'slight'; the window is above the sewing table so Vinay can raise the lenses to it without stepping in front of the mirror.",
+    "The open door leaf is folded flat against the far wall to the right of the doorway. At row 98, facing into the room from the threshold, Vinay taps it with his LEFT elbow. His right hand later uses the doorway's RIGHT-hand jamb.",
+    "Camera placements, each chosen and checked with a plan-view ray test. In that test only heads block the view at mirror height, and the camera with its operator counts as an object that could be reflected; no setup shows the camera. CAM 44 and 61: near the camera-side wall toward the room's right, behind Madhavi's left shoulder, aimed back-left at the mirror. CAM 45: low, mid-room, side-on to the sewing table's outer end. CAM 46: from the screen-right side, square to the table's end. CAM 47: just behind Vinay's left shoulder, which is the soft right edge of frame. CAM 48: beside Madhavi's right shoulder, looking across the table at Vinay. CAM 49: at tray height beside Vinay, who is just off frame right. CAM 50: low, at dressing-table height, from the screen-right side. CAM 51: front-right, on her face's left three-quarter. CAM 52: from the screen-right side, level with the sewing table, on her right profile, with Vinay's hands on the tray at right. CAM 53 and 55: from the screen-right wall, square to the pair. CAM 54: behind Madhavi's right shoulder from the camera wall. CAM 56: at Vinay's eye height just to his left. CAM 57: low, by the table's outer end. CAM 58: on the camera-side wall, looking past Madhavi's right shoulder to the doorway. CAM 59: low, mid-room. CAM 60: just behind Madhavi's right shoulder, which is the soft left edge of frame. CAM 62: from beyond the table's outer end.",
+    "Mirror: about 70 cm wide, lower edge a hand's span above the dressing surface. From these camera heights it never reflects the dressing surface, the bindi packet, the spectacles lying there, or the tray on the sewing table. So the folded spectacles in rows 98-99 appear only where they really lie, hidden behind Madhavi's body.",
+    "Over-shoulder against O.S. (script supervisor's ruling): CAM 47 is 'held on Madhavi over Vinay's shoulder' and CAM 60 is 'Over-shoulder close, past Madhavi to Vinay'. The camera line puts the shoulder in frame; '(O.S.)' on rows 104 and 134 means the speaker's face is not seen. So Vinay's left shoulder is the soft right edge of rows 104-105 and Madhavi's right shoulder is the soft left edge of rows 134-136; each is listed on screen as 'face not in frame' and counted, and neither is reflected in the mirror.",
+    "CAM 49 is a single on Madhavi across the tray; Vinay stands just off frame right, so his 'smiles back' in row 108 is not drawn.",
+    "CAM 58 'fixed towards the threshold' keeps Madhavi at the left edge, seen from behind her right shoulder, in all three rows, because she speaks on screen in row 131.",
+    "Tray contents (the script names them, the containers are my choice): a small rectangular steel tray holding a clear glass tumbler of milk (clear so light shows through it in CAM 62), a small steel bowl of flattened rice, and one banana cut into eight round slices on a small steel plate. One slice is eaten in row 105, leaving seven.",
+    "Bindi: placed slightly off-centre toward her left brow in row 98 (the script later calls it crooked); it stays so in every frame and every reflection until row 138, when she straightens and centres it.",
+    "Spectacles ledger (her only pair): folded on the right-hand end of the dressing surface through row 118; in Vinay's left hand in rows 119-121; on her face from row 122 to the end. The script's thumbprint ('aate ka angootha') is placed on her right-eye lens until he polishes it in row 122. Madhavi's look is madhavi-bath-bare through row 121 and madhavi-bath-specs from row 122. Vinay wears his own glasses in every frame he appears in.",
+    "Vinay leans in over the far side of the sewing table from row 110 ('leans towards the dressing table') through the hand-over in row 122. That keeps the spectacles at the dressing surface's corner within his reach. He stands upright again from row 123.",
+    "Movements between rows that the cuts hide: Vinay walks from the threshold to stand-V1 between rows 99 and 100; he steps from stand-D2 back onto the threshold between 136 and 137. Madhavi never leaves stand-M1; she only turns.",
+    "Glass: drawn to the tray's near corner in row 125; her fingertips rest on it in rows 126-128; it then stands full and alone until she lifts it in row 140. Milk stays in the glass until the last shot.",
+    "Doorframe hand: right hand on the right-hand jamb in rows 130-131; near it but not touching in rows 132-134 ('within reach'); resting on it in row 135; off in row 136.",
+    "Row 140: to lift the glass from the tray she turns toward the sewing table and window, so the camera sees her right profile and the window light passes through the glass from frame right.",
+    "Speaker fields come from the script's dialogue. Where a row has no dialogue, speaker and speaker_on_screen are null. In row 137 Vinay is 'on screen' only as a mirror reflection."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "_how": "Higgsfield job ids. Pass one as a reference image (role image_references) to Seedream 5.5. Previews of each are in this folder by the same name.",
+ "faces": {
+  "MADHAVI": "3ad89007-89bd-4145-83fb-9623f93d7d72",
+  "MADHAVI_BATH": "7264e2ac-9482-4ba3-9d5f-5c1e89aa6c26",
+  "VINAY": "f09c6e60-b48f-40e9-a1cd-72ff2fed8a09",
+  "SAVITRI": "2fd11f3d-4c46-4033-ab97-1ed3c3da707d",
+  "REENA": "329342e3-031f-47ce-b3cf-acbd8a3549ce",
+  "NIKHIL": "c28f036a-5f53-4259-9903-b2a75b499d54",
+  "KABIR": "f61ec472-a050-439f-8da8-53758980be8c",
+  "MEETHI": "9306a4ea-325e-43a4-980e-ef0bab72ae72",
+  "MAANSI": "507d57e4-a9d4-483d-8d3c-c2f640f38adf",
+  "VIMLA": "5d4c73bb-fca6-4eb8-b3bc-1f7aae29fe85",
+  "GOPAL": "4c9f3728-9a29-4e61-9989-8c57bf50bc77",
+  "AVINASH": "3e082b0b-abe3-4671-8c65-fba4e532151e",
+  "RASHMI": "d3bdfb87-5a0d-49ab-9ca1-eed3292ccc6c",
+  "VARSHA'S MOTHER": "f80d2590-37ae-4e4b-af69-c882dab2aa9b",
+  "VARSHA'S FATHER": "c7b28764-ac30-422a-87d2-c8ea86aa2129",
+  "TAUJI": "2985f2e6-3aec-4ada-96fb-1fa906b6bfa2",
+  "TAIJI": "ecb01f87-534c-4d01-9d18-49a8f8636ed8"
+ },
+ "looks": {
+  "madhavi-lunch": {
+   "who": "MADHAVI",
+   "scenes": [
+    "02",
+    "05",
+    "06"
+   ],
+   "wear": "grey cotton sari, hair in a low bun, dark-framed rectangular spectacles with clear lenses, a small black bindi",
+   "job": "33640f11-4f7f-471e-8f80-b9f09e260fbc"
+  },
+  "madhavi-bath-bare": {
+   "who": "MADHAVI",
+   "scenes": [
+    "08 before the CAM 55 handover"
+   ],
+   "wear": "clean grey sari, damp hair wrapped in a towel, no spectacles (bare eyes), a small black bindi",
+   "job": "7d62d123-d7c2-4da1-a3ff-34933d15710f"
+  },
+  "madhavi-bath-specs": {
+   "who": "MADHAVI",
+   "scenes": [
+    "08 from the CAM 55 handover on"
+   ],
+   "wear": "clean grey sari, damp hair wrapped in a towel, black rectangular spectacles on, a small black bindi",
+   "job": "61c459bc-4097-49aa-bffd-e019c80bd886"
+  },
+  "madhavi-four": {
+   "who": "MADHAVI",
+   "scenes": [
+    "09"
+   ],
+   "wear": "clean grey sari, dry hair in a low bun, black rectangular spectacles, a straight small black bindi",
+   "job": "90c0df67-509b-4d85-a35c-0954d20d613f"
+  },
+  "vinay": {
+   "who": "VINAY",
+   "scenes": [
+    "02",
+    "05",
+    "06",
+    "08",
+    "09"
+   ],
+   "wear": "white cotton kurta and white pyjama, salt-and-pepper beard, rectangular spectacles with clear lenses",
+   "job": "b7fb0ac7-76de-4a74-abda-cd84798b4349"
+  },
+  "savitri": {
+   "who": "SAVITRI",
+   "scenes": [
+    "02",
+    "05",
+    "06",
+    "09"
+   ],
+   "wear": "pale sage sari, silver hair with a centre parting in a low knot",
+   "job": "35a8ff5b-5133-41ba-b82c-3f6bc9d42d49"
+  },
+  "reena-lunch": {
+   "who": "REENA",
+   "scenes": [
+    "02",
+    "05"
+   ],
+   "wear": "mustard blouse, indigo printed sari",
+   "job": "3ac92323-8def-432c-ad5b-af0c20227a36"
+  },
+  "reena-four": {
+   "who": "REENA",
+   "scenes": [
+    "09"
+   ],
+   "wear": "pink sari",
+   "job": "44bc14c2-dc5f-4414-be59-d71331e32fcf"
+  },
+  "nikhil-lunch": {
+   "who": "NIKHIL",
+   "scenes": [
+    "02",
+    "05"
+   ],
+   "wear": "mustard polo shirt, spectacles, short beard",
+   "job": "8e82957e-0272-4029-a19b-4e5115044a9b"
+  },
+  "nikhil-four": {
+   "who": "NIKHIL",
+   "scenes": [
+    "09"
+   ],
+   "wear": "blue kurta, short beard, spectacles",
+   "job": "6bc391dc-a066-4a4d-ba36-646d8e16b669"
+  },
+  "kabir-lunch": {
+   "who": "KABIR",
+   "scenes": [
+    "02",
+    "05"
+   ],
+   "wear": "broad-striped casual shirt, tousled hair",
+   "job": "d22b2d50-fb74-4bb9-a87d-2861c798705d"
+  },
+  "kabir-four": {
+   "who": "KABIR",
+   "scenes": [
+    "09"
+   ],
+   "wear": "green checked shirt, tousled hair",
+   "job": "03fe4783-d494-4d7a-8825-fb442574cac9"
+  },
+  "meethi": {
+   "who": "MEETHI",
+   "scenes": [
+    "02",
+    "05"
+   ],
+   "wear": "turquoise kurti, shoulder-length wavy hair",
+   "job": "2182413e-262d-4f14-a66d-15cb47ffff3b"
+  },
+  "maansi": {
+   "who": "MAANSI",
+   "scenes": [
+    "02",
+    "05",
+    "06",
+    "09"
+   ],
+   "wear": "white floral kurta, dark-framed spectacles with clear lenses",
+   "job": "153d6620-f5a6-454e-9f7d-fe31c5564567"
+  },
+  "vimla": {
+   "who": "VIMLA",
+   "scenes": [
+    "04",
+    "09"
+   ],
+   "wear": "blue sari, spectacles",
+   "job": "bf11ae19-ecc7-4613-aa99-f3d2f19d490d"
+  },
+  "gopal": {
+   "who": "GOPAL",
+   "scenes": [
+    "04",
+    "09"
+   ],
+   "wear": "pale rose shirt, wire-rimmed spectacles",
+   "job": "bd06acd9-87b4-4e6f-a550-51f8c5d37f1d"
+  },
+  "avinash": {
+   "who": "AVINASH",
+   "scenes": [
+    "04"
+   ],
+   "wear": "small-print kurta, square spectacles",
+   "job": "dd521192-a0e1-4431-a3e8-f6a6331828db"
+  },
+  "rashmi": {
+   "who": "RASHMI",
+   "scenes": [
+    "04"
+   ],
+   "wear": "cream printed sari, brick-red blouse",
+   "job": "dc6fb1e6-8ef4-4906-85df-5af80f4e1a92"
+  },
+  "varsha-mother": {
+   "who": "VARSHA'S MOTHER",
+   "scenes": [
+    "09"
+   ],
+   "wear": "deep blue sari, small gold earrings",
+   "job": "9228cb10-c6b5-48cd-93ed-25ad290f156c"
+  },
+  "varsha-father": {
+   "who": "VARSHA'S FATHER",
+   "scenes": [
+    "09"
+   ],
+   "wear": "ivory printed kurta, moustache, black-framed spectacles with clear lenses",
+   "job": "c328b8ca-b174-4d93-9216-1f51320f14a9"
+  },
+  "tauji": {
+   "who": "TAUJI",
+   "scenes": [
+    "09"
+   ],
+   "wear": "dusty rose kurta, rimless spectacles",
+   "job": "a6c08a63-da95-49b6-a3a0-419abc59f3c8"
+  },
+  "taiji": {
+   "who": "TAIJI",
+   "scenes": [
+    "09"
+   ],
+   "wear": "cream-and-burgundy sari, hair in a bun",
+   "job": "21da7b63-7c4b-4aae-925f-d89d676a2089"
+  }
+ },
+ "plates": {
+  "chowk-front": "6a2e5431-2ae2-4f41-8f1f-7894dae565fe",
+  "chowk-reverse": "e9da4079-603d-4630-bc48-f390ab2dc5c1",
+  "madhavi-front": "a7e30f40-6227-4e68-b333-063bd483ddce",
+  "madhavi-mirror": "c5e962ea-069d-4fcb-a5bb-bd88a3dbdd3b",
+  "lane": "3add3677-34dc-4083-80c3-31624259d01a",
+  "chowk-exterior": "32a62972-872f-4380-b4fb-dac51bb00848",
+  "courtyard": "6bf1475f-2ea3-416f-8fa9-fc4cbd028fef"
+ },
+ "props": {
+  "tray": "1caceecf-3999-454e-9507-697d69f2ed63",
+  "spectacles": "8a39fbc0-71bc-44e6-b9c5-0d6d055d9b70",
+  "roti tin": "313970a5-f208-4810-b6b5-5355908004bc",
+  "nafees": "682c644c-fdab-45ad-a907-5a4ca8d2b5ae",
+  "ladle": "0c6894cc-91eb-4304-ab1e-94788aba1681",
+  "kachori": "63cfcad1-3234-44ef-bd77-1ce3e2dd990a",
+  "savitri's dal": "1800aa4c-332f-42cd-9997-f064483d63c9",
+  "bell": "faec0807-0bfa-4717-a995-b0dc342ef6bc"
+ }
+}

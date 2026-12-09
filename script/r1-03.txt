@@ -1,0 +1,18 @@
+[INTENT]
+Create a brief naturalistic exterior transition to Madhavi’s parents’ home in Chowk, where open green shutters and the sound of a meal inside establish a parallel household during the same Lucknow afternoon.
+
+[LOGIC]
+This is a separate house in Chowk at the same time as the first lunch. Keep the upper shutters open; the kitchen noise originates inside. Spoken language: Hindi. No subtitles.
+
+[AESTHETIC]
+Medium: Naturalistic single-camera family drama, 16:9.
+Palette: shutter green, terracotta, ochre.
+Lighting: afternoon side light on the upper storey.
+Location: Chowk, Lucknow. Upper-storey wooden window looking onto a narrower side lane.
+Audio: a single ladle against a bowl.
+
+[OPENING]
+Wide, 40 mm, low street angle on upper storey. Two green shutters stand open above a quiet lane. The room beyond is in shadow.
+
+[EXECUTION]
+[CAM 16] Wide, 40 mm, low street angle on upper storey -> [FOCUS] Keep the open green shutters sharp; the interior remains unreadable. -> [AUDIO] ladle against a steel bowl.
