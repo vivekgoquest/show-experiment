@@ -1,68 +1,86 @@
 # Components of the production page
 
-The page's structure is locked (see AGENTS.md). Change only what is listed here: replace a picture file with a new one
-of the same name and format, or edit a text field in `docs/data.json`. Never add, remove or rename a character, scene,
-frame, place, prop or picture. `python3 tools/page_lock.py check` must pass before you push.
+The page's structure is locked (see AGENTS.md §7). Change only what is listed here: replace a picture file with a new one
+of the same name, format and size, or edit a text field in `docs/data.json`. Never add, remove or rename a character, scene,
+frame, place, prop, picture or file. `python3 tools/page_lock.py check` must pass before you save.
+
+## Picture sizes (keep them)
+
+| Kind | File name | Size (px) |
+|---|---|---|
+| Casting face | `img/face-<slug>.jpg` | 524 × 700 |
+| Scene costume look | `img/look-<look id>.jpg` | 389 × 520 |
+| Place | `img/place-<name>.jpg` | 1400 × 790 |
+| Prop | `img/prop-<name>.jpg` | 900 × 673 |
+| Storyboard frame | `img/sb-<NNN>.jpg` | 1600 wide, with the dialogue strip from `tools/caption.py` |
+
+## Text fields
+
+| Where | Editable | Locked (from the script or the page's structure) |
+|---|---|---|
+| `cast[]` (16 characters) | `who`, `wants`, `manner`, `card`, `revised` (true when the face was revised); `facts` and `wardrobe` (lines may be added or removed) | `name`, `slug`, `face` (file name) |
+| `scenes[]` (9) | `intent`, `logic`, `aes` | `id`, `title` |
+| `scene_blocks[<title>]` | the auteur script blocks (text) | the titles |
+| `places[]`, `props[]` | `scenes`, `use` | `name`, `img` |
+| `board[]` (169 frames) | `shot`, `auteur`; the words of each dialogue line (`dial[].line`) | `n`, `scene`, `cam`, `people` (who is in the frame), `img`; each dialogue line's `speaker` and `os` (off screen), and the number of lines |
+
+A page picture is separate from the generation references in `references/`. If a new face should also be used for future
+drawings, add its Higgsfield job id to `references/registry.json` too.
 
 ## Casting: 16 characters (fixed)
 
-| Character | Face picture | Text fields in `data.json` → `cast` |
-|---|---|---|
-| Madhavi | `docs/img/face-madhavi.jpg` | who, wants, manner, wardrobe, facts, card |
-| Vinay | `docs/img/face-vinay.jpg` | who, wants, manner, wardrobe, facts, card |
-| Savitri | `docs/img/face-savitri.jpg` | who, wants, manner, wardrobe, facts, card |
-| Reena | `docs/img/face-reena.jpg` | who, wants, manner, wardrobe, facts, card |
-| Nikhil | `docs/img/face-nikhil.jpg` | who, wants, manner, wardrobe, facts, card |
-| Kabir | `docs/img/face-kabir.jpg` | who, wants, manner, wardrobe, facts, card |
-| Meethi | `docs/img/face-meethi.jpg` | who, wants, manner, wardrobe, facts, card |
-| Maansi | `docs/img/face-maansi.jpg` | who, wants, manner, wardrobe, facts, card |
-| Vimla | `docs/img/face-vimla.jpg` | who, wants, manner, wardrobe, facts, card |
-| Gopal | `docs/img/face-gopal.jpg` | who, wants, manner, wardrobe, facts, card |
-| Avinash | `docs/img/face-avinash.jpg` | who, wants, manner, wardrobe, facts, card |
-| Rashmi | `docs/img/face-rashmi.jpg` | who, wants, manner, wardrobe, facts, card |
-| Varsha Ki Maa | `docs/img/face-varsha-ki-maa.jpg` | who, wants, manner, wardrobe, facts, card |
-| Varsha Ke Papa | `docs/img/face-varsha-ke-papa.jpg` | who, wants, manner, wardrobe, facts, card |
-| Tauji | `docs/img/face-tauji.jpg` | who, wants, manner, wardrobe, facts, card |
-| Taiji | `docs/img/face-taiji.jpg` | who, wants, manner, wardrobe, facts, card |
+| Character | Face picture |
+|---|---|
+| Madhavi | `docs/img/face-madhavi.jpg` |
+| Vinay | `docs/img/face-vinay.jpg` |
+| Savitri | `docs/img/face-savitri.jpg` |
+| Reena | `docs/img/face-reena.jpg` |
+| Nikhil | `docs/img/face-nikhil.jpg` |
+| Kabir | `docs/img/face-kabir.jpg` |
+| Meethi | `docs/img/face-meethi.jpg` |
+| Maansi | `docs/img/face-maansi.jpg` |
+| Vimla | `docs/img/face-vimla.jpg` |
+| Gopal | `docs/img/face-gopal.jpg` |
+| Avinash | `docs/img/face-avinash.jpg` |
+| Rashmi | `docs/img/face-rashmi.jpg` |
+| Varsha Ki Maa | `docs/img/face-varsha-ki-maa.jpg` |
+| Varsha Ke Papa | `docs/img/face-varsha-ke-papa.jpg` |
+| Tauji | `docs/img/face-tauji.jpg` |
+| Taiji | `docs/img/face-taiji.jpg` |
 
 ## Places
 
-| Place | Picture | Text |
-|---|---|---|
-| Saxena dining room | `docs/img/place-saxena-dining_a.jpg` | scenes |
-| Saxena dining room, towards the courtyard | `docs/img/place-saxena-dining_b.jpg` | scenes |
-| Parents' dining room, Chowk | `docs/img/place-chowk-dining_a.jpg` | scenes |
-| Parents' dining room, window side | `docs/img/place-chowk-dining_b.jpg` | scenes |
-| Madhavi's room: mirror and door | `docs/img/place-madhavi-room_a.jpg` | scenes |
-| Madhavi's room, wide | `docs/img/place-madhavi-room_b.jpg` | scenes |
-| Saxena sitting room | `docs/img/place-sitting-room_a.jpg` | scenes |
-| Sitting room, towards the street door | `docs/img/place-sitting-room_b.jpg` | scenes |
-| The lane near Aminabad | `docs/img/place-lane.jpg` | scenes |
-| Parents' house from the lane, Chowk | `docs/img/place-chowk-exterior.jpg` | scenes |
-| Saxena courtyard | `docs/img/place-courtyard.jpg` | scenes |
+| Place | Picture |
+|---|---|
+| Saxena dining room | `docs/img/place-saxena-dining_a.jpg` |
+| Saxena dining room, towards the courtyard | `docs/img/place-saxena-dining_b.jpg` |
+| Parents' dining room, Chowk | `docs/img/place-chowk-dining_a.jpg` |
+| Parents' dining room, window side | `docs/img/place-chowk-dining_b.jpg` |
+| Madhavi's room: mirror and door | `docs/img/place-madhavi-room_a.jpg` |
+| Madhavi's room, wide | `docs/img/place-madhavi-room_b.jpg` |
+| Saxena sitting room | `docs/img/place-sitting-room_a.jpg` |
+| Sitting room, towards the street door | `docs/img/place-sitting-room_b.jpg` |
+| The lane near Aminabad | `docs/img/place-lane.jpg` |
+| Parents' house from the lane, Chowk | `docs/img/place-chowk-exterior.jpg` |
+| Saxena courtyard | `docs/img/place-courtyard.jpg` |
 
 ## Props
 
-| Prop | Picture | Text |
-|---|---|---|
-| Roti tin | `docs/img/prop-roti-tin.jpg` | use |
-| Nafees Tailors chair | `docs/img/prop-nafees-chair.jpg` | use |
-| Fish in the ladle | `docs/img/prop-fish-ladle.jpg` | use |
-| Madhavi's spectacles and bindi packet | `docs/img/prop-spectacles-bindi.jpg` | use |
-| Vinay's tray: milk, poha, banana | `docs/img/prop-milk-tray.jpg` | use |
-| Khasta kachoris | `docs/img/prop-kachori-platter.jpg` | use |
-| Savitri's separate dal and the damp cloth | `docs/img/prop-savitri-dal-cloth.jpg` | use |
-| "Press the bell hard." | `docs/img/prop-bell-note.jpg` | use |
-
-## Scenes: 9 (fixed)
-
-Text fields: `scenes[].intent`, `logic`, `aes`; `scene_blocks[<title>]` (the auteur script's blocks).
-Per-scene pictures (costume looks, places, props) are listed in `scene_assets[<title>]`.
+| Prop | Picture |
+|---|---|
+| Roti tin | `docs/img/prop-roti-tin.jpg` |
+| Nafees Tailors chair | `docs/img/prop-nafees-chair.jpg` |
+| Fish in the ladle | `docs/img/prop-fish-ladle.jpg` |
+| Madhavi's spectacles and bindi packet | `docs/img/prop-spectacles-bindi.jpg` |
+| Vinay's tray: milk, poha, banana | `docs/img/prop-milk-tray.jpg` |
+| Khasta kachoris | `docs/img/prop-kachori-platter.jpg` |
+| Savitri's separate dal and the damp cloth | `docs/img/prop-savitri-dal-cloth.jpg` |
+| "Press the bell hard." | `docs/img/prop-bell-note.jpg` |
 
 ## Storyboard: 169 frames (fixed numbers)
 
-Each frame `n` has one picture at `docs/img/<file>` (below) and text fields `shot`, `dial` (dialogue), `auteur` (the script line).
-To publish a new drawing of frame n, overwrite its picture file, keeping the name and the JPG format.
+To publish a new drawing of frame n: it must pass its independent check; caption it; overwrite its picture (below).
+Page-ready copies of rebuilt frames are also kept in `storyboard/v3/frames/`.
 
 | Frame | Scene | CAM | Picture |
 |---|---|---|---|

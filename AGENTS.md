@@ -38,7 +38,17 @@ Read this whole file before you change anything. It applies to every agent and e
    2. Keep both people's changes. If two edits clash on the same line and you cannot tell which is right, stop and ask your person in plain words, showing both versions.
    3. Run the check again, then push.
 5. **If the push is refused by a repository rule:** you tried to make a branch, delete `main` or rewrite history. Undo that locally and save your work on `main` as normal.
-6. **End:** after your push, the page republishes in about a minute. Open https://vivekgoquest.github.io/show-experiment/ and confirm your change shows. Then tell your person what changed, with the link.
+6. **If `python3 tools/page_lock.py check` fails right after you fetch, before you change anything:** someone else saved a structure change, and the page has stopped publishing for everyone.
+   1. Find that save: `git log --oneline -8 -- docs/`.
+   2. Undo it with `git revert --no-edit <its id>`. This adds a new save; nothing is lost.
+   3. Run the check, then push.
+   4. Tell your person and the founder in plain words what was undone and why.
+7. **End:** after your push, the page republishes in about a minute. Open https://vivekgoquest.github.io/show-experiment/ and confirm your change shows. Then tell your person what changed, with the link.
+8. **If the page does not update** after two minutes:
+   1. Reload without the cache.
+   2. Run `gh run list --limit 3` if the GitHub tool is available, or read the repo's Actions page.
+   3. A failed **check** means a structure problem: see step 6.
+   4. A failed **publish** step is usually a GitHub hiccup: re-run it with `gh run rerun <id> --failed`, or save again.
 
 **Never:**
 - `git branch`, `git checkout -b`, `git switch -c` or `git worktree`;
@@ -120,8 +130,9 @@ Why it looks like this is in `notes/thinking.md`.
   - Never add, remove or rename a character, scene, frame, place, prop or picture.
   - Never edit `docs/index.html`.
 - **Change a component:**
-  - Overwrite a picture file with a new one of the same name and format.
-  - Or edit a text field in `docs/data.json`; [docs/COMPONENTS.md](docs/COMPONENTS.md) lists them all.
+  - Overwrite a picture file with a new one of the same name, format and size. [docs/COMPONENTS.md](docs/COMPONENTS.md) lists the sizes.
+  - Or edit a text field in `docs/data.json`. It is laid out one field per line, so two people editing different fields do not clash.
+  - The dialogue's words can change. Its speakers, its number of lines and who is in each frame come from the script and are locked.
   - Then run `python3 tools/page_lock.py check` and push only when it passes.
 - **A storyboard frame reaches the page only after its independent check passes.** Caption it with `tools/caption.py`, then overwrite `docs/img/sb-NNN.jpg`.
 - **Bring back an older version of a component** (every saved version is kept):

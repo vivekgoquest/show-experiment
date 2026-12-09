@@ -1,5 +1,243 @@
 {
  "index_html_sha256": "ebb1e34e84dd4f87878935fb0a0ca09ece3d336fecc4006a5bd4a9a12df9f6e8",
+ "files": [
+  "COMPONENTS.md",
+  "data.json",
+  "fonts/barlow-400.woff2",
+  "fonts/barlow-500.woff2",
+  "fonts/barlow-600.woff2",
+  "fonts/barlow-condensed-600.woff2",
+  "fonts/barlow-condensed-700.woff2",
+  "fonts/fonts.css",
+  "img/face-avinash.jpg",
+  "img/face-gopal.jpg",
+  "img/face-kabir.jpg",
+  "img/face-maansi.jpg",
+  "img/face-madhavi.jpg",
+  "img/face-meethi.jpg",
+  "img/face-nikhil.jpg",
+  "img/face-rashmi.jpg",
+  "img/face-reena.jpg",
+  "img/face-savitri.jpg",
+  "img/face-taiji.jpg",
+  "img/face-tauji.jpg",
+  "img/face-varsha-ke-papa.jpg",
+  "img/face-varsha-ki-maa.jpg",
+  "img/face-vimla.jpg",
+  "img/face-vinay.jpg",
+  "img/look-avinash.jpg",
+  "img/look-gopal.jpg",
+  "img/look-kabir-four.jpg",
+  "img/look-kabir-lunch.jpg",
+  "img/look-maansi.jpg",
+  "img/look-madhavi-bath-bare.jpg",
+  "img/look-madhavi-bath-specs.jpg",
+  "img/look-madhavi-four.jpg",
+  "img/look-madhavi-lunch.jpg",
+  "img/look-meethi.jpg",
+  "img/look-nikhil-four.jpg",
+  "img/look-nikhil-lunch.jpg",
+  "img/look-rashmi.jpg",
+  "img/look-reena-four.jpg",
+  "img/look-reena-lunch.jpg",
+  "img/look-savitri.jpg",
+  "img/look-taiji.jpg",
+  "img/look-tauji.jpg",
+  "img/look-varsha-father.jpg",
+  "img/look-varsha-mother.jpg",
+  "img/look-vimla.jpg",
+  "img/look-vinay.jpg",
+  "img/place-chowk-dining_a.jpg",
+  "img/place-chowk-dining_b.jpg",
+  "img/place-chowk-exterior.jpg",
+  "img/place-courtyard.jpg",
+  "img/place-lane.jpg",
+  "img/place-madhavi-room_a.jpg",
+  "img/place-madhavi-room_b.jpg",
+  "img/place-saxena-dining_a.jpg",
+  "img/place-saxena-dining_b.jpg",
+  "img/place-sitting-room_a.jpg",
+  "img/place-sitting-room_b.jpg",
+  "img/prop-bell-note.jpg",
+  "img/prop-fish-ladle.jpg",
+  "img/prop-kachori-platter.jpg",
+  "img/prop-milk-tray.jpg",
+  "img/prop-nafees-chair.jpg",
+  "img/prop-roti-tin.jpg",
+  "img/prop-savitri-dal-cloth.jpg",
+  "img/prop-spectacles-bindi.jpg",
+  "img/sb-001.jpg",
+  "img/sb-002.jpg",
+  "img/sb-003.jpg",
+  "img/sb-004.jpg",
+  "img/sb-005.jpg",
+  "img/sb-006.jpg",
+  "img/sb-007.jpg",
+  "img/sb-008.jpg",
+  "img/sb-009.jpg",
+  "img/sb-010.jpg",
+  "img/sb-011.jpg",
+  "img/sb-012.jpg",
+  "img/sb-013.jpg",
+  "img/sb-014.jpg",
+  "img/sb-015.jpg",
+  "img/sb-016.jpg",
+  "img/sb-017.jpg",
+  "img/sb-018.jpg",
+  "img/sb-019.jpg",
+  "img/sb-020.jpg",
+  "img/sb-021.jpg",
+  "img/sb-022.jpg",
+  "img/sb-023.jpg",
+  "img/sb-024.jpg",
+  "img/sb-025.jpg",
+  "img/sb-026.jpg",
+  "img/sb-027.jpg",
+  "img/sb-028.jpg",
+  "img/sb-029.jpg",
+  "img/sb-030.jpg",
+  "img/sb-031.jpg",
+  "img/sb-032.jpg",
+  "img/sb-033.jpg",
+  "img/sb-034.jpg",
+  "img/sb-035.jpg",
+  "img/sb-036.jpg",
+  "img/sb-037.jpg",
+  "img/sb-038.jpg",
+  "img/sb-039.jpg",
+  "img/sb-040.jpg",
+  "img/sb-041.jpg",
+  "img/sb-042.jpg",
+  "img/sb-043.jpg",
+  "img/sb-044.jpg",
+  "img/sb-045.jpg",
+  "img/sb-046.jpg",
+  "img/sb-047.jpg",
+  "img/sb-048.jpg",
+  "img/sb-049.jpg",
+  "img/sb-050.jpg",
+  "img/sb-051.jpg",
+  "img/sb-052.jpg",
+  "img/sb-053.jpg",
+  "img/sb-054.jpg",
+  "img/sb-055.jpg",
+  "img/sb-056.jpg",
+  "img/sb-057.jpg",
+  "img/sb-058.jpg",
+  "img/sb-059.jpg",
+  "img/sb-060.jpg",
+  "img/sb-061.jpg",
+  "img/sb-062.jpg",
+  "img/sb-063.jpg",
+  "img/sb-064.jpg",
+  "img/sb-065.jpg",
+  "img/sb-066.jpg",
+  "img/sb-067.jpg",
+  "img/sb-068.jpg",
+  "img/sb-069.jpg",
+  "img/sb-070.jpg",
+  "img/sb-071.jpg",
+  "img/sb-072.jpg",
+  "img/sb-073.jpg",
+  "img/sb-074.jpg",
+  "img/sb-075.jpg",
+  "img/sb-076.jpg",
+  "img/sb-077.jpg",
+  "img/sb-078.jpg",
+  "img/sb-079.jpg",
+  "img/sb-080.jpg",
+  "img/sb-081.jpg",
+  "img/sb-082.jpg",
+  "img/sb-083.jpg",
+  "img/sb-084.jpg",
+  "img/sb-085.jpg",
+  "img/sb-086.jpg",
+  "img/sb-087.jpg",
+  "img/sb-088.jpg",
+  "img/sb-089.jpg",
+  "img/sb-090.jpg",
+  "img/sb-091.jpg",
+  "img/sb-092.jpg",
+  "img/sb-093.jpg",
+  "img/sb-094.jpg",
+  "img/sb-095.jpg",
+  "img/sb-096.jpg",
+  "img/sb-097.jpg",
+  "img/sb-098.jpg",
+  "img/sb-099.jpg",
+  "img/sb-100.jpg",
+  "img/sb-101.jpg",
+  "img/sb-102.jpg",
+  "img/sb-103.jpg",
+  "img/sb-104.jpg",
+  "img/sb-105.jpg",
+  "img/sb-106.jpg",
+  "img/sb-107.jpg",
+  "img/sb-108.jpg",
+  "img/sb-109.jpg",
+  "img/sb-110.jpg",
+  "img/sb-111.jpg",
+  "img/sb-112.jpg",
+  "img/sb-113.jpg",
+  "img/sb-114.jpg",
+  "img/sb-115.jpg",
+  "img/sb-116.jpg",
+  "img/sb-117.jpg",
+  "img/sb-118.jpg",
+  "img/sb-119.jpg",
+  "img/sb-120.jpg",
+  "img/sb-121.jpg",
+  "img/sb-122.jpg",
+  "img/sb-123.jpg",
+  "img/sb-124.jpg",
+  "img/sb-125.jpg",
+  "img/sb-126.jpg",
+  "img/sb-127.jpg",
+  "img/sb-128.jpg",
+  "img/sb-129.jpg",
+  "img/sb-130.jpg",
+  "img/sb-131.jpg",
+  "img/sb-132.jpg",
+  "img/sb-133.jpg",
+  "img/sb-134.jpg",
+  "img/sb-135.jpg",
+  "img/sb-136.jpg",
+  "img/sb-137.jpg",
+  "img/sb-138.jpg",
+  "img/sb-139.jpg",
+  "img/sb-140.jpg",
+  "img/sb-141.jpg",
+  "img/sb-142.jpg",
+  "img/sb-143.jpg",
+  "img/sb-144.jpg",
+  "img/sb-145.jpg",
+  "img/sb-146.jpg",
+  "img/sb-147.jpg",
+  "img/sb-148.jpg",
+  "img/sb-149.jpg",
+  "img/sb-150.jpg",
+  "img/sb-151.jpg",
+  "img/sb-152.jpg",
+  "img/sb-153.jpg",
+  "img/sb-154.jpg",
+  "img/sb-155.jpg",
+  "img/sb-156.jpg",
+  "img/sb-157.jpg",
+  "img/sb-158.jpg",
+  "img/sb-159.jpg",
+  "img/sb-160.jpg",
+  "img/sb-161.jpg",
+  "img/sb-162.jpg",
+  "img/sb-163.jpg",
+  "img/sb-164.jpg",
+  "img/sb-165.jpg",
+  "img/sb-166.jpg",
+  "img/sb-167.jpg",
+  "img/sb-168.jpg",
+  "img/sb-169.jpg",
+  "index.html",
+  "structure.lock.json"
+ ],
  "skeleton": {
   "scenes": [
    {
@@ -27,7 +265,7 @@
      "palette": "str",
      "lighting": "str",
      "location": "str",
-     "wardrobe": "str",
+     "wardrobe": "list",
      "audio": "str"
     },
     "rows": "int",
@@ -58,7 +296,7 @@
      "palette": "str",
      "lighting": "str",
      "location": "str",
-     "wardrobe": "str",
+     "wardrobe": "list",
      "audio": "str"
     },
     "rows": "int",
@@ -74,7 +312,7 @@
      "palette": "str",
      "lighting": "str",
      "location": "str",
-     "wardrobe": "str",
+     "wardrobe": "list",
      "audio": "str"
     },
     "rows": "int",
@@ -90,7 +328,7 @@
      "palette": "str",
      "lighting": "str",
      "location": "str",
-     "wardrobe": "str",
+     "wardrobe": "list",
      "audio": "str"
     },
     "rows": "int",
@@ -121,7 +359,7 @@
      "palette": "str",
      "lighting": "str",
      "location": "str",
-     "wardrobe": "str",
+     "wardrobe": "list",
      "audio": "str"
     },
     "rows": "int",
@@ -137,7 +375,7 @@
      "palette": "str",
      "lighting": "str",
      "location": "str",
-     "wardrobe": "str",
+     "wardrobe": "list",
      "audio": "str"
     },
     "rows": "int",
@@ -164,39 +402,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 2",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 5",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 5 (CONTINUED)",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 7",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 8",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Vinay",
@@ -217,40 +424,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 2",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 5",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 5 (CONTINUED)",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 7",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 8",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Savitri",
@@ -271,34 +446,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 2",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 5",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 5 (CONTINUED)",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 8",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Reena",
@@ -319,30 +468,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 2",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 5",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 8",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Nikhil",
@@ -363,32 +490,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 2",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 5",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 8",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Kabir",
@@ -409,30 +512,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 2",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 5",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 8",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Meethi",
@@ -453,26 +534,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 2",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 5",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Maansi",
@@ -493,35 +556,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 2",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 5",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 5 (CONTINUED)",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 8",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Vimla",
@@ -542,27 +578,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 4",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 8",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Gopal",
@@ -583,27 +600,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 4",
-      "wear": "str"
-     },
-     {
-      "scene": "Scene 8",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Avinash",
@@ -624,23 +622,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 4",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Rashmi",
@@ -661,22 +644,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 4",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Varsha Ki Maa",
@@ -697,22 +666,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 8",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Varsha Ke Papa",
@@ -733,24 +688,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 8",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Tauji",
@@ -771,23 +710,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 8",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    },
    {
     "name": "Taiji",
@@ -808,22 +732,8 @@
     "who": "str",
     "wants": "str",
     "manner": "str",
-    "wardrobe": [
-     {
-      "scene": "Scene 8",
-      "wear": "str"
-     }
-    ],
-    "facts": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
-    ]
+    "wardrobe": "list",
+    "facts": "list"
    }
   ],
   "places": [
@@ -952,14 +862,14 @@
     "cam": "03",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay",
+     "Savitri",
+     "Reena",
+     "Nikhil",
+     "Kabir",
+     "Meethi",
+     "Maansi"
     ],
     "dial": [],
     "img": "img/sb-003.jpg",
@@ -971,11 +881,11 @@
     "cam": "04",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
+     "Reena",
+     "Nikhil",
+     "Kabir",
+     "Meethi",
+     "Maansi"
     ],
     "dial": [],
     "img": "img/sb-004.jpg",
@@ -987,16 +897,16 @@
     "cam": "04",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
+     "Reena",
+     "Nikhil",
+     "Kabir",
+     "Meethi",
+     "Maansi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "NIKHIL",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1009,13 +919,13 @@
     "cam": "05",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Nikhil"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1028,8 +938,8 @@
     "cam": "06",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Reena",
+     "Nikhil"
     ],
     "dial": [],
     "img": "img/sb-007.jpg",
@@ -1041,13 +951,13 @@
     "cam": "06",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Reena",
+     "Nikhil"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "NIKHIL",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1060,13 +970,13 @@
     "cam": "06",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Reena",
+     "Nikhil"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "REENA",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1079,14 +989,14 @@
     "cam": "07",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Meethi",
+     "Nikhil",
+     "Kabir"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "NIKHIL",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1099,9 +1009,9 @@
     "cam": "07",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Nikhil",
+     "Kabir",
+     "Meethi"
     ],
     "dial": [],
     "img": "img/sb-011.jpg",
@@ -1113,13 +1023,13 @@
     "cam": "08",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Nikhil"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1132,13 +1042,13 @@
     "cam": "08",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Nikhil",
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "NIKHIL",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1151,13 +1061,13 @@
     "cam": "08",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Nikhil"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1170,13 +1080,13 @@
     "cam": "09",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Savitri",
+     "Meethi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MEETHI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1189,13 +1099,13 @@
     "cam": "09",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Savitri",
+     "Meethi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1208,13 +1118,13 @@
     "cam": "09",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Savitri",
+     "Meethi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": true,
       "line": "str"
      }
     ],
@@ -1227,12 +1137,12 @@
     "cam": "10",
     "shot": "str",
     "people": [
-     "str"
+     "Reena"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "REENA",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1245,12 +1155,12 @@
     "cam": "10",
     "shot": "str",
     "people": [
-     "str"
+     "Reena"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": true,
       "line": "str"
      }
     ],
@@ -1263,12 +1173,12 @@
     "cam": "11",
     "shot": "str",
     "people": [
-     "str"
+     "Meethi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MEETHI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1281,9 +1191,9 @@
     "cam": "11",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Reena",
+     "Meethi"
     ],
     "dial": [],
     "img": "img/sb-021.jpg",
@@ -1295,16 +1205,16 @@
     "cam": "12",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Reena",
+     "Nikhil",
+     "Kabir",
+     "Meethi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "NIKHIL",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1317,15 +1227,15 @@
     "cam": "12",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Nikhil",
+     "Kabir",
+     "Meethi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1338,15 +1248,15 @@
     "cam": "12",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str"
+     "Kabir",
+     "Nikhil",
+     "Madhavi",
+     "Meethi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "KABIR",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1359,15 +1269,15 @@
     "cam": "12",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str"
+     "Meethi",
+     "Nikhil",
+     "Madhavi",
+     "Kabir"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MEETHI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1380,12 +1290,12 @@
     "cam": "13",
     "shot": "str",
     "people": [
-     "str"
+     "Maansi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MAANSI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1398,8 +1308,8 @@
     "cam": "13",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Maansi"
     ],
     "dial": [],
     "img": "img/sb-027.jpg",
@@ -1411,13 +1321,13 @@
     "cam": "13",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Maansi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MAANSI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1430,13 +1340,13 @@
     "cam": "14",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vinay",
+     "Nikhil"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1449,13 +1359,13 @@
     "cam": "14",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Nikhil",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "NIKHIL",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1468,13 +1378,13 @@
     "cam": "15",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1487,13 +1397,13 @@
     "cam": "15",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1506,9 +1416,9 @@
     "cam": "15",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Savitri",
+     "Nikhil"
     ],
     "dial": [],
     "img": "img/sb-033.jpg",
@@ -1530,10 +1440,10 @@
     "cam": "17",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str"
+     "Vimla",
+     "Gopal",
+     "Avinash",
+     "Rashmi"
     ],
     "dial": [],
     "img": "img/sb-035.jpg",
@@ -1545,15 +1455,15 @@
     "cam": "17",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str"
+     "Vimla",
+     "Gopal",
+     "Avinash",
+     "Rashmi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "RASHMI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1566,13 +1476,13 @@
     "cam": "18",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vimla",
+     "Rashmi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VIMLA",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1585,13 +1495,13 @@
     "cam": "18",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vimla",
+     "Rashmi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "RASHMI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1604,13 +1514,13 @@
     "cam": "19",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Avinash",
+     "Vimla"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "AVINASH",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1623,13 +1533,13 @@
     "cam": "19",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vimla",
+     "Avinash"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VIMLA",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1642,13 +1552,13 @@
     "cam": "20",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vimla",
+     "Gopal"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "GOPAL",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1661,13 +1571,13 @@
     "cam": "20",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vimla",
+     "Gopal"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VIMLA",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1680,14 +1590,14 @@
     "cam": "21",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Vimla",
+     "Avinash",
+     "Gopal"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "AVINASH",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1700,14 +1610,14 @@
     "cam": "21",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Vimla",
+     "Avinash",
+     "Gopal"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VIMLA",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1720,14 +1630,14 @@
     "cam": "21",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Gopal",
+     "Avinash",
+     "Vimla"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "GOPAL",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1740,7 +1650,7 @@
     "cam": "22",
     "shot": "str",
     "people": [
-     "str"
+     "Rashmi"
     ],
     "dial": [],
     "img": "img/sb-046.jpg",
@@ -1752,12 +1662,12 @@
     "cam": "22",
     "shot": "str",
     "people": [
-     "str"
+     "Rashmi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "RASHMI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1770,8 +1680,8 @@
     "cam": "22",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vimla",
+     "Rashmi"
     ],
     "dial": [],
     "img": "img/sb-048.jpg",
@@ -1783,13 +1693,13 @@
     "cam": "22",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vimla",
+     "Rashmi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "RASHMI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1802,14 +1712,14 @@
     "cam": "23",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Vimla",
+     "Avinash",
+     "Rashmi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VIMLA",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1822,14 +1732,14 @@
     "cam": "23",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Vimla",
+     "Avinash",
+     "Rashmi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "RASHMI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1842,14 +1752,14 @@
     "cam": "23",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Vimla",
+     "Avinash",
+     "Rashmi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "AVINASH",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1862,7 +1772,7 @@
     "cam": "24",
     "shot": "str",
     "people": [
-     "str"
+     "Rashmi"
     ],
     "dial": [],
     "img": "img/sb-053.jpg",
@@ -1874,12 +1784,12 @@
     "cam": "24",
     "shot": "str",
     "people": [
-     "str"
+     "Rashmi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "AVINASH",
+      "os": true,
       "line": "str"
      }
     ],
@@ -1892,7 +1802,7 @@
     "cam": "25",
     "shot": "str",
     "people": [
-     "str"
+     "Vimla"
     ],
     "dial": [],
     "img": "img/sb-055.jpg",
@@ -1904,8 +1814,8 @@
     "cam": "26",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vinay",
+     "Maansi"
     ],
     "dial": [],
     "img": "img/sb-056.jpg",
@@ -1917,13 +1827,13 @@
     "cam": "26",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vinay",
+     "Maansi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1936,13 +1846,13 @@
     "cam": "26",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Maansi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MAANSI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1955,14 +1865,14 @@
     "cam": "27",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Kabir",
+     "Savitri",
+     "Nikhil"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "KABIR",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1975,14 +1885,14 @@
     "cam": "27",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Savitri",
+     "Nikhil",
+     "Kabir"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -1995,14 +1905,14 @@
     "cam": "27",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Nikhil",
+     "Kabir",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "NIKHIL",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2015,13 +1925,13 @@
     "cam": "28",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2034,13 +1944,13 @@
     "cam": "28",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2053,13 +1963,13 @@
     "cam": "28",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2072,19 +1982,19 @@
     "cam": "29",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
+     "Reena",
+     "Madhavi",
+     "Vinay",
+     "Savitri",
+     "Nikhil",
+     "Kabir",
+     "Meethi",
+     "Maansi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "REENA",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2097,10 +2007,10 @@
     "cam": "29",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Reena",
+     "Nikhil",
+     "Maansi"
     ],
     "dial": [],
     "img": "img/sb-066.jpg",
@@ -2112,13 +2022,13 @@
     "cam": "30",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Savitri",
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2131,13 +2041,13 @@
     "cam": "30",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2150,8 +2060,8 @@
     "cam": "31",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [],
     "img": "img/sb-069.jpg",
@@ -2163,13 +2073,13 @@
     "cam": "31",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vinay",
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2182,13 +2092,13 @@
     "cam": "31",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vinay",
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": true,
       "line": "str"
      }
     ],
@@ -2201,13 +2111,13 @@
     "cam": "32",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2220,13 +2130,13 @@
     "cam": "32",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2239,14 +2149,14 @@
     "cam": "33",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Vinay",
+     "Savitri",
+     "Maansi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MAANSI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2259,14 +2169,14 @@
     "cam": "33",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Vinay",
+     "Savitri",
+     "Maansi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2279,14 +2189,14 @@
     "cam": "33",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Vinay",
+     "Savitri",
+     "Maansi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2299,8 +2209,8 @@
     "cam": "34",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Savitri"
     ],
     "dial": [],
     "img": "img/sb-077.jpg",
@@ -2312,8 +2222,8 @@
     "cam": "34",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Savitri"
     ],
     "dial": [],
     "img": "img/sb-078.jpg",
@@ -2325,14 +2235,14 @@
     "cam": "35",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2345,9 +2255,9 @@
     "cam": "35",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay",
+     "Savitri"
     ],
     "dial": [],
     "img": "img/sb-080.jpg",
@@ -2359,9 +2269,9 @@
     "cam": "35",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay",
+     "Savitri"
     ],
     "dial": [],
     "img": "img/sb-081.jpg",
@@ -2373,14 +2283,14 @@
     "cam": "35",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": true,
       "line": "str"
      }
     ],
@@ -2393,13 +2303,13 @@
     "cam": "36",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2412,13 +2322,13 @@
     "cam": "36",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": true,
       "line": "str"
      }
     ],
@@ -2431,8 +2341,8 @@
     "cam": "36",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Savitri"
     ],
     "dial": [],
     "img": "img/sb-085.jpg",
@@ -2444,15 +2354,15 @@
     "cam": "37",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay",
+     "Savitri",
+     "Maansi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2465,12 +2375,12 @@
     "cam": "38",
     "shot": "str",
     "people": [
-     "str"
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2483,12 +2393,12 @@
     "cam": "38",
     "shot": "str",
     "people": [
-     "str"
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": true,
       "line": "str"
      }
     ],
@@ -2501,13 +2411,13 @@
     "cam": "39",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2520,8 +2430,8 @@
     "cam": "39",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Savitri"
     ],
     "dial": [],
     "img": "img/sb-090.jpg",
@@ -2533,13 +2443,13 @@
     "cam": "40",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Maansi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2552,13 +2462,13 @@
     "cam": "40",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Maansi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MAANSI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2571,12 +2481,12 @@
     "cam": "41",
     "shot": "str",
     "people": [
-     "str"
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2589,7 +2499,7 @@
     "cam": "41",
     "shot": "str",
     "people": [
-     "str"
+     "Savitri"
     ],
     "dial": [],
     "img": "img/sb-094.jpg",
@@ -2601,10 +2511,10 @@
     "cam": "37",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay",
+     "Savitri",
+     "Maansi"
     ],
     "dial": [],
     "img": "img/sb-095.jpg",
@@ -2616,7 +2526,7 @@
     "cam": "42",
     "shot": "str",
     "people": [
-     "str"
+     "Madhavi"
     ],
     "dial": [],
     "img": "img/sb-096.jpg",
@@ -2638,8 +2548,8 @@
     "cam": "44",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [],
     "img": "img/sb-098.jpg",
@@ -2651,13 +2561,13 @@
     "cam": "44",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2670,7 +2580,7 @@
     "cam": "45",
     "shot": "str",
     "people": [
-     "str"
+     "Vinay"
     ],
     "dial": [],
     "img": "img/sb-100.jpg",
@@ -2682,12 +2592,12 @@
     "cam": "45",
     "shot": "str",
     "people": [
-     "str"
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": true,
       "line": "str"
      }
     ],
@@ -2700,13 +2610,13 @@
     "cam": "46",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2719,13 +2629,13 @@
     "cam": "46",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2738,13 +2648,13 @@
     "cam": "47",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": true,
       "line": "str"
      }
     ],
@@ -2757,8 +2667,8 @@
     "cam": "47",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [],
     "img": "img/sb-105.jpg",
@@ -2770,12 +2680,12 @@
     "cam": "48",
     "shot": "str",
     "people": [
-     "str"
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2788,12 +2698,12 @@
     "cam": "48",
     "shot": "str",
     "people": [
-     "str"
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": true,
       "line": "str"
      }
     ],
@@ -2806,8 +2716,8 @@
     "cam": "49",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [],
     "img": "img/sb-108.jpg",
@@ -2819,13 +2729,13 @@
     "cam": "49",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2838,13 +2748,13 @@
     "cam": "50",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vinay",
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2857,13 +2767,13 @@
     "cam": "50",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2876,8 +2786,8 @@
     "cam": "50",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [],
     "img": "img/sb-112.jpg",
@@ -2889,12 +2799,12 @@
     "cam": "51",
     "shot": "str",
     "people": [
-     "str"
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2907,12 +2817,12 @@
     "cam": "51",
     "shot": "str",
     "people": [
-     "str"
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": true,
       "line": "str"
      }
     ],
@@ -2925,8 +2835,8 @@
     "cam": "52",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [],
     "img": "img/sb-115.jpg",
@@ -2938,13 +2848,13 @@
     "cam": "52",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2957,13 +2867,13 @@
     "cam": "53",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vinay",
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2976,13 +2886,13 @@
     "cam": "53",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -2995,8 +2905,8 @@
     "cam": "54",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [],
     "img": "img/sb-119.jpg",
@@ -3008,13 +2918,13 @@
     "cam": "54",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3027,13 +2937,13 @@
     "cam": "55",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3046,8 +2956,8 @@
     "cam": "55",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [],
     "img": "img/sb-122.jpg",
@@ -3059,12 +2969,12 @@
     "cam": "56",
     "shot": "str",
     "people": [
-     "str"
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3077,12 +2987,12 @@
     "cam": "56",
     "shot": "str",
     "people": [
-     "str"
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": true,
       "line": "str"
      }
     ],
@@ -3095,7 +3005,7 @@
     "cam": "56",
     "shot": "str",
     "people": [
-     "str"
+     "Madhavi"
     ],
     "dial": [],
     "img": "img/sb-125.jpg",
@@ -3107,13 +3017,13 @@
     "cam": "57",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3126,13 +3036,13 @@
     "cam": "57",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vinay",
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3145,13 +3055,13 @@
     "cam": "57",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3164,13 +3074,13 @@
     "cam": "58",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vinay",
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3183,8 +3093,8 @@
     "cam": "58",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vinay",
+     "Madhavi"
     ],
     "dial": [],
     "img": "img/sb-130.jpg",
@@ -3196,13 +3106,13 @@
     "cam": "58",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3215,7 +3125,7 @@
     "cam": "59",
     "shot": "str",
     "people": [
-     "str"
+     "Vinay"
     ],
     "dial": [],
     "img": "img/sb-132.jpg",
@@ -3227,12 +3137,12 @@
     "cam": "59",
     "shot": "str",
     "people": [
-     "str"
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3245,13 +3155,13 @@
     "cam": "60",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": true,
       "line": "str"
      }
     ],
@@ -3264,13 +3174,13 @@
     "cam": "60",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3283,8 +3193,8 @@
     "cam": "60",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [],
     "img": "img/sb-136.jpg",
@@ -3296,13 +3206,13 @@
     "cam": "61",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3315,8 +3225,8 @@
     "cam": "61",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vinay"
     ],
     "dial": [],
     "img": "img/sb-138.jpg",
@@ -3328,12 +3238,12 @@
     "cam": "61",
     "shot": "str",
     "people": [
-     "str"
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3346,7 +3256,7 @@
     "cam": "62",
     "shot": "str",
     "people": [
-     "str"
+     "Madhavi"
     ],
     "dial": [],
     "img": "img/sb-140.jpg",
@@ -3358,11 +3268,11 @@
     "cam": "63",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
+     "Nikhil",
+     "Varsha'S Mother",
+     "Varsha'S Father",
+     "Tauji",
+     "Taiji"
     ],
     "dial": [],
     "img": "img/sb-141.jpg",
@@ -3374,16 +3284,16 @@
     "cam": "63",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
+     "Nikhil",
+     "Varsha'S Mother",
+     "Varsha'S Father",
+     "Tauji",
+     "Taiji"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "NIKHIL",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3396,14 +3306,14 @@
     "cam": "64",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Nikhil",
+     "Varsha'S Mother",
+     "Reena"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VARSHA’S MOTHER",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3416,14 +3326,14 @@
     "cam": "64",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Nikhil",
+     "Varsha'S Mother",
+     "Reena"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "REENA",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3436,14 +3346,14 @@
     "cam": "65",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Reena",
+     "Nikhil",
+     "Varsha'S Mother",
+     "Varsha'S Father",
+     "Tauji",
+     "Taiji",
+     "Savitri"
     ],
     "dial": [],
     "img": "img/sb-145.jpg",
@@ -3455,14 +3365,14 @@
     "cam": "65",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Savitri",
+     "Nikhil"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3475,13 +3385,13 @@
     "cam": "66",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Varsha'S Mother",
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VARSHA’S MOTHER",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3494,13 +3404,13 @@
     "cam": "66",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Varsha'S Mother"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "MADHAVI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3513,8 +3423,8 @@
     "cam": "67",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Madhavi",
+     "Vimla"
     ],
     "dial": [],
     "img": "img/sb-149.jpg",
@@ -3526,13 +3436,13 @@
     "cam": "67",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Vimla",
+     "Madhavi"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": true,
       "line": "str"
      }
     ],
@@ -3545,13 +3455,13 @@
     "cam": "68",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Savitri",
+     "Reena"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "REENA",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3564,13 +3474,13 @@
     "cam": "68",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Savitri",
+     "Reena"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3583,13 +3493,13 @@
     "cam": "69",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Nikhil",
+     "Varsha'S Father"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "NIKHIL",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3602,11 +3512,11 @@
     "cam": "69",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
+     "Nikhil",
+     "Varsha'S Father",
+     "Varsha'S Mother",
+     "Tauji",
+     "Taiji"
     ],
     "dial": [],
     "img": "img/sb-154.jpg",
@@ -3618,16 +3528,16 @@
     "cam": "70",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
+     "Varsha'S Mother",
+     "Tauji",
+     "Taiji",
+     "Varsha'S Father",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VARSHA’S MOTHER",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3640,16 +3550,16 @@
     "cam": "70",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
+     "Varsha'S Mother",
+     "Varsha'S Father",
+     "Tauji",
+     "Taiji",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3662,15 +3572,15 @@
     "cam": "71",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str"
+     "Vimla",
+     "Gopal",
+     "Varsha'S Mother",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VARSHA’S MOTHER",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3683,15 +3593,15 @@
     "cam": "71",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str"
+     "Savitri",
+     "Vimla",
+     "Gopal",
+     "Varsha'S Mother"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3704,15 +3614,15 @@
     "cam": "71",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str"
+     "Vimla",
+     "Gopal",
+     "Varsha'S Mother",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VIMLA",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3725,11 +3635,11 @@
     "cam": "71",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
+     "Nikhil",
+     "Vimla",
+     "Gopal",
+     "Varsha'S Mother",
+     "Savitri"
     ],
     "dial": [],
     "img": "img/sb-160.jpg",
@@ -3741,8 +3651,8 @@
     "cam": "72",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Savitri",
+     "Kabir"
     ],
     "dial": [],
     "img": "img/sb-161.jpg",
@@ -3754,13 +3664,13 @@
     "cam": "72",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Savitri",
+     "Kabir"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3773,13 +3683,13 @@
     "cam": "73",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Kabir",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "KABIR",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3792,13 +3702,13 @@
     "cam": "73",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Savitri",
+     "Kabir"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "SAVITRI",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3811,13 +3721,13 @@
     "cam": "73",
     "shot": "str",
     "people": [
-     "str",
-     "str"
+     "Kabir",
+     "Savitri"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "KABIR",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3830,14 +3740,14 @@
     "cam": "74",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Nikhil",
+     "Kabir",
+     "Vinay"
     ],
     "dial": [
      {
-      "speaker": "str",
-      "os": "bool",
+      "speaker": "VINAY",
+      "os": false,
       "line": "str"
      }
     ],
@@ -3850,9 +3760,9 @@
     "cam": "74",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str"
+     "Vinay",
+     "Nikhil",
+     "Kabir"
     ],
     "dial": [],
     "img": "img/sb-167.jpg",
@@ -3864,13 +3774,13 @@
     "cam": "75",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Vimla",
+     "Vinay",
+     "Savitri",
+     "Reena",
+     "Nikhil",
+     "Kabir"
     ],
     "dial": [],
     "img": "img/sb-168.jpg",
@@ -3882,14 +3792,14 @@
     "cam": "75",
     "shot": "str",
     "people": [
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str",
-     "str"
+     "Madhavi",
+     "Vimla",
+     "Vinay",
+     "Savitri",
+     "Reena",
+     "Nikhil",
+     "Kabir",
+     "Maansi"
     ],
     "dial": [],
     "img": "img/sb-169.jpg",

@@ -20,13 +20,13 @@ jobs:
           fetch-depth: 0
       - name: Structure lock (components may change, structure may not)
         run: python3 tools/page_lock.py check
-      - name: A changed lock needs the founder's yes in a commit message
-        if: github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000'
+      - name: The lock may only change with the founder's yes
+        # Checks the last save that changed the lock, whoever pushes now: a lock rewritten without the phrase blocks
+        # every later publish until it is undone, instead of slipping through on the next person's save.
         run: |
-          if git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" | grep -qx 'docs/structure.lock.json'; then
-            git log --format=%B "${{ github.event.before }}..${{ github.sha }}" | grep -qF '[structure approved by founder]' \
-              || { echo "docs/structure.lock.json changed without '[structure approved by founder]' in a commit message"; exit 1; }
-          fi
+          msg="$(git log -1 --format=%B -- docs/structure.lock.json)"
+          echo "$msg" | grep -qF '[structure approved by founder]' \
+            || { echo "The last change to docs/structure.lock.json lacks '[structure approved by founder]'. Undo it (git revert) or get the founder's yes."; exit 1; }
   upload:
     needs: check
     if: github.ref == 'refs/heads/main'
