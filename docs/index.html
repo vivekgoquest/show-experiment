@@ -105,6 +105,8 @@ dialog button{margin-top:8px;font:600 15px Barlow,sans-serif;background:#fff;col
 .ed:hover{outline-color:var(--mute)}.ed:focus{outline:2px solid var(--acc)}
 .ed.chg{background:color-mix(in srgb,var(--acc) 12%,transparent)}
 .brief .ed{font-size:15px}
+.ed.clash:not(:focus){outline:2px dashed var(--acc)}
+.clash-note{font:14px/1.45 Barlow,sans-serif;color:var(--acc);margin:6px 0 14px;white-space:pre-wrap;overflow-wrap:anywhere}
 .edit-note{font-size:15px;max-width:80ch;border-left:3px solid var(--ink);padding:6px 12px;margin-bottom:22px}
 .sp{max-width:66ch;margin:0 auto;font:16px/1.6 "Courier New",Courier,ui-monospace,monospace}
 .sp-part{text-align:center;font-weight:700;letter-spacing:.08em;margin:44px 0 18px}
@@ -180,10 +182,12 @@ let P=null,D=null;const LAB={};
 const get=(o,p)=>p.reduce((a,k)=>a==null?a:a[k],o);
 const norm=s=>String(s??'').replace(/\u00a0/g,' ').replace(/\s+$/,'');
 const T={a:[v=>String(v||'').split(' -> ').slice(1).join('\n'),(t,pub)=>[String(pub||'').split(' -> ')[0],...t.split('\n').map(x=>x.trim()).filter(Boolean)].join(' -> ')]};// auteur line: one beat per line, the [CAM] part kept
-const ed=(path,label,cls='',t='')=>{const k=JSON.stringify(path);LAB[k]=label;const v=get(D,path)??'';return `<div class="ed ${cls}${DR[k]&&get(D,path)===DR[k].now?' chg':''}" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-multiline="true" aria-label="${esc(label)}" data-k="${esc(k)}" data-t="${t}">${esc(t?T[t][0](v):v)}</div>`};
-const bar=()=>{const n=Object.keys(DR).length;document.body.classList.toggle('eb',n>0);document.getElementById('ebn').textContent=n+(n===1?' change':' changes')};
+const clash=k=>{const p=JSON.parse(k);return p[0]!=='picture'&&!!DR[k]&&!!P&&norm(get(P,p))!==norm(DR[k].was)};// someone else published this field after the draft started
+const ed=(path,label,cls='',t='')=>{const k=JSON.stringify(path);LAB[k]=label;const v=get(D,path)??'',c=clash(k),pub=get(P,path)??'';return `<div class="ed ${cls}${DR[k]&&get(D,path)===DR[k].now?' chg':''}${c?' clash':''}" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-multiline="true" aria-label="${esc(label)}" data-k="${esc(k)}" data-t="${t}">${esc(t?T[t][0](v):v)}</div><p class="clash-note"${c?'':' hidden'}>Someone else published a newer version of this while you were editing. Your text is kept; when you send it, your assistant asks which to keep. The page now says:
+${esc(t?T[t][0](pub):pub)}</p>`};
+const bar=()=>{const n=Object.keys(DR).length;document.body.classList.toggle('eb',n>0);const c=Object.keys(DR).filter(clash).length;document.getElementById('ebn').textContent=n+(n===1?' change':' changes')+(c?` (${c} clashing with a newer save)`:'')};
 const saveDR=()=>{try{localStorage.setItem(SK,JSON.stringify(DR))}catch(_){}bar()};
-const applyDrafts=d=>{P=d;D=structuredClone(d);for(const k in DR){const p=JSON.parse(k),pub=get(P,p);if(p[0]==='picture')continue;if(norm(pub)===norm(DR[k].now))delete DR[k];else if(pub===DR[k].was)get(D,p.slice(0,-1))[p.at(-1)]=DR[k].now}saveDR();return D};// a draft whose text someone else changed since stays in the send list but is not shown over their save
+const applyDrafts=d=>{P=d;D=structuredClone(d);for(const k in DR){const p=JSON.parse(k),pub=get(P,p);if(p[0]==='picture')continue;if(norm(pub)===norm(DR[k].now))delete DR[k];else if(pub!==undefined)get(D,p.slice(0,-1))[p.at(-1)]=DR[k].now}saveDR();return D};// a draft stays on screen even if someone else published the same field since; ed() flags that clash
 // Pictures: the chosen file is kept in this browser (IndexedDB) for the preview, and a copy is downloaded for the assistant.
 const IDB=new Promise((r,j)=>{const q=indexedDB.open('show-experiment',1);q.onupgradeneeded=()=>q.result.createObjectStore('pics');q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error)});
 const pics=(mode,f)=>IDB.then(db=>new Promise((r,j)=>{const q=f(db.transaction('pics',mode).objectStore('pics'));q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error)}));
@@ -224,15 +228,15 @@ const render=d=>{
     <p class="key">${s.setups.length} camera set-up${s.setups.length>1?'s':''} · ${s.setups.reduce((a,u)=>a+u.frames.length,0)} frames</p>
     <ol class="sidx">${s.setups.map((u,ui)=>`<li><a href="#storyboard" data-jump="${sid}-${ui}">CAM ${esc(u.cam)}</a> ${esc(u.shot)}</li>`).join('')}</ol>${setups}</section>`}).join('');
   let scn='';document.getElementById('sp').innerHTML=(d.screenplay||[]).map((c,i)=>{if(c.kind==='heading')scn=c.text.split('.')[0];const lab=`Screenplay, scene ${scn||'-'}, line ${i+1} (${c.kind==='dialogue'?c.who:c.kind})`,e=ed(['screenplay',i,'text'],lab,'sp-'+c.kind);return c.kind==='dialogue'?`<p class="sp-name">${esc(c.who)}</p>${e}`:e}).join('');
-  document.getElementById('board').addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const el=document.getElementById(a.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});
 };
+document.getElementById('board').addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const el=document.getElementById(a.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});
 const show=()=>{const id=(location.hash||'#casting').slice(1);const ok=['casting','story-world','look','design','storyboard','screenplay'].includes(id)?id:'casting';document.querySelectorAll('section.tab').forEach(s=>s.classList.toggle('on',s.id==='t-'+ok));document.querySelectorAll('nav.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+ok)||a.setAttribute('aria-current','page'));document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+ok)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.querySelector('nav.tabs a[aria-current]')?.scrollIntoView({block:'nearest',inline:'nearest'})};// on a phone the tab row scrolls sideways: keep the open tab in view
 window.addEventListener('hashchange',()=>{show();window.scrollTo(0,0)});
 const dz=document.getElementById('z'),zi=document.getElementById('zi');
 document.addEventListener('click',e=>{const b=e.target.closest('.zoom');if(b){zi.src=b.dataset.src;try{dz.showModal()}catch(_){dz.setAttribute('open','')}return}if(e.target.id==='zc'||e.target===dz){dz.close?dz.close():dz.removeAttribute('open')}});
-document.addEventListener('input',e=>{const el=e.target.closest&&e.target.closest('.ed');if(!el)return;const k=el.dataset.k,p=JSON.parse(k),pub=get(P,p);let v=norm(el.innerText);if(el.dataset.t)v=T[el.dataset.t][1](v,pub);if(v===norm(pub))delete DR[k];else DR[k]={label:LAB[k],was:pub??null,now:v};el.classList.toggle('chg',k in DR);saveDR()});
+document.addEventListener('input',e=>{const el=e.target.closest&&e.target.closest('.ed');if(!el)return;const k=el.dataset.k,p=JSON.parse(k),pub=get(P,p);let v=norm(el.innerText);if(el.dataset.t)v=T[el.dataset.t][1](v,pub);const prev=DR[k];if(v===norm(pub))delete DR[k];else DR[k]={label:LAB[k],was:prev?prev.was:pub??null,now:v};el.classList.toggle('chg',k in DR);const c=clash(k),nt=el.nextElementSibling;el.classList.toggle('clash',c);if(nt&&nt.classList.contains('clash-note'))nt.hidden=!c;saveDR()});
 const sd=document.getElementById('sd'),sdt=document.getElementById('sdt'),sdc=document.getElementById('sdc');
-document.getElementById('ebs').addEventListener('click',()=>{sdt.value='Please save these changes I made on the Episode 1 dashboard ('+location.origin+location.pathname+') into the show-experiment repo. Follow AGENTS.md section 0b, "Changes sent from the dashboard".\n\n'+Object.entries(DR).map(([k,x],i)=>{const p=JSON.parse(k);return p[0]==='picture'?`${i+1}. ${x.label}\n   Replace: docs/${p[1]}\n   With: ${x.now} (in my Downloads folder)`:`${i+1}. ${x.label}\n   Where: docs/data.json ${k}\n   Before: ${x.was??'(not on the page any more)'}\n   After: ${x.now}`}).join('\n\n');sdc.textContent='Copy';sd.showModal()});
+document.getElementById('ebs').addEventListener('click',()=>{sdt.value='Please save these changes I made on the Episode 1 dashboard ('+location.origin+location.pathname+') into the show-experiment repo. Follow AGENTS.md section 0b, "Changes sent from the dashboard".\n\n'+Object.entries(DR).map(([k,x],i)=>{const p=JSON.parse(k);return p[0]==='picture'?`${i+1}. ${x.label}\n   Replace: docs/${p[1]}\n   With: ${x.now} (in my Downloads folder)`:`${i+1}. ${x.label}\n   Where: docs/data.json ${k}\n   Before: ${x.was??'(not on the page any more)'}\n   After: ${x.now}${clash(k)?`\n   Clash: since I started, someone else published: ${get(P,p)}`:''}`}).join('\n\n');sdc.textContent='Copy';sd.showModal()});
 sdc.addEventListener('click',()=>{navigator.clipboard.writeText(sdt.value).then(()=>{sdc.textContent='Copied. Now paste it to your assistant'},()=>{sdt.select();sdc.textContent='Press Ctrl+C (Cmd+C on a Mac) to copy'})});
 document.getElementById('sdx').addEventListener('click',()=>sd.close());
 document.getElementById('ebu').addEventListener('click',()=>{const n=Object.keys(DR).length;if(confirm('Undo all '+n+' of your unsent changes on this computer? This cannot be undone.')){DR={};saveDR();pics('readwrite',s=>s.clear()).finally(()=>location.reload())}});
@@ -243,7 +247,18 @@ fi.addEventListener('change',async()=>{const f=fi.files[0],src=fi.dataset.p;if(!
  Object.assign(document.createElement('a'),{href:URL.createObjectURL(f),download:name}).click();// the assistant takes this copy from the Downloads folder
  try{const b=await f.arrayBuffer();await pics('readwrite',s=>s.put({b,t:f.type},src))}catch(_){}// shortcut: a private window may refuse to keep it; the change still counts and shows until reload
  DR[JSON.stringify(['picture',src])]={label:'New picture: '+fi.dataset.l,was:await hash(src).catch(()=>null),now:name};saveDR();showPic(src,f)});
-fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{render(applyDrafts(d));wrapPics();loadPics();show()}).catch(err=>{document.querySelector('main .wrap').insertAdjacentHTML('afterbegin','<p>The page data did not load ('+esc(err.message)+'). Reload the page.</p>');show()});
+// Published changes: check every 15 s while the page is visible, and on return to it. GitHub lets browsers keep files
+// for 10 minutes, so the data is always re-asked for (an unchanged answer is tiny), and recently replaced pictures get a fresh address.
+let V=null,busy=false;const PV={},SEEN=new Set(),SINCE=new Date(Date.now()-15*6e4).toISOString(),T5=()=>({signal:AbortSignal.timeout(5000)});
+const freshPics=()=>fetch(`https://api.github.com/repos/vivekgoquest/show-experiment/commits?path=docs/img&since=${SINCE}&per_page=20`,T5()).then(r=>r.ok?r.json():[]).then(cs=>Promise.all(cs.filter(c=>!SEEN.has(c.sha)).map(c=>fetch(c.url,T5()).then(r=>r.ok?r.json():null)))).then(xs=>{for(const x of xs.filter(Boolean).reverse()){SEEN.add(x.sha);for(const f of x.files||[])if(f.filename.startsWith('docs/img/'))PV[f.filename.slice(5)]=x.sha.slice(0,7)}}).catch(()=>{});// shortcut: GitHub allows 60 of these an hour per network; past that, pictures can lag up to 10 minutes
+const bust=()=>document.querySelectorAll('.pic:not(.chg)').forEach(w=>{const v=PV[w.dataset.p];if(!v)return;const u=w.dataset.p+'?v='+v+String(V).replace(/\W/g,'').slice(0,12),im=w.querySelector('img'),z=w.querySelector('.zoom');if(im.getAttribute('src')!==u){im.src=u;if(z)z.dataset.src=u}});
+const refresh=(d,v)=>{if(document.activeElement?.closest?.('.ed'))return;// never change text under someone's cursor: the next check tries again
+ const y=scrollY,open=[...document.querySelectorAll('main details')].map(x=>x.open);V=v;render(applyDrafts(d));wrapPics();loadPics();bust();document.querySelectorAll('main details').forEach((x,i)=>{if(open[i])x.open=true});scrollTo(0,y)};
+const check=()=>{if(busy||document.activeElement?.closest?.('.ed'))return Promise.resolve();// no checks while someone types; the next one after that catches up
+busy=true;return fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);const v=r.headers.get('etag')||r.headers.get('last-modified')||'';if(v===V)return;return r.json().then(d=>V===null?(refresh(d,v),freshPics().then(bust)):freshPics().then(()=>refresh(d,v)))}).finally(()=>{busy=false})};
+const later=()=>{if(document.visibilityState==='visible')check().catch(()=>{})};
+setInterval(later,15000);document.addEventListener('visibilitychange',later);window.addEventListener('focus',later);
+check().then(show,err=>{document.querySelector('main .wrap').insertAdjacentHTML('afterbegin','<p>The page data did not load ('+esc(err.message)+'). Reload the page.</p>');show()});
 show();
 }
 </script>
