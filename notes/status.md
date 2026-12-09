@@ -31,3 +31,11 @@ The rest, cheapest fix first. Report: `storyboard/v3/checks/sheet-check-s7-round
 - [ ] Re-crop tighter from the existing sheets, then re-check: 104, 105 (tray on the dressing table), 106, 107 (black band), 117, 118 (tray missing), 119 (second spectacles), 123 (milk glass on the dressing table), 134–136 (added dressing table), 138, 139 (bare sewing table).
 - [ ] Use the neighbouring frame: 125 → 124's drawing, 112 → 111's drawing.
 - [ ] Redraw with variant B (`python3 tools/make_sheets.py sheets 08:49 08:57 08:62 --variant=B`): setup 49 (108, 109), setups 57 (126–128) and 62 (140); the grey towel came from the old costume picture. Frame 129: invented desk.
+
+## Empty-room plates: open tasks (free to claim)
+The plate checker's crop numbers and reasons are in `plans/checks/plate-check-s3-s4-round2.md` and `plans/checks/plate-check-saxena.md`.
+- [ ] Chowk: crop 04-18 (2040x1148+0+388); 04-24 = crop of the new 18 (1275x718+191+0); redraw 04-21 from plate 04-17 alone; re-verify 04-25 (the file on disk is the old wide picture; its crop is `04-25-crop`).
+- [ ] Saxena and exteriors, crop each plate to the checker's numbers: 01-01, 01-02; 02-04, 02-06, 02-08, 02-13, 02-14; 05-26, 05-30; 06-36, 06-42.
+- [ ] Saxena swaps: 02-07 ← 02-05; 02-09 and 05-27 ← 05-30; 02-15 ← 05-28; 05-33 ← 06-37; 02-10, 02-11, 06-40 ← crops of 02-06; 05-31 ← crop of 05-30; 06-38, 06-41 ← crop of 02-08.
+- [ ] Saxena redraw: 05-32 from plate 05-30 alone.
+- A crop or swap becomes a new reference picture: upload it (or import it from its raw GitHub URL), then put its id under `setup_plates` in `references/registry.json`.
