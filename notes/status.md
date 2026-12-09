@@ -1,20 +1,20 @@
 # Work board
 
-One row per script (scene). To claim a step, put your name and date in **Owner**, then commit and push before starting. Mark each step **done** only after a checker who did not do it has passed it.
+One row per script (scene). **Owner** says who has the picture work for that scene: **free** means anyone may claim it. Shot plans and their checks are done centrally. To claim a scene, put your name and date in **Owner**, then commit and push before starting. Mark each step **done** only after a checker who did not do it has passed it.
 
 Setups and frames are counted from the shot plans. Script 09's plan is still being written; its count comes from the script.
 
 | Script | Scene | Setups / frames | Shot plan | Plan check | Room picture | Camera specs | Setup plates | Sheets | Frames on page | Owner |
 |---|---|---|---|---|---|---|---|---|---|---|
-| r1-01 | 1. Lane near Aminabad | 2 / 2 | done | done | `lane` (old picture) | – | – | – | – | Claude |
-| r1-02 | 2. Saxena dining room, lunch | 13 / 31 | done | done; seating ruling pending | to make | – | – | – | – | Claude |
-| r1-03 | 3. Lane in Chowk | 1 / 1 | done | done | `chowk-exterior` (old picture) | – | – | – | – | Claude |
-| r1-04 | 4. Chowk dining room | 9 / 21 | done | done | `chowk-front`, `chowk-reverse`; doorway now settled in the plan (opposite the window, toward Avinash's end) | – | – | – | – | Claude |
-| r1-05 | 5. Saxena dining room | 10 / 25 | done | done; seating ruling pending | to make (same room as 2) | – | – | – | – | Claude |
-| r1-06 | 5 (continued) | 9 / 16 | done | done; seating ruling pending | to make (same room) | – | – | – | – | Claude |
-| r1-07 | 6. Saxena courtyard | 1 / 1 | done | done | `courtyard` (old picture) | – | – | – | – | Claude |
-| r1-08 | 7. Madhavi's room | 19 / 43 | done | done | `madhavi-front`, `madhavi-mirror` | in progress | – | pilot of 4 failed; redraw after setup plates | – | Claude |
-| r1-09 | 8. Sitting room | about 12 / 29 | being written | – | to make | – | – | – | – | Claude |
+| r1-01 | 1. Lane near Aminabad | 2 / 2 | done | done | `lane` (old picture) | – | – | – | – | free |
+| r1-02 | 2. Saxena dining room, lunch | 13 / 31 | done | done; seating ruling pending | to make | – | – | – | – | blocked: seating ruling |
+| r1-03 | 3. Lane in Chowk | 1 / 1 | done | done | `chowk-exterior` (old picture) | – | – | – | – | free |
+| r1-04 | 4. Chowk dining room | 9 / 21 | done | done | `chowk-front`, `chowk-reverse`; doorway now settled in the plan (opposite the window, toward Avinash's end) | – | – | – | – | free |
+| r1-05 | 5. Saxena dining room | 10 / 25 | done | done; seating ruling pending | to make (same room as 2) | – | – | – | – | blocked: seating ruling |
+| r1-06 | 5 (continued) | 9 / 16 | done | done; seating ruling pending | to make (same room) | – | – | – | – | blocked: seating ruling |
+| r1-07 | 6. Saxena courtyard | 1 / 1 | done | done | `courtyard` (old picture) | – | – | – | – | free |
+| r1-08 | 7. Madhavi's room | 19 / 43 | done | done | `madhavi-front`, `madhavi-mirror` | in progress | – | pilot of 4 failed; redraw after setup plates | – | Claude (pilot) |
+| r1-09 | 8. Sitting room | about 12 / 29 | being written | – | to make | – | – | – | – | blocked: plan being written (Claude) |
 
 **Totals:** 76 setups, 169 frames.
 

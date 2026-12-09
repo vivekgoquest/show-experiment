@@ -5,8 +5,8 @@ import json, os, re, subprocess
 
 ROOT = "<local project folder>"
 REF = ROOT + "/references"
-SB = "/private/tmp/claude-501/s/503270066564/scratchpad/sb"
-OUT = "/private/tmp/claude-501/s/503270066564/scratchpad/hub/site"
+SB = "<scratch>/sb"
+OUT = "<scratch>/hub/site"
 os.makedirs(OUT + "/img", exist_ok=True)
 
 def jpg(src, dst, px, q=80):
@@ -16,7 +16,7 @@ def jpg(src, dst, px, q=80):
 
 def slug(n): return n.lower().replace(" ", "-")
 
-scripts = json.load(open("/private/tmp/claude-501/s/503270066564/scratchpad/sf_scripts.json"))
+scripts = json.load(open("<scratch>/sf_scripts.json"))
 rows = json.load(open(SB + "/rows.json"))
 panels = json.load(open(SB + "/panels.json"))
 chars = json.load(open(ROOT + "/characters.json"))["characters"]
@@ -90,7 +90,7 @@ json.dump(data, open(OUT + "/data.json", "w"), ensure_ascii=False)
 print("cast", len(cast), "places", len(places), "props", len(props), "panels with image", sum(1 for b in board if b["img"]), "/", len(board))
 
 # --- scene assets: cast (face + this scene's costume look), locations, props, per scene ---
-LOOKS = json.load(open("/private/tmp/claude-501/s/503270066564/scratchpad/v3/looks.json"))
+LOOKS = json.load(open("<scratch>/v3/looks.json"))
 WHO_SLUG = {"MADHAVI": "madhavi", "VINAY": "vinay", "SAVITRI": "savitri", "REENA": "reena", "NIKHIL": "nikhil", "KABIR": "kabir",
             "MEETHI": "meethi", "MAANSI": "maansi", "VIMLA": "vimla", "GOPAL": "gopal", "AVINASH": "avinash", "RASHMI": "rashmi",
             "VARSHA'S MOTHER": "varsha-ki-maa", "VARSHA'S FATHER": "varsha-ke-papa", "TAUJI": "tauji", "TAIJI": "taiji"}

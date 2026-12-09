@@ -1,5 +1,5 @@
 {
- "_how": "Higgsfield job ids. Pass one as a reference image (role image_references) to Seedream 5.5. Previews of each are in this folder by the same name.",
+ "_how": "Higgsfield job ids. Pass one as a reference image (role image_references) to Seedream 5.5. Previews sit in references/cast/<name>/face.jpg (faces; MADHAVI_BATH is cast-revised/madhavi-after-bath.jpg), looks/, plates/ and props/; file names follow the keys with spaces as hyphens, but check the folder.",
  "faces": {
   "MADHAVI": "3ad89007-89bd-4145-83fb-9623f93d7d72",
   "MADHAVI_BATH": "7264e2ac-9482-4ba3-9d5f-5c1e89aa6c26",

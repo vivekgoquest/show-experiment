@@ -1,0 +1,1386 @@
+[
+ {
+  "n": 1,
+  "dial": []
+ },
+ {
+  "n": 2,
+  "dial": []
+ },
+ {
+  "n": 3,
+  "dial": []
+ },
+ {
+  "n": 4,
+  "dial": []
+ },
+ {
+  "n": 5,
+  "dial": [
+   {
+    "speaker": "NIKHIL",
+    "os": false,
+    "line": "Meethi, abhi tum Maa se keh rahi thi na ki wahi tumhara sweater khareedengi? Pehle inse Kashmir wala kissa sun lo."
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Haan, sunao. Pehli roti thandi ho gayi tumhari, doosri bhi ho jaane do."
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "dial": []
+ },
+ {
+  "n": 8,
+  "dial": [
+   {
+    "speaker": "NIKHIL",
+    "os": false,
+    "line": "Maa ne hare wale par haath rakha. Boleen, “Bhaiya, ye rakh deejiye.” Usne teh ki, waapas almaari mein rakh diya. Maa boleen, “Arey, wahi toh chahiye tha!” Bechaara phir se utaar laaya."
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "dial": [
+   {
+    "speaker": "REENA",
+    "os": false,
+    "line": "Aur Bhabhi ne phir wahi kaha. Bade pyaar se. “Bas, ye wala rakh deejiye."
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "dial": [
+   {
+    "speaker": "NIKHIL",
+    "os": false,
+    "line": "Is baar usne sweater seene se laga liya. Bola, “Behenji, rakhoon kahaan? Ye bhar bata deejiye."
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "dial": []
+ },
+ {
+  "n": 12,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Itna sab yaad hai toh ye bhi bata do, sweater pehenkar sota kaun tha? May mein bhi almaari mein nahin rakhne deta tha."
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "dial": [
+   {
+    "speaker": "NIKHIL",
+    "os": false,
+    "line": "Achha sweater tha. Ab bhi hoga kahin."
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Kahin nahin. Meri sandookchi mein hai. Kuhni wala chhed bhi waisa hi hai."
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "dial": [
+   {
+    "speaker": "MEETHI",
+    "os": false,
+    "line": "Aur mujhe kuchh yaad kyun nahin hai us dukaan ka?"
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Tu teen saal ki thi, bitiya. Kashmir le gaya tha Vinay hum sabko. Tere janamdin par wahaan barf padi thi."
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": true,
+    "line": "Teen mombattiyaan thi. Phoonk maarne ki jagah isne ek ko chutki se bujha diya tha."
+   }
+  ]
+ },
+ {
+  "n": 18,
+  "dial": [
+   {
+    "speaker": "REENA",
+    "os": false,
+    "line": "Bhaiya ke jaane ke baad pehli baar ghar se nikle the hum. Bhabhi ne toh kapde bhi nahin baandhe the. Vinay ne gaadi bula li, tab jaake maaneen."
+   }
+  ]
+ },
+ {
+  "n": 19,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": true,
+    "line": "Do baras se bakse ke oopar bistar rakhe the. Kahin jaana hi kise tha?"
+   }
+  ]
+ },
+ {
+  "n": 20,
+  "dial": [
+   {
+    "speaker": "MEETHI",
+    "os": false,
+    "line": "Bua, Bablu Bhaiya se wahin meri ladaai hui thi na? Unki topi pehne meri ek tasveer hai."
+   }
+  ]
+ },
+ {
+  "n": 21,
+  "dial": []
+ },
+ {
+  "n": 22,
+  "dial": [
+   {
+    "speaker": "NIKHIL",
+    "os": false,
+    "line": "Maa, is baar Nainital chalenge toh sweater ki dukaan mein main tumhare saath chaloonga."
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Wahaan bhi dukaan? Diwali par Aminabad ki kaun-si dukaan chhod di thi tum logon ne?"
+   }
+  ]
+ },
+ {
+  "n": 24,
+  "dial": [
+   {
+    "speaker": "KABIR",
+    "os": false,
+    "line": "Arey, tum apne liye kuchh lena is baar. Paise main doonga."
+   }
+  ]
+ },
+ {
+  "n": 25,
+  "dial": [
+   {
+    "speaker": "MEETHI",
+    "os": false,
+    "line": "Haan, bas ye pehle bata dena ki rakhna kahaan hai."
+   }
+  ]
+ },
+ {
+  "n": 26,
+  "dial": [
+   {
+    "speaker": "MAANSI",
+    "os": false,
+    "line": "Chachi, aap mere saath chaliyega. In teenon ko dukaan ke baahar bhutta pakda denge. Aaraam se khareedenge."
+   }
+  ]
+ },
+ {
+  "n": 27,
+  "dial": []
+ },
+ {
+  "n": 28,
+  "dial": [
+   {
+    "speaker": "MAANSI",
+    "os": false,
+    "line": "Aur suno, tum logon se Chachi ki nakal toh jab chaaho karwa lo. Koi ye bhi bataayega ki aaj ki daal kaisi bani hai?"
+   }
+  ]
+ },
+ {
+  "n": 29,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Nikhil Babu? Aadhi degchi tumhari taraf gayi hai. Kuchh kahoge?"
+   }
+  ]
+ },
+ {
+  "n": 30,
+  "dial": [
+   {
+    "speaker": "NIKHIL",
+    "os": false,
+    "line": "Itna toh main baahar paise dekar bhi nahin khaata. Maa, katori idhar kar dena zara."
+   }
+  ]
+ },
+ {
+  "n": 31,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Ab badi achhi banaati hai. Pehle din ki daal yaad hai, bahu? Paani oopar tair raha tha, daal neeche baithi thi."
+   }
+  ]
+ },
+ {
+  "n": 32,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Aur aapne kaha tha, “Apne sasur ko mat dena abhi. Pehle mujhe sambhaal lene de.” Mere maayke mein toh Maa aanch ke paas bhi nahin phatakne deti thi."
+   }
+  ]
+ },
+ {
+  "n": 33,
+  "dial": []
+ },
+ {
+  "n": 34,
+  "dial": []
+ },
+ {
+  "n": 35,
+  "dial": []
+ },
+ {
+  "n": 36,
+  "dial": [
+   {
+    "speaker": "RASHMI",
+    "os": false,
+    "line": "Amma, beech ka tukda hai. Ismein kaanta bhi kam hai."
+   }
+  ]
+ },
+ {
+  "n": 37,
+  "dial": [
+   {
+    "speaker": "VIMLA",
+    "os": false,
+    "line": "Rehne de, bahu. Mujhe zara-si tari de de."
+   }
+  ]
+ },
+ {
+  "n": 38,
+  "dial": [
+   {
+    "speaker": "RASHMI",
+    "os": false,
+    "line": "Har baar yahi. Machhli wale se tukde bhi main aapke hisaab se katwaaun, phir sabke hisse mein baantti phiroon."
+   }
+  ]
+ },
+ {
+  "n": 39,
+  "dial": [
+   {
+    "speaker": "AVINASH",
+    "os": false,
+    "line": "Amma, thoda dhang se kha liya karo. Phir kahogi seedhi chadhte ghutne kaanpte hain."
+   }
+  ]
+ },
+ {
+  "n": 40,
+  "dial": [
+   {
+    "speaker": "VIMLA",
+    "os": false,
+    "line": "Mere ghutnon ko chhod. Apni thaali dekh."
+   }
+  ]
+ },
+ {
+  "n": 41,
+  "dial": [
+   {
+    "speaker": "GOPAL",
+    "os": false,
+    "line": "Is tukde ka kisko shauq tha, woh bhool gaye tum log. Ye kaise kha le?"
+   }
+  ]
+ },
+ {
+  "n": 42,
+  "dial": [
+   {
+    "speaker": "VIMLA",
+    "os": false,
+    "line": "Madhavi ko toh machhli ke bina chaawal hi nahin suhaate the. Ab sabke liye apne haath se banaati hai. Apni katori mein daal."
+   }
+  ]
+ },
+ {
+  "n": 43,
+  "dial": [
+   {
+    "speaker": "AVINASH",
+    "os": false,
+    "line": "Aaj wahaan pahunchkar ye baat mat chhed dena. Nikhil ka rishta tay karne log aa rahe hain. Chaar baje bulaaya hai. Chaar bajkar do minute hue ki samdhanji ghadi dekhne lagengi."
+   }
+  ]
+ },
+ {
+  "n": 44,
+  "dial": [
+   {
+    "speaker": "VIMLA",
+    "os": false,
+    "line": "Aane de Nikhil ki bahu ko. Kahoongi, kisi din apni saas ki thaali mein ek tukda rakh dena. Shaayad tere haath se kha le."
+   }
+  ]
+ },
+ {
+  "n": 45,
+  "dial": [
+   {
+    "speaker": "GOPAL",
+    "os": false,
+    "line": "Vinay ki nahin chali us ghar mein, nayi bachchi ki kya chalegi?"
+   }
+  ]
+ },
+ {
+  "n": 46,
+  "dial": []
+ },
+ {
+  "n": 47,
+  "dial": [
+   {
+    "speaker": "RASHMI",
+    "os": false,
+    "line": "Mauli ne kaha tha college se jaldi lautegi. Ab tak pata nahin kahaan hai."
+   }
+  ]
+ },
+ {
+  "n": 48,
+  "dial": []
+ },
+ {
+  "n": 49,
+  "dial": [
+   {
+    "speaker": "RASHMI",
+    "os": false,
+    "line": "Waise Amma, Didi ki saas ke saath zara na-insaafi bhi karti hain aap. Vinay Bhaiya ko dekhiye. Unke liye oopar ka kamra hamesha taiyaar. Tauliya tak Didi ko maaloom hai kaun-sa chahiye. Kitni saasein itna karne deti hain?"
+   }
+  ]
+ },
+ {
+  "n": 50,
+  "dial": [
+   {
+    "speaker": "VIMLA",
+    "os": false,
+    "line": "Tujhe oopar ke kamre ki badi fikr ho gayi aaj?"
+   }
+  ]
+ },
+ {
+  "n": 51,
+  "dial": [
+   {
+    "speaker": "RASHMI",
+    "os": false,
+    "line": "Mujhe kya fikr hogi? Unka apna ghar hai, phir bhi din-raat wahin rehte hain. Hum toh jaante hain puraane dost the. Baahar kis-kisko samjhaayenge?"
+   }
+  ]
+ },
+ {
+  "n": 52,
+  "dial": [
+   {
+    "speaker": "AVINASH",
+    "os": false,
+    "line": "Kisi ne poochha bhi hai tumse?"
+   }
+  ]
+ },
+ {
+  "n": 53,
+  "dial": []
+ },
+ {
+  "n": 54,
+  "dial": [
+   {
+    "speaker": "AVINASH",
+    "os": true,
+    "line": "Toh phir rehne do, Rashmi. Amma ko khaana khaane do."
+   }
+  ]
+ },
+ {
+  "n": 55,
+  "dial": []
+ },
+ {
+  "n": 56,
+  "dial": []
+ },
+ {
+  "n": 57,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Arey, hotel mein achhi cheez kha aao toh hafte bhar uska naam sunoon main. Ghar mein degchi khaali, aur banaanewali ko ek shabd nahin?"
+   }
+  ]
+ },
+ {
+  "n": 58,
+  "dial": [
+   {
+    "speaker": "MAANSI",
+    "os": false,
+    "line": "Main kab se yahi keh rahi hoon, Chacha."
+   }
+  ]
+ },
+ {
+  "n": 59,
+  "dial": [
+   {
+    "speaker": "KABIR",
+    "os": false,
+    "line": "Maa, daal achhi thi. Ab Chacha se kaho woh aakhri chammach chhod dein."
+   }
+  ]
+ },
+ {
+  "n": 60,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Tum log utho toh hum donon bhi khaayen. Nikhil, ghadi dekh. Chaar baje Varsha ke gharwale aa jaayenge."
+   }
+  ]
+ },
+ {
+  "n": 61,
+  "dial": [
+   {
+    "speaker": "NIKHIL",
+    "os": false,
+    "line": "Arey, do baj gaye!"
+   }
+  ]
+ },
+ {
+  "n": 62,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Chalo bhai. Dahi rehne do, baad mein kha lenge."
+   }
+  ]
+ },
+ {
+  "n": 63,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Do chammach dahi mein kitni der lagegi? Jama hua achha hai aaj."
+   }
+  ]
+ },
+ {
+  "n": 64,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Aapke do chammach jaanta hoon, Bhabhi. Katori rakhiye, lautkar khaoonga."
+   }
+  ]
+ },
+ {
+  "n": 65,
+  "dial": [
+   {
+    "speaker": "REENA",
+    "os": false,
+    "line": "Main bhi das minute aankh laga loon. Ladke ki bua jamhaai leti mili toh bhateeje ka kya raub reh jaayega?"
+   }
+  ]
+ },
+ {
+  "n": 66,
+  "dial": []
+ },
+ {
+  "n": 67,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Bahu, baithak mein dhuli chaadar bichhwa dena. Aur khasta kachauriyaan abhi se talkar mat rakh dena. Aate-aate naram pad jaayengi."
+   }
+  ]
+ },
+ {
+  "n": 68,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Bharaavan taiyaar hai, Amma. Nikhil se keh rakha hai. Ye log phone karenge toh main kadhaai chadha doongi."
+   }
+  ]
+ },
+ {
+  "n": 69,
+  "dial": []
+ },
+ {
+  "n": 70,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Aap baithiye, main donon thaaliyaan laga deta hoon."
+   }
+  ]
+ },
+ {
+  "n": 71,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": true,
+    "line": "Arey Vinay, idhar aa. Saare hafte daudta hai. Itwaar ko bhi tujhe meri rasoi mein khatna hai?"
+   }
+  ]
+ },
+ {
+  "n": 72,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Do thaaliyaan hain, Mausi. Dilli tak thode hi le jaani hain."
+   }
+  ]
+ },
+ {
+  "n": 73,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Laaiye. Aapki baithne ki jagah bhi toh maine hi ponchhi hai. Thodi der us par baith bhi jaaiye."
+   }
+  ]
+ },
+ {
+  "n": 74,
+  "dial": [
+   {
+    "speaker": "MAANSI",
+    "os": false,
+    "line": "Chacha, aapne machhli ka ek tukda bhi nahin liya. Pasand nahin hai?"
+   }
+  ]
+ },
+ {
+  "n": 75,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Pehle isi ke liye alag se mangaani padti thi. Ab machhli, gosht, anda, sab chhod rakha hai."
+   }
+  ]
+ },
+ {
+  "n": 76,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Deh par daane nikal aate the. Do-teen baar hua. Phir man hi uth gaya."
+   }
+  ]
+ },
+ {
+  "n": 77,
+  "dial": []
+ },
+ {
+  "n": 78,
+  "dial": []
+ },
+ {
+  "n": 79,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Bahu, ek baat bataana. Machhli talne ke baad nahaai thi tum?"
+   }
+  ]
+ },
+ {
+  "n": 80,
+  "dial": []
+ },
+ {
+  "n": 81,
+  "dial": []
+ },
+ {
+  "n": 82,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": true,
+    "line": "Subah nahaakar hi rasoi mein gayi thi, Amma. Aapki daal pehle utaarkar dhak di thi. Machhli ke baad chauka bhi dhoya, Gangajal bhi chhidka."
+   }
+  ]
+ },
+ {
+  "n": 83,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Main chauke ki nahin poochh rahi, bahu. Tum nahaai thi?"
+   }
+  ]
+ },
+ {
+  "n": 84,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": true,
+    "line": "Nahin. Haath-munh dho liye the. Socha mehmaanon ke aane se pehle kapde badloongi, tab naha loongi."
+   }
+  ]
+ },
+ {
+  "n": 85,
+  "dial": []
+ },
+ {
+  "n": 86,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Mausi, Bhabhi ko subah se zukaam hai. Parson aapko aspataal kaun le jaayega agar inka bhi gala baith gaya?"
+   }
+  ]
+ },
+ {
+  "n": 87,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Tum meri dawa aur gaadi ki fikr karo. Mera khaana mujhe dekhne do. Machhli tumne apne man se chhod di toh koi tumhaare peechhe pada? Phir meri thaali mein main apne man ki bhi na karoon?"
+   }
+  ]
+ },
+ {
+  "n": 88,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": true,
+    "line": "Aapke liye alag bana hai. Kal maine galti se aapki kalchhi machhli ki taraf rakh di thi, Bhabhi ne use bhi dobaara dhulwaaya tha."
+   }
+  ]
+ },
+ {
+  "n": 89,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Tumhein in baaton se dar nahin lagta hoga. Mujhe lagta hai. Kal ko Bhagwan ke saamne tumhein thode hi jawaab dena hai meri jagah."
+   }
+  ]
+ },
+ {
+  "n": 90,
+  "dial": []
+ },
+ {
+  "n": 91,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Achha Amma. Aap thoda thehar jaaiye. Main nahaakar aapki doosri thaali laga deti hoon."
+   }
+  ]
+ },
+ {
+  "n": 92,
+  "dial": [
+   {
+    "speaker": "MAANSI",
+    "os": false,
+    "line": "Chachi, do kaur kha toh leejiye. Aapki daal bhi thandi ho rahi hai."
+   }
+  ]
+ },
+ {
+  "n": 93,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Tum rehne do, bitiya. Jab se ye byaahkar aayi hai, ise maaloom hai mere yahaan kaise hota hai. Mera Shekhar hota toh…"
+   }
+  ]
+ },
+ {
+  "n": 94,
+  "dial": []
+ },
+ {
+  "n": 95,
+  "dial": []
+ },
+ {
+  "n": 96,
+  "dial": []
+ },
+ {
+  "n": 97,
+  "dial": []
+ },
+ {
+  "n": 98,
+  "dial": []
+ },
+ {
+  "n": 99,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Darwaaza khula hai, Vinay. Ye kya utha laaye?"
+   }
+  ]
+ },
+ {
+  "n": 100,
+  "dial": []
+ },
+ {
+  "n": 101,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": true,
+    "line": "Ye toh Meethi ke liye kele rakhe the maine."
+   }
+  ]
+ },
+ {
+  "n": 102,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Chhe rakhe the. Ek uski maa kha legi toh usse main nipat loonga."
+   }
+  ]
+ },
+ {
+  "n": 103,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Kachauriyaan taloongi abhi. Wahin kuchh kha leti."
+   }
+  ]
+ },
+ {
+  "n": 104,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": true,
+    "line": "Wahaan aap kehti, pehle mehmaan kha lein. Phir kehti, tel ki mehak mein bhookh mar gayi. Koi daleel chhoot gayi ho toh woh bhi sun loon?"
+   }
+  ]
+ },
+ {
+  "n": 105,
+  "dial": []
+ },
+ {
+  "n": 106,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Bhabhi, aaj thaali uthaakar jab aap gayin… Amma ko dobaara paroste waqt apne liye bhi toh rakh sakti thi. Das saal aur aise hi nikaal dengi?"
+   }
+  ]
+ },
+ {
+  "n": 107,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": true,
+    "line": "Das saal? Aaj chaar baje tak ka toh soch nahin paa rahi hoon main."
+   }
+  ]
+ },
+ {
+  "n": 108,
+  "dial": []
+ },
+ {
+  "n": 109,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Aapse kya chhipaana, Vinay. Aaj subah se sab poochh rahe hain, kitne log aayenge, kya banaaogi, kaun kahaan baithega. Kisi ne ye nahin poochha ki apne bete ka rishta tay hote waqt main kahaan baithoongi."
+   }
+  ]
+ },
+ {
+  "n": 110,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Aap chaahti hain main Amma se kahoon?"
+   }
+  ]
+ },
+ {
+  "n": 111,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Kehne se kursi toh mil jaayegi. Baat woh nahin hai."
+   }
+  ]
+ },
+ {
+  "n": 112,
+  "dial": []
+ },
+ {
+  "n": 113,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Kabhi-kabhi lagta hai, main kal yahaan na hoon toh bas ek din poochhenge ki chaabi kahaan rakhi thi. Phir mil jaayegi."
+   }
+  ]
+ },
+ {
+  "n": 114,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": true,
+    "line": "Mujhe bhi aap unhin logon mein ginti hain?"
+   }
+  ]
+ },
+ {
+  "n": 115,
+  "dial": []
+ },
+ {
+  "n": 116,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Shekhar hote toh aaj mere paas baithte. Kehte, “Ladke ki maa ho, zara dhang ki saari toh nikaalo.” Peechhe pad jaate jab tak badal na loon. Ab almaari kholti hoon toh haath apne aap safed par jaata hai."
+   }
+  ]
+ },
+ {
+  "n": 117,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Aapki woh jaamuni saari yaad hai? Meethi ko god mein liye thi. Tasveer mein uska poora munh usi ke pallu se ponchha tha."
+   }
+  ]
+ },
+ {
+  "n": 118,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Aapko saari yaad reh gayi? Mujhe toh bas ye yaad hai ki halwe ka daag kabhi nikla nahin uska."
+   }
+  ]
+ },
+ {
+  "n": 119,
+  "dial": []
+ },
+ {
+  "n": 120,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Aapko meri shakl saaf dikhti bhi hai? Ek taraf aate ka angootha laga hai."
+   }
+  ]
+ },
+ {
+  "n": 121,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Toh us taraf se zara bhale dikhte honge aap."
+   }
+  ]
+ },
+ {
+  "n": 122,
+  "dial": []
+ },
+ {
+  "n": 123,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Aapne aadat bigaad di hai meri. Ab chashma dhundhla hota hai toh sabse pehle aapko dhoondhti hoon."
+   }
+  ]
+ },
+ {
+  "n": 124,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": true,
+    "line": "Aaj khaane ki mez par bhi toh saamne hi tha main. Kis kaam aaya?"
+   }
+  ]
+ },
+ {
+  "n": 125,
+  "dial": []
+ },
+ {
+  "n": 126,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Ab aaye na. Rakhiye, pee loongi. Aur suniye, aapka kurta-pyjama oopar palang par nikaal diya hai. Dekh liya?"
+   }
+  ]
+ },
+ {
+  "n": 127,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Dekhne ki kya zaroorat hai? Roomaal daahini jeb mein hoga. Baayaan cuff dheela tha, uska button bhi tank gaya hoga."
+   }
+  ]
+ },
+ {
+  "n": 128,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Bahut bharosa hai."
+   }
+  ]
+ },
+ {
+  "n": 129,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Jaakar dekh loon?"
+   }
+  ]
+ },
+ {
+  "n": 130,
+  "dial": []
+ },
+ {
+  "n": 131,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Vinay. Pehle toh aapko rangeen kurton ka bada shauq tha. Woh katthai wala yaad hai? Ab jab dekho safed. Aapne kisliye rang pehenna chhod diya?"
+   }
+  ]
+ },
+ {
+  "n": 132,
+  "dial": []
+ },
+ {
+  "n": 133,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Pehli baar woh katthai kurta pehna tha toh aapne kaha tha, “Achha lag raha hai.” Phir ek din aapke saamne pehenkar aaya… aap apni rangeen saariyaan teh karke oopar rakh rahi thi."
+   }
+  ]
+ },
+ {
+  "n": 134,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": true,
+    "line": "Toh?"
+   }
+  ]
+ },
+ {
+  "n": 135,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Toh us din badal liya tha. Uske baad aapne aaj poochha hai."
+   }
+  ]
+ },
+ {
+  "n": 136,
+  "dial": []
+ },
+ {
+  "n": 137,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Main zara neeche dekh loon. Aap doodh pee leejiyega."
+   }
+  ]
+ },
+ {
+  "n": 138,
+  "dial": []
+ },
+ {
+  "n": 139,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Kamaal ke aadmi hain. Itne baras mein ek baar khud bhi toh keh sakte the."
+   }
+  ]
+ },
+ {
+  "n": 140,
+  "dial": []
+ },
+ {
+  "n": 141,
+  "dial": []
+ },
+ {
+  "n": 142,
+  "dial": [
+   {
+    "speaker": "NIKHIL",
+    "os": false,
+    "line": "Namaste. Aaiye. Gali ka mod mil gaya tha?"
+   }
+  ]
+ },
+ {
+  "n": 143,
+  "dial": [
+   {
+    "speaker": "VARSHA’S MOTHER",
+    "os": false,
+    "line": "Haan beta. Tumne kaha tha jahaan rickshaw na mud paaye, wahin utar jaaiyega. Ekdum sahi bataaya."
+   }
+  ]
+ },
+ {
+  "n": 144,
+  "dial": [
+   {
+    "speaker": "REENA",
+    "os": false,
+    "line": "Idhar aaiye, Bhabhiji. Pankhe ke neeche jagah hai."
+   }
+  ]
+ },
+ {
+  "n": 145,
+  "dial": []
+ },
+ {
+  "n": 146,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Ye hamaari bahu Madhavi hai. Nikhil ki maa. Aur ye hain Nikhil Babu. Phone par toh kayi baar baat hui aapse, aaj shakl dekhkar baat ho rahi hai."
+   }
+  ]
+ },
+ {
+  "n": 147,
+  "dial": [
+   {
+    "speaker": "VARSHA’S MOTHER",
+    "os": false,
+    "line": "Namaste. Varsha keh rahi thi, Nikhil ki maa se meri ban jaayegi. Usko sabse zyaada fikr isi baat ki hai."
+   }
+  ]
+ },
+ {
+  "n": 148,
+  "dial": [
+   {
+    "speaker": "MADHAVI",
+    "os": false,
+    "line": "Usse kahiye, kisi din akeli chali aaye. Aaj toh aap logon ke liye kadhaai chadhi hai. Main bas abhi aayi."
+   }
+  ]
+ },
+ {
+  "n": 149,
+  "dial": []
+ },
+ {
+  "n": 150,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": true,
+    "line": "Haan bahu, dekh le. Ji, main ye keh rahi thi ki aap logon ko koi aitraaz toh…"
+   }
+  ]
+ },
+ {
+  "n": 151,
+  "dial": [
+   {
+    "speaker": "REENA",
+    "os": false,
+    "line": "Amma, pehle inhein saans toh le lene do. Ladke ki bua bhi baithi hai yahaan. Thodi-si baat mere hisse ki chhod do."
+   }
+  ]
+ },
+ {
+  "n": 152,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Lo bhai, tumhi kar lo. Nikhil, tujhe toh koi aitraaz nahin hai na ki teri bua baat kare?"
+   }
+  ]
+ },
+ {
+  "n": 153,
+  "dial": [
+   {
+    "speaker": "NIKHIL",
+    "os": false,
+    "line": "Bua ne kabhi mere haan kehne ka intezaar kiya hai, Dadi?"
+   }
+  ]
+ },
+ {
+  "n": 154,
+  "dial": []
+ },
+ {
+  "n": 155,
+  "dial": [
+   {
+    "speaker": "VARSHA’S MOTHER",
+    "os": false,
+    "line": "Ye mere jeth-jethaani hain aur ye Varsha ke papa. Ghar mein hum sab saath rehte hain. Amma-Babuji ko bhi aana tha. Seedhiyaan utarne mein Babuji ko aaj zara takleef thi. Donon ne apni taraf se haan kehkar bheja hai."
+   }
+  ]
+ },
+ {
+  "n": 156,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Agli baar hum unke paas baith lenge. Bachchon ki baat mein buzurgon ki aawaaz bhi toh padni chahiye."
+   }
+  ]
+ },
+ {
+  "n": 157,
+  "dial": [
+   {
+    "speaker": "VARSHA’S MOTHER",
+    "os": false,
+    "line": "Zaroor aaiyega. Bachchon ne ek-doosre ko pasand kar hi liya, ab baaki cheezein hum log aaraam se baithkar tay kar lenge."
+   }
+  ]
+ },
+ {
+  "n": 158,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Ji. Aur ye hamaare Nikhil ke nana-nani. Samdhinji, dekh rahi hain apne naati ko? Kal tak aapki god mein pair sametkar baithta tha."
+   }
+  ]
+ },
+ {
+  "n": 159,
+  "dial": [
+   {
+    "speaker": "VIMLA",
+    "os": false,
+    "line": "Ab bhi baithe, toh main mana thode hi karoongi."
+   }
+  ]
+ },
+ {
+  "n": 160,
+  "dial": []
+ },
+ {
+  "n": 161,
+  "dial": []
+ },
+ {
+  "n": 162,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Aur ye chhota hai hamaara. Kabir. Akhbaar mein hai. Ab aage tu hi bata beta. Pichhli baar maine kaha tha akhbaar nikaalta hai, toh ghar aakar poore raaste samjhaata raha."
+   }
+  ]
+ },
+ {
+  "n": 163,
+  "dial": [
+   {
+    "speaker": "KABIR",
+    "os": false,
+    "line": "Patrakaar hoon, Dadi. Shehar ki khabrein likhta hoon."
+   }
+  ]
+ },
+ {
+  "n": 164,
+  "dial": [
+   {
+    "speaker": "SAVITRI",
+    "os": false,
+    "line": "Likhta bhi hai, gaata bhi hai. Iski apni dhunein hain. Woh jo pichhle hafte sunaai thi… zara-si sunaayega inhein?"
+   }
+  ]
+ },
+ {
+  "n": 165,
+  "dial": [
+   {
+    "speaker": "KABIR",
+    "os": false,
+    "line": "Dadi, aaj Bhaiya ka rishta tay ho raha hai. Meri naukri aur gaane ka hisaab aaj hi dena hai?"
+   }
+  ]
+ },
+ {
+  "n": 166,
+  "dial": [
+   {
+    "speaker": "VINAY",
+    "os": false,
+    "line": "Aaj ise khasta kha lene do, Mausi. Gaane laga toh Nikhil ka bhi isi ke hisse aa jaayega."
+   }
+  ]
+ },
+ {
+  "n": 167,
+  "dial": []
+ },
+ {
+  "n": 168,
+  "dial": []
+ },
+ {
+  "n": 169,
+  "dial": []
+ }
+]

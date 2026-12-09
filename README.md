@@ -26,9 +26,9 @@ Folders are split by the part each plays in the work: source, decisions as data,
 | Folder | What is in it | Who changes it |
 |---|---|---|
 | `script/` | The 9 auteur scripts, `r1-01.txt` … `r1-09.txt`. **The only source of truth.** | Nobody. Read only |
-| `plans/` | Shot plans: for every frame, who is on screen and where, which seats are empty, what the mirror shows, and each prop's state. Camera specs per setup. `SHOTPLAN_BRIEF.md` defines the format | The plan writer for that scene, then a separate checker |
+| `plans/` | Shot plans, one file per block of scenes, named by scene number: `plan_s1_s2.json` (scripts 01–02), `plan_s3_s4.json` (03–04), `plan_s5_s6.json` (05–07), `plan_s7.json` (08). Script 09 (Scene 8) has no plan yet. For every frame: who is on screen and where, which seats are empty, what the mirror shows, and each prop's state. `SHOTPLAN_BRIEF.md` defines the format. Camera specs sit beside their plan as `cameras_s7.json` and so on. Check reports are in `plans/checks/` | The plan writer for that scene, then a separate checker |
 | `references/` | `registry.json`: the Higgsfield job id of every face, costume look, room picture and prop. Preview JPGs of each. Cast profiles and casting prompts | Whoever makes a new reference picture adds its id |
-| `tools/` | `make_sheets.py` builds the image prompts from the plans. `crop.py` splits a sheet into frames. `caption.py` writes dialogue under a frame | Anyone, with care: every scene depends on it |
+| `tools/` | `make_sheets.py` builds the image prompts from the plans. `crop.py` splits a sheet into frames. `caption.py` writes the dialogue from `storyboard/dialogue.json` under a frame. Needs Python 3 and ImageMagick 7. `build_site.py` is legacy and runs only on the founder's machine: to change the page, edit `docs/data.json` | Anyone, with care: every scene depends on it |
 | `storyboard/` | Contact sheets, cropped frames, request files, and checker reports | The person working that scene |
 | `docs/` | The public page: `index.html` reads `data.json` and `img/` | Whoever publishes finished frames |
 | `notes/` | Goals, thinking, decisions, and the work board | Anyone adding a decision or claiming work |
@@ -37,8 +37,8 @@ Folders are split by the part each plays in the work: source, decisions as data,
 
 Each step has a gate. Nothing moves on until an agent that did not do the step has checked it.
 
-1. **Shot plan** (`plans/plan_sN.json`): from the auteur script, written as data. Gate: a separate checker compares it with the script.
-2. **Camera spec** (`plans/cameras_sN.json`): for each setup, where the camera stands and what an empty frame shows, left to right.
+1. **Shot plan** (`plans/plan_s*.json`): from the auteur script, written as data. Gate: a separate checker compares it with the script.
+2. **Camera spec** (`plans/cameras_s*.json`, beside its plan): for each setup, where the camera stands and what an empty frame shows, left to right. The format is in AGENTS.md.
 3. **Setup plate**: one picture of the empty room from that exact camera. Gate: right camera, right furniture, one of each piece.
 4. **Contact sheet**: all frames of one camera setup drawn in a single picture, so faces, room and props stay the same. Gate: a checker compares every frame with the plan.
 5. **Frames**: `tools/crop.py` splits the sheet; `tools/caption.py` writes the dialogue under each frame.
@@ -50,7 +50,7 @@ If a sheet fails its check, redraw the whole sheet. Never patch one frame.
 
 1. Read [AGENTS.md](AGENTS.md): the rules, the method and the do-nots.
 2. Read [notes/thinking.md](notes/thinking.md): what went wrong before and why the method looks like this.
-3. Pick a scene that is free on [notes/status.md](notes/status.md), write your name next to it, then commit and push before you start.
+3. Pick a scene marked **free** on [notes/status.md](notes/status.md), write your name next to it, then commit and push before you start.
 4. Work on a branch named `scene-NN-yourname`. Open a pull request, or tell the founder when it is ready.
 
 ## 5. More

@@ -1,8 +1,8 @@
 [
  {
-  "key": "01:02",
+  "key": "06:37",
   "ns": [
-   2
+   86
   ],
   "params": {
    "model": "seedream_5_5",
@@ -11,18 +11,92 @@
    "medias": [
     {
      "role": "image",
-     "value": "3add3677-34dc-4083-80c3-31624259d01a"
+     "value": "3ad89007-89bd-4145-83fb-9623f93d7d72"
     },
     {
      "role": "image",
-     "value": "682c644c-fdab-45ad-a907-5a4ca8d2b5ae"
+     "value": "33640f11-4f7f-471e-8f80-b9f09e260fbc"
     },
     {
      "role": "image",
-     "value": "faec0807-0bfa-4717-a995-b0dc342ef6bc"
+     "value": "507d57e4-a9d4-483d-8d3c-c2f640f38adf"
+    },
+    {
+     "role": "image",
+     "value": "153d6620-f5a6-454e-9f7d-fe31c5564567"
+    },
+    {
+     "role": "image",
+     "value": "2fd11f3d-4c46-4033-ab97-1ed3c3da707d"
+    },
+    {
+     "role": "image",
+     "value": "35a8ff5b-5133-41ba-b82c-3f6bc9d42d49"
+    },
+    {
+     "role": "image",
+     "value": "f09c6e60-b48f-40e9-a1cd-72ff2fed8a09"
+    },
+    {
+     "role": "image",
+     "value": "b7fb0ac7-76de-4a74-abda-cd84798b4349"
+    },
+    {
+     "role": "image",
+     "value": "1800aa4c-332f-42cd-9997-f064483d63c9"
     }
    ],
-   "prompt": "A single film frame. A naturalistic family drama. The furniture is exactly the furniture in the first reference image, one of each piece. A mirror reflects only what stands in front of it, in line with it. The only lettering is the chair's white stencil: Nafees Tailors, Aminabad and the pencil note on the jamb: Press the bell hard.\n\nREFERENCES. The first attached reference image is the room: keep its architecture, furniture, materials and light. The second attached reference image is a prop in this shot (nafees): match that exact object. The third attached reference image is a prop in this shot (bell): match that exact object.\n\nINTENT. Create a warm naturalistic family drama entrance in a residential lane near Aminabad, where an ordinary household doorway, its borrowed chairs and laughter from inside establish the Saxena home before we meet the family.\n\nLOGIC. The house sits directly on the lane. Both chairs are folded at the start. Keep the narrow turn and the door on the same side of the lane in both views. Keep the rickshaw driver outside identifiable framing.\n\nROOM. A narrow paved lane about two metres wide between old two- and three-storey houses in chalk-cream lime plaster, iron-grey window grilles and dark wooden doors; a shallow open drain runs along the foot of each wall. The NEAR wall (the Saxena side) runs down the RIGHT of frame from the camera into the distance; the opposite houses run down the LEFT. Partway along the near wall, at middle distance in the wide view, is the Saxena doorway: a bicycle-width recess about one step deep with a dark timber door set back inside it, shut. Immediately on the camera side of the recess opening, two grey folding metal chairs stand folded and lean against the near wall, one in front of the other, backrests facing into the lane; the front chair's backrest carries white stencilled lettering. The wooden jamb of the door frame next to the chairs has a small round bell push and, just under it, a pencilled line. Beyond the doorway the near wall ends at a sharp corner where the lane makes a narrow turn to the RIGHT, behind that same wall (the same side of the lane as the door). Light: diffused afternoon sun from high left,  soft shadows. Camera side: both setups stand on the near side of the lane and look along it toward the bend.\n\nLOOK. Naturalistic single-camera family drama, 16:9. Palette: chalk cream, iron grey, dark wood. Lighting: diffused afternoon sun.\n\nSTATE IN. Where things stand as this shot begins: cycle rickshaw: stopped at the bend; only the front wheel, mudguard and footboard lip show past the corner of the near wall; seat and rider hidden round the turn. timber door: shut, set back in its recess.\n\nSHOT. [CAM 02] Medium detail, 65 mm, shallow diagonal into the doorway, both folded chairs and adjacent jamb visible. \n\nFRAME 1 (the frame): A closer diagonal look into the Saxena doorway. The two folded chairs lean in the right foreground, soft: the white stencilled words on the front chair's backrest are out of focus now. Focus sits on the door jamb just left of them: a small bell push and, under it, the pencilled line 'Press the bell hard.' The timber door stays shut, set back in the recess at centre-left. At the far left edge, small and soft, the near wall runs on to the bend, where the rickshaw's front wheel still shows at the corner. The frame shows the room and props. Props: front folding chair: folded, leaning on the wall; white stencil 'Nafees Tailors, Aminabad.' on its backrest, now soft. rear folding chair: folded, leaning behind the front one, plain. pencil note on the jamb: 'Press the bell hard.' in grey pencil, sharp, under the bell push. bell push: small round button on the jamb above the note. timber door: shut. cycle rickshaw: still at the bend, far left edge, soft; front wheel only.\n\nWHO APPEARS. The image shows the room and props only."
+   "prompt": "A single film frame. A naturalistic family drama. The furniture is exactly the furniture in the first reference image, one of each piece. A mirror reflects only what stands in front of it, in line with it. Clean photography from edge to edge.\n\nREFERENCES. The first attached reference image is Madhavi's face, close up: match this face exactly, its age, shape and features. The second attached reference image is Madhavi in this scene's costume: grey cotton sari, hair in a low bun, dark-framed rectangular spectacles with clear lenses, a small black bindi. Match the clothes, hair and build. The third attached reference image is Maansi's face, close up: match this face exactly, its age, shape and features. The fourth attached reference image is Maansi in this scene's costume: white floral kurta, dark-framed spectacles with clear lenses. Match the clothes, hair and build. The fifth attached reference image is Savitri's face, close up: match this face exactly, its age, shape and features. The sixth attached reference image is Savitri in this scene's costume: pale sage sari, silver hair with a centre parting in a low knot. Match the clothes, hair and build. The seventh attached reference image is Vinay's face, close up: match this face exactly, its age, shape and features. The eighth attached reference image is Vinay in this scene's costume: white cotton kurta and white pyjama, salt-and-pepper beard, rectangular spectacles with clear lenses. Match the clothes, hair and build. The ninth attached reference image is a prop in this shot (savitri's dal): match that exact object.\n\nINTENT. Create a continuous domestic drama in the Saxena dining room,  where Madhavi,  Savitri.\n\nLOGIC. Keep the bowl in Savitri's hand once lifted. Vinay stays by the chair as Madhavi carries her own plate to the tap. The meal ends uneaten.\n\nROOM. A plaster-walled room about five metres wide and four deep, walls in mustard and sage, steel utensils on a shelf on the far wall. LEFT wall: a wide open threshold (two timber pillars, a low step) onto the sunlit courtyard; the opening wraps round the near-left corner, and the master camera stands in it. Courtyard daylight is the key light and always comes from frame left, lying across the table toward the right. RIGHT wall, from the far corner toward the camera: first the open kitchen doorway near the far-right corner, dimmer, steel vessels glimpsed inside; then plain wall; then, close to the near-right corner, a brass wall tap over a low stone ledge with one upturned steel glass on the ledge. FAR wall: plain, the daybed's back against it; in the far-right corner, between the daybed's right end and the kitchen doorway, a waist-high bare stone counter stands against the far wall. In the middle stands a four-seater wooden dining table, its long side parallel to the far wall. A low dark-wood daybed with a cotton cover is pushed against the far side of the table as the far bench, with room for three; it is a little longer than the table, so its right end stops about a metre short of the kitchen doorway. Wooden chairs: one at the left (courtyard) end, one at the right (kitchen) end, one on the near side opposite the middle of the daybed. The rest of the near side is open floor: the aisle, which runs the whole length of the bench, continues round the right end behind the right-end chair to a standing spot at the daybed's right end in front of the counter, and along the right wall to the tap. The table is partly cleared: the rice pot, the fish dish, the lidded roti tin, the nearly empty dal degchi and the yoghurt bowl stand mid-table; Madhavi's plate is at the left (courtyard) end; Savitri's plate, her small bowl of dal and her own covered dal bowl with its own ladle are at the right (kitchen) end. Only four adults are in the room: Madhavi, Savitri, Vinay and Maansi. Axis: every setup stays on the near (courtyard) side of the table's long axis and looks into the room, from straight across to diagonally toward either end. So the kitchen doorway is always toward frame right and the courtyard light always from frame left.\n\nLOOK. Naturalistic single-camera family drama, 16:9. Palette: steel, grey, pale sage, dal yellow. Lighting: unchanged afternoon bounce from the courtyard.\n\nSTATE IN. Where things stand as this shot begins: Savitri's katori: in her left hand, full of dal. Savitri's separate dal: its own covered steel bowl with its own small ladle in it, on the table beside Savitri's plate at the kitchen end.\n\nSHOT. [CAM 37] Medium group, 50 mm, courtyard-side diagonal across the seated women toward Vinay and the route to the tap. \n\nFRAME 1 (the frame): Diagonal across the seated women toward the kitchen end: Madhavi's right hand stays raised below her lips; Savitri holds her katori; Vinay, right hand on the back of Savitri's chair, leans slightly forward and speaks; the empty near-side chair and open aisle lead the eye to the tap at frame right. In frame, 4 people: Madhavi: wooden chair at the left (courtyard) end; left, near. Seated, three-quarter back to camera, right fingertips raised with the mouthful below her lips, spectacles on. Wearing grey cotton sari, hair in a low bun, dark-framed rectangular spectacles with clear lenses, a small black bindi. Maansi: left third of the daybed; left, far. Seated on the daybed, looking between Madhavi and Vinay, spectacles on. Wearing white floral kurta, dark-framed spectacles with clear lenses. Savitri: wooden chair at the right (kitchen) end; centre-right, far. Seated, katori in her left hand. Wearing pale sage sari, silver hair with a centre parting in a low knot. Vinay: standing behind wooden chair at the right (kitchen) end, at its near-side back corner; right, far. Standing, right hand on the chair back, leaning slightly forward, speaking to Savitri, spectacles on. Wearing white cotton kurta and white pyjama, salt-and-pepper beard, rectangular spectacles with clear lenses. Empty seats in view: wooden chair on the near side, middle of the daybed, right third of the daybed. Props: Madhavi's plate: at her place at the courtyard end, rice and dal, the mouthful held above it. Savitri's katori: in her left hand. Savitri's plate: rice, untouched. right-end chair back: Vinay's right hand on it. near aisle: the empty near-side chair and the open floor leave a clear line to the tap at frame right; the kitchen doorway is beyond Savitri and Vinay. table: rice pot with the rice spoon on its rest, fish dish, lidded roti tin mid-table; nearly empty dal pot and the yoghurt bowl at the right-centre. Savitri's separate dal: its own covered steel bowl with its own small ladle in it, on the table beside Savitri's plate at the kitchen end. damp cloth: folded on the counter in the far-right corner (soft, background). steel glass: upturned on the tap ledge. tap and ledge: brass tap, shut, over the stone ledge on the right wall by the near-right corner, at frame right, on the camera side of the kitchen doorway.\n\nWHO APPEARS. The people in this image are exactly: Madhavi, Maansi, Savitri, Vinay. Each appears once, plus a reflection only where a frame's Mirror line describes one. Hands named under Props enter from the frame edge, hands and forearms only."
+  }
+ },
+ {
+  "key": "06:37b",
+  "ns": [
+   95
+  ],
+  "params": {
+   "model": "seedream_5_5",
+   "aspect_ratio": "16:9",
+   "resolution": "4k",
+   "medias": [
+    {
+     "role": "image",
+     "value": "507d57e4-a9d4-483d-8d3c-c2f640f38adf"
+    },
+    {
+     "role": "image",
+     "value": "153d6620-f5a6-454e-9f7d-fe31c5564567"
+    },
+    {
+     "role": "image",
+     "value": "2fd11f3d-4c46-4033-ab97-1ed3c3da707d"
+    },
+    {
+     "role": "image",
+     "value": "35a8ff5b-5133-41ba-b82c-3f6bc9d42d49"
+    },
+    {
+     "role": "image",
+     "value": "f09c6e60-b48f-40e9-a1cd-72ff2fed8a09"
+    },
+    {
+     "role": "image",
+     "value": "b7fb0ac7-76de-4a74-abda-cd84798b4349"
+    },
+    {
+     "role": "image",
+     "value": "3ad89007-89bd-4145-83fb-9623f93d7d72"
+    },
+    {
+     "role": "image",
+     "value": "33640f11-4f7f-471e-8f80-b9f09e260fbc"
+    },
+    {
+     "role": "image",
+     "value": "1800aa4c-332f-42cd-9997-f064483d63c9"
+    }
+   ],
+   "prompt": "A single film frame. A naturalistic family drama. The furniture is exactly the furniture in the first reference image, one of each piece. A mirror reflects only what stands in front of it, in line with it. Clean photography from edge to edge.\n\nREFERENCES. The first attached reference image is Maansi's face, close up: match this face exactly, its age, shape and features. The second attached reference image is Maansi in this scene's costume: white floral kurta, dark-framed spectacles with clear lenses. Match the clothes, hair and build. The third attached reference image is Savitri's face, close up: match this face exactly, its age, shape and features. The fourth attached reference image is Savitri in this scene's costume: pale sage sari, silver hair with a centre parting in a low knot. Match the clothes, hair and build. The fifth attached reference image is Vinay's face, close up: match this face exactly, its age, shape and features. The sixth attached reference image is Vinay in this scene's costume: white cotton kurta and white pyjama, salt-and-pepper beard, rectangular spectacles with clear lenses. Match the clothes, hair and build. The seventh attached reference image is Madhavi's face, close up: match this face exactly, its age, shape and features. The eighth attached reference image is Madhavi in this scene's costume: grey cotton sari, hair in a low bun, dark-framed rectangular spectacles with clear lenses, a small black bindi. Match the clothes, hair and build. The ninth attached reference image is a prop in this shot (savitri's dal): match that exact object.\n\nINTENT. Create a continuous domestic drama in the Saxena dining room,  where Madhavi,  Savitri.\n\nLOGIC. Keep the bowl in Savitri's hand once lifted. Vinay stays by the chair as Madhavi carries her own plate to the tap. The meal ends uneaten.\n\nROOM. A plaster-walled room about five metres wide and four deep, walls in mustard and sage, steel utensils on a shelf on the far wall. LEFT wall: a wide open threshold (two timber pillars, a low step) onto the sunlit courtyard; the opening wraps round the near-left corner, and the master camera stands in it. Courtyard daylight is the key light and always comes from frame left, lying across the table toward the right. RIGHT wall, from the far corner toward the camera: first the open kitchen doorway near the far-right corner, dimmer, steel vessels glimpsed inside; then plain wall; then, close to the near-right corner, a brass wall tap over a low stone ledge with one upturned steel glass on the ledge. FAR wall: plain, the daybed's back against it; in the far-right corner, between the daybed's right end and the kitchen doorway, a waist-high bare stone counter stands against the far wall. In the middle stands a four-seater wooden dining table, its long side parallel to the far wall. A low dark-wood daybed with a cotton cover is pushed against the far side of the table as the far bench, with room for three; it is a little longer than the table, so its right end stops about a metre short of the kitchen doorway. Wooden chairs: one at the left (courtyard) end, one at the right (kitchen) end, one on the near side opposite the middle of the daybed. The rest of the near side is open floor: the aisle, which runs the whole length of the bench, continues round the right end behind the right-end chair to a standing spot at the daybed's right end in front of the counter, and along the right wall to the tap. The table is partly cleared: the rice pot, the fish dish, the lidded roti tin, the nearly empty dal degchi and the yoghurt bowl stand mid-table; Madhavi's plate is at the left (courtyard) end; Savitri's plate, her small bowl of dal and her own covered dal bowl with its own ladle are at the right (kitchen) end. Only four adults are in the room: Madhavi, Savitri, Vinay and Maansi. Axis: every setup stays on the near (courtyard) side of the table's long axis and looks into the room, from straight across to diagonally toward either end. So the kitchen doorway is always toward frame right and the courtyard light always from frame left.\n\nLOOK. Naturalistic single-camera family drama, 16:9. Palette: steel, grey, pale sage, dal yellow. Lighting: unchanged afternoon bounce from the courtyard.\n\nSTATE IN. Where things stand as this shot begins: Savitri's katori: in her left hand.\n\nSHOT. [CAM 37] Medium group, 50 mm, courtyard-side diagonal across the seated women toward Vinay and the route to the tap. \n\nFRAME 1 (the frame): Back on the diagonal: Madhavi has risen with her plate in both hands and walked the empty near aisle to the tap at frame right; Vinay, right hand still on the back of Savitri's chair, follows her hands with his eyes. In frame, 4 people: Maansi: left third of the daybed; left, far. Seated, watching Madhavi go, spectacles on. Wearing white floral kurta, dark-framed spectacles with clear lenses. Savitri: wooden chair at the right (kitchen) end; centre-right, far. Seated, katori in her left hand. Wearing pale sage sari, silver hair with a centre parting in a low knot. Vinay: standing behind wooden chair at the right (kitchen) end, at its near-side back corner; right, far. Standing, right hand on the chair back, eyes on Madhavi's hands, spectacles on. Wearing white cotton kurta and white pyjama, salt-and-pepper beard, rectangular spectacles with clear lenses. Madhavi: near aisle at the tap on the right wall; frame right, near. Standing, back three-quarter to camera, plate held in both hands, spectacles on. Wearing grey cotton sari, hair in a low bun, dark-framed rectangular spectacles with clear lenses, a small black bindi. Empty seats in view: wooden chair at the left (courtyard) end, wooden chair on the near side, middle of the daybed, right third of the daybed. Props: Madhavi's plate: in both her hands, rice and dal uneaten. courtyard-end chair: pushed back, empty. Savitri's katori: in her left hand. right-end chair back: Vinay's right hand on it. table: rice pot with the rice spoon on its rest, fish dish, lidded roti tin mid-table; nearly empty dal pot and the yoghurt bowl at the right-centre. Savitri's separate dal: its own covered steel bowl with its own small ladle in it, on the table beside Savitri's plate at the kitchen end. damp cloth: folded on the counter in the far-right corner (soft, background). steel glass: upturned on the tap ledge. tap and ledge: brass tap, shut, over the stone ledge on the right wall by the near-right corner, at frame right, on the camera side of the kitchen doorway.\n\nWHO APPEARS. The people in this image are exactly: Maansi, Savitri, Vinay, Madhavi. Each appears once, plus a reflection only where a frame's Mirror line describes one. Hands named under Props enter from the frame edge, hands and forearms only."
   }
  }
 ]

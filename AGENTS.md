@@ -23,8 +23,8 @@ Why it looks like this is in `notes/thinking.md`.
 **Image model:** Seedream 5.5 on Higgsfield (`seedream_5_5`). Pass reference pictures by job id with role `image_references`. At most 10 per request.
 
 **Steps and gates** (an agent that did not do a step checks it):
-1. **Shot plan**: data in `plans/plan_sN.json`, format in `plans/SHOTPLAN_BRIEF.md`. Each frame shows the **end** of its script row.
-2. **Camera spec**: `plans/cameras_sN.json`. Where the camera stands, its height and lens, and what the empty frame shows left to right.
+1. **Shot plan**: data in `plans/plan_s*.json` (one file per block of scenes; the README lists which scripts each holds), format in `plans/SHOTPLAN_BRIEF.md`. Each frame shows the **end** of its script row.
+2. **Camera spec**: a file beside its plan with the same ending (`plan_s7.json` → `cameras_s7.json`). Its shape is `{"<CAM>": {"plate": "front" or "mirror" (which room picture to start from), "camera": where it stands, its height, direction and lens, "frame": what the empty frame shows left to right, "mirror": what the mirror shows, "marks": where each person's mark falls in frame, "tray_surface": where the table top sits, "fix": any change from the plan and why}}`. Write every value in positive words.
 3. **Setup plate**: `python3 tools/make_sheets.py plates <NN:CAM …>`, generate, check, then add the job id under `setup_plates` in `references/registry.json`.
 4. **Contact sheet**: `python3 tools/make_sheets.py sheets <NN:CAM …>`. One sheet per camera setup, at 4K. Layouts:
    - 1 frame: 16:9;
@@ -32,8 +32,9 @@ Why it looks like this is in `notes/thinking.md`.
    - 3 or 4 frames: 16:9, 2 by 2. With 3 frames the fourth cell is thrown away.
 5. **Check**: a different agent compares each frame with the plan, using the six fault kinds below. A failed sheet is redrawn whole.
 6. **Frames**:
-   - split the sheet with `python3 tools/crop.py <sheet> <out_dir> <n1> <n2> …`;
-   - write the dialogue under each frame with `tools/caption.py`, in Roman script, never in speech balloons.
+   - split the sheet: `python3 tools/crop.py <sheet> <frames_dir> <n1> <n2> …` (writes `098.png` and so on);
+   - write the dialogue under each frame: `python3 tools/caption.py storyboard/dialogue.json <frames_dir> <out_dir>`, in Roman script, never in speech balloons.
+   - Setup keys are `<script>:<CAM>`, such as `08:44`. A CAM that returns later in the same script gets a letter: `06:37b`.
 
 **The six fault kinds** (use them in every check):
 - A. Wrong people: extra, missing, doubled, or present after leaving.

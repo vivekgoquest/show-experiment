@@ -4,7 +4,7 @@ usage:
   python3 tools/make_sheets.py plates 08:44 08:45   -> storyboard/v3/requests/plates.json  (empty room from each setup's camera)
   python3 tools/make_sheets.py sheets 08:44 08:45   -> storyboard/v3/requests/sheets.json  (the contact sheets)
   python3 tools/make_sheets.py check                -> warnings only (missing plates, looks, camera specs)
-A setup is <script number>:<CAM number>, e.g. 08:44 = script r1-08, CAM 44.
+A setup is <script number>:<CAM number>, e.g. 08:44 = script r1-08, CAM 44. A CAM that returns later gets a letter: 06:37b.
 """
 import json, re, sys
 from pathlib import Path
@@ -84,7 +84,7 @@ INVIS = re.compile(r"not in frame|not visible|not seen|below the bottom of frame
 def shown(p): return not INVIS.search(p["state"].lower())
 PART = re.compile(r"\bonly\b[^;.]{0,40}\b(?:hands?|forearms?|wrists?|cuffs?|shoulders?|torso)\b|\b(?:hands?|cuffs?)\b[^;.]{0,25}\bonly\b|\bhead\b[^;.]{0,20}\bout of frame|face (?:is )?(?:not in|outside) (?:the )?frame", re.I)
 
-warn, plates, sheets = [], [], []
+warn, plates, sheets, seen = [], [], [], {}
 for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
     cams = json.load(open(pf.with_name(pf.name.replace("plan_", "cameras_")))) if pf.with_name(pf.name.replace("plan_", "cameras_")).exists() else {}
     for sc in json.load(open(pf))["scenes"]:
@@ -94,7 +94,9 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
         look_line = f"LOOK. {A.get('medium','')} Palette: {A.get('palette','')} Lighting: {A.get('lighting','')}"
         last = None
         for u in sc["setups"]:
-            key = f"{sid}:{u['cam']}"; frames = u["frames"]; N = len(frames)
+            key = f"{sid}:{u['cam']}"; seen[key] = seen.get(key, 0) + 1
+            if seen[key] > 1: key += "abcdefgh"[seen[key] - 1]  # a CAM that returns later in the scene is its own sheet: 06:37, then 06:37b
+            frames = u["frames"]; N = len(frames)
             spec = cams.get(u["cam"], {})
             rk = room_key(sid, u["cam"], u["shot"])
             if spec.get("plate") and rk: rk = rk.rsplit("-", 1)[0] + "-" + spec["plate"]
