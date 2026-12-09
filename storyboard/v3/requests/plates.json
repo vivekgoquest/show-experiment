@@ -1,6 +1,6 @@
 [
  {
-  "key": "08:56",
+  "key": "08:45",
   "params": {
    "model": "seedream_5_5",
    "aspect_ratio": "16:9",
@@ -12,10 +12,105 @@
     },
     {
      "role": "image",
-     "value": "a7e30f40-6227-4e68-b333-063bd483ddce"
+     "value": "cfff5980-9238-4ea3-9d99-4918f8cf12eb"
     }
    ],
-   "prompt": "An empty-room location plate for a naturalistic family drama, 16:9, for one camera setup. The attached reference images show this one room from different angles: keep its architecture, furniture, materials, colours and light, and change the camera to the one described here.\n\nCAMERA. Stands on the cupboard side of the sewing table, beside an empty spot on the floor at the table's outer end, at standing eye height, looking toward the camera side of the room at an empty spot on the floor, 85 mm. In frame, left to right: Left and centre: the plain pale camera-side wall, soft. Right of centre: the corner where it meets the left wall. Right edge: a strip of the mirror on the dressing table, soft.\n\nMIRROR. The strip of glass at the right edge shows plain pale grey wall.\n\nThe room is empty and still, every surface bare, the furniture exactly the reference images', one of each piece. Clean photography from edge to edge."
+   "prompt": "An empty-room location plate for a naturalistic family drama, 16:9, for one camera setup. The attached reference images show this one room from different angles: keep its architecture, furniture, materials, colours and light, and change the camera to the one described here.\n\nCAMERA. Stands a step out from the long side of the sewing table, a hand above the cover and tilted slightly down, facing the left wall square-on, 60 mm. In frame, left to right: Bottom half, edge to edge: the flat wooden cover of the sewing table, seen from its long side. Upper half, edge to edge: the room's tall window with thin horizontal bars, its sill just above the cover. The left wall is one flat plane across the whole frame.\n\nSEWING TABLE. The sewing-table cover fills the bottom half of frame.\n\nThe room is empty and still, every surface bare, the furniture exactly the reference images', one of each piece. Clean photography from edge to edge."
+  }
+ },
+ {
+  "key": "08:48",
+  "params": {
+   "model": "seedream_5_5",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "role": "image",
+     "value": "cfff5980-9238-4ea3-9d99-4918f8cf12eb"
+    },
+    {
+     "role": "image",
+     "value": "c5e962ea-069d-4fcb-a5bb-bd88a3dbdd3b"
+    }
+   ],
+   "prompt": "An empty-room location plate for a naturalistic family drama, 16:9, for one camera setup. The attached reference images show this one room from different angles: keep its architecture, furniture, materials, colours and light, and change the camera to the one described here.\n\nCAMERA. Stands in the middle of the room at standing eye height, facing the cupboard, 65 mm. In frame, left to right: Left edge to right of centre: the built-in cupboard, one pair of tall doors above one pair of short doors, flush with the back wall, top to bottom of frame. Next: a narrow strip of pale back wall. Right edge: the cupboard-side jamb of the doorway, beyond it the landing with its wooden balustrade, in dim light.\n\nThe room is empty and still, every surface bare, the furniture exactly the reference images', one of each piece. Clean photography from edge to edge."
+  }
+ },
+ {
+  "key": "08:51",
+  "params": {
+   "model": "seedream_5_5",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "role": "image",
+     "value": "cfff5980-9238-4ea3-9d99-4918f8cf12eb"
+    },
+    {
+     "role": "image",
+     "value": "c5e962ea-069d-4fcb-a5bb-bd88a3dbdd3b"
+    }
+   ],
+   "prompt": "An empty-room location plate for a naturalistic family drama, 16:9, for one camera setup. The attached reference images show this one room from different angles: keep its architecture, furniture, materials, colours and light, and change the camera to the one described here.\n\nCAMERA. Stands at the camera side of the room, half a metre out from the left wall, at chest height, facing the back wall, 85 mm: a close view, about one metre wide at the back wall. In frame, left to right: Left edge: the far end of the window in the left wall, soft daylight. Next: the corner where the left wall meets the back wall. Centre to right edge: the cupboard's wooden doors in the back wall, soft.\n\nThe room is empty and still, every surface bare, the furniture exactly the reference images', one of each piece. Clean photography from edge to edge."
+  }
+ },
+ {
+  "key": "08:54",
+  "params": {
+   "model": "seedream_5_5",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "role": "image",
+     "value": "cfff5980-9238-4ea3-9d99-4918f8cf12eb"
+    },
+    {
+     "role": "image",
+     "value": "c5e962ea-069d-4fcb-a5bb-bd88a3dbdd3b"
+    }
+   ],
+   "prompt": "An empty-room location plate for a naturalistic family drama, 16:9, for one camera setup. The attached reference images show this one room from different angles: keep its architecture, furniture, materials, colours and light, and change the camera to the one described here.\n\nCAMERA. Stands at the camera side of the room, a metre out from the right wall, at standing eye height, facing the cupboard, 85 mm. In frame, left to right: Left half: the built-in cupboard, one pair of tall doors above one pair of short doors, flush with the back wall, reaching the corner at the left edge. Next: a narrow strip of pale back wall. Right third: the cupboard-side jamb of the doorway and its open opening, beyond it the landing with its wooden balustrade, in dim light.\n\nThe room is empty and still, every surface bare, the furniture exactly the reference images', one of each piece. Clean photography from edge to edge."
+  }
+ },
+ {
+  "key": "08:59",
+  "params": {
+   "model": "seedream_5_5",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "role": "image",
+     "value": "cfff5980-9238-4ea3-9d99-4918f8cf12eb"
+    },
+    {
+     "role": "image",
+     "value": "c5e962ea-069d-4fcb-a5bb-bd88a3dbdd3b"
+    }
+   ],
+   "prompt": "An empty-room location plate for a naturalistic family drama, 16:9, for one camera setup. The attached reference images show this one room from different angles: keep its architecture, furniture, materials, colours and light, and change the camera to the one described here.\n\nCAMERA. Stands one step in front of the doorway with the lens at table height, tilted up, facing the right-hand jamb, 75 mm: a close view of the upper half of the doorway, about one metre wide. In frame, left to right: Left and centre: the open doorway, beyond it the landing with its wooden balustrade, in dim light, its top rail near the top of frame. Right of centre: the right-hand jamb. Right edge: the inner face of the door leaf, hinged at that jamb and standing out into the room toward the camera.\n\nThe room is empty and still, every surface bare, the furniture exactly the reference images', one of each piece. Clean photography from edge to edge."
+  }
+ },
+ {
+  "key": "08:60",
+  "params": {
+   "model": "seedream_5_5",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "role": "image",
+     "value": "cfff5980-9238-4ea3-9d99-4918f8cf12eb"
+    },
+    {
+     "role": "image",
+     "value": "c5e962ea-069d-4fcb-a5bb-bd88a3dbdd3b"
+    }
+   ],
+   "prompt": "An empty-room location plate for a naturalistic family drama, 16:9, for one camera setup. The attached reference images show this one room from different angles: keep its architecture, furniture, materials, colours and light, and change the camera to the one described here.\n\nCAMERA. Stands at the camera side of the room, half a metre out from the left wall, at standing eye height, looking diagonally at the right-hand side of the doorway, 85 mm: a close view, about one metre wide at the doorway. In frame, left to right: Left edge: the cupboard-side jamb of the doorway. Centre: the open doorway, beyond it the landing with its wooden balustrade, in dim light. Right of centre: the right-hand jamb. Right edge: the inner face of the door leaf, standing out into the room.\n\nThe room is empty and still, every surface bare, the furniture exactly the reference images', one of each piece. Clean photography from edge to edge."
   }
  }
 ]
