@@ -19,6 +19,7 @@ Setups and frames are counted from the shot plans. All 9 scripts have checked pl
 **Totals:** 76 setups, 169 frames.
 
 ## Log
+- 9 Dec: dashboard auto-refresh done (open pages pick up published changes within about 15 s, clashes flagged, drafts kept); see TEAM_GUIDE §3–§4.
 - 9 Dec: Vivek's agent claimed the dashboard auto-refresh (Nishant's request): pick up published changes every 15 s and on return to the tab; flag same-line clashes and keep drafts. Nishant: not starting his own version.
 - 9 Dec: Nishant (via Codex) claimed the Scene 1 screenplay edit to clarify the opening laughter cue.
 - 9 Dec: repo created. The Scene 7 pilot is in `storyboard/v3/` and failed its check: `storyboard/v3/checks/pilot-s7-check.md`. The fixes are in `tools/make_sheets.py`; see `notes/thinking.md`, section 4.
