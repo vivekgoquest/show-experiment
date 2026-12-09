@@ -182,7 +182,9 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
             else:
                 st = [f"{p['prop']}: {positive(re.split(r'\s+—\s+', p['state'])[0])}" for p in last["props"] if p["prop"].lower() in names]
                 state_in = "Where things stand as this shot begins: " + (" ".join(st) if st else "as the previous shot ended.")
-            cast = ", ".join(title(w) + (" (hands and forearms only)" if partial[w] else "") for w, _ in people)
+            mirror_only = {o["who"] for fr in frames for o in fr["on_screen"] if re.match(r"\s*(?:seen )?only (?:in the mirror|as a reflection)", o["position"], re.I)}
+            mirror_only -= {o["who"] for fr in frames for o in fr["on_screen"] if not re.match(r"\s*(?:seen )?only (?:in the mirror|as a reflection)", o["position"], re.I)}
+            cast = ", ".join(title(w) + (" (hands and forearms only)" if partial[w] else " (only as a reflection inside the mirror glass; the real person stands outside the frame)" if w in mirror_only else "") for w, _ in people)
             who_line = (f"The people in this image are exactly: {cast}. Each appears once, plus a reflection only where a frame's Mirror line describes one." if people
                         else "The image shows the room and props only.")
             if any(re.search(r"\b(hand|shoulder|torso|forefinger|wrist)\b", p["prop"] + " " + p["state"], re.I) for fr in frames for p in fr["props"] if shown(p)):
