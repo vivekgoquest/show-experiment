@@ -72,7 +72,20 @@ Why it looks like this is in `notes/thinking.md`.
 - Write what changed and how it was checked. "Done" means a checker who did not build it saw it at the real result: the picture, the page, or the file.
 - Never ask the founder to pick between frames or do the selection work. Bring a recommendation.
 
-## 7. Files you must not edit
+## 7. The production page: structure locked, components only
+- The page (`docs/`) is the team's single dashboard. Its structure is locked by `docs/structure.lock.json`.
+  - Never add, remove or rename a character, scene, frame, place, prop or picture.
+  - Never edit `docs/index.html`.
+- **Change a component:**
+  - Overwrite a picture file with a new one of the same name and format.
+  - Or edit a text field in `docs/data.json`; [docs/COMPONENTS.md](docs/COMPONENTS.md) lists them all.
+  - Then run `python3 tools/page_lock.py check` and push only when it passes.
+- **A storyboard frame reaches the page only after its independent check passes.** Caption it with `tools/caption.py`, then overwrite `docs/img/sb-NNN.jpg`.
+- **A structure change needs the founder's yes.**
+  - Run `python3 tools/page_lock.py write` and commit the new lock.
+  - Put `[structure approved by founder]` in that commit message, or GitHub refuses to publish.
+
+## 8. Files you must not edit
 - `script/`: read only.
 - Another person's claimed scene in `notes/status.md`.
 - `docs/data.json` entries for scenes you have not claimed.

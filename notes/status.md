@@ -24,3 +24,10 @@ Setups and frames are counted from the shot plans. Script 09's plan is still bei
 - 9 Dec: Saxena seating settled by the plan checker from the script (`plans/checks/plan-check-3-seating.md`): Maansi on the daybed at the kitchen end; Reena in the courtyard-end chair (an assumption, the script is silent); from row 67 Savitri on the daybed beside Madhavi's chair, with Vinay standing by his own empty chair; Madhavi in the courtyard-end chair from row 78; the serving aisle behind the daybed. Plans for scripts 02, 05 and 06 are being rebuilt to match; those scenes stay blocked until then.
 - 9 Dec: plans for scripts 02, 05 and 06 rebuilt to the seating ruling and checked; Saxena dining-room pictures being drawn. Scene 7 has camera specs and 19 setup plates (under check).
 - 9 Dec: rulings on the plan checker's Saxena points: CAM 14's near-level row accepted; the camera helper's close calls kept (Reena outside CAM 09, Madhavi outside CAM 14, Savitri covered in CAM 28); Maansi stepped aside in CAM 37 accepted; a camera spec's lens now overrides the script's printed lens in the prompt (CAM 35 at 28 mm). CAM 63 keeps the Nafees chair's picture: crowded setups use the cast lineup.
+
+## Scene 7 storyboard: open tasks (free to claim)
+21 of 43 frames passed the independent check and are on the page (98–103, 110, 111, 113–116, 120–122, 124, 130–133, 137).
+The rest, cheapest fix first. Report: `storyboard/v3/checks/sheet-check-s7-round2.md`.
+- [ ] Re-crop tighter from the existing sheets, then re-check: 104, 105 (tray on the dressing table), 106, 107 (black band), 117, 118 (tray missing), 119 (second spectacles), 123 (milk glass on the dressing table), 134–136 (added dressing table), 138, 139 (bare sewing table).
+- [ ] Use the neighbouring frame: 125 → 124's drawing, 112 → 111's drawing.
+- [ ] Redraw with variant B (`python3 tools/make_sheets.py sheets 08:49 08:57 08:62 --variant=B`): setup 49 (108, 109), setups 57 (126–128) and 62 (140); the grey towel came from the old costume picture. Frame 129: invented desk.

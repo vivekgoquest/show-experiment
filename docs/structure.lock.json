@@ -1,0 +1,4565 @@
+{
+ "index_html_sha256": "0bc7b164c3702656ee7fdcb3d9a84c1093195382f74f207f4d4eee5a9b6f6938",
+ "skeleton": {
+  "scenes": [
+   {
+    "id": "01",
+    "title": "Scene 1. EXT. RESIDENTIAL LANE NEAR AMINABAD, LUCKNOW – AFTERNOON",
+    "intent": "str",
+    "logic": "str",
+    "aes": {
+     "medium": "str",
+     "palette": "str",
+     "lighting": "str",
+     "location": "str",
+     "audio": "str"
+    },
+    "rows": "int",
+    "lines": "int"
+   },
+   {
+    "id": "02",
+    "title": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "intent": "str",
+    "logic": "str",
+    "aes": {
+     "medium": "str",
+     "palette": "str",
+     "lighting": "str",
+     "location": "str",
+     "wardrobe": "str",
+     "audio": "str"
+    },
+    "rows": "int",
+    "lines": "int"
+   },
+   {
+    "id": "03",
+    "title": "Scene 3. EXT. MADHAVI’S PARENTS’ HOUSE – A LANE IN CHOWK – SAME TIME",
+    "intent": "str",
+    "logic": "str",
+    "aes": {
+     "medium": "str",
+     "palette": "str",
+     "lighting": "str",
+     "location": "str",
+     "audio": "str"
+    },
+    "rows": "int",
+    "lines": "int"
+   },
+   {
+    "id": "04",
+    "title": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "intent": "str",
+    "logic": "str",
+    "aes": {
+     "medium": "str",
+     "palette": "str",
+     "lighting": "str",
+     "location": "str",
+     "wardrobe": "str",
+     "audio": "str"
+    },
+    "rows": "int",
+    "lines": "int"
+   },
+   {
+    "id": "05",
+    "title": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "intent": "str",
+    "logic": "str",
+    "aes": {
+     "medium": "str",
+     "palette": "str",
+     "lighting": "str",
+     "location": "str",
+     "wardrobe": "str",
+     "audio": "str"
+    },
+    "rows": "int",
+    "lines": "int"
+   },
+   {
+    "id": "06",
+    "title": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "intent": "str",
+    "logic": "str",
+    "aes": {
+     "medium": "str",
+     "palette": "str",
+     "lighting": "str",
+     "location": "str",
+     "wardrobe": "str",
+     "audio": "str"
+    },
+    "rows": "int",
+    "lines": "int"
+   },
+   {
+    "id": "07",
+    "title": "Scene 6. EXT. SAXENA HOUSE – COURTYARD – LATE AFTERNOON",
+    "intent": "str",
+    "logic": "str",
+    "aes": {
+     "medium": "str",
+     "palette": "str",
+     "lighting": "str",
+     "location": "str",
+     "audio": "str"
+    },
+    "rows": "int",
+    "lines": "int"
+   },
+   {
+    "id": "08",
+    "title": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "intent": "str",
+    "logic": "str",
+    "aes": {
+     "medium": "str",
+     "palette": "str",
+     "lighting": "str",
+     "location": "str",
+     "wardrobe": "str",
+     "audio": "str"
+    },
+    "rows": "int",
+    "lines": "int"
+   },
+   {
+    "id": "09",
+    "title": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "intent": "str",
+    "logic": "str",
+    "aes": {
+     "medium": "str",
+     "palette": "str",
+     "lighting": "str",
+     "location": "str",
+     "wardrobe": "str",
+     "audio": "str"
+    },
+    "rows": "int",
+    "lines": "int"
+   }
+  ],
+  "cast": [
+   {
+    "name": "Madhavi",
+    "slug": "madhavi",
+    "face": "img/face-madhavi.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 2",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 5",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 5 (CONTINUED)",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 7",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 8",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Vinay",
+    "slug": "vinay",
+    "face": "img/face-vinay.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 2",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 5",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 5 (CONTINUED)",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 7",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 8",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Savitri",
+    "slug": "savitri",
+    "face": "img/face-savitri.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 2",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 5",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 5 (CONTINUED)",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 8",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Reena",
+    "slug": "reena",
+    "face": "img/face-reena.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 2",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 5",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 8",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Nikhil",
+    "slug": "nikhil",
+    "face": "img/face-nikhil.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 2",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 5",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 8",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Kabir",
+    "slug": "kabir",
+    "face": "img/face-kabir.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 2",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 5",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 8",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Meethi",
+    "slug": "meethi",
+    "face": "img/face-meethi.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 2",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 5",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Maansi",
+    "slug": "maansi",
+    "face": "img/face-maansi.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 2",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 5",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 5 (CONTINUED)",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 8",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Vimla",
+    "slug": "vimla",
+    "face": "img/face-vimla.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 4",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 8",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Gopal",
+    "slug": "gopal",
+    "face": "img/face-gopal.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 4",
+      "wear": "str"
+     },
+     {
+      "scene": "Scene 8",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Avinash",
+    "slug": "avinash",
+    "face": "img/face-avinash.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 4",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Rashmi",
+    "slug": "rashmi",
+    "face": "img/face-rashmi.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 4",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Varsha Ki Maa",
+    "slug": "varsha-ki-maa",
+    "face": "img/face-varsha-ki-maa.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 8",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Varsha Ke Papa",
+    "slug": "varsha-ke-papa",
+    "face": "img/face-varsha-ke-papa.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 8",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Tauji",
+    "slug": "tauji",
+    "face": "img/face-tauji.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 8",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   },
+   {
+    "name": "Taiji",
+    "slug": "taiji",
+    "face": "img/face-taiji.jpg",
+    "revised": "bool",
+    "card": {
+     "one_line": "str",
+     "age": "str",
+     "role_in_family": "str",
+     "three_traits": [
+      "str",
+      "str",
+      "str"
+     ],
+     "recognise_them_by": "str"
+    },
+    "who": "str",
+    "wants": "str",
+    "manner": "str",
+    "wardrobe": [
+     {
+      "scene": "Scene 8",
+      "wear": "str"
+     }
+    ],
+    "facts": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "Saxena dining room",
+    "scenes": "str",
+    "img": "img/place-saxena-dining_a.jpg"
+   },
+   {
+    "name": "Saxena dining room, towards the courtyard",
+    "scenes": "str",
+    "img": "img/place-saxena-dining_b.jpg"
+   },
+   {
+    "name": "Parents' dining room, Chowk",
+    "scenes": "str",
+    "img": "img/place-chowk-dining_a.jpg"
+   },
+   {
+    "name": "Parents' dining room, window side",
+    "scenes": "str",
+    "img": "img/place-chowk-dining_b.jpg"
+   },
+   {
+    "name": "Madhavi's room: mirror and door",
+    "scenes": "str",
+    "img": "img/place-madhavi-room_a.jpg"
+   },
+   {
+    "name": "Madhavi's room, wide",
+    "scenes": "str",
+    "img": "img/place-madhavi-room_b.jpg"
+   },
+   {
+    "name": "Saxena sitting room",
+    "scenes": "str",
+    "img": "img/place-sitting-room_a.jpg"
+   },
+   {
+    "name": "Sitting room, towards the street door",
+    "scenes": "str",
+    "img": "img/place-sitting-room_b.jpg"
+   },
+   {
+    "name": "The lane near Aminabad",
+    "scenes": "str",
+    "img": "img/place-lane.jpg"
+   },
+   {
+    "name": "Parents' house from the lane, Chowk",
+    "scenes": "str",
+    "img": "img/place-chowk-exterior.jpg"
+   },
+   {
+    "name": "Saxena courtyard",
+    "scenes": "str",
+    "img": "img/place-courtyard.jpg"
+   }
+  ],
+  "props": [
+   {
+    "name": "Roti tin",
+    "use": "str",
+    "img": "img/prop-roti-tin.jpg"
+   },
+   {
+    "name": "Nafees Tailors chair",
+    "use": "str",
+    "img": "img/prop-nafees-chair.jpg"
+   },
+   {
+    "name": "Fish in the ladle",
+    "use": "str",
+    "img": "img/prop-fish-ladle.jpg"
+   },
+   {
+    "name": "Madhavi's spectacles and bindi packet",
+    "use": "str",
+    "img": "img/prop-spectacles-bindi.jpg"
+   },
+   {
+    "name": "Vinay's tray: milk, poha, banana",
+    "use": "str",
+    "img": "img/prop-milk-tray.jpg"
+   },
+   {
+    "name": "Khasta kachoris",
+    "use": "str",
+    "img": "img/prop-kachori-platter.jpg"
+   },
+   {
+    "name": "Savitri's separate dal and the damp cloth",
+    "use": "str",
+    "img": "img/prop-savitri-dal-cloth.jpg"
+   },
+   {
+    "name": "\"Press the bell hard.\"",
+    "use": "str",
+    "img": "img/prop-bell-note.jpg"
+   }
+  ],
+  "board": [
+   {
+    "n": 1,
+    "scene": "Scene 1. EXT. RESIDENTIAL LANE NEAR AMINABAD, LUCKNOW – AFTERNOON",
+    "cam": "01",
+    "shot": "str",
+    "people": [],
+    "dial": [],
+    "img": "img/sb-001.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 2,
+    "scene": "Scene 1. EXT. RESIDENTIAL LANE NEAR AMINABAD, LUCKNOW – AFTERNOON",
+    "cam": "02",
+    "shot": "str",
+    "people": [],
+    "dial": [],
+    "img": "img/sb-002.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 3,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "03",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-003.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 4,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "04",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-004.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 5,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "04",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-005.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 6,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "05",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-006.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 7,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "06",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-007.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 8,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "06",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-008.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 9,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "06",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-009.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 10,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "07",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-010.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 11,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "07",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-011.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 12,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "08",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-012.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 13,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "08",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-013.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 14,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "08",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-014.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 15,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "09",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-015.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 16,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "09",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-016.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 17,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "09",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-017.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 18,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "10",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-018.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 19,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "10",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-019.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 20,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "11",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-020.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 21,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "11",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-021.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 22,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "12",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-022.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 23,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "12",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-023.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 24,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "12",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-024.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 25,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "12",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-025.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 26,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "13",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-026.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 27,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "13",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-027.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 28,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "13",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-028.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 29,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "14",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-029.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 30,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "14",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-030.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 31,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "15",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-031.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 32,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "15",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-032.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 33,
+    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
+    "cam": "15",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-033.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 34,
+    "scene": "Scene 3. EXT. MADHAVI’S PARENTS’ HOUSE – A LANE IN CHOWK – SAME TIME",
+    "cam": "16",
+    "shot": "str",
+    "people": [],
+    "dial": [],
+    "img": "img/sb-034.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 35,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "17",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-035.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 36,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "17",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-036.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 37,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "18",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-037.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 38,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "18",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-038.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 39,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "19",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-039.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 40,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "19",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-040.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 41,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "20",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-041.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 42,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "20",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-042.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 43,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "21",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-043.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 44,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "21",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-044.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 45,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "21",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-045.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 46,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "22",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-046.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 47,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "22",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-047.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 48,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "22",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-048.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 49,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "22",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-049.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 50,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "23",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-050.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 51,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "23",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-051.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 52,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "23",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-052.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 53,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "24",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-053.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 54,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "24",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-054.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 55,
+    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "25",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-055.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 56,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "26",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-056.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 57,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "26",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-057.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 58,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "26",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-058.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 59,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "27",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-059.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 60,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "27",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-060.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 61,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "27",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-061.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 62,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "28",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-062.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 63,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "28",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-063.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 64,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "28",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-064.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 65,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "29",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-065.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 66,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "29",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-066.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 67,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "30",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-067.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 68,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "30",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-068.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 69,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "31",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-069.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 70,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "31",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-070.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 71,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "31",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-071.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 72,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "32",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-072.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 73,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "32",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-073.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 74,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "33",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-074.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 75,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "33",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-075.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 76,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "33",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-076.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 77,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "34",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-077.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 78,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "34",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-078.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 79,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "35",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-079.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 80,
+    "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+    "cam": "35",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-080.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 81,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "35",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-081.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 82,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "35",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-082.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 83,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "36",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-083.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 84,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "36",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-084.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 85,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "36",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-085.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 86,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "37",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-086.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 87,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "38",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-087.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 88,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "38",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-088.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 89,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "39",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-089.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 90,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "39",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-090.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 91,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "40",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-091.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 92,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "40",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-092.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 93,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "41",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-093.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 94,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "41",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-094.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 95,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "37",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-095.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 96,
+    "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+    "cam": "42",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-096.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 97,
+    "scene": "Scene 6. EXT. SAXENA HOUSE – COURTYARD – LATE AFTERNOON",
+    "cam": "43",
+    "shot": "str",
+    "people": [],
+    "dial": [],
+    "img": "img/sb-097.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 98,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "44",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-098.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 99,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "44",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-099.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 100,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "45",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-100.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 101,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "45",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-101.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 102,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "46",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-102.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 103,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "46",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-103.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 104,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "47",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-104.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 105,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "47",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-105.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 106,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "48",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-106.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 107,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "48",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-107.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 108,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "49",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-108.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 109,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "49",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-109.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 110,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "50",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-110.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 111,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "50",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-111.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 112,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "50",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-112.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 113,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "51",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-113.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 114,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "51",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-114.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 115,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "52",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-115.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 116,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "52",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-116.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 117,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "53",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-117.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 118,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "53",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-118.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 119,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "54",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-119.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 120,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "54",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-120.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 121,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "55",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-121.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 122,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "55",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-122.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 123,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "56",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-123.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 124,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "56",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-124.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 125,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "56",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-125.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 126,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "57",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-126.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 127,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "57",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-127.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 128,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "57",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-128.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 129,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "58",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-129.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 130,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "58",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-130.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 131,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "58",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-131.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 132,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "59",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-132.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 133,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "59",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-133.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 134,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "60",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-134.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 135,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "60",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-135.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 136,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "60",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-136.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 137,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "61",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-137.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 138,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "61",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-138.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 139,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "61",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-139.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 140,
+    "scene": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
+    "cam": "62",
+    "shot": "str",
+    "people": [
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-140.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 141,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "63",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-141.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 142,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "63",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-142.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 143,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "64",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-143.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 144,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "64",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-144.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 145,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "65",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-145.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 146,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "65",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-146.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 147,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "66",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-147.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 148,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "66",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-148.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 149,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "67",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-149.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 150,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "67",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-150.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 151,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "68",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-151.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 152,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "68",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-152.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 153,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "69",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-153.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 154,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "69",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-154.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 155,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "70",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-155.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 156,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "70",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-156.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 157,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "71",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-157.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 158,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "71",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-158.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 159,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "71",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-159.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 160,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "71",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-160.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 161,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "72",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-161.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 162,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "72",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-162.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 163,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "73",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-163.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 164,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "73",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-164.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 165,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "73",
+    "shot": "str",
+    "people": [
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-165.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 166,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "74",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [
+     {
+      "speaker": "str",
+      "os": "bool",
+      "line": "str"
+     }
+    ],
+    "img": "img/sb-166.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 167,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "74",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-167.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 168,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "75",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-168.jpg",
+    "auteur": "str"
+   },
+   {
+    "n": 169,
+    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
+    "cam": "75",
+    "shot": "str",
+    "people": [
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str",
+     "str"
+    ],
+    "dial": [],
+    "img": "img/sb-169.jpg",
+    "auteur": "str"
+   }
+  ],
+  "scene_blocks": {
+   "Scene 1. EXT. RESIDENTIAL LANE NEAR AMINABAD, LUCKNOW – AFTERNOON": {
+    "INTENT": "str",
+    "LOGIC": "str",
+    "AESTHETIC": "str",
+    "OPENING": "str"
+   },
+   "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON": {
+    "REFERENCES": "str",
+    "INTENT": "str",
+    "LOGIC": "str",
+    "AESTHETIC": "str",
+    "OPENING": "str"
+   },
+   "Scene 3. EXT. MADHAVI’S PARENTS’ HOUSE – A LANE IN CHOWK – SAME TIME": {
+    "INTENT": "str",
+    "LOGIC": "str",
+    "AESTHETIC": "str",
+    "OPENING": "str"
+   },
+   "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON": {
+    "REFERENCES": "str",
+    "INTENT": "str",
+    "LOGIC": "str",
+    "AESTHETIC": "str",
+    "OPENING": "str"
+   },
+   "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON": {
+    "REFERENCES": "str",
+    "INTENT": "str",
+    "LOGIC": "str",
+    "AESTHETIC": "str",
+    "OPENING": "str"
+   },
+   "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS": {
+    "REFERENCES": "str",
+    "INTENT": "str",
+    "LOGIC": "str",
+    "AESTHETIC": "str",
+    "OPENING": "str"
+   },
+   "Scene 6. EXT. SAXENA HOUSE – COURTYARD – LATE AFTERNOON": {
+    "INTENT": "str",
+    "LOGIC": "str",
+    "AESTHETIC": "str",
+    "OPENING": "str"
+   },
+   "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER": {
+    "REFERENCES": "str",
+    "INTENT": "str",
+    "LOGIC": "str",
+    "AESTHETIC": "str",
+    "OPENING": "str"
+   },
+   "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK": {
+    "REFERENCES": "str",
+    "INTENT": "str",
+    "LOGIC": "str",
+    "AESTHETIC": "str",
+    "OPENING": "str"
+   }
+  },
+  "scene_assets": {
+   "Scene 1. EXT. RESIDENTIAL LANE NEAR AMINABAD, LUCKNOW – AFTERNOON": {
+    "cast": [],
+    "places": [
+     {
+      "name": "The lane near Aminabad",
+      "img": "img/place-lane.jpg"
+     }
+    ],
+    "props": [
+     {
+      "name": "Nafees Tailors chair",
+      "img": "img/prop-nafees-chair.jpg"
+     },
+     {
+      "name": "\"Press the bell hard.\"",
+      "img": "img/prop-bell-note.jpg"
+     }
+    ]
+   },
+   "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON": {
+    "cast": [
+     {
+      "name": "Madhavi",
+      "face": "img/face-madhavi.jpg",
+      "looks": [
+       {
+        "id": "madhavi-lunch",
+        "wear": "str",
+        "img": "img/look-madhavi-lunch.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Vinay",
+      "face": "img/face-vinay.jpg",
+      "looks": [
+       {
+        "id": "vinay",
+        "wear": "str",
+        "img": "img/look-vinay.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Savitri",
+      "face": "img/face-savitri.jpg",
+      "looks": [
+       {
+        "id": "savitri",
+        "wear": "str",
+        "img": "img/look-savitri.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Reena",
+      "face": "img/face-reena.jpg",
+      "looks": [
+       {
+        "id": "reena-lunch",
+        "wear": "str",
+        "img": "img/look-reena-lunch.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Nikhil",
+      "face": "img/face-nikhil.jpg",
+      "looks": [
+       {
+        "id": "nikhil-lunch",
+        "wear": "str",
+        "img": "img/look-nikhil-lunch.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Kabir",
+      "face": "img/face-kabir.jpg",
+      "looks": [
+       {
+        "id": "kabir-lunch",
+        "wear": "str",
+        "img": "img/look-kabir-lunch.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Meethi",
+      "face": "img/face-meethi.jpg",
+      "looks": [
+       {
+        "id": "meethi",
+        "wear": "str",
+        "img": "img/look-meethi.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Maansi",
+      "face": "img/face-maansi.jpg",
+      "looks": [
+       {
+        "id": "maansi",
+        "wear": "str",
+        "img": "img/look-maansi.jpg"
+       }
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Saxena dining room",
+      "img": "img/place-saxena-dining_a.jpg"
+     },
+     {
+      "name": "Saxena dining room, towards the courtyard",
+      "img": "img/place-saxena-dining_b.jpg"
+     }
+    ],
+    "props": [
+     {
+      "name": "Roti tin",
+      "img": "img/prop-roti-tin.jpg"
+     }
+    ]
+   },
+   "Scene 3. EXT. MADHAVI’S PARENTS’ HOUSE – A LANE IN CHOWK – SAME TIME": {
+    "cast": [],
+    "places": [
+     {
+      "name": "Parents' house from the lane, Chowk",
+      "img": "img/place-chowk-exterior.jpg"
+     }
+    ],
+    "props": []
+   },
+   "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON": {
+    "cast": [
+     {
+      "name": "Vimla",
+      "face": "img/face-vimla.jpg",
+      "looks": [
+       {
+        "id": "vimla",
+        "wear": "str",
+        "img": "img/look-vimla.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Gopal",
+      "face": "img/face-gopal.jpg",
+      "looks": [
+       {
+        "id": "gopal",
+        "wear": "str",
+        "img": "img/look-gopal.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Avinash",
+      "face": "img/face-avinash.jpg",
+      "looks": [
+       {
+        "id": "avinash",
+        "wear": "str",
+        "img": "img/look-avinash.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Rashmi",
+      "face": "img/face-rashmi.jpg",
+      "looks": [
+       {
+        "id": "rashmi",
+        "wear": "str",
+        "img": "img/look-rashmi.jpg"
+       }
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Parents' dining room, Chowk",
+      "img": "img/place-chowk-dining_a.jpg"
+     },
+     {
+      "name": "Parents' dining room, window side",
+      "img": "img/place-chowk-dining_b.jpg"
+     }
+    ],
+    "props": [
+     {
+      "name": "Fish in the ladle",
+      "img": "img/prop-fish-ladle.jpg"
+     }
+    ]
+   },
+   "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON": {
+    "cast": [
+     {
+      "name": "Madhavi",
+      "face": "img/face-madhavi.jpg",
+      "looks": [
+       {
+        "id": "madhavi-lunch",
+        "wear": "str",
+        "img": "img/look-madhavi-lunch.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Vinay",
+      "face": "img/face-vinay.jpg",
+      "looks": [
+       {
+        "id": "vinay",
+        "wear": "str",
+        "img": "img/look-vinay.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Savitri",
+      "face": "img/face-savitri.jpg",
+      "looks": [
+       {
+        "id": "savitri",
+        "wear": "str",
+        "img": "img/look-savitri.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Reena",
+      "face": "img/face-reena.jpg",
+      "looks": [
+       {
+        "id": "reena-lunch",
+        "wear": "str",
+        "img": "img/look-reena-lunch.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Nikhil",
+      "face": "img/face-nikhil.jpg",
+      "looks": [
+       {
+        "id": "nikhil-lunch",
+        "wear": "str",
+        "img": "img/look-nikhil-lunch.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Kabir",
+      "face": "img/face-kabir.jpg",
+      "looks": [
+       {
+        "id": "kabir-lunch",
+        "wear": "str",
+        "img": "img/look-kabir-lunch.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Meethi",
+      "face": "img/face-meethi.jpg",
+      "looks": [
+       {
+        "id": "meethi",
+        "wear": "str",
+        "img": "img/look-meethi.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Maansi",
+      "face": "img/face-maansi.jpg",
+      "looks": [
+       {
+        "id": "maansi",
+        "wear": "str",
+        "img": "img/look-maansi.jpg"
+       }
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Saxena dining room",
+      "img": "img/place-saxena-dining_a.jpg"
+     },
+     {
+      "name": "Saxena dining room, towards the courtyard",
+      "img": "img/place-saxena-dining_b.jpg"
+     }
+    ],
+    "props": [
+     {
+      "name": "Savitri's separate dal and the damp cloth",
+      "img": "img/prop-savitri-dal-cloth.jpg"
+     }
+    ]
+   },
+   "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS": {
+    "cast": [
+     {
+      "name": "Madhavi",
+      "face": "img/face-madhavi.jpg",
+      "looks": [
+       {
+        "id": "madhavi-lunch",
+        "wear": "str",
+        "img": "img/look-madhavi-lunch.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Vinay",
+      "face": "img/face-vinay.jpg",
+      "looks": [
+       {
+        "id": "vinay",
+        "wear": "str",
+        "img": "img/look-vinay.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Savitri",
+      "face": "img/face-savitri.jpg",
+      "looks": [
+       {
+        "id": "savitri",
+        "wear": "str",
+        "img": "img/look-savitri.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Maansi",
+      "face": "img/face-maansi.jpg",
+      "looks": [
+       {
+        "id": "maansi",
+        "wear": "str",
+        "img": "img/look-maansi.jpg"
+       }
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Saxena dining room",
+      "img": "img/place-saxena-dining_a.jpg"
+     },
+     {
+      "name": "Saxena dining room, towards the courtyard",
+      "img": "img/place-saxena-dining_b.jpg"
+     }
+    ],
+    "props": [
+     {
+      "name": "Savitri's separate dal and the damp cloth",
+      "img": "img/prop-savitri-dal-cloth.jpg"
+     }
+    ]
+   },
+   "Scene 6. EXT. SAXENA HOUSE – COURTYARD – LATE AFTERNOON": {
+    "cast": [],
+    "places": [
+     {
+      "name": "Saxena courtyard",
+      "img": "img/place-courtyard.jpg"
+     }
+    ],
+    "props": []
+   },
+   "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER": {
+    "cast": [
+     {
+      "name": "Madhavi",
+      "face": "img/face-madhavi.jpg",
+      "looks": [
+       {
+        "id": "madhavi-bath-bare",
+        "wear": "str",
+        "img": "img/look-madhavi-bath-bare.jpg"
+       },
+       {
+        "id": "madhavi-bath-specs",
+        "wear": "str",
+        "img": "img/look-madhavi-bath-specs.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Vinay",
+      "face": "img/face-vinay.jpg",
+      "looks": [
+       {
+        "id": "vinay",
+        "wear": "str",
+        "img": "img/look-vinay.jpg"
+       }
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Madhavi's room: mirror and door",
+      "img": "img/place-madhavi-room_a.jpg"
+     },
+     {
+      "name": "Madhavi's room, wide",
+      "img": "img/place-madhavi-room_b.jpg"
+     }
+    ],
+    "props": [
+     {
+      "name": "Madhavi's spectacles and bindi packet",
+      "img": "img/prop-spectacles-bindi.jpg"
+     },
+     {
+      "name": "Vinay's tray: milk, poha, banana",
+      "img": "img/prop-milk-tray.jpg"
+     }
+    ]
+   },
+   "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK": {
+    "cast": [
+     {
+      "name": "Madhavi",
+      "face": "img/face-madhavi.jpg",
+      "looks": [
+       {
+        "id": "madhavi-four",
+        "wear": "str",
+        "img": "img/look-madhavi-four.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Vinay",
+      "face": "img/face-vinay.jpg",
+      "looks": [
+       {
+        "id": "vinay",
+        "wear": "str",
+        "img": "img/look-vinay.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Savitri",
+      "face": "img/face-savitri.jpg",
+      "looks": [
+       {
+        "id": "savitri",
+        "wear": "str",
+        "img": "img/look-savitri.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Reena",
+      "face": "img/face-reena.jpg",
+      "looks": [
+       {
+        "id": "reena-four",
+        "wear": "str",
+        "img": "img/look-reena-four.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Nikhil",
+      "face": "img/face-nikhil.jpg",
+      "looks": [
+       {
+        "id": "nikhil-four",
+        "wear": "str",
+        "img": "img/look-nikhil-four.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Kabir",
+      "face": "img/face-kabir.jpg",
+      "looks": [
+       {
+        "id": "kabir-four",
+        "wear": "str",
+        "img": "img/look-kabir-four.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Maansi",
+      "face": "img/face-maansi.jpg",
+      "looks": [
+       {
+        "id": "maansi",
+        "wear": "str",
+        "img": "img/look-maansi.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Vimla",
+      "face": "img/face-vimla.jpg",
+      "looks": [
+       {
+        "id": "vimla",
+        "wear": "str",
+        "img": "img/look-vimla.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Gopal",
+      "face": "img/face-gopal.jpg",
+      "looks": [
+       {
+        "id": "gopal",
+        "wear": "str",
+        "img": "img/look-gopal.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Varsha Ki Maa",
+      "face": "img/face-varsha-ki-maa.jpg",
+      "looks": [
+       {
+        "id": "varsha-mother",
+        "wear": "str",
+        "img": "img/look-varsha-mother.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Varsha Ke Papa",
+      "face": "img/face-varsha-ke-papa.jpg",
+      "looks": [
+       {
+        "id": "varsha-father",
+        "wear": "str",
+        "img": "img/look-varsha-father.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Tauji",
+      "face": "img/face-tauji.jpg",
+      "looks": [
+       {
+        "id": "tauji",
+        "wear": "str",
+        "img": "img/look-tauji.jpg"
+       }
+      ]
+     },
+     {
+      "name": "Taiji",
+      "face": "img/face-taiji.jpg",
+      "looks": [
+       {
+        "id": "taiji",
+        "wear": "str",
+        "img": "img/look-taiji.jpg"
+       }
+      ]
+     }
+    ],
+    "places": [
+     {
+      "name": "Saxena sitting room",
+      "img": "img/place-sitting-room_a.jpg"
+     },
+     {
+      "name": "Sitting room, towards the street door",
+      "img": "img/place-sitting-room_b.jpg"
+     }
+    ],
+    "props": [
+     {
+      "name": "Nafees Tailors chair",
+      "img": "img/prop-nafees-chair.jpg"
+     },
+     {
+      "name": "Khasta kachoris",
+      "img": "img/prop-kachori-platter.jpg"
+     }
+    ]
+   }
+  }
+ }
+}
