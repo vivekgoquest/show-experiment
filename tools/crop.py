@@ -13,5 +13,8 @@ for k, n in enumerate(ns):
     w, h = cw * 0.98, ch * 0.98
     if w / h > 16 / 9: x0, w = x0 + (w - h * 16 / 9) / 2, h * 16 / 9
     else: y0, h = y0 + (h - w * 9 / 16) / 2, w * 9 / 16
-    subprocess.run(["magick", sheet, "-crop", f"{int(w)}x{int(h)}+{int(x0)}+{int(y0)}", "+repage", f"{out}/{int(n):03d}.png"], check=True)
-    print(n, int(w), "x", int(h))
+    dst = f"{out}/{int(n):03d}.png"
+    # cut the cell, trim the white rules and border Seedream draws around cells, then centre-crop to 16:9
+    subprocess.run(["magick", sheet, "-crop", f"{int(cw)}x{int(ch)}+{int((k % cols) * cw)}+{int((k // cols) * ch)}", "+repage",
+                    "-fuzz", "12%", "-trim", "+repage", "-gravity", "center", "-crop", "%[fx:min(w,h*16/9)]x%[fx:min(h,w*9/16)]+0+0", "+repage", dst], check=True)
+    print(n, subprocess.check_output(["magick", "identify", "-format", "%wx%h", dst]).decode())

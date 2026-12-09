@@ -154,9 +154,12 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
                 return (-sum(fr.get("speaker") == w for fr in frames), -sum(bool(re.search(r"\b(near|foreground|close)\b", x["position"], re.I)) for x in o))
             for who, look in sorted(people, key=lambda p: prominence(p[0])):
                 if partial[who]: continue
-                fk = "MADHAVI_BATH" if look.startswith("madhavi-bath") else who.upper()
-                if fk not in REG["faces"]: warn.append(f"{key} no face for {who}"); continue
                 if len(medias) >= 10: warn.append(f"{key} no room for {title(who)}'s face close-up (costume picture kept)"); continue
+                if look in REG.get("look_faces", {}):  # a head crop of this scene's costume look: keeps hair, towel or spectacles with the face
+                    add(REG["look_faces"][look], f"is {title(who)}'s head and face close up in this scene's costume: match it exactly in every frame, seen from the front or from behind.")
+                    continue
+                fk = who.upper()
+                if fk not in REG["faces"]: warn.append(f"{key} no face for {who}"); continue
                 add(REG["faces"][fk], f"is {title(who)}'s face, close up: match this face exactly, its age, shape and features.")
             fr_txt = []
             for j, fr in enumerate(frames):
@@ -184,7 +187,7 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
             letters = (["the chair's white stencil: Nafees Tailors, Aminabad"] if any(re.search(PROP_RE["nafees"], n) for n in names) else []) + \
                       (["the pencil note on the jamb: Press the bell hard."] if any(n.startswith("pencil note") for n in names) else [])
             prompt = (head + (" All frames are one camera setup, one continuous take of a naturalistic family drama: the same camera position, lens, framing, room, light and props, the same people in the same places with the same faces and clothes; only what each frame's moment says changes." if N > 1 else " A naturalistic family drama.")
-                      + " The furniture is exactly the furniture in the first reference image, one of each piece. A mirror reflects only what stands in front of it, in line with it. "
+                      + " The furniture is exactly the furniture in the first reference image, one of each piece, and every object rests on furniture that the first reference image already shows. A mirror reflects only what stands in front of it, in line with it. "
                       + (("The only lettering is " + " and ".join(letters)) if letters else "Clean photography from edge to edge.") + "\n\n"
                       + "REFERENCES. " + " ".join(refs) + "\n\n"
                       + f"INTENT. {positive(B.get('INTENT',''))}\n\nLOGIC. {logic(B.get('LOGIC',''))}\n\nROOM. {room}\n\n{look_line}\n\nSTATE IN. {state_in}\n\n"

@@ -321,6 +321,10 @@
    "08:60": "setup-plates/08-60-crop.jpg",
    "08:59": "setup-plates/08-59-crop.jpg",
    "08:54": "setup-plates/08-48.jpg"
+  },
+  "look_faces": {
+   "madhavi-bath-bare": "looks/madhavi-bath-bare-head.jpg",
+   "madhavi-bath-specs": "looks/madhavi-bath-specs-head.jpg"
   }
  },
  "setup_plates": {
@@ -343,5 +347,9 @@
   "08:60": "401ea995-40d4-4430-9678-71263c047454",
   "08:59": "07798e9f-dde5-46c5-8177-d53a203bb2b8",
   "08:54": "978c7b6f-1ec8-42a0-bd47-0a5c88a2b410"
+ },
+ "look_faces": {
+  "madhavi-bath-bare": "95bb7c1c-dff7-4b0c-a2a2-ae572d8d6443",
+  "madhavi-bath-specs": "5090bad7-3fad-48c5-83fc-40bb094dba08"
  }
 }
