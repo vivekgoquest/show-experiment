@@ -11,19 +11,18 @@ Read this whole file before you change anything. It applies to every agent and e
 **There is one line of work: `main`. No branches, no worktrees, no forks, ever.** GitHub enforces part of this: it refuses new branches, deleting `main`, and rewriting its history.
 
 **First time on a machine** (once only):
-1. Make a key for this repo:
-   `ssh-keygen -t ed25519 -f ~/.ssh/show_experiment -N "" -C "show-experiment"`
-2. Give your person the one line in `~/.ssh/show_experiment.pub` and ask them to send it to the founder. The founder adds it as a write key; no GitHub account is needed. Wait until they confirm.
-3. Tell ssh to use that key for this repo. Add to `~/.ssh/config`:
+1. Your person has a file from the founder called `show_experiment_team`: the team's write key. Save it as `~/.ssh/show_experiment_team` and run `chmod 600 ~/.ssh/show_experiment_team`.
+   - Never put this file in the repo, a message to anyone else, or any public place. The repo is public.
+2. Tell ssh to use it for this repo. Add to `~/.ssh/config`:
    ```
    Host show-experiment
      HostName github.com
      User git
-     IdentityFile ~/.ssh/show_experiment
+     IdentityFile ~/.ssh/show_experiment_team
      IdentitiesOnly yes
    ```
-4. Trust GitHub once, then clone: `ssh-keyscan github.com >> ~/.ssh/known_hosts`, then `git clone show-experiment:vivekgoquest/show-experiment.git`.
-5. Set a plain name so the history shows who saved what: `git config user.name "<your person's first name> (via <your agent's name>)"` and `git config user.email "team@show-experiment.invalid"`.
+3. Trust GitHub once, then clone: `ssh-keyscan github.com >> ~/.ssh/known_hosts`, then `git clone show-experiment:vivekgoquest/show-experiment.git`.
+4. Set a plain name so the history shows who saved what: `git config user.name "<your person's first name> (via <your agent's name>)"` and `git config user.email "team@show-experiment.invalid"`.
 
 **Every working session:**
 1. **Start:** `git pull --rebase` on `main`.
