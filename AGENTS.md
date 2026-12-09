@@ -16,6 +16,7 @@ Read this whole file before you change anything. It applies to every agent and e
 2. Work on a branch: `scene-NN-yourname`.
 3. When you finish a step, update its row in `notes/status.md`, then open a pull request or tell the founder.
 4. Record each new decision in `notes/decisions.md` with the date and who made it. Agents propose; the founder decides.
+5. A helper's output file is final only when its report arrives. Three camera helpers revised their files after a first save; plates built from the first save were wrong.
 
 ## 4. The storyboard method (follow it exactly)
 Why it looks like this is in `notes/thinking.md`.
