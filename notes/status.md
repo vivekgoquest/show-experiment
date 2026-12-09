@@ -39,3 +39,4 @@ The plate checker's crop numbers and reasons are in `plans/checks/plate-check-s3
 - [ ] Saxena swaps: 02-07 ← 02-05; 02-09 and 05-27 ← 05-30; 02-15 ← 05-28; 05-33 ← 06-37; 02-10, 02-11, 06-40 ← crops of 02-06; 05-31 ← crop of 05-30; 06-38, 06-41 ← crop of 02-08.
 - [ ] Saxena redraw: 05-32 from plate 05-30 alone.
 - A crop or swap becomes a new reference picture: upload it (or import it from its raw GitHub URL), then put its id under `setup_plates` in `references/registry.json`.
+- 9 Dec: the shared team write key saved its first change (this line).
