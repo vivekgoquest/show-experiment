@@ -6,7 +6,7 @@
    "title": "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER",
    "geography": {
     "room": "Madhavi's room, upstairs in the Saxena house: a small bedroom, about 2.8 m wide and 3.4 m deep, with the camera on its open side",
-    "layout": "Camera side: every setup keeps Madhavi screen-left of Vinay and the door screen-right. SCREEN-LEFT WALL, from the camera outward: plain wall; Madhavi's tobacco-wood dressing table against the wall, with one wide top drawer under its dressing surface and an upright mirror (about 70 cm wide, its lower edge a hand's span above the surface, its top just above head height) standing on its back edge, facing straight across the room toward the screen-right wall; immediately beyond it, the treadle sewing-machine table, machine folded down under a flat wooden cover, standing with its short end against the wall so it juts about a metre into the room; above that end, a window in the screen-left wall gives soft daylight that falls sideways across the sewing table and the face of the mirror. FAR WALL (facing the camera in a front view): at left, a built-in wooden cupboard (almaari) set flush into the wall; right of centre, the open doorway to a dim landing, its single wooden door leaf open at about 90 degrees, standing out into the room on the right-hand side of the doorway. SCREEN-RIGHT WALL: plain pale grey, bare. CAMERA-SIDE WALL: plain pale grey, bare; seen only in reverse angles and in the mirror. Madhavi stands at the right-hand end of the dressing table, her right hip by the corner of the sewing table; Vinay stands on the far side of the sewing table, so the table and the tray on it lie between them; the doorway is one long step from Vinay's mark. Light: daylight only, from the window in the screen-left wall; it is side light on the mirror, the sewing table and anything held over the tray. Mirror rule: the mirror faces the doorway side of the room. From the camera's front-right mirror angle (CAM 44, 61) it shows Madhavi's own face, then the folded door leaf, then the right half of the doorway, and never the camera. From the screen-right side of the room (CAM 46, 50, 52, 53, 55, 57) it sits almost wholly behind Madhavi; the narrow strips beside her head show only plain wall and the back of her own head. Its lower edge is above the dressing surface, so the surface, its props and the tray are never reflected from standing height.",
+    "layout": "Camera side: every setup keeps Madhavi screen-left of Vinay and the door screen-right. SCREEN-LEFT WALL, from the camera outward: plain wall; Madhavi's tobacco-wood dressing table against the wall, with one wide top drawer under its dressing surface and an upright mirror (about 70 cm wide, its lower edge a hand's span above the surface, its top just above head height) standing on its back edge, facing straight across the room toward the screen-right wall; immediately beyond it, the treadle sewing-machine table, machine folded down under a flat wooden cover, standing with its short end against the wall so it juts about a metre into the room; above that end, a window in the screen-left wall gives soft daylight that falls sideways across the sewing table and the face of the mirror. FAR WALL (facing the camera in a front view): at left, a built-in wooden cupboard (almaari) set flush into the wall; right of centre, the open doorway to a dim landing, its single wooden door leaf hinged at the right-hand jamb and open at about 90 degrees, so it stands out into the room on the right-hand side of the doorway, parallel to the screen-right wall and close to it. SCREEN-RIGHT WALL: plain pale grey, bare. CAMERA-SIDE WALL: plain pale grey, bare; seen only in reverse angles and in the mirror. Madhavi stands at the right-hand end of the dressing table, her right hip by the corner of the sewing table; Vinay stands on the far side of the sewing table, so the table and the tray on it lie between them; the doorway is one long step from Vinay's mark. Light: daylight only, from the window in the screen-left wall; it is side light on the mirror, the sewing table and anything held over the tray. Mirror rule: the mirror faces the doorway side of the room. From the camera's front-right mirror angle (CAM 44, 61) it shows Madhavi's own face, then the open door leaf face-on, standing out into the room, then the right half of the doorway, and never the camera. From the screen-right side of the room (CAM 46, 50, 52, 53, 55, 57) it sits almost wholly behind Madhavi; the narrow strips beside her head show only plain wall and the back of her own head. Its lower edge is above the dressing surface, so the surface, its props and the tray are never reflected from standing height.",
     "seats": {
      "stand-M1": "standing mark, not a seat: in front of the right-hand end of the dressing table, about half a metre out from the screen-left wall, beside the corner of the sewing table (Madhavi, whole scene)",
      "stand-V1": "standing mark, not a seat: on the far side of the sewing table from Madhavi, near its outer end, about a metre from her (Vinay, rows 100-129)",
@@ -21,7 +21,7 @@
      "frames": [
       {
        "n": 98,
-       "end_moment": "At the mirror, Madhavi has just pressed a black bindi on, slightly crooked, her right hand coming down; she has no spectacles on. In the mirror, Vinay has stopped in the open doorway holding a tray in both hands and taps the folded door leaf with his left elbow.",
+       "end_moment": "At the mirror, Madhavi has just pressed a black bindi on, slightly crooked, her right hand coming down; she has no spectacles on. In the mirror, Vinay has stopped in the open doorway holding a tray in both hands and taps the open door leaf beside him with his left elbow.",
        "on_screen": [
         {
          "who": "MADHAVI",
@@ -33,12 +33,12 @@
          "who": "VINAY",
          "look": "vinay",
          "position": "seen only in the mirror, at its right edge, on the threshold stand-D1 (the real doorway is out of frame right); far",
-         "pose": "standing in the doorway holding the tray level in both hands, left elbow out against the folded door leaf, looking toward her"
+         "pose": "standing in the doorway holding the tray level in both hands, left elbow out against the open door leaf beside him, looking toward her"
         }
        ],
        "head_count": 2,
        "empty_seats_visible": [],
-       "mirror_shows": "Inside the mirror, left to right: a sliver of the plain screen-right wall; then Madhavi's own face (three-quarter, bare eyes, towel-wrapped hair, the bindi just placed and slightly off-centre, right hand lowering); then a strip of the folded-back door leaf on the far wall; then, at the mirror's right edge beside her real head, the right half of the open doorway with Vinay standing on the threshold holding the tray, left elbow against the leaf. These are reflections of the same two people, not extra people. The camera is not reflected, and the dressing surface sits below the mirror's lower edge so nothing on it is reflected.",
+       "mirror_shows": "Inside the mirror, left to right: a sliver of the plain screen-right wall; then Madhavi's own face (three-quarter, bare eyes, towel-wrapped hair, the bindi just placed and slightly off-centre, right hand lowering); then the open door leaf, seen face-on, standing out into the room from the doorway's right-hand jamb; then, at the mirror's right edge beside her real head, the right half of the open doorway with Vinay standing on the threshold holding the tray, left elbow against the leaf. These are reflections of the same two people, not extra people. The camera is not reflected, and the dressing surface sits below the mirror's lower edge so nothing on it is reflected.",
        "props": [
         {
          "prop": "Madhavi's spectacles (her only pair)",
@@ -78,7 +78,7 @@
         },
         {
          "prop": "open door leaf",
-         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+         "state": "seen only in the mirror: open at about 90 degrees, hinged at the doorway's right-hand jamb, standing out into the room on the right-hand side of the doorway"
         },
         {
          "prop": "open doorway",
@@ -107,7 +107,7 @@
        ],
        "head_count": 2,
        "empty_seats_visible": [],
-       "mirror_shows": "Same as row 98: a sliver of plain wall; her own reflected face (bare eyes, crooked bindi) looking toward the reflected doorway; the folded door leaf; Vinay on the threshold with the tray, both hands on it. Same two people only; no camera.",
+       "mirror_shows": "Same as row 98: a sliver of plain wall; her own reflected face (bare eyes, crooked bindi) looking toward the reflected doorway; the open door leaf standing out into the room; Vinay on the threshold with the tray, both hands on it. Same two people only; no camera.",
        "props": [
         {
          "prop": "Madhavi's spectacles (her only pair)",
@@ -147,7 +147,7 @@
         },
         {
          "prop": "open door leaf",
-         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+         "state": "seen only in the mirror: open at about 90 degrees, hinged at the doorway's right-hand jamb, standing out into the room on the right-hand side of the doorway"
         },
         {
          "prop": "open doorway",
@@ -981,7 +981,7 @@
        ],
        "head_count": 1,
        "empty_seats_visible": [],
-       "mirror_shows": "Its edge, soft and out of focus at frame left: it reflects only plain pale wall and the edge of the folded door leaf at the room's far right corner. No person, not the camera.",
+       "mirror_shows": "Its edge, soft and out of focus at frame left: it reflects only plain pale wall and the edge of the open door leaf standing out into the room near its far right corner. No person, not the camera.",
        "props": [
         {
          "prop": "Madhavi's spectacles (her only pair)",
@@ -1032,7 +1032,7 @@
        ],
        "head_count": 1,
        "empty_seats_visible": [],
-       "mirror_shows": "Its edge at frame left, out of focus: plain pale wall and the edge of the folded door leaf only. No person.",
+       "mirror_shows": "Its edge at frame left, out of focus: plain pale wall and the edge of the open door leaf only. No person.",
        "props": [
         {
          "prop": "Madhavi's spectacles (her only pair)",
@@ -2047,7 +2047,7 @@
         },
         {
          "prop": "open door leaf",
-         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+         "state": "open at about 90 degrees, hinged at the doorway's right-hand jamb, standing out into the room on the right-hand side of the doorway"
         },
         {
          "prop": "wall cupboard",
@@ -2120,7 +2120,7 @@
         },
         {
          "prop": "open door leaf",
-         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+         "state": "open at about 90 degrees, hinged at the doorway's right-hand jamb, standing out into the room on the right-hand side of the doorway"
         },
         {
          "prop": "wall cupboard",
@@ -2193,7 +2193,7 @@
         },
         {
          "prop": "open door leaf",
-         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+         "state": "open at about 90 degrees, hinged at the doorway's right-hand jamb, standing out into the room on the right-hand side of the doorway"
         },
         {
          "prop": "wall cupboard",
@@ -2533,7 +2533,7 @@
        ],
        "head_count": 2,
        "empty_seats_visible": [],
-       "mirror_shows": "Inside the mirror, left to right: a sliver of the plain screen-right wall; then the back of Madhavi's own towel-wrapped head and her left shoulder, with the left arm of her spectacles at her ear (she has turned away from the mirror); then the folded door leaf on the far wall; then, at the mirror's right edge, the open doorway with Vinay on the threshold, half-turned toward her. Same two people only; the camera is not reflected.",
+       "mirror_shows": "Inside the mirror, left to right: a sliver of the plain screen-right wall; then the back of Madhavi's own towel-wrapped head and her left shoulder, with the left arm of her spectacles at her ear (she has turned away from the mirror); then the open door leaf, seen face-on, standing out into the room from the doorway's right-hand jamb; then, at the mirror's right edge, the open doorway with Vinay on the threshold, half-turned toward her. Same two people only; the camera is not reflected.",
        "props": [
         {
          "prop": "Madhavi's spectacles (her only pair)",
@@ -2573,7 +2573,7 @@
         },
         {
          "prop": "open door leaf",
-         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+         "state": "seen only in the mirror: open at about 90 degrees, hinged at the doorway's right-hand jamb, standing out into the room on the right-hand side of the doorway"
         },
         {
          "prop": "open doorway",
@@ -2596,7 +2596,7 @@
        ],
        "head_count": 1,
        "empty_seats_visible": [],
-       "mirror_shows": "Inside the mirror, left to right: a sliver of the plain screen-right wall; then Madhavi's own face, three-quarter, smiling, wearing her black spectacles, the bindi now straight and centred, right fingertip just leaving it; then the folded door leaf; then the empty open doorway at the mirror's right edge with the dim landing beyond. No one else; the camera is not reflected.",
+       "mirror_shows": "Inside the mirror, left to right: a sliver of the plain screen-right wall; then Madhavi's own face, three-quarter, smiling, wearing her black spectacles, the bindi now straight and centred, right fingertip just leaving it; then the open door leaf standing out into the room; then the empty open doorway at the mirror's right edge with the dim landing beyond. No one else; the camera is not reflected.",
        "props": [
         {
          "prop": "Madhavi's spectacles (her only pair)",
@@ -2632,7 +2632,7 @@
         },
         {
          "prop": "open door leaf",
-         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+         "state": "seen only in the mirror: open at about 90 degrees, hinged at the doorway's right-hand jamb, standing out into the room on the right-hand side of the doorway"
         },
         {
          "prop": "open doorway",
@@ -2655,7 +2655,7 @@
        ],
        "head_count": 1,
        "empty_seats_visible": [],
-       "mirror_shows": "A sliver of plain wall; her own reflected face in spectacles with the straight bindi, speaking; the folded door leaf; the empty doorway. No one else; no camera.",
+       "mirror_shows": "A sliver of plain wall; her own reflected face in spectacles with the straight bindi, speaking; the open door leaf standing out into the room; the empty doorway. No one else; no camera.",
        "props": [
         {
          "prop": "Madhavi's spectacles (her only pair)",
@@ -2691,7 +2691,7 @@
         },
         {
          "prop": "open door leaf",
-         "state": "open at about 90 degrees, standing out into the room on the right-hand side of the doorway"
+         "state": "seen only in the mirror: open at about 90 degrees, hinged at the doorway's right-hand jamb, standing out into the room on the right-hand side of the doorway"
         },
         {
          "prop": "open doorway",
@@ -2765,7 +2765,7 @@
     "Head count: each distinct person seen in the frame counts once, whether seen directly, partly (hands only, shoulder from behind) or only as a mirror reflection. A person seen both directly and in the mirror is one person; the reflection is never an extra person.",
     "There is no chair, stool or bed in the playing area; both people stand throughout. The 'seats' entries are standing marks only, so no frame lists an empty seat.",
     "Geography the script leaves open: the sewing table juts out from the screen-left wall (short end to the wall) so it can stand 'between the two' and the camera can look 'straight across the tray' without crossing the line; the cupboard is set flush into the far wall's left side, just past Vinay's shoulder from Madhavi, so her turn to it is 'slight'; the window is above the sewing table so Vinay can raise the lenses to it without stepping in front of the mirror.",
-    "The open door leaf is folded flat against the far wall to the right of the doorway. At row 98, facing into the room from the threshold, Vinay taps it with his LEFT elbow. His right hand later uses the doorway's RIGHT-hand jamb.",
+    "The door leaf matches the two room plates: hinged at the doorway's right-hand jamb and open at about 90 degrees, it stands out into the room on the right-hand side of the doorway, parallel to the screen-right wall. The doorway is too close to the right-hand corner for the leaf to lie back against the far wall. In the mirror angles (CAM 44, 61) the real leaf and doorway are out of frame right and are seen only in the mirror, the leaf face-on just left of the doorway. At row 98, facing into the room from the threshold, Vinay taps the leaf with his LEFT elbow. His right hand later uses the doorway's RIGHT-hand jamb, the hinge side.",
     "Camera placements, each chosen and checked with a plan-view ray test. In that test only heads block the view at mirror height, and the camera with its operator counts as an object that could be reflected; no setup shows the camera. CAM 44 and 61: near the camera-side wall toward the room's right, behind Madhavi's left shoulder, aimed back-left at the mirror. CAM 45: low, mid-room, side-on to the sewing table's outer end. CAM 46: from the screen-right side, square to the table's end. CAM 47: just behind Vinay's left shoulder, which is the soft right edge of frame. CAM 48: beside Madhavi's right shoulder, looking across the table at Vinay. CAM 49: at tray height beside Vinay, who is just off frame right. CAM 50: low, at dressing-table height, from the screen-right side. CAM 51: front-right, on her face's left three-quarter. CAM 52: from the screen-right side, level with the sewing table, on her right profile, with Vinay's hands on the tray at right. CAM 53 and 55: from the screen-right wall, square to the pair. CAM 54: behind Madhavi's right shoulder from the camera wall. CAM 56: at Vinay's eye height just to his left. CAM 57: low, by the table's outer end. CAM 58: on the camera-side wall, looking past Madhavi's right shoulder to the doorway. CAM 59: low, mid-room. CAM 60: just behind Madhavi's right shoulder, which is the soft left edge of frame. CAM 62: from beyond the table's outer end.",
     "Mirror: about 70 cm wide, lower edge a hand's span above the dressing surface. From these camera heights it never reflects the dressing surface, the bindi packet, the spectacles lying there, or the tray on the sewing table. So the folded spectacles in rows 98-99 appear only where they really lie, hidden behind Madhavi's body.",
     "Over-shoulder against O.S. (script supervisor's ruling): CAM 47 is 'held on Madhavi over Vinay's shoulder' and CAM 60 is 'Over-shoulder close, past Madhavi to Vinay'. The camera line puts the shoulder in frame; '(O.S.)' on rows 104 and 134 means the speaker's face is not seen. So Vinay's left shoulder is the soft right edge of rows 104-105 and Madhavi's right shoulder is the soft left edge of rows 134-136; each is listed on screen as 'face not in frame' and counted, and neither is reflected in the mirror.",

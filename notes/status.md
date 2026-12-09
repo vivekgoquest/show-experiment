@@ -6,17 +6,18 @@ Setups and frames are counted from the shot plans. Script 09's plan is still bei
 
 | Script | Scene | Setups / frames | Shot plan | Plan check | Room picture | Camera specs | Setup plates | Sheets | Frames on page | Owner |
 |---|---|---|---|---|---|---|---|---|---|---|
-| r1-01 | 1. Lane near Aminabad | 2 / 2 | done | in progress | `lane` (old picture) | – | – | – | – | Claude |
-| r1-02 | 2. Saxena dining room, lunch | 13 / 31 | done | in progress | to make | – | – | – | – | Claude |
-| r1-03 | 3. Lane in Chowk | 1 / 1 | done | in progress | `chowk-exterior` (old picture) | – | – | – | – | Claude |
-| r1-04 | 4. Chowk dining room | 9 / 21 | done | in progress | `chowk-front`, `chowk-reverse`; doorway wall to settle | – | – | – | – | Claude |
-| r1-05 | 5. Saxena dining room | 10 / 25 | done | in progress | to make (same room as 2) | – | – | – | – | Claude |
-| r1-06 | 5 (continued) | 9 / 16 | done | in progress | to make (same room) | – | – | – | – | Claude |
-| r1-07 | 6. Saxena courtyard | 1 / 1 | done | in progress | `courtyard` (old picture) | – | – | – | – | Claude |
-| r1-08 | 7. Madhavi's room | 19 / 43 | done | in progress | `madhavi-front`, `madhavi-mirror` | in progress | – | pilot of 4 failed; redraw after setup plates | – | Claude |
+| r1-01 | 1. Lane near Aminabad | 2 / 2 | done | done | `lane` (old picture) | – | – | – | – | Claude |
+| r1-02 | 2. Saxena dining room, lunch | 13 / 31 | done | done; seating ruling pending | to make | – | – | – | – | Claude |
+| r1-03 | 3. Lane in Chowk | 1 / 1 | done | done | `chowk-exterior` (old picture) | – | – | – | – | Claude |
+| r1-04 | 4. Chowk dining room | 9 / 21 | done | done | `chowk-front`, `chowk-reverse`; doorway now settled in the plan (opposite the window, toward Avinash's end) | – | – | – | – | Claude |
+| r1-05 | 5. Saxena dining room | 10 / 25 | done | done; seating ruling pending | to make (same room as 2) | – | – | – | – | Claude |
+| r1-06 | 5 (continued) | 9 / 16 | done | done; seating ruling pending | to make (same room) | – | – | – | – | Claude |
+| r1-07 | 6. Saxena courtyard | 1 / 1 | done | done | `courtyard` (old picture) | – | – | – | – | Claude |
+| r1-08 | 7. Madhavi's room | 19 / 43 | done | done | `madhavi-front`, `madhavi-mirror` | in progress | – | pilot of 4 failed; redraw after setup plates | – | Claude |
 | r1-09 | 8. Sitting room | about 12 / 29 | being written | – | to make | – | – | – | – | Claude |
 
 **Totals:** 76 setups, 169 frames.
 
 ## Log
 - 9 Dec: repo created. The Scene 7 pilot is in `storyboard/v3/` and failed its check: `storyboard/v3/checks/pilot-s7-check.md`. The fixes are in `tools/make_sheets.py`; see `notes/thinking.md`, section 4.
+- 9 Dec: plan check done for scripts 01–08 (20 fixes; `plans/checks/plan-check-1.md`). Open: the Saxena dining-room seating for rows 56–94 (two readings of the script; the checker is ruling).
