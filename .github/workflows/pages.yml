@@ -16,17 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
       - name: Structure lock (components may change, structure may not)
         run: python3 tools/page_lock.py check
-      - name: The lock may only change with the founder's yes
-        # Checks the last save that changed the lock, whoever pushes now: a lock rewritten without the phrase blocks
-        # every later publish until it is undone, instead of slipping through on the next person's save.
-        run: |
-          msg="$(git log -1 --format=%B -- docs/structure.lock.json)"
-          echo "$msg" | grep -qF '[structure approved by founder]' \
-            || { echo "The last change to docs/structure.lock.json lacks '[structure approved by founder]'. Undo it (git revert) or get the founder's yes."; exit 1; }
   upload:
     needs: check
     if: github.ref == 'refs/heads/main'

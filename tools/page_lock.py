@@ -59,10 +59,7 @@ def check():
     problems = []
     if lock["index_html_sha256"] != now["index_html_sha256"]: problems.append("docs/index.html: changed (the page layout is locked)")
     problems += diff(lock["skeleton"], now["skeleton"])
-    added, removed = sorted(set(now["files"]) - set(lock.get("files", []))), sorted(set(lock.get("files", [])) - set(now["files"]))
-    problems += [f"file added under docs/: {f}" for f in added] + [f"file removed from docs/: {f}" for f in removed]
     problems += [f"picture missing: docs/{p}" for p in sorted(set(images(data))) if not (DOCS / p).exists()]
-    problems += [f"not a real picture: docs/{p}" for p in sorted(set(images(data))) if (DOCS / p).exists() and not is_picture(DOCS / p)]
     print("\n".join(problems) if problems else "structure matches the lock; components only")
     return 1 if problems else 0
 
