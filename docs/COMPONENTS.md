@@ -22,6 +22,7 @@ frame, place, prop, picture or file. `python3 tools/page_lock.py check` must pas
 | `scenes[]` (9) | `intent`, `logic`, `aes` | `id`, `title` |
 | `scene_blocks[<title>]` | the auteur script blocks (text) | the titles |
 | `places[]`, `props[]` | `scenes`, `use` | `name`, `img` |
+| `screenplay[]` (the screenplay, line by line) | every line's `text` and `who`; lines may be added or removed | nothing |
 | `board[]` (169 frames) | `shot`, `auteur`; the words of each dialogue line (`dial[].line`) | `n`, `scene`, `cam`, `people` (who is in the frame), `img`; each dialogue line's `speaker` and `os` (off screen), and the number of lines |
 
 A page picture is separate from the generation references in `references/`. If a new face should also be used for future

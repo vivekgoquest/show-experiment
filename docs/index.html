@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Episode 1 production bible</title>
-<meta name="claude:search" content="A production bible for one episode of a Hindi family drama, in five tabs: casting with each person's face, clothes per scene and profile; the story world of the three families; the look and feel of each scene; production design with the locations and hero props; and a graphic-novel storyboard of every shot with its dialogue under the picture.">
+<meta name="claude:search" content="A production bible for one episode of a Hindi family drama, in six tabs: casting with each person's face, clothes per scene and profile; the story world of the three families; the look and feel of each scene; production design with the locations and hero props; a graphic-novel storyboard of every shot with its dialogue under the picture; and the screenplay. The screenplay and the auteur script boxes are editable in place.">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
 /* VOICE work: the production bible a director hands the crew
-   IDEA a tabbed ring binder: casting, story world, look, design, storyboard
+   IDEA a tabbed ring binder: casting, story world, look, design, storyboard, screenplay; script text editable in place
    PICTURE each tab opens on its own picture wall: faces, families, scene looks, rooms and props, the graphic novel
    COLOUR white page, ink, sindoor red for tabs and scene numbers only
    TYPE Barlow Condensed for headings and tabs, Barlow for text
@@ -101,6 +101,27 @@ dialog{border:0;padding:0;background:transparent;max-width:96vw}
 dialog::backdrop{background:rgba(0,0,0,.86)}
 dialog img{max-width:96vw;max-height:86vh;display:block}
 dialog button{margin-top:8px;font:600 15px Barlow,sans-serif;background:#fff;color:#111;border:0;border-radius:3px;padding:10px 16px;min-height:44px;cursor:pointer}
+.ed{white-space:pre-wrap;cursor:text;border-radius:3px;outline:1px dashed transparent;outline-offset:3px}
+.ed:hover{outline-color:var(--mute)}.ed:focus{outline:2px solid var(--acc)}
+.ed.chg{background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.brief .ed{font-size:15px}
+.edit-note{font-size:15px;max-width:80ch;border-left:3px solid var(--ink);padding:6px 12px;margin-bottom:22px}
+.sp{max-width:66ch;margin:0 auto;font:16px/1.6 "Courier New",Courier,ui-monospace,monospace}
+.sp-part{text-align:center;font-weight:700;letter-spacing:.08em;margin:44px 0 18px}
+.sp-heading{font-weight:700;margin:32px 0 12px}
+.sp-action{margin:0 0 14px}
+.sp-name{margin:18px 0 0 20ch}
+.sp-dialogue{margin:0 8ch 14px 9ch}
+.sp-end{text-align:right;margin:32px 0}
+@media(max-width:640px){.sp-name{margin-left:6ch}.sp-dialogue{margin:0 0 14px 3ch}}
+body.eb{padding-bottom:110px}
+#eb{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--ink);color:var(--bg);display:none;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:10px max(5vw,16px)}
+body.eb #eb{display:flex}
+#eb p{margin:0;flex:1 1 300px}
+#eb button{font:600 15px Barlow,sans-serif;border:0;border-radius:3px;padding:10px 16px;min-height:44px;cursor:pointer;background:var(--acc);color:#fff}
+#eb button.un{background:transparent;color:inherit;text-decoration:underline}
+#sd{background:var(--bg);color:var(--ink);padding:20px 22px;border-radius:8px;width:min(760px,94vw)}
+#sd textarea{width:100%;height:50vh;font:13px/1.5 ui-monospace,Menlo,monospace;background:var(--panel);color:var(--ink);border:1px solid var(--rule);border-radius:4px;padding:10px}
 @media(max-width:1000px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.look{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.g4,.g3,.g2,.board{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -108,11 +129,11 @@ dialog button{margin-top:8px;font:600 15px Barlow,sans-serif;background:#fff;col
 <body>
 <header class="band"><div class="wrap">
 <h1>Episode 1: the production bible</h1>
-<p class="lede">Everything the team needs to see the episode before video: who plays whom, the families and their world, how each scene looks, the rooms and the hero props, and every shot as a graphic-novel panel with its dialogue. Story, shots, clothes and looks come only from the episode's auteur script in ScriptFlow (the nine R1 scene scripts).</p>
+<p class="lede">Everything the team needs to see the episode before video: who plays whom, the families and their world, how each scene looks, the rooms and the hero props, every shot as a graphic-novel panel with its dialogue, and the screenplay itself. Story, shots, clothes and looks come only from the episode's auteur script in ScriptFlow (the nine R1 scene scripts).</p>
 <ul class="counts" id="counts"></ul>
 </div></header>
 <nav class="tabs" aria-label="Sections">
-<a href="#casting">Casting</a><a href="#story-world">Story world</a><a href="#look">Look and feel</a><a href="#design">Production design</a><a href="#storyboard">Storyboard</a>
+<a href="#casting">Casting</a><a href="#story-world">Story world</a><a href="#look">Look and feel</a><a href="#design">Production design</a><a href="#storyboard">Storyboard</a><a href="#screenplay">Screenplay</a>
 </nav>
 <main class="band"><div class="wrap">
 <section class="tab" id="t-casting"><h2>Casting: sixteen people, each read for feel as well as looks</h2>
@@ -127,8 +148,15 @@ dialog button{margin-top:8px;font:600 15px Barlow,sans-serif;background:#fff;col
 <section class="tab" id="t-storyboard"><h2>Storyboard: every shot, in order, with its dialogue</h2>
 <p class="lede">Read it the way the auteur script is built. Each scene opens with its intent, the one thing the scene must do, then its logic, look, opening state and cast. Under it come the camera set-ups, each with what its generation is given. Under each set-up come its frames: one panel per script line, with the dialogue written under the picture and the exact script line below. Click a panel to enlarge it.</p>
 <p class="rebuild"><b>Being rebuilt.</b> These are first-pass panels. An independent check found 43 of 169 with continuity faults (invented people, spectacles too early, the chair label, mirror reflections), and the same camera set-up drawn differently from row to row. The storyboard is being redrawn one camera set-up at a time as a single contact sheet, from a checked shot plan, scene costume references and clean room plates. Under each panel is the exact auteur script line it draws; each scene's set-up blocks open above its panels.</p>
+<p class="edit-note"><b>You can edit the auteur script here:</b> each scene's intent, logic, look, opening state and cast, and the script line under each panel. Click and type. Your changes stay on this computer only, marked in colour, until you press <b>Send to my AI assistant</b> at the bottom and paste what it gives you to your assistant. It saves them for everyone, and the next drawings follow them.</p>
 <div id="board"></div></section>
+<section class="tab" id="t-screenplay"><h2>Screenplay: the episode as written</h2>
+<p class="lede">The supplied screenplay, line by line: action in English, dialogue in Roman Hindi. It is for reading and editing; the storyboard is drawn from the auteur script.</p>
+<p class="edit-note"><b>You can edit the text here.</b> Click any line and type. Your changes stay on this computer only, marked in colour, until you press <b>Send to my AI assistant</b> at the bottom and paste what it gives you to your assistant. It saves them for everyone.</p>
+<div class="sp" id="sp"></div></section>
 </div></main>
+<div id="eb" role="region" aria-label="Your unsent changes"><p><b id="ebn"></b> kept on this computer only. Nobody else sees your changes until your AI assistant saves them.</p><button type="button" id="ebs">Send to my AI assistant</button><button type="button" class="un" id="ebu">Undo my changes</button></div>
+<dialog id="sd" aria-labelledby="sdh"><h3 id="sdh">Paste this to your AI assistant</h3><p class="small">It lists each change, with the text before and after. Your assistant saves it to the shared page for everyone.</p><textarea id="sdt" readonly aria-label="Your changes, ready to copy"></textarea><p><button type="button" id="sdc">Copy</button> <button type="button" id="sdx">Close</button></p></dialog>
 <dialog id="z" aria-label="Enlarged picture"><img id="zi" alt=""><button type="button" id="zc">Close</button></dialog>
 <script>
 {
@@ -136,6 +164,16 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const HOUSES=[["The Saxena house, near Aminabad","The groom's family and the people closest to it",["Savitri","Madhavi","Nikhil","Kabir","Meethi","Reena","Vinay","Maansi"]],
 ["Madhavi's parents' house, Chowk","Her mother, father, brother and his wife, at their own lunch",["Vimla","Gopal","Avinash","Rashmi"]],
 ["The bride's family, visiting at four o'clock","Varsha's parents and her father's elder brother and his wife",["Varsha Ki Maa","Varsha Ke Papa","Tauji","Taiji"]]];
+// Edits stay in this browser (localStorage) until a person's AI assistant saves them to data.json; the page itself never writes to GitHub.
+const SK='show-experiment:drafts';let DR={};try{DR=JSON.parse(localStorage.getItem(SK)||'{}')}catch(_){}
+let P=null,D=null;const LAB={};
+const get=(o,p)=>p.reduce((a,k)=>a==null?a:a[k],o);
+const norm=s=>String(s??'').replace(/\u00a0/g,' ').replace(/\s+$/,'');
+const T={a:[v=>String(v||'').split(' -> ').slice(1).join('\n'),(t,pub)=>[String(pub||'').split(' -> ')[0],...t.split('\n').map(x=>x.trim()).filter(Boolean)].join(' -> ')]};// auteur line: one beat per line, the [CAM] part kept
+const ed=(path,label,cls='',t='')=>{const k=JSON.stringify(path);LAB[k]=label;const v=get(D,path)??'';return `<div class="ed ${cls}${DR[k]&&get(D,path)===DR[k].now?' chg':''}" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-multiline="true" aria-label="${esc(label)}" data-k="${esc(k)}" data-t="${t}">${esc(t?T[t][0](v):v)}</div>`};
+const bar=()=>{const n=Object.keys(DR).length;document.body.classList.toggle('eb',n>0);document.getElementById('ebn').textContent=n+(n===1?' change':' changes')};
+const saveDR=()=>{try{localStorage.setItem(SK,JSON.stringify(DR))}catch(_){}bar()};
+const applyDrafts=d=>{P=d;D=structuredClone(d);for(const k in DR){const p=JSON.parse(k),pub=get(P,p);if(norm(pub)===norm(DR[k].now))delete DR[k];else if(pub===DR[k].was)get(D,p.slice(0,-1))[p.at(-1)]=DR[k].now}saveDR();return D};// a draft whose text someone else changed since stays in the send list but is not shown over their save
 const render=d=>{
   const panels=d.board.filter(b=>b.img).length;
   document.getElementById('counts').innerHTML=`<li><b>16</b> cast</li><li><b>${d.scenes.length}</b> scene scripts</li><li><b>${d.places.length}</b> location pictures</li><li><b>${d.props.length}</b> hero props</li><li><b>${panels}</b> of ${d.board.length} storyboard panels</li><li>Seedream 5.5, 2K</li>`;
@@ -152,7 +190,6 @@ const render=d=>{
   const scenes=[];d.board.forEach(b=>{let s=scenes[scenes.length-1];if(!s||s.title!==b.scene){s={title:b.scene,setups:[]};scenes.push(s)}let u=s.setups[s.setups.length-1];if(!u||u.cam!==b.cam){u={cam:b.cam,shot:b.shot,frames:[]};s.setups.push(u)}u.frames.push(b)});
   const beats=line=>String(line||'').split(' -> ').slice(1).map(x=>{const m=x.match(/^\[([A-Z ]+)\]\s*(.*)$/);return m?{tag:m[1],text:m[2]}:{tag:'',text:x}});
   const kv=t=>String(t||'').split('\n').map(l=>l.match(/^(\w+):\s*(.*)$/)).filter(Boolean);
-  const cast=t=>String(t||'').split('\n').map(l=>l.replace(/^@image\d+\s+as\s+/,'').trim()).filter(Boolean);
   const dlLook=a=>`<dl class="gb">${kv(a).map(m=>`<dt>${esc(m[1])}</dt><dd>${esc(m[2])}</dd>`).join('')}</dl>`;
   const beatList=fs=>`<ol class="fl">${fs.map(f=>`<li>${beats(f.auteur).map(b=>`<span class="bt">${esc(b.tag)}</span> ${esc(b.text)}`).join('<br>')}</li>`).join('')}</ol>`;
   document.getElementById('board').innerHTML=scenes.map((s,si)=>{const B=SB[s.title]||{};const sid='scene-'+si;let prevCam=null;
@@ -160,20 +197,28 @@ const render=d=>{
     const stateIn=sin.length?sin.join(' '):(ui===0?'The scene opening (above).':`Continues from CAM ${prevCam}.`);prevCam=u.cam;
     return `<div class="setup" id="${sid}-${ui}"><div class="setup-h"><span class="cam">CAM ${esc(u.cam)}</span><span class="st">${esc(u.shot)}</span><span class="small">${u.frames.length} frame${u.frames.length>1?'s':''}</span></div>
      <details class="gen"><summary>What this generation is given</summary><dl class="gb"><dt>Intent</dt><dd>${esc(B.INTENT||'')}</dd><dt>Logic</dt><dd>${esc(B.LOGIC||'')}</dd><dt>Look</dt><dd>${dlLook(B.AESTHETIC)}</dd><dt>State in</dt><dd>${esc(stateIn)}</dd><dt>Camera</dt><dd>[CAM ${esc(u.cam)}] ${esc(u.shot)}</dd><dt>Frames</dt><dd>${beatList(u.frames)}</dd><dt>State out</dt><dd>${esc(sout.join(' ')||'Not stated; the last frame holds.')}</dd></dl></details>
-     <div class="board">${u.frames.map((f,fi)=>`<figure class="pan" style="margin:0" id="p${f.n}"><div class="slate">Frame ${fi+1} of ${u.frames.length} · panel ${f.n}</div>${f.img?`<button class="zoom" data-src="${esc(f.img)}" aria-label="Enlarge panel ${f.n}"><img src="${esc(f.img)}" alt="Panel ${f.n}, CAM ${esc(u.cam)}" loading="lazy"></button>`:'<div class="miss">Panel still being made</div>'}<figcaption class="aline">${beats(f.auteur).map(b=>`<span class="bt">${esc(b.tag)}</span> ${esc(b.text)}`).join('<br>')}</figcaption></figure>`).join('')}</div></div>`}).join('');
-   return `<section class="scn" id="${sid}"><p class="sc">${esc(s.title.split('.')[0])}</p><h3 class="scn-t">${esc(s.title.split('. ').slice(1).join('. '))}</h3>
-    <p class="gov">${esc(B.INTENT||'')}</p>
-    <div class="brief"><div><h4>Logic</h4><p>${esc(B.LOGIC||'')}</p></div><div><h4>Look</h4>${dlLook(B.AESTHETIC)}</div>${B.OPENING?`<div><h4>Opening state</h4><p>${esc(B.OPENING)}</p></div>`:''}${B.REFERENCES?`<div><h4>Cast, as the script names them</h4><ul class="castl">${cast(B.REFERENCES).map(c=>`<li>${esc(c)}</li>`).join('')}</ul></div>`:''}</div>
+     <div class="board">${u.frames.map((f,fi)=>`<figure class="pan" style="margin:0" id="p${f.n}"><div class="slate">Frame ${fi+1} of ${u.frames.length} · panel ${f.n}</div>${f.img?`<button class="zoom" data-src="${esc(f.img)}" aria-label="Enlarge panel ${f.n}"><img src="${esc(f.img)}" alt="Panel ${f.n}, CAM ${esc(u.cam)}" loading="lazy"></button>`:'<div class="miss">Panel still being made</div>'}<figcaption class="aline">${ed(['board',d.board.indexOf(f),'auteur'],`Frame ${f.n}, script line`,'','a')}</figcaption></figure>`).join('')}</div></div>`}).join('');
+   const bp=x=>['scene_blocks',s.title,x],sn=s.title.split('.')[0];
+   return `<section class="scn" id="${sid}"><p class="sc">${esc(sn)}</p><h3 class="scn-t">${esc(s.title.split('. ').slice(1).join('. '))}</h3>
+    ${ed(bp('INTENT'),sn+', intent','gov')}
+    <div class="brief"><div><h4>Logic</h4>${ed(bp('LOGIC'),sn+', logic')}</div><div><h4>Look</h4>${ed(bp('AESTHETIC'),sn+', look')}</div>${B.OPENING?`<div><h4>Opening state</h4>${ed(bp('OPENING'),sn+', opening state')}</div>`:''}${B.REFERENCES?`<div><h4>Cast, as the script names them</h4>${ed(bp('REFERENCES'),sn+', cast')}</div>`:''}</div>
     ${(()=>{const A=(d.scene_assets||{})[s.title]||{cast:[],places:[],props:[]};return `<div class="assets">${A.cast.length?`<h4>Characters in this scene</h4><div class="castrow">${A.cast.map(p=>`<div class="who">${p.face?`<button class="zoom" data-src="${esc(p.face)}" aria-label="Enlarge ${esc(p.name)}"><img class="wf" src="${esc(p.face)}" alt="${esc(p.name)}, face" loading="lazy"></button>`:''}${p.looks.map(l=>`<button class="zoom" data-src="${esc(l.img)}" aria-label="Enlarge ${esc(p.name)} costume"><img class="wl" src="${esc(l.img)}" alt="${esc(p.name)} in this scene's costume" loading="lazy"></button>`).join('')}<p class="wn">${esc(p.name)}</p><p class="ww">${p.looks.map(l=>esc(l.wear)).join('<br><br>')}</p></div>`).join('')}</div>`:''}${A.places.length?`<h4>Locations</h4><div class="strip">${A.places.map(p=>`<figure><button class="zoom" data-src="${esc(p.img)}" aria-label="Enlarge ${esc(p.name)}"><img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy"></button><figcaption>${esc(p.name)}</figcaption></figure>`).join('')}</div>`:''}${A.props.length?`<h4>Hero props</h4><div class="strip props">${A.props.map(p=>`<figure><button class="zoom" data-src="${esc(p.img)}" aria-label="Enlarge ${esc(p.name)}"><img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy"></button><figcaption>${esc(p.name)}</figcaption></figure>`).join('')}</div>`:''}</div>`})()}
     <p class="key">${s.setups.length} camera set-up${s.setups.length>1?'s':''} · ${s.setups.reduce((a,u)=>a+u.frames.length,0)} frames</p>
     <ol class="sidx">${s.setups.map((u,ui)=>`<li><a href="#storyboard" data-jump="${sid}-${ui}">CAM ${esc(u.cam)}</a> ${esc(u.shot)}</li>`).join('')}</ol>${setups}</section>`}).join('');
+  let scn='';document.getElementById('sp').innerHTML=(d.screenplay||[]).map((c,i)=>{if(c.kind==='heading')scn=c.text.split('.')[0];const lab=`Screenplay, scene ${scn||'-'}, line ${i+1} (${c.kind==='dialogue'?c.who:c.kind})`,e=ed(['screenplay',i,'text'],lab,'sp-'+c.kind);return c.kind==='dialogue'?`<p class="sp-name">${esc(c.who)}</p>${e}`:e}).join('');
   document.getElementById('board').addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const el=document.getElementById(a.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});
 };
-const show=()=>{const id=(location.hash||'#casting').slice(1);const ok=['casting','story-world','look','design','storyboard'].includes(id)?id:'casting';document.querySelectorAll('section.tab').forEach(s=>s.classList.toggle('on',s.id==='t-'+ok));document.querySelectorAll('nav.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+ok)||a.setAttribute('aria-current','page'));document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+ok)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})};
+const show=()=>{const id=(location.hash||'#casting').slice(1);const ok=['casting','story-world','look','design','storyboard','screenplay'].includes(id)?id:'casting';document.querySelectorAll('section.tab').forEach(s=>s.classList.toggle('on',s.id==='t-'+ok));document.querySelectorAll('nav.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+ok)||a.setAttribute('aria-current','page'));document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+ok)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})};
 window.addEventListener('hashchange',()=>{show();window.scrollTo(0,0)});
 const dz=document.getElementById('z'),zi=document.getElementById('zi');
 document.addEventListener('click',e=>{const b=e.target.closest('.zoom');if(b){zi.src=b.dataset.src;try{dz.showModal()}catch(_){dz.setAttribute('open','')}return}if(e.target.id==='zc'||e.target===dz){dz.close?dz.close():dz.removeAttribute('open')}});
-fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{render(d);show()}).catch(err=>{document.querySelector('main .wrap').insertAdjacentHTML('afterbegin','<p>The page data did not load ('+esc(err.message)+'). Reload the page.</p>');show()});
+document.addEventListener('input',e=>{const el=e.target.closest&&e.target.closest('.ed');if(!el)return;const k=el.dataset.k,p=JSON.parse(k),pub=get(P,p);let v=norm(el.innerText);if(el.dataset.t)v=T[el.dataset.t][1](v,pub);if(v===norm(pub))delete DR[k];else DR[k]={label:LAB[k],was:pub??null,now:v};el.classList.toggle('chg',k in DR);saveDR()});
+const sd=document.getElementById('sd'),sdt=document.getElementById('sdt'),sdc=document.getElementById('sdc');
+document.getElementById('ebs').addEventListener('click',()=>{sdt.value='Please save these changes I made on the Episode 1 dashboard ('+location.origin+location.pathname+') into the show-experiment repo. Follow AGENTS.md section 0b, "Changes sent from the dashboard".\n\n'+Object.entries(DR).map(([k,x],i)=>`${i+1}. ${x.label}\n   Where: docs/data.json ${k}\n   Before: ${x.was??'(not on the page any more)'}\n   After: ${x.now}`).join('\n\n');sdc.textContent='Copy';sd.showModal()});
+sdc.addEventListener('click',()=>{navigator.clipboard.writeText(sdt.value).then(()=>{sdc.textContent='Copied. Now paste it to your assistant'},()=>{sdt.select();sdc.textContent='Press Ctrl+C (Cmd+C on a Mac) to copy'})});
+document.getElementById('sdx').addEventListener('click',()=>sd.close());
+document.getElementById('ebu').addEventListener('click',()=>{const n=Object.keys(DR).length;if(confirm('Undo all '+n+' of your unsent changes on this computer? This cannot be undone.')){DR={};saveDR();location.reload()}});
+fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{render(applyDrafts(d));show()}).catch(err=>{document.querySelector('main .wrap').insertAdjacentHTML('afterbegin','<p>The page data did not load ('+esc(err.message)+'). Reload the page.</p>');show()});
 show();
 }
 </script>

@@ -4558,5 +4558,821 @@
     }
    ]
   }
- }
+ },
+ "screenplay": [
+  {
+   "kind": "part",
+   "text": "PART ONE"
+  },
+  {
+   "kind": "heading",
+   "text": "1. EXT. RESIDENTIAL LANE NEAR AMINABAD, LUCKNOW – AFTERNOON"
+  },
+  {
+   "kind": "action",
+   "text": "A cycle rickshaw stops at the turn. Outside the Saxenas’ house there’s just enough room to park two bicycles. Two metal folding chairs lean against the door. Painted in white across the back of one is “Nafees Tailors, Aminabad.” Beside the doorframe, someone has pencilled “Press the bell hard.” Laughter carries out from inside."
+  },
+  {
+   "kind": "heading",
+   "text": "2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON"
+  },
+  {
+   "kind": "action",
+   "text": "A low wooden daybed has been pulled up to one side of a four-seater table. Now there’s room for everyone’s plate. MADHAVI serves rice. Her mother-in-law, SAVITRI, whom everyone calls Amma, stands in the kitchen doorway. Beside her sits VINAY in a white kurta. He grew up with Madhavi’s husband, Shekhar. To the children he’s Uncle Vinay."
+  },
+  {
+   "kind": "action",
+   "text": "Madhavi’s eldest, NIKHIL, leans towards his little sister, MEETHI. Their brother KABIR tears off a piece of roti. His friend MAANSI and the children’s aunt REENA sit nearby."
+  },
+  {
+   "kind": "dialogue",
+   "who": "NIKHIL",
+   "text": "Meethi, abhi tum Maa se keh rahi thi na ki wahi tumhara sweater khareedengi? Pehle inse Kashmir wala kissa sun lo."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Haan, sunao. Pehli roti thandi ho gayi tumhari, doosri bhi ho jaane do."
+  },
+  {
+   "kind": "action",
+   "text": "Nikhil holds out a hand just the way Madhavi does. With the other he picks up the roti tin. That’s his sweater."
+  },
+  {
+   "kind": "dialogue",
+   "who": "NIKHIL",
+   "text": "Maa ne hare wale par haath rakha. Boleen, “Bhaiya, ye rakh deejiye.” Usne teh ki, waapas almaari mein rakh diya. Maa boleen, “Arey, wahi toh chahiye tha!” Bechaara phir se utaar laaya."
+  },
+  {
+   "kind": "dialogue",
+   "who": "REENA",
+   "text": "Aur Bhabhi ne phir wahi kaha. Bade pyaar se. “Bas, ye wala rakh deejiye.”"
+  },
+  {
+   "kind": "dialogue",
+   "who": "NIKHIL",
+   "text": "Is baar usne sweater seene se laga liya. Bola, “Behenji, rakhoon kahaan? Ye bhar bata deejiye.”"
+  },
+  {
+   "kind": "action",
+   "text": "Kabir hides the roti tin in his lap. Meethi is laughing so hard she nearly drops her water glass."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Itna sab yaad hai toh ye bhi bata do, sweater pehenkar sota kaun tha? May mein bhi almaari mein nahin rakhne deta tha."
+  },
+  {
+   "kind": "dialogue",
+   "who": "NIKHIL",
+   "text": "Achha sweater tha. Ab bhi hoga kahin."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Kahin nahin. Meri sandookchi mein hai. Kuhni wala chhed bhi waisa hi hai."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MEETHI",
+   "text": "Aur mujhe kuchh yaad kyun nahin hai us dukaan ka?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Tu teen saal ki thi, bitiya. Kashmir le gaya tha Vinay hum sabko. Tere janamdin par wahaan barf padi thi."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Teen mombattiyaan thi. Phoonk maarne ki jagah isne ek ko chutki se bujha diya tha."
+  },
+  {
+   "kind": "dialogue",
+   "who": "REENA",
+   "text": "Bhaiya ke jaane ke baad pehli baar ghar se nikle the hum. Bhabhi ne toh kapde bhi nahin baandhe the. Vinay ne gaadi bula li, tab jaake maaneen."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Do baras se bakse ke oopar bistar rakhe the. Kahin jaana hi kise tha?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "MEETHI",
+   "text": "Bua, Bablu Bhaiya se wahin meri ladaai hui thi na? Unki topi pehne meri ek tasveer hai."
+  },
+  {
+   "kind": "action",
+   "text": "Reena’s fingers go still in her plate. Madhavi touches her shoulder. Meethi keeps her next question to herself."
+  },
+  {
+   "kind": "dialogue",
+   "who": "NIKHIL",
+   "text": "Maa, is baar Nainital chalenge toh sweater ki dukaan mein main tumhare saath chaloonga."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Wahaan bhi dukaan? Diwali par Aminabad ki kaun-si dukaan chhod di thi tum logon ne?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "KABIR",
+   "text": "Arey, tum apne liye kuchh lena is baar. Paise main doonga."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MEETHI",
+   "text": "Haan, bas ye pehle bata dena ki rakhna kahaan hai."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MAANSI",
+   "text": "Chachi, aap mere saath chaliyega. In teenon ko dukaan ke baahar bhutta pakda denge. Aaraam se khareedenge."
+  },
+  {
+   "kind": "action",
+   "text": "Madhavi slips another roti onto Maansi’s plate."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MAANSI",
+   "text": "Aur suno, tum logon se Chachi ki nakal toh jab chaaho karwa lo. Koi ye bhi bataayega ki aaj ki daal kaisi bani hai?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Nikhil Babu? Aadhi degchi tumhari taraf gayi hai. Kuchh kahoge?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "NIKHIL",
+   "text": "Itna toh main baahar paise dekar bhi nahin khaata. Maa, katori idhar kar dena zara."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Ab badi achhi banaati hai. Pehle din ki daal yaad hai, bahu? Paani oopar tair raha tha, daal neeche baithi thi."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Aur aapne kaha tha, “Apne sasur ko mat dena abhi. Pehle mujhe sambhaal lene de.” Mere maayke mein toh Maa aanch ke paas bhi nahin phatakne deti thi."
+  },
+  {
+   "kind": "action",
+   "text": "Savitri bursts out laughing. Madhavi quietly fills Nikhil’s bowl again."
+  },
+  {
+   "kind": "heading",
+   "text": "3. EXT. MADHAVI’S PARENTS’ HOUSE – A LANE IN CHOWK – SAME TIME"
+  },
+  {
+   "kind": "action",
+   "text": "Upstairs, the green wooden shutters stand open. From inside comes the clink of a ladle against a bowl."
+  },
+  {
+   "kind": "heading",
+   "text": "4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON"
+  },
+  {
+   "kind": "action",
+   "text": "There’s fish curry on the table. RASHMI selects a good piece and holds it over her mother-in-law VIMLA’s plate. With one finger Vimla nudges her bowl away. Her husband GOPAL and their son AVINASH eat alongside her."
+  },
+  {
+   "kind": "dialogue",
+   "who": "RASHMI",
+   "text": "Amma, beech ka tukda hai. Ismein kaanta bhi kam hai."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VIMLA",
+   "text": "Rehne de, bahu. Mujhe zara-si tari de de."
+  },
+  {
+   "kind": "dialogue",
+   "who": "RASHMI",
+   "text": "Har baar yahi. Machhli wale se tukde bhi main aapke hisaab se katwaaun, phir sabke hisse mein baantti phiroon."
+  },
+  {
+   "kind": "dialogue",
+   "who": "AVINASH",
+   "text": "Amma, thoda dhang se kha liya karo. Phir kahogi seedhi chadhte ghutne kaanpte hain."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VIMLA",
+   "text": "Mere ghutnon ko chhod. Apni thaali dekh."
+  },
+  {
+   "kind": "dialogue",
+   "who": "GOPAL",
+   "text": "Is tukde ka kisko shauq tha, woh bhool gaye tum log. Ye kaise kha le?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "VIMLA",
+   "text": "Madhavi ko toh machhli ke bina chaawal hi nahin suhaate the. Ab sabke liye apne haath se banaati hai. Apni katori mein daal."
+  },
+  {
+   "kind": "dialogue",
+   "who": "AVINASH",
+   "text": "Aaj wahaan pahunchkar ye baat mat chhed dena. Nikhil ka rishta tay karne log aa rahe hain. Chaar baje bulaaya hai. Chaar bajkar do minute hue ki samdhanji ghadi dekhne lagengi."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VIMLA",
+   "text": "Aane de Nikhil ki bahu ko. Kahoongi, kisi din apni saas ki thaali mein ek tukda rakh dena. Shaayad tere haath se kha le."
+  },
+  {
+   "kind": "dialogue",
+   "who": "GOPAL",
+   "text": "Vinay ki nahin chali us ghar mein, nayi bachchi ki kya chalegi?"
+  },
+  {
+   "kind": "action",
+   "text": "Rashmi looks out of the window into the lane."
+  },
+  {
+   "kind": "dialogue",
+   "who": "RASHMI",
+   "text": "Mauli ne kaha tha college se jaldi lautegi. Ab tak pata nahin kahaan hai."
+  },
+  {
+   "kind": "action",
+   "text": "She sets down the ladle, as if something has just occurred to her."
+  },
+  {
+   "kind": "dialogue",
+   "who": "RASHMI",
+   "text": "Waise Amma, Didi ki saas ke saath zara na-insaafi bhi karti hain aap. Vinay Bhaiya ko dekhiye. Unke liye oopar ka kamra hamesha taiyaar. Tauliya tak Didi ko maaloom hai kaun-sa chahiye. Kitni saasein itna karne deti hain?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "VIMLA",
+   "text": "Tujhe oopar ke kamre ki badi fikr ho gayi aaj?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "RASHMI",
+   "text": "Mujhe kya fikr hogi? Unka apna ghar hai, phir bhi din-raat wahin rehte hain. Hum toh jaante hain puraane dost the. Baahar kis-kisko samjhaayenge?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "AVINASH",
+   "text": "Kisi ne poochha bhi hai tumse?"
+  },
+  {
+   "kind": "action",
+   "text": "Rashmi opens her mouth."
+  },
+  {
+   "kind": "dialogue",
+   "who": "AVINASH",
+   "text": "Toh phir rehne do, Rashmi. Amma ko khaana khaane do."
+  },
+  {
+   "kind": "action",
+   "text": "A thin streak of gravy runs through Vimla’s rice. The piece of fish still sits in the ladle."
+  },
+  {
+   "kind": "heading",
+   "text": "5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON"
+  },
+  {
+   "kind": "action",
+   "text": "The pot of dal comes back to Vinay. He tilts it. One spoonful left."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Arey, hotel mein achhi cheez kha aao toh hafte bhar uska naam sunoon main. Ghar mein degchi khaali, aur banaanewali ko ek shabd nahin?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "MAANSI",
+   "text": "Main kab se yahi keh rahi hoon, Chacha."
+  },
+  {
+   "kind": "dialogue",
+   "who": "KABIR",
+   "text": "Maa, daal achhi thi. Ab Chacha se kaho woh aakhri chammach chhod dein."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Tum log utho toh hum donon bhi khaayen. Nikhil, ghadi dekh. Chaar baje Varsha ke gharwale aa jaayenge."
+  },
+  {
+   "kind": "dialogue",
+   "who": "NIKHIL",
+   "text": "Arey, do baj gaye!"
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Chalo bhai. Dahi rehne do, baad mein kha lenge."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Do chammach dahi mein kitni der lagegi? Jama hua achha hai aaj."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Aapke do chammach jaanta hoon, Bhabhi. Katori rakhiye, lautkar khaoonga."
+  },
+  {
+   "kind": "dialogue",
+   "who": "REENA",
+   "text": "Main bhi das minute aankh laga loon. Ladke ki bua jamhaai leti mili toh bhateeje ka kya raub reh jaayega?"
+  },
+  {
+   "kind": "action",
+   "text": "Chairs scrape back. Nikhil takes his glass with him. Madhavi gathers the stray grains of rice from the daybed."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Bahu, baithak mein dhuli chaadar bichhwa dena. Aur khasta kachauriyaan abhi se talkar mat rakh dena. Aate-aate naram pad jaayengi."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Bharaavan taiyaar hai, Amma. Nikhil se keh rakha hai. Ye log phone karenge toh main kadhaai chadha doongi."
+  },
+  {
+   "kind": "action",
+   "text": "Vinay comes back and takes the wet cloth from her hand."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Aap baithiye, main donon thaaliyaan laga deta hoon."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Arey Vinay, idhar aa. Saare hafte daudta hai. Itwaar ko bhi tujhe meri rasoi mein khatna hai?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Do thaaliyaan hain, Mausi. Dilli tak thode hi le jaani hain."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Laaiye. Aapki baithne ki jagah bhi toh maine hi ponchhi hai. Thodi der us par baith bhi jaaiye."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MAANSI",
+   "text": "Chacha, aapne machhli ka ek tukda bhi nahin liya. Pasand nahin hai?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Pehle isi ke liye alag se mangaani padti thi. Ab machhli, gosht, anda, sab chhod rakha hai."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Deh par daane nikal aate the. Do-teen baar hua. Phir man hi uth gaya."
+  },
+  {
+   "kind": "action",
+   "text": "Madhavi lays out two plates and serves Savitri dal from a separate bowl. At last she sits. She mixes rice and dal with her fingers and gathers her first mouthful."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Bahu, ek baat bataana. Machhli talne ke baad nahaai thi tum?"
+  },
+  {
+   "kind": "action",
+   "text": "The mouthful stays between Madhavi’s fingers. Vinay’s hand comes to rest on the back of a chair."
+  },
+  {
+   "kind": "part",
+   "text": "PART TWO"
+  },
+  {
+   "kind": "heading",
+   "text": "5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS"
+  },
+  {
+   "kind": "action",
+   "text": "A drop of dal falls from Madhavi’s fingers onto her plate."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Subah nahaakar hi rasoi mein gayi thi, Amma. Aapki daal pehle utaarkar dhak di thi. Machhli ke baad chauka bhi dhoya, Gangajal bhi chhidka."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Main chauke ki nahin poochh rahi, bahu. Tum nahaai thi?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Nahin. Haath-munh dho liye the. Socha mehmaanon ke aane se pehle kapde badloongi, tab naha loongi."
+  },
+  {
+   "kind": "action",
+   "text": "Savitri wipes a drop of dal from the bottom of her bowl. She keeps the bowl in her hand."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Mausi, Bhabhi ko subah se zukaam hai. Parson aapko aspataal kaun le jaayega agar inka bhi gala baith gaya?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Tum meri dawa aur gaadi ki fikr karo. Mera khaana mujhe dekhne do. Machhli tumne apne man se chhod di toh koi tumhaare peechhe pada? Phir meri thaali mein main apne man ki bhi na karoon?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Aapke liye alag bana hai. Kal maine galti se aapki kalchhi machhli ki taraf rakh di thi, Bhabhi ne use bhi dobaara dhulwaaya tha."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Tumhein in baaton se dar nahin lagta hoga. Mujhe lagta hai. Kal ko Bhagwan ke saamne tumhein thode hi jawaab dena hai meri jagah."
+  },
+  {
+   "kind": "action",
+   "text": "Madhavi gently lowers the mouthful to her plate."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Achha Amma. Aap thoda thehar jaaiye. Main nahaakar aapki doosri thaali laga deti hoon."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MAANSI",
+   "text": "Chachi, do kaur kha toh leejiye. Aapki daal bhi thandi ho rahi hai."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Tum rehne do, bitiya. Jab se ye byaahkar aayi hai, ise maaloom hai mere yahaan kaise hota hai. Mera Shekhar hota toh…"
+  },
+  {
+   "kind": "action",
+   "text": "Savitri falls silent. Madhavi carries her plate to the tap. Vinay watches her hand. She fills a glass and pours the water over her rice. Yellow from the dal spreads to the edges of the plate."
+  },
+  {
+   "kind": "heading",
+   "text": "6. EXT. SAXENA HOUSE – COURTYARD – LATE AFTERNOON"
+  },
+  {
+   "kind": "action",
+   "text": "Madhavi’s wet sari drips from the line. On the woven rug below, one small square of sunlight remains."
+  },
+  {
+   "kind": "heading",
+   "text": "7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER"
+  },
+  {
+   "kind": "action",
+   "text": "Madhavi stands by the mirror in a clean grey sari, her wet hair wrapped in a towel. Without her glasses, she applies a small black bindi. Vinay appears in the mirror. He stops at the threshold and taps the open door with his elbow. Both hands hold a tray."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Darwaaza khula hai, Vinay. Ye kya utha laaye?"
+  },
+  {
+   "kind": "action",
+   "text": "A small glass of milk, a bowl of flattened rice and sliced banana. Vinay sets the tray on the sewing-machine cover."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Ye toh Meethi ke liye kele rakhe the maine."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Chhe rakhe the. Ek uski maa kha legi toh usse main nipat loonga."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Kachauriyaan taloongi abhi. Wahin kuchh kha leti."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Wahaan aap kehti, pehle mehmaan kha lein. Phir kehti, tel ki mehak mein bhookh mar gayi. Koi daleel chhoot gayi ho toh woh bhi sun loon?"
+  },
+  {
+   "kind": "action",
+   "text": "A laugh escapes her. Madhavi picks up a slice of banana. She waits for him to look away, then eats it."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Bhabhi, aaj thaali uthaakar jab aap gayin… Amma ko dobaara paroste waqt apne liye bhi toh rakh sakti thi. Das saal aur aise hi nikaal dengi?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Das saal? Aaj chaar baje tak ka toh soch nahin paa rahi hoon main."
+  },
+  {
+   "kind": "action",
+   "text": "Vinay smiles too. Madhavi starts nudging the remaining slices to one side of the plate."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Aapse kya chhipaana, Vinay. Aaj subah se sab poochh rahe hain, kitne log aayenge, kya banaaogi, kaun kahaan baithega. Kisi ne ye nahin poochha ki apne bete ka rishta tay hote waqt main kahaan baithoongi."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Aap chaahti hain main Amma se kahoon?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Kehne se kursi toh mil jaayegi. Baat woh nahin hai."
+  },
+  {
+   "kind": "action",
+   "text": "She closes the little packet of bindis and puts it in the drawer."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Kabhi-kabhi lagta hai, main kal yahaan na hoon toh bas ek din poochhenge ki chaabi kahaan rakhi thi. Phir mil jaayegi."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Mujhe bhi aap unhin logon mein ginti hain?"
+  },
+  {
+   "kind": "action",
+   "text": "Madhavi turns to look at him. Vinay can’t bring himself to press her for an answer. He pushes the tray a little further in."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Shekhar hote toh aaj mere paas baithte. Kehte, “Ladke ki maa ho, zara dhang ki saari toh nikaalo.” Peechhe pad jaate jab tak badal na loon. Ab almaari kholti hoon toh haath apne aap safed par jaata hai."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Aapki woh jaamuni saari yaad hai? Meethi ko god mein liye thi. Tasveer mein uska poora munh usi ke pallu se ponchha tha."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Aapko saari yaad reh gayi? Mujhe toh bas ye yaad hai ki halwe ka daag kabhi nikla nahin uska."
+  },
+  {
+   "kind": "action",
+   "text": "For the first time she laughs freely. Vinay holds her glasses up to the light. He peers over his own glasses at her smudged lenses."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Aapko meri shakl saaf dikhti bhi hai? Ek taraf aate ka angootha laga hai."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Toh us taraf se zara bhale dikhte honge aap."
+  },
+  {
+   "kind": "action",
+   "text": "He polishes the lenses with his handkerchief, opens both arms of the glasses and hands them to her. Madhavi puts them on. Now she’s looking straight at him."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Aapne aadat bigaad di hai meri. Ab chashma dhundhla hota hai toh sabse pehle aapko dhoondhti hoon."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Aaj khaane ki mez par bhi toh saamne hi tha main. Kis kaam aaya?"
+  },
+  {
+   "kind": "action",
+   "text": "Madhavi draws the glass of milk towards her."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Ab aaye na. Rakhiye, pee loongi. Aur suniye, aapka kurta-pyjama oopar palang par nikaal diya hai. Dekh liya?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Dekhne ki kya zaroorat hai? Roomaal daahini jeb mein hoga. Baayaan cuff dheela tha, uska button bhi tank gaya hoga."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Bahut bharosa hai."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Jaakar dekh loon?"
+  },
+  {
+   "kind": "action",
+   "text": "He turns to go."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Vinay. Pehle toh aapko rangeen kurton ka bada shauq tha. Woh katthai wala yaad hai? Ab jab dekho safed. Aapne kisliye rang pehenna chhod diya?"
+  },
+  {
+   "kind": "action",
+   "text": "Vinay looks down at his white sleeve. He takes a step back into the room."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Pehli baar woh katthai kurta pehna tha toh aapne kaha tha, “Achha lag raha hai.” Phir ek din aapke saamne pehenkar aaya… aap apni rangeen saariyaan teh karke oopar rakh rahi thi."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Toh?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Toh us din badal liya tha. Uske baad aapne aaj poochha hai."
+  },
+  {
+   "kind": "action",
+   "text": "A chair scrapes in the sitting room below. Vinay takes his hand off the doorframe."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Main zara neeche dekh loon. Aap doodh pee leejiyega."
+  },
+  {
+   "kind": "action",
+   "text": "He goes. Madhavi keeps looking at the doorway. Then she turns to the mirror. Now she can see her bindi’s crooked. She smiles as she straightens it."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Kamaal ke aadmi hain. Itne baras mein ek baar khud bhi toh keh sakte the."
+  },
+  {
+   "kind": "action",
+   "text": "This time she picks up the glass and drinks."
+  },
+  {
+   "kind": "heading",
+   "text": "8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK"
+  },
+  {
+   "kind": "action",
+   "text": "The bell gives half a ring, then a full one. Nikhil, in a blue kurta, frees the stuck latch. Varsha’s family stands on the doorstep. A clean white sheet covers the daybed. The first plate of crisp kachoris is on the table. Vimla and Gopal sit to one side. Maansi stands behind Kabir."
+  },
+  {
+   "kind": "dialogue",
+   "who": "NIKHIL",
+   "text": "Namaste. Aaiye. Gali ka mod mil gaya tha?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "VARSHA’S MOTHER",
+   "text": "Haan beta. Tumne kaha tha jahaan rickshaw na mud paaye, wahin utar jaaiyega. Ekdum sahi bataaya."
+  },
+  {
+   "kind": "dialogue",
+   "who": "REENA",
+   "text": "Idhar aaiye, Bhabhiji. Pankhe ke neeche jagah hai."
+  },
+  {
+   "kind": "action",
+   "text": "VARSHA’S MOTHER wears a blue sari. Her husband, his elder brother and his brother’s wife are with her. Once the elders have taken their seats, Nikhil settles on the corner of the daybed. Madhavi greets the visitors from the doorway, palms together."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Ye hamaari bahu Madhavi hai. Nikhil ki maa. Aur ye hain Nikhil Babu. Phone par toh kayi baar baat hui aapse, aaj shakl dekhkar baat ho rahi hai."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VARSHA’S MOTHER",
+   "text": "Namaste. Varsha keh rahi thi, Nikhil ki maa se meri ban jaayegi. Usko sabse zyaada fikr isi baat ki hai."
+  },
+  {
+   "kind": "dialogue",
+   "who": "MADHAVI",
+   "text": "Usse kahiye, kisi din akeli chali aaye. Aaj toh aap logon ke liye kadhaai chadhi hai. Main bas abhi aayi."
+  },
+  {
+   "kind": "action",
+   "text": "Vimla unfolds one of the borrowed chairs beside her. She beckons her daughter to sit. Madhavi is already on her way to the kitchen."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Haan bahu, dekh le. Ji, main ye keh rahi thi ki aap logon ko koi aitraaz toh…"
+  },
+  {
+   "kind": "dialogue",
+   "who": "REENA",
+   "text": "Amma, pehle inhein saans toh le lene do. Ladke ki bua bhi baithi hai yahaan. Thodi-si baat mere hisse ki chhod do."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Lo bhai, tumhi kar lo. Nikhil, tujhe toh koi aitraaz nahin hai na ki teri bua baat kare?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "NIKHIL",
+   "text": "Bua ne kabhi mere haan kehne ka intezaar kiya hai, Dadi?"
+  },
+  {
+   "kind": "action",
+   "text": "Varsha’s father is the first to laugh. The others settle back in their seats."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VARSHA’S MOTHER",
+   "text": "Ye mere jeth-jethaani hain aur ye Varsha ke papa. Ghar mein hum sab saath rehte hain. Amma-Babuji ko bhi aana tha. Seedhiyaan utarne mein Babuji ko aaj zara takleef thi. Donon ne apni taraf se haan kehkar bheja hai."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Agli baar hum unke paas baith lenge. Bachchon ki baat mein buzurgon ki aawaaz bhi toh padni chahiye."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VARSHA’S MOTHER",
+   "text": "Zaroor aaiyega. Bachchon ne ek-doosre ko pasand kar hi liya, ab baaki cheezein hum log aaraam se baithkar tay kar lenge."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Ji. Aur ye hamaare Nikhil ke nana-nani. Samdhinji, dekh rahi hain apne naati ko? Kal tak aapki god mein pair sametkar baithta tha."
+  },
+  {
+   "kind": "dialogue",
+   "who": "VIMLA",
+   "text": "Ab bhi baithe, toh main mana thode hi karoongi."
+  },
+  {
+   "kind": "action",
+   "text": "Nikhil presses his shoulder to his grandmother’s. Savitri catches Kabir reaching for a kachori. He draws his hand back."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Aur ye chhota hai hamaara. Kabir. Akhbaar mein hai. Ab aage tu hi bata beta. Pichhli baar maine kaha tha akhbaar nikaalta hai, toh ghar aakar poore raaste samjhaata raha."
+  },
+  {
+   "kind": "dialogue",
+   "who": "KABIR",
+   "text": "Patrakaar hoon, Dadi. Shehar ki khabrein likhta hoon."
+  },
+  {
+   "kind": "dialogue",
+   "who": "SAVITRI",
+   "text": "Likhta bhi hai, gaata bhi hai. Iski apni dhunein hain. Woh jo pichhle hafte sunaai thi… zara-si sunaayega inhein?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "KABIR",
+   "text": "Dadi, aaj Bhaiya ka rishta tay ho raha hai. Meri naukri aur gaane ka hisaab aaj hi dena hai?"
+  },
+  {
+   "kind": "dialogue",
+   "who": "VINAY",
+   "text": "Aaj ise khasta kha lene do, Mausi. Gaane laga toh Nikhil ka bhi isi ke hisse aa jaayega."
+  },
+  {
+   "kind": "action",
+   "text": "Kabir takes the first kachori and puts it on Nikhil’s plate. In the laughter, Madhavi comes into view from the kitchen, carrying a platter of hot kachoris. Beside Vimla, the chair from Nafees Tailors is still empty."
+  },
+  {
+   "kind": "end",
+   "text": "FADE TO BLACK."
+  }
+ ]
 }

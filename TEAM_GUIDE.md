@@ -8,7 +8,7 @@
 
 | Thing | What it is | Think of it as |
 |---|---|---|
-| **The dashboard** | The web page https://vivekgoquest.github.io/show-experiment/ with casting, story world, look and feel, locations and props, and the storyboard | The team's single, shared "bible" for Episode 1 |
+| **The dashboard** | The web page https://vivekgoquest.github.io/show-experiment/ with casting, story world, look and feel, locations and props, the storyboard and the screenplay | The team's single, shared "bible" for Episode 1 |
 | **The repo** | The online folder that holds everything behind the dashboard: every picture and every piece of text | A shared folder that remembers every version of every file |
 | **Your AI agent** | Claude Code, Codex or a similar assistant on your computer | Your assistant who does all the technical work |
 | **The team key** | The file `show_experiment_team` the founder sent you | The key that lets your agent save changes. Keep it private |
@@ -27,7 +27,8 @@
 - a location picture or a prop picture;
 - a storyboard frame (the drawing for one line of the script);
 - the words of a line of dialogue under a frame;
-- a scene's description text.
+- a scene's description text;
+- the screenplay and the auteur script, by typing straight on the dashboard (see "Edit text on the dashboard itself" below).
 
 **These stay fixed. Ask the founder first if you think one must change:**
 - the page's layout and tabs;
@@ -64,6 +65,15 @@ Frames have numbers, shown on the dashboard above each picture. Your agent adds 
 **Change dialogue words or scene text**
 > "Under frame 63, change Nikhil's line to: 'Arre, aa gaye aap log!'"
 > "In Scene 4's description, replace 'afternoon' with 'late afternoon'."
+
+**Edit text on the dashboard itself**
+
+On the **Screenplay** tab, and in the auteur script boxes on the **Storyboard** tab (each scene's intent, logic, look, opening state and cast, and the script line under each frame), you can click and type.
+1. Click a line and type. Changed text turns lightly coloured. It is kept on your computer, so a reload keeps it.
+2. Nobody else sees it yet. When you are done, press **Send to my AI assistant** in the bar at the bottom, then **Copy**.
+3. Paste it to your agent. It saves your changes for everyone and tells you when the dashboard shows them.
+
+**Undo my changes** in the same bar throws away the changes you have not sent yet.
 
 **Undo something**
 > "Put back the previous photo of Savitri."

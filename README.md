@@ -5,7 +5,7 @@
 **What this is:** everything needed to see and continue the pre-production of Episode 1: casting, story world, look and feel, locations and props, and a storyboard drawn as a graphic novel. It is built only from the auteur script.
 
 **Open the page:** https://vivekgoquest.github.io/show-experiment/
-It is the one dashboard the whole team aligns on: the five deliverables, with the storyboard organised scene → shot → frame.
+It is the one dashboard the whole team aligns on: the five deliverables, with the storyboard organised scene → shot → frame, plus a Screenplay tab. The screenplay and the auteur script boxes can be edited on the page; a person's agent saves those edits (AGENTS.md §0b).
 
 **The page's structure is locked. Only its components change.**
 - **Locked:**

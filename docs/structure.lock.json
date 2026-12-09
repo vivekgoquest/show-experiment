@@ -1,5 +1,5 @@
 {
- "index_html_sha256": "ebb1e34e84dd4f87878935fb0a0ca09ece3d336fecc4006a5bd4a9a12df9f6e8",
+ "index_html_sha256": "04817ae9720e0a9db060e9cffc1df4274edde30fd9604acc1abd8f6e2e10017d",
  "files": [
   "COMPONENTS.md",
   "data.json",
@@ -4470,6 +4470,7 @@
      }
     ]
    }
-  }
+  },
+  "screenplay": "list"
  }
 }

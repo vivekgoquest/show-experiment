@@ -70,6 +70,7 @@ Your person will ask in plain words (see `TEAM_GUIDE.md` §3 for the kinds of re
 | **Change a storyboard frame** ("better drawing for frame 102") | Make the picture 16:9. Write its dialogue under it: `python3 tools/caption.py storyboard/dialogue.json <folder with 102.png> <out folder> 102`. Overwrite `docs/img/sb-102.jpg` with the result (1600 wide). A frame drawn with the storyboard method also needs its independent check (§4) before it goes on the page |
 | **Change dialogue words** | Edit `dial[].line` for that frame in `docs/data.json` → `board[]` (find it by `n`), and in `storyboard/dialogue.json`. If the frame's picture carries the old words, re-caption it as above |
 | **Change scene text** | `docs/data.json` → `scenes[]` (`intent`, `logic`, `aes`) or `scene_blocks[<title>]` |
+| **Changes sent from the dashboard** (they paste a list that starts "Please save these changes I made on the Episode 1 dashboard") | Each item names a field in `docs/data.json` (a list of keys, e.g. `["screenplay",2,"text"]`) with its text Before and After. For each: if the field still holds Before, set it to After; if it already holds After, skip it; if it holds anything else, someone changed it since: show your person both texts and ask which to keep. A change to `scene_blocks` or to a frame's `auteur` line is a change to the auteur script: make the same change, word for word, in `script/r1-NN.txt` (NN is the scene number; the block under its `[INTENT]`, `[LOGIC]`, `[AESTHETIC]`, `[OPENING]` or `[REFERENCES]` heading, or the frame's line under `[EXECUTION]`), and for intent or logic also in `scenes[]` (`intent`, `logic`), so the next drawings follow it. Save all of it as one commit, "Dashboard changes from <name>: <what>". Once the page republishes, their saved changes clear from their browser by themselves |
 | **Undo** ("put back the previous photo") | §7, "Bring back an older version". For text, restore only that one field |
 | **Something fixed** (a new character, scene, frame, or the layout) | Do not do it. Tell your person it needs the founder's yes, and offer to write the founder a short note explaining the request |
 
@@ -77,6 +78,7 @@ Your person will ask in plain words (see `TEAM_GUIDE.md` §3 for the kinds of re
 
 ## 1. The one rule above the others
 **The auteur script in `script/` is the only source.** Where anything disagrees with the script (a plan, a room picture, a costume, an older storyboard), the script wins. On clothes the founder has ruled explicitly: the script beats the cast book.
+The page's Screenplay tab is the supplied screenplay, for reading and editing. Drawing follows the auteur script; where the two disagree, the auteur script wins. People may now edit the auteur script from the page (§0b, "Changes sent from the dashboard").
 
 ## 2. Before you add anything (this repo is public)
 - No passwords, API keys, tokens, cookies or login links. No `.env` files.
@@ -165,7 +167,7 @@ Why it looks like this is in `notes/thinking.md`.
 - **A structure change** (a new character, scene or frame, a new layout): ask the founder first. Then run `python3 tools/page_lock.py write` and save.
 
 ## 8. Files you must not edit
-- `script/`: read only.
+- `script/`: read only, except one case: a person's change to the auteur script sent from the dashboard (§0b), made word for word.
 - Another person's claimed task in `notes/status.md`.
 - `docs/data.json` entries for scenes you have not claimed.
 - `docs/index.html`, `docs/structure.lock.json` and `.github/`, unless the founder asks.
