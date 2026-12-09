@@ -56,6 +56,25 @@ Read this whole file before you change anything. It applies to every agent and e
 - editing another person's claimed task;
 - committing secrets, `.env` files or full-size image masters (see §2).
 
+## 0b. Common requests from your person, step by step
+Your person will ask in plain words (see `TEAM_GUIDE.md` §3 for the kinds of requests). For each one: claim it on the work board, make the change, run `python3 tools/page_lock.py check`, save and push (§0), open the dashboard to confirm, then tell your person what changed, with the link. `docs/COMPONENTS.md` maps every picture and text field.
+
+**First conversation with a new person:** before any work, explain `TEAM_GUIDE.md` §1–§4 back to them in your own plain words: what the dashboard is, what they can change, what stays fixed, how to ask you, and what happens after. Then show them the open tasks.
+
+| They ask | You do |
+|---|---|
+| **Change a casting face** ("replace Savitri's photo") | Get the photo from them (attachment or a path such as `~/Downloads/...`). Crop to a portrait and make it a JPG of exactly 524 × 700: `magick in.jpg -resize 524x700^ -gravity center -extent 524x700 -quality 85 out.jpg`. Overwrite `docs/img/face-<slug>.jpg`; the slug is in `docs/COMPONENTS.md` |
+| **Change a character's text** ("change what Kabir wants") | Edit that one field in `docs/data.json` → `cast[]`, found by `name`: `who`, `wants`, `manner`, `card`, `facts` (add or remove lines), `wardrobe` (add or remove lines). Change only that line |
+| **Change a costume picture** ("Reena's costume for lunch") | Make it a JPG of 389 × 520 and overwrite `docs/img/look-<look id>.jpg`; the look ids are in `docs/data.json` → `scene_assets` |
+| **Change a location or prop picture** | Location: a 1400 × 790 JPG over `docs/img/place-<name>.jpg`. Prop: a 900 × 673 JPG over `docs/img/prop-<name>.jpg` |
+| **Change a storyboard frame** ("better drawing for frame 102") | Make the picture 16:9. Write its dialogue under it: `python3 tools/caption.py storyboard/dialogue.json <folder with 102.png> <out folder> 102`. Overwrite `docs/img/sb-102.jpg` with the result (1600 wide). A frame drawn with the storyboard method also needs its independent check (§4) before it goes on the page |
+| **Change dialogue words** | Edit `dial[].line` for that frame in `docs/data.json` → `board[]` (find it by `n`), and in `storyboard/dialogue.json`. If the frame's picture carries the old words, re-caption it as above |
+| **Change scene text** | `docs/data.json` → `scenes[]` (`intent`, `logic`, `aes`) or `scene_blocks[<title>]` |
+| **Undo** ("put back the previous photo") | §7, "Bring back an older version". For text, restore only that one field |
+| **Something fixed** (a new character, scene, frame, or the layout) | Do not do it. Tell your person it needs the founder's yes, and offer to write the founder a short note explaining the request |
+
+**Tools on their machine:** if `magick` (ImageMagick) or `python3` is missing, install it yourself (on a Mac: `brew install imagemagick`) and tell your person in one plain line what you installed and why.
+
 ## 1. The one rule above the others
 **The auteur script in `script/` is the only source.** Where anything disagrees with the script (a plan, a room picture, a costume, an older storyboard), the script wins. On clothes the founder has ruled explicitly: the script beats the cast book.
 

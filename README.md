@@ -20,7 +20,7 @@ It is the one dashboard the whole team aligns on: the five deliverables, with th
 
 **Public. Kept until the founder decides otherwise.** Nothing secret belongs here. See "Before you add anything" in [AGENTS.md](AGENTS.md).
 
-**For the team:** you never need to touch git or GitHub. Your AI agent does it all, following [AGENTS.md](AGENTS.md). Give it the team key file the founder sent you, then tell it what you want changed in plain words.
+**For the team:** read [TEAM_GUIDE.md](TEAM_GUIDE.md). You never need to touch git or GitHub. Your AI agent does it all, following [AGENTS.md](AGENTS.md). Give it the team key file the founder sent you, then tell it what you want changed in plain words.
 
 ---
 
