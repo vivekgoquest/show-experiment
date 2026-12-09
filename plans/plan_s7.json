@@ -170,7 +170,7 @@
         {
          "who": "VINAY",
          "look": "vinay",
-         "position": "stand-V1, beyond the sewing table; only his hands, forearms and white kurta cuffs enter from frame right; face not in frame",
+         "position": "stand-V1, at the sewing table's drawer end; only his hands, forearms and white kurta cuffs enter from frame right; face not in frame",
          "pose": "both hands on the tray's two short sides, having just lowered it"
         }
        ],
@@ -188,7 +188,7 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible, centre"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — visible, centre"
         },
         {
          "prop": "glass of milk",
@@ -225,7 +225,7 @@
         {
          "who": "VINAY",
          "look": "vinay",
-         "position": "stand-V1, beyond the sewing table; only his hands, forearms and white kurta cuffs enter from frame right; face not in frame",
+         "position": "stand-V1, at the sewing table's drawer end; only his hands, forearms and white kurta cuffs enter from frame right; face not in frame",
          "pose": "hands just lifting off the tray's rims"
         }
        ],
@@ -243,7 +243,7 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible, centre"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — visible, centre"
         },
         {
          "prop": "glass of milk",
@@ -292,7 +292,7 @@
         {
          "who": "VINAY",
          "look": "vinay",
-         "position": "stand-V1; right of frame, a little further than Madhavi, beyond the sewing table",
+         "position": "stand-V1; right of frame, a little further than Madhavi, at the sewing table's drawer end",
          "pose": "standing upright, eyes back on Madhavi after a glance at the banana, speaking"
         }
        ],
@@ -314,19 +314,19 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible at the sewing table's outer end, centre"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — visible at the sewing table's drawer end, centre"
         },
         {
          "prop": "glass of milk",
-         "state": "clear glass, full of milk, upright on the tray — visible at the sewing table's outer end, centre"
+         "state": "clear glass, full of milk, upright on the tray — visible at the sewing table's drawer end, centre"
         },
         {
          "prop": "bowl of flattened rice",
-         "state": "untouched, upright on the tray — visible at the sewing table's outer end, centre"
+         "state": "untouched, upright on the tray — visible at the sewing table's drawer end, centre"
         },
         {
          "prop": "banana slices",
-         "state": "eight round slices of one banana on a small steel plate on the tray — visible at the sewing table's outer end, centre"
+         "state": "eight round slices of one banana on a small steel plate on the tray — visible at the sewing table's drawer end, centre"
         },
         {
          "prop": "handkerchief",
@@ -357,7 +357,7 @@
         {
          "who": "VINAY",
          "look": "vinay",
-         "position": "stand-V1; right of frame, beyond the sewing table",
+         "position": "stand-V1; right of frame, at the sewing table's drawer end",
          "pose": "standing upright, listening, looking at her"
         }
        ],
@@ -379,19 +379,19 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible at the sewing table's outer end, centre"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — visible at the sewing table's drawer end, centre"
         },
         {
          "prop": "glass of milk",
-         "state": "clear glass, full of milk, upright on the tray — visible at the sewing table's outer end, centre"
+         "state": "clear glass, full of milk, upright on the tray — visible at the sewing table's drawer end, centre"
         },
         {
          "prop": "bowl of flattened rice",
-         "state": "untouched, upright on the tray — visible at the sewing table's outer end, centre"
+         "state": "untouched, upright on the tray — visible at the sewing table's drawer end, centre"
         },
         {
          "prop": "banana slices",
-         "state": "eight round slices of one banana on a small steel plate on the tray — visible at the sewing table's outer end, centre"
+         "state": "eight round slices of one banana on a small steel plate on the tray — visible at the sewing table's drawer end, centre"
         },
         {
          "prop": "handkerchief",
@@ -450,7 +450,7 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — below the bottom of frame"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — below the bottom of frame"
         },
         {
          "prop": "glass of milk",
@@ -511,7 +511,7 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — below the bottom of frame"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — below the bottom of frame"
         },
         {
          "prop": "glass of milk",
@@ -564,7 +564,7 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — not in frame"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — not in frame"
         },
         {
          "prop": "glass of milk",
@@ -619,7 +619,7 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — not in frame"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — not in frame"
         },
         {
          "prop": "glass of milk",
@@ -684,7 +684,7 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible in the near foreground, right of centre"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — visible in the near foreground, right of centre"
         },
         {
          "prop": "glass of milk",
@@ -735,7 +735,7 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible in the near foreground, right of centre"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — visible in the near foreground, right of centre"
         },
         {
          "prop": "glass of milk",
@@ -765,7 +765,7 @@
      "frames": [
       {
        "n": 110,
-       "end_moment": "Low two-shot at dressing-table height: Vinay leans across the far side of the sewing table toward the dressing table and asks his question; Madhavi listens at left.",
+       "end_moment": "Low two-shot at dressing-table height: Vinay leans across the drawer end of the sewing table toward the dressing table and asks his question; Madhavi listens at left.",
        "on_screen": [
         {
          "who": "MADHAVI",
@@ -776,8 +776,8 @@
         {
          "who": "VINAY",
          "look": "vinay",
-         "position": "stand-V1; right of frame, beyond the sewing table",
-         "pose": "leaning forward over the far side of the sewing table toward the dressing table, hands near the tray, speaking"
+         "position": "stand-V1; right of frame, at the sewing table's drawer end",
+         "pose": "leaning forward over the drawer end of the sewing table toward the dressing table, hands near the tray, speaking"
         }
        ],
        "head_count": 2,
@@ -798,7 +798,7 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible, right of centre"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — visible, right of centre"
         },
         {
          "prop": "glass of milk",
@@ -841,7 +841,7 @@
         {
          "who": "VINAY",
          "look": "vinay",
-         "position": "stand-V1; right of frame, beyond the sewing table",
+         "position": "stand-V1; right of frame, at the sewing table's drawer end",
          "pose": "leaning in over the table, listening"
         }
        ],
@@ -863,7 +863,7 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible, right of centre"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — visible, right of centre"
         },
         {
          "prop": "glass of milk",
@@ -906,7 +906,7 @@
         {
          "who": "VINAY",
          "look": "vinay",
-         "position": "stand-V1; right of frame, beyond the sewing table",
+         "position": "stand-V1; right of frame, at the sewing table's drawer end",
          "pose": "leaning in over the table, watching her"
         }
        ],
@@ -928,7 +928,7 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — visible, right of centre"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — visible, right of centre"
         },
         {
          "prop": "glass of milk",
@@ -997,7 +997,7 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — not in frame"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — not in frame"
         },
         {
          "prop": "glass of milk",
@@ -1048,7 +1048,7 @@
         },
         {
          "prop": "tray",
-         "state": "resting on the flat sewing-machine cover near its far edge, on Vinay's side — not in frame"
+         "state": "resting on the flat sewing-machine cover near its drawer end, on Vinay's side — not in frame"
         },
         {
          "prop": "glass of milk",
@@ -1089,7 +1089,7 @@
         {
          "who": "VINAY",
          "look": "vinay",
-         "position": "stand-V1; right edge of frame, beyond the sewing table; his hands and forearms on the tray are clear, his face partly cut by the frame edge",
+         "position": "stand-V1; right edge of frame, at the sewing table's drawer end; his hands and forearms on the tray are clear, his face partly cut by the frame edge",
          "pose": "leaning over the table, both hands on the tray's far rim, eyes on her"
         }
        ],
@@ -1997,7 +1997,7 @@
         {
          "who": "VINAY",
          "look": "vinay",
-         "position": "stand-V1; centre-left, mid-ground, beyond the sewing table",
+         "position": "stand-V1; centre-left, mid-ground, at the sewing table's drawer end",
          "pose": "standing upright facing her, speaking"
         }
        ],
