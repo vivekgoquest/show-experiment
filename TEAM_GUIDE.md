@@ -77,6 +77,8 @@ On the **Screenplay** tab, and in the auteur script boxes on the **Storyboard** 
 
 **Undo my changes** in the same bar throws away the changes you have not sent yet.
 
+**If someone else changes the same line you are editing,** your text is kept and the box gets a dashed red outline, with their version shown under it. The bar at the bottom says so; **Show me** takes you to the line. Send it as usual; your assistant will ask which version to keep.
+
 **Undo something**
 > "Put back the previous photo of Savitri."
 > "Undo my last change."
@@ -92,7 +94,7 @@ On the **Screenplay** tab, and in the auteur script boxes on the **Storyboard** 
 3. It saves and publishes. The dashboard updates in about 1 to 2 minutes.
 4. It opens the dashboard and tells you what changed, with the link, so you can see it yourself.
 
-If the dashboard does not show your change after 2 minutes, refresh the page. If it still does not, tell your agent: "my change is not showing", and it will find out why.
+You do not need to refresh. Publishing takes about a minute, and every open dashboard picks up the new version within about 15 seconds after that, or as soon as you come back to the tab. It never changes a box while you are typing in it. If your change still does not show after 3 minutes, tell your agent: "my change is not showing", and it will find out why.
 
 ---
 
