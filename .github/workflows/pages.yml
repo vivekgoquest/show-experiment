@@ -27,18 +27,23 @@ jobs:
             git log --format=%B "${{ github.event.before }}..${{ github.sha }}" | grep -qF '[structure approved by founder]' \
               || { echo "docs/structure.lock.json changed without '[structure approved by founder]' in a commit message"; exit 1; }
           fi
-  publish:
+  upload:
     needs: check
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
+  publish:
+    # a separate job, as in GitHub's own template: deploying in the same job as the upload raced the artifact listing
+    needs: upload
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
