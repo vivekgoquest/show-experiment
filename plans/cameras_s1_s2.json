@@ -27,7 +27,7 @@
  },
  "05": {
   "plate": "front",
-  "camera": "Stands at the near edge of the dining table, opposite the gap between the daybed's second and third places, at seated eye height and tilted slightly up, looking straight across the table at the far wall, 65 mm.",
+  "camera": "Stands at the middle of the dining table's long near edge, at seated eye height and tilted slightly up, looking straight across the table at the far wall under the middle of the wall shelf, 65 mm.",
   "frame": "Bottom edge: the far half of the dining table's top, edge to edge. Above it, edge to edge: the low daybed's cotton cover along the table's far side. Behind the daybed: a strip of bare floor, then the far wall, sage below and mustard above. Top of frame, from the left edge to the right quarter: the wall shelf on the far wall.",
   "marks": "Nikhil's place (second on the daybed): left edge, nearest, his shoulder and the back of his turned head soft. Madhavi's mark (behind the daybed, behind the gap between the second and third places): centre, beyond him, standing. Kabir's place (third on the daybed): right quarter, low.",
   "tray_surface": "The far half of the dining table's top runs along the bottom edge of frame.",
@@ -42,14 +42,14 @@
  },
  "07": {
   "plate": "front",
-  "camera": "Stands half a step back from the dining table's long near edge, opposite the daybed's second place, with the lens just above the height of the table top, looking straight across the table at the far wall, 40 mm.",
+  "camera": "Stands half a step back from the dining table's long near edge, just to the courtyard side of its middle, with the lens just above the height of the table top, looking straight across the table at the far wall under the wall shelf, 40 mm.",
   "frame": "Bottom third, edge to edge: the dining table's top, seen low from its long near edge. Above it, edge to edge: the low daybed with its cotton cover along the table's far side, its courtyard end just inside the left edge. Behind the daybed: the far wall, mustard above and sage below. Top of frame, from the left third to the right quarter: the wall shelf.",
   "marks": "Meethi's place: left. Nikhil's place: centre. Kabir's place: right. Reena's chair lies outside the left edge and Maansi's place outside the right edge.",
   "tray_surface": "The dining table's top fills the bottom third of frame from edge to edge, seen almost edge-on."
  },
  "08": {
   "plate": "front",
-  "camera": "Stands at the near edge of the dining table, opposite the daybed's second place, at chest height, looking straight across the table at the far wall, 50 mm.",
+  "camera": "Stands at the middle of the dining table's long near edge, at chest height, looking straight across the table at the far wall under the left half of the wall shelf, 50 mm.",
   "frame": "Bottom edge: the far half of the dining table's top, edge to edge. Above it, edge to edge: the low daybed's cotton cover along the table's far side. Behind the daybed: a strip of bare floor, then the far wall, sage below and mustard above. Top of frame, from the left quarter to the right edge: the wall shelf.",
   "marks": "Nikhil's place: centre, lower, seated. Madhavi's mark (behind the daybed at his left shoulder): right of centre, higher, standing. Meethi's place lies at the left edge and Kabir's at the right edge, each just outside.",
   "tray_surface": "The far half of the dining table's top runs along the bottom edge of frame."
@@ -63,7 +63,7 @@
   "fix": "The plan asks for Meethi large in the left foreground, Savitri at the jamb and Vinay outside the right edge, from beside the courtyard-end chair. From there Meethi and the jamb are about 50 degrees apart, more than a 50 mm frame holds. The one near-side spot where 50 mm holds both is the threshold corner: Meethi sits at the left edge as the nearest of the row and the doorway at the right edge. From every near-side spot Vinay's chair stands in the line of sight to the doorway, so his place is inside the frame."
  },
  "10": {
-  "plate": "courtyard",
+  "plate": "front",
   "camera": "Stands on the open floor on the near side of the table, one step in from its courtyard end and half a step back from its near edge, at seated eye height, looking left across the table's courtyard end at the courtyard opening in the left wall, 65 mm.",
   "frame": "Left edge to right of centre: the courtyard opening in the left wall, bright, with its low stone step and the sunlit courtyard beyond. Centre, near: the courtyard-end chair at the end of the dining table, seen from its front right. Right of centre: the far timber post of the opening. Right quarter: a short strip of mustard and sage wall, ending at the far-left corner of the room at the right edge. Bottom left: the courtyard end of the dining table's top, seen across its near corner.",
   "marks": "Reena's place (courtyard-end chair): centre, near, her face in right profile against the bright opening, turned toward the daybed. Meethi's place on the daybed lies outside the right edge.",
@@ -79,14 +79,14 @@
  },
  "12": {
   "plate": "front",
-  "camera": "Stands with its back to the near wall, opposite the daybed's second place, at standing eye height, looking straight across the room at the far wall, 35 mm.",
+  "camera": "Stands with its back to the near wall, opposite the middle of the dining table, at standing eye height, looking straight across the room at the far wall under the left half of the wall shelf, 35 mm.",
   "frame": "Left edge: the far-left corner of the room. Far left, near: the courtyard-end chair at the table's courtyard end, facing right. From there to the right edge: the dining table seen square-on from its long near side, its kitchen end at the right edge, with the low daybed and its cotton cover behind it along the far side. Behind the daybed: a strip of bare floor, then the far wall, mustard above and sage below. Upper centre: the wall shelf. Right edge, far: the left end of the stone counter against the far wall. Bare floor fills the foreground.",
   "marks": "Reena's place (courtyard-end chair): far left, near, side-on facing right. Madhavi's mark (behind the daybed's courtyard end, at Reena's far shoulder): left, far, just right of Reena and beyond her. Meethi, Nikhil, Kabir and Maansi (the daybed's four places): left of centre, centre, right of centre and right, all far, facing the camera. Vinay's chair lies just outside the right edge.",
   "tray_surface": "The dining table's top runs across the middle of frame from the far left to the right edge, seen from its long near side."
  },
  "13": {
   "plate": "front",
-  "camera": "Stands at the dining table's near kitchen corner, opposite the daybed's fourth place, at seated eye height, looking straight across the kitchen end of the table at the far wall, 50 mm.",
+  "camera": "Stands at the dining table's near kitchen corner, at seated eye height, looking straight across the kitchen end of the table at the far wall under the right end of the wall shelf, 50 mm.",
   "frame": "Lower left: the kitchen end of the dining table's top, its end edge running away from the lens at left of centre. Above it, from the left edge to the right quarter: the kitchen end of the low daybed, with its cotton cover, reaching a little past the table's end. Behind the daybed: a strip of bare floor, then the far wall, sage below and mustard above. Upper left half: the right-hand part of the wall shelf. Right edge: the left end of the stone counter against the far wall.",
   "marks": "Maansi's place (fourth on the daybed): centre, beyond the table's corner. Madhavi's mark (behind the daybed at Maansi's right shoulder): left of centre, standing. Kabir's place lies at the left edge and Vinay's chair outside the right edge.",
   "tray_surface": "The kitchen end of the dining table's top fills the lower left of frame."

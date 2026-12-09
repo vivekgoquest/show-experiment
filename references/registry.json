@@ -223,7 +223,6 @@
   "lane": "3add3677-34dc-4083-80c3-31624259d01a",
   "courtyard": "6bf1475f-2ea3-416f-8fa9-fc4cbd028fef",
   "saxena-front": "21f33b18-564d-4929-a291-a662c7ddef4f",
-  "saxena-courtyard": "9706e43a-089a-4a22-a27b-26ac63258621",
   "sitting-courtyard": "a20aef89-e8dc-485e-8302-6330b808ed0a",
   "sitting-kitchen": "9dd61492-7b94-43a4-8d91-da24b5d39b0b",
   "chowklane": "57acb8b1-0997-4ce1-83d0-c58f77503e58"
@@ -290,7 +289,6 @@
    "lane": "places-old/lane.jpg",
    "courtyard": "places-old/courtyard.jpg",
    "saxena-front": "plates/saxena-front.jpg",
-   "saxena-courtyard": "plates/saxena-courtyard.jpg",
    "sitting-courtyard": "plates/sitting-courtyard.jpg",
    "sitting-kitchen": "plates/sitting-kitchen.jpg",
    "chowklane": "plates/chowklane.jpg"
