@@ -7,11 +7,11 @@ Setups and frames are counted from the shot plans. Script 09's plan is still bei
 | Script | Scene | Setups / frames | Shot plan | Plan check | Room picture | Camera specs | Setup plates | Sheets | Frames on page | Owner |
 |---|---|---|---|---|---|---|---|---|---|---|
 | r1-01 | 1. Lane near Aminabad | 2 / 2 | done | done | `lane` (old picture) | – | – | – | – | free |
-| r1-02 | 2. Saxena dining room, lunch | 13 / 31 | done | done; seating ruling pending | to make | – | – | – | – | blocked: seating ruling |
+| r1-02 | 2. Saxena dining room, lunch | 13 / 31 | done | done (rebuilt to the seating ruling) | to make | – | – | – | – | free |
 | r1-03 | 3. Lane in Chowk | 1 / 1 | done | done | `chowk-exterior` (old picture) | – | – | – | – | free |
 | r1-04 | 4. Chowk dining room | 9 / 21 | done | done | `chowk-front`, `chowk-reverse`; doorway now settled in the plan (opposite the window, toward Avinash's end) | – | – | – | – | free |
-| r1-05 | 5. Saxena dining room | 10 / 25 | done | done; seating ruling pending | to make (same room as 2) | – | – | – | – | blocked: seating ruling |
-| r1-06 | 5 (continued) | 9 / 16 | done | done; seating ruling pending | to make (same room) | – | – | – | – | blocked: seating ruling |
+| r1-05 | 5. Saxena dining room | 10 / 25 | done | done (rebuilt to the seating ruling) | to make (same room as 2) | – | – | – | – | free |
+| r1-06 | 5 (continued) | 9 / 16 | done | done (rebuilt to the seating ruling) | to make (same room) | – | – | – | – | free |
 | r1-07 | 6. Saxena courtyard | 1 / 1 | done | done | `courtyard` (old picture) | – | – | – | – | free |
 | r1-08 | 7. Madhavi's room | 19 / 43 | done | done | `madhavi-front`, `madhavi-mirror` | in progress | – | pilot of 4 failed; redraw after setup plates | – | Claude (pilot) |
 | r1-09 | 8. Sitting room | about 12 / 29 | being written | – | to make | – | – | – | – | blocked: plan being written (Claude) |
@@ -22,3 +22,4 @@ Setups and frames are counted from the shot plans. Script 09's plan is still bei
 - 9 Dec: repo created. The Scene 7 pilot is in `storyboard/v3/` and failed its check: `storyboard/v3/checks/pilot-s7-check.md`. The fixes are in `tools/make_sheets.py`; see `notes/thinking.md`, section 4.
 - 9 Dec: plan check done for scripts 01–08 (20 fixes; `plans/checks/plan-check-1.md`). Open: the Saxena dining-room seating for rows 56–94 (two readings of the script; the checker is ruling).
 - 9 Dec: Saxena seating settled by the plan checker from the script (`plans/checks/plan-check-3-seating.md`): Maansi on the daybed at the kitchen end; Reena in the courtyard-end chair (an assumption, the script is silent); from row 67 Savitri on the daybed beside Madhavi's chair, with Vinay standing by his own empty chair; Madhavi in the courtyard-end chair from row 78; the serving aisle behind the daybed. Plans for scripts 02, 05 and 06 are being rebuilt to match; those scenes stay blocked until then.
+- 9 Dec: plans for scripts 02, 05 and 06 rebuilt to the seating ruling and checked; Saxena dining-room pictures being drawn. Scene 7 has camera specs and 19 setup plates (under check).
