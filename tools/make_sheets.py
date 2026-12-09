@@ -40,8 +40,12 @@ def positive(t):
         if keep: out.append("; ".join(keep).rstrip(".") + ".")
     return " ".join(out)
 
-def unquote(t):  # quoted dialogue in a moment line ("she asks 'Toh?'") made the model write it as a caption under the frame
-    return re.sub(r"\s*[‘'\"“][^‘’'\"“”]{1,60}[?!.,]?[’'\"”](?=[\s;,.]|$)", "", t or "")
+SPEECH = r"(?:says|said|tells|told|asks|asked|answers|replies|murmurs|whispers|mutters|calls)"
+def unquote(t):
+    """Speech in a moment line became a caption under the frame: quoted lines ("she asks 'Toh?'") and reported content
+    ("says he will check downstairs and tells her to drink the milk") both. Keep that someone speaks, drop what is said."""
+    t = re.sub(r"\s*[‘'\"“][^‘’'\"“”]{1,60}[?!.,]?[’'\"”](?=[\s;,.]|$)", "", t or "")
+    return re.sub(r"\b" + SPEECH + r"\b[^;.]*", "speaks", t)
 
 def wear(look):  # "no spectacles (bare eyes)" -> "bare eyes"
     items = []

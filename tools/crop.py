@@ -16,5 +16,5 @@ for k, n in enumerate(ns):
     dst = f"{out}/{int(n):03d}.png"
     # cut the cell, trim the white rules and border Seedream draws around cells, then centre-crop to 16:9
     subprocess.run(["magick", sheet, "-crop", f"{int(cw)}x{int(ch)}+{int((k % cols) * cw)}+{int((k // cols) * ch)}", "+repage",
-                    "-fuzz", "12%", "-trim", "+repage", "-gravity", "center", "-crop", "%[fx:min(w,h*16/9)]x%[fx:min(h,w*9/16)]+0+0", "+repage", dst], check=True)
+                    "-fuzz", "12%", "-trim", "+repage", "-fuzz", "12%", "-trim", "+repage", "-gravity", "center", "-crop", "%[fx:min(w,h*16/9)]x%[fx:min(h,w*9/16)]+0+0", "+repage", dst], check=True)
     print(n, subprocess.check_output(["magick", "identify", "-format", "%wx%h", dst]).decode())
