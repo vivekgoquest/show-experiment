@@ -66,7 +66,7 @@ def room_key(sid, cam, shot):
     return {"01": "lane", "03": "chowk-exterior", "07": "courtyard"}.get(sid) or (
         ("chowk-reverse" if cam == "23" else "chowk-front") if sid == "04" else
         ("madhavi-mirror" if "mirror" in s else "madhavi-front") if sid == "08" else
-        {"02": "saxena-front", "05": "saxena-front", "06": "saxena-front", "09": "sitting-front"}.get(sid))
+        {"02": "saxena-front", "05": "saxena-front", "06": "saxena-front", "09": "sitting-courtyard"}.get(sid))
 
 def title(w): return w.replace("’", "'").title().replace("'S", "'s")
 
