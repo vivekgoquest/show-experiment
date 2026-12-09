@@ -73,7 +73,7 @@ def components():
          "| Kind | File name | Size (px) |", "|---|---|---|",
          "| Casting face | `img/face-<slug>.jpg` | 524 × 700 |", "| Scene costume look | `img/look-<look id>.jpg` | 389 × 520 |",
          "| Place | `img/place-<name>.jpg` | 1400 × 790 |", "| Prop | `img/prop-<name>.jpg` | 900 × 673 |",
-         "| Storyboard frame | `img/sb-<NNN>.jpg` | 1600 wide, with the dialogue strip from `tools/caption.py` |", "",
+         "| Storyboard frame | `img/sb-<NNN>.jpg` | new drawings 1600 wide, with the dialogue strip from `tools/caption.py` (old ones are 1200 wide) |", "",
          "## Text fields", "",
          "| Where | Editable | Locked (from the script or the page's structure) |", "|---|---|---|",
          "| `cast[]` (16 characters) | `who`, `wants`, `manner`, `card`, `revised` (true when the face was revised); `facts` and `wardrobe` (lines may be added or removed) | `name`, `slug`, `face` (file name) |",

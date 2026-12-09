@@ -22,7 +22,7 @@ Read this whole file before you change anything. It applies to every agent and e
      IdentityFile ~/.ssh/show_experiment
      IdentitiesOnly yes
    ```
-4. Clone: `git clone show-experiment:vivekgoquest/show-experiment.git`
+4. Trust GitHub once, then clone: `ssh-keyscan github.com >> ~/.ssh/known_hosts`, then `git clone show-experiment:vivekgoquest/show-experiment.git`.
 5. Set a plain name so the history shows who saved what: `git config user.name "<your person's first name> (via <your agent's name>)"` and `git config user.email "team@show-experiment.invalid"`.
 
 **Every working session:**
@@ -131,7 +131,8 @@ Why it looks like this is in `notes/thinking.md`.
   - Never edit `docs/index.html`.
 - **Change a component:**
   - Overwrite a picture file with a new one of the same name, format and size. [docs/COMPONENTS.md](docs/COMPONENTS.md) lists the sizes.
-  - Or edit a text field in `docs/data.json`. It is laid out one field per line, so two people editing different fields do not clash.
+  - Or edit a text field in `docs/data.json`. It is laid out one field per line; change only the line you mean.
+    - If a tool rewrites the whole file, use indent 1, keep non-English characters as they are (`ensure_ascii=False`), and no final newline. Otherwise every line shows as changed.
   - The dialogue's words can change. Its speakers, its number of lines and who is in each frame come from the script and are locked.
   - Then run `python3 tools/page_lock.py check` and push only when it passes.
 - **A storyboard frame reaches the page only after its independent check passes.** Caption it with `tools/caption.py`, then overwrite `docs/img/sb-NNN.jpg`.
@@ -140,6 +141,7 @@ Why it looks like this is in `notes/thinking.md`.
   2. `git checkout <that version's id> -- docs/img/sb-102.jpg` puts the old picture back in your copy.
   3. Run `python3 tools/page_lock.py check`.
   4. Commit "Restore frame 102 to the drawing of <date>: <why>" and push.
+  - **For text, never restore the whole `docs/data.json`:** that undoes everyone's later edits. Read the old value with `git show <id>:docs/data.json`, then retype only that one field.
   - This adds a new saved version. Never rewrite or delete history.
   - Tell your person in plain words what came back, and show them the page.
 - **A structure change** (a new character, scene or frame, a new layout): ask the founder first. Then run `python3 tools/page_lock.py write` and save.

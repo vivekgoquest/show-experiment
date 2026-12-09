@@ -31,8 +31,8 @@ It is the one dashboard the whole team aligns on: the five deliverables, with th
 | 1 | Casting | A face, costume and profile for every character, chosen so the viewer feels the character | 16 characters done; 8 faces revised after review |
 | 2 | Story world | Who these people are, how the two houses live, what the episode is about | On the page |
 | 3 | Look and feel | The palette, light and mood of the episode and of each scene | On the page; 22 scene costume looks done |
-| 4 | Production design | Locations and hero props | 8 hero props done. Empty room pictures done for 2 of 4 rooms; Saxena dining room and sitting room still to make |
-| 5 | Storyboard | One frame per line of the script (169 frames, 76 camera setups), dialogue written under each frame in Roman script, no speech balloons | Old version on the page, with known faults. A rebuild is in progress; see section 3 |
+| 4 | Production design | Locations and hero props | 8 hero props; clean room pictures for every room (`references/plates/`); the sitting room's are to be redrawn |
+| 5 | Storyboard | One frame per line of the script (169 frames, 76 camera setups), dialogue written under each frame in Roman script, no speech balloons | 21 rebuilt frames on the page (Scene 7); the rest show the old drawings until rebuilt. See `notes/handoff.md` |
 
 ## 2. Where things are (folder map)
 
@@ -41,7 +41,7 @@ Folders are split by the part each plays in the work: source, decisions as data,
 | Folder | What is in it | Who changes it |
 |---|---|---|
 | `script/` | The 9 auteur scripts, `r1-01.txt` … `r1-09.txt`. **The only source of truth.** | Nobody. Read only |
-| `plans/` | Shot plans, one file per block of scenes, named by scene number: `plan_s1_s2.json` (scripts 01–02), `plan_s3_s4.json` (03–04), `plan_s5_s6.json` (05–07), `plan_s7.json` (08). Script 09 (Scene 8) has no plan yet. For every frame: who is on screen and where, which seats are empty, what the mirror shows, and each prop's state. `SHOTPLAN_BRIEF.md` defines the format. Camera specs sit beside their plan as `cameras_s7.json` and so on. Check reports are in `plans/checks/` | The plan writer for that scene, then a separate checker |
+| `plans/` | Shot plans, one file per block of scenes, named by scene number: `plan_s1_s2.json` (scripts 01–02), `plan_s3_s4.json` (03–04), `plan_s5_s6.json` (05–07), `plan_s7.json` (08), `plan_s8.json` (09). For every frame: who is on screen and where, which seats are empty, what the mirror shows, and each prop's state. `SHOTPLAN_BRIEF.md` defines the format. Camera specs sit beside their plan as `cameras_s7.json` and so on. Check reports are in `plans/checks/` | The plan writer for that scene, then a separate checker |
 | `references/` | `registry.json`: the Higgsfield job id of every face, costume look, room picture and prop. Preview JPGs of each. Cast profiles and casting prompts | Whoever makes a new reference picture adds its id |
 | `tools/` | `make_sheets.py` builds the image prompts from the plans. `crop.py` splits a sheet into frames. `caption.py` writes the dialogue from `storyboard/dialogue.json` under a frame. Needs Python 3 and ImageMagick 7. `build_site.py` is a record of how `docs/data.json` was first built and does not run as is: to change the page, edit `docs/data.json` | Anyone, with care: every scene depends on it |
 | `storyboard/` | Contact sheets, cropped frames, request files, and checker reports | The person working that scene |

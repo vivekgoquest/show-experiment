@@ -1,8 +1,8 @@
 # Work board
 
-One row per script (scene). **Owner** says who has the picture work for that scene: **free** means anyone may claim it. Shot plans and their checks are done centrally. To claim a scene, put your name and date in **Owner**, then save and publish that one line before starting (your agent does this on `main`; see AGENTS.md §0). Mark each step **done** only after a checker who did not do it has passed it.
+One row per script (scene). Anyone may add a task, for example a new casting face, as a new line under a heading below. **Owner** says who has the picture work for that scene: **free** means anyone may claim it. Shot plans and their checks are done centrally. To claim a scene, put your name and date in **Owner**, then save and publish that one line before starting (your agent does this on `main`; see AGENTS.md §0). Mark each step **done** only after a checker who did not do it has passed it.
 
-Setups and frames are counted from the shot plans. Script 09's plan is still being written; its count comes from the script.
+Setups and frames are counted from the shot plans. All 9 scripts have checked plans.
 
 | Script | Scene | Setups / frames | Shot plan | Plan check | Room picture | Camera specs | Setup plates | Sheets | Frames on page | Owner |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -13,8 +13,8 @@ Setups and frames are counted from the shot plans. Script 09's plan is still bei
 | r1-05 | 5. Saxena dining room | 10 / 25 | done | done (rebuilt to the seating ruling) | to make (same room as 2) | – | – | – | – | free |
 | r1-06 | 5 (continued) | 9 / 16 | done | done (rebuilt to the seating ruling) | to make (same room) | – | – | – | – | free |
 | r1-07 | 6. Saxena courtyard | 1 / 1 | done | done | `courtyard` (old picture) | – | – | – | – | free |
-| r1-08 | 7. Madhavi's room | 19 / 43 | done | done | `madhavi-front`, `madhavi-mirror` | in progress | – | pilot of 4 failed; redraw after setup plates | – | Claude (pilot) |
-| r1-09 | 8. Sitting room | about 12 / 29 | being written | – | to make | – | – | – | – | blocked: plan being written (Claude) |
+| r1-08 | 7. Madhavi's room | 19 / 43 | done | done | `madhavi-front`, `madhavi-mirror` | done | done (19) | round 2 drawn | 21 of 43 on the page | free (tasks below) |
+| r1-09 | 8. Sitting room | 13 / 29 | done | done | to redraw (`plans/sitting-room-layout.md`) | in progress | – | – | – | free |
 
 **Totals:** 76 setups, 169 frames.
 
