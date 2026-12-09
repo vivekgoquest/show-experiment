@@ -6,23 +6,23 @@
    "title": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
    "geography": {
     "room": "Saxena sitting room near the street entrance, ground floor, four o'clock. The room is split into two halves along the sofa/daybed axis: the VISITORS' HALF (kitchen-wall side: sofa, kitchen doorway, street door) and the FAMILY'S HALF (courtyard side: daybed, the strip behind it, the grandparents' corner).",
-    "layout": "A long room about nine paces by five (a pace is about 75 cm). Compass words are only for drawing: NORTH = the kitchen wall, SOUTH = the courtyard wall, WEST = the street-door end, EAST = the far end. NORTH WALL: lime-washed, a wall calendar and framed prints; in its middle the kitchen doorway (no leaf, cotton curtain tied back; steel utensils on shelves and the stove with the kadhaai visible inside, slightly dimmer). The sofa stands a pace out from this wall, so the kitchen doorway is seen directly behind and above the seated visitors, between the 2nd and 3rd sofa seats; a walkway runs behind the sofa. SOUTH WALL: two tall latticed wooden windows and, at the east end, an open doorway onto the courtyard; the low four-o'clock sun comes in from here, warm, raking across the family's backs onto the visitors' faces. WEST WALL: the street door at its north corner (two wooden leaves opening inwards, a sliding iron latch at chest height that sticks, the doorbell above); a glass-fronted cabinet at its south corner. EAST WALL: plain plaster with framed prints. FURNITURE: a four-seat wooden-framed cushioned sofa (visitors) along the north side facing south; a long low wooden table down the middle; a daybed with a clean white sheet, four sitting places, along the south side facing north, an arm's length out from the courtyard wall, leaving a strip behind it; east of the daybed, continuing its line along the south side, the grandparents' corner: Vimla's wooden armchair touching the daybed's east corner, then a gap one chair wide, then Gopal's wooden armchair, both angled a little towards the gathering. In the strip behind the daybed a plain wooden chair stands behind the join of the 1st and 2nd daybed places. A ceiling fan turns above the sofa. CAMERA SIDE: no setup stands at the street-door end looking east. Setups that look down the room look west, with the visitors' sofa screen-right and the family's daybed screen-left; setups from the courtyard side look north across the family to the visitors' faces with the kitchen wall behind them; setups from the kitchen side look south across the table to the family's faces with the courtyard windows behind them.",
+    "layout": "A long room about nine paces by five (a pace is about 75 cm). Its two long walls are the KITCHEN WALL and, facing it, the COURTYARD WALL; its two short walls are the STREET-DOOR END and the FAR END. KITCHEN WALL: lime-washed, two framed pictures; in its middle the kitchen doorway (no leaf, cotton curtain tied back), slightly dimmer inside, steel utensils on shelves seen through it. The stove and its kadhaai are out of sight to one side inside the kitchen, so anyone cooking there is not seen from the sitting room. The sofa stands a pace out from this wall, so the kitchen doorway is seen directly behind and above the seated visitors, between the sofa's two middle seats; a walkway runs behind the sofa. COURTYARD WALL: two tall latticed wooden windows and, at its far end, an open doorway onto the courtyard; the low four-o'clock sun comes in from here, warm, raking across the family's backs onto the visitors' faces. STREET-DOOR END: the street door at the kitchen-wall corner (two wooden leaves opening inwards, a sliding iron latch at chest height that sticks, the doorbell above); a glass-fronted cabinet at the courtyard-wall corner. FAR END: plain plaster with one framed picture. FURNITURE: a four-seat wooden-framed cushioned sofa (the visitors') along the kitchen-wall side, facing the courtyard wall; a long low wooden table down the middle; a daybed with a clean white sheet, four sitting places, along the courtyard-wall side facing the sofa, an arm's length out from the courtyard wall, leaving a strip behind it; beyond the daybed's far end, continuing its line, the grandparents' corner: Vimla's wooden armchair touching the daybed's corner, then a gap one chair wide, then Gopal's wooden armchair, both angled a little towards the gathering. In the strip behind the daybed a plain wooden chair stands behind the join of the daybed's corner place and second place. A ceiling fan turns above the sofa. CAMERA SIDE: three kinds of setup. Looking down the room toward the street-door end: the visitors' sofa is screen-right and the family's daybed screen-left. From the courtyard side, looking across the family to the visitors' faces: the kitchen wall is behind the visitors and the street-door end is to screen-left. From the kitchen side, looking across the table to the family's faces: the courtyard windows are behind the family and the street-door end is to screen-right. No setup looks down the room from the street-door end.",
     "seats": {
-     "S1": "sofa, east end seat (VARSHA'S FATHER), opposite D1",
-     "S2": "sofa, 2nd seat from east (VARSHA'S MOTHER), under the fan, kitchen doorway behind her right shoulder",
-     "S3": "sofa, 3rd seat from east (TAUJI), kitchen doorway behind his left shoulder",
-     "S4": "sofa, west end seat nearest the street door (TAIJI)",
-     "D1": "daybed, east end corner touching Vimla's armchair (NIKHIL from row 145; empty before)",
-     "D2": "daybed, 2nd place from east (KABIR); the serving plate is on the table in front of him",
-     "D3": "daybed, 3rd place from east (SAVITRI)",
-     "D4": "daybed, west end place nearest the street door (REENA)",
-     "VA": "Vimla's wooden armchair, touching the daybed's east corner (VIMLA)",
-     "FC": "the one-chair gap between Vimla's and Gopal's armchairs, where the borrowed folding chair leans folded and is later opened; stays empty",
-     "GA": "Gopal's wooden armchair, east of the gap (GOPAL)",
-     "WC": "plain wooden chair in the strip behind the D1/D2 join (VINAY)",
-     "MS": "standing spot in the strip directly behind D2 (MAANSI stands here all scene)",
-     "DOOR-IN": "just inside the street door (NIKHIL rows 141-144; REENA joins him at row 144)",
-     "KD": "the kitchen doorway in the north wall behind the sofa (MADHAVI rows 145-149 and 168-169)"
+     "sofa-1": "sofa's far-end seat: VARSHA'S FATHER, opposite the daybed's corner place",
+     "sofa-2": "sofa's second seat from its far end: VARSHA'S MOTHER, under the fan, the kitchen doorway behind her right shoulder",
+     "sofa-3": "sofa's third seat from its far end: TAUJI, the kitchen doorway behind his left shoulder",
+     "sofa-4": "sofa's street-door-end seat: TAIJI",
+     "bed-1": "daybed's corner place beside Vimla's armchair: NIKHIL from row 145, empty before",
+     "bed-2": "daybed's second place from Vimla's armchair: KABIR, the serving plate on the table in front of him",
+     "bed-3": "daybed's third place from Vimla's armchair: SAVITRI",
+     "bed-4": "daybed's end place nearest the street door: REENA",
+     "arm-V": "Vimla's wooden armchair: touching the daybed's corner (VIMLA)",
+     "gap-chair": "the opened folding chair between the two armchairs: the borrowed chair leans folded in this gap until Vimla opens it at row 149; no one sits in it",
+     "arm-G": "Gopal's wooden armchair: beyond the gap (GOPAL)",
+     "chair-W": "plain wooden chair behind the daybed: in the strip, behind the join of its corner place and second place (VINAY, all scene)",
+     "stand-M": "standing spot behind Kabir's left shoulder: in the strip behind the daybed, on the side away from Nikhil and Vinay's chair (MAANSI stands here all scene)",
+     "door-in": "standing spot just inside the street door: NIKHIL rows 141-144, REENA joins him at row 144",
+     "kitchen-door": "kitchen doorway behind the sofa: MADHAVI rows 145-148 and 168-169"
     }
    },
    "setups": [
@@ -32,57 +32,69 @@
      "frames": [
       {
        "n": 141,
-       "end_moment": "The latch is freed and the street door stands open; Varsha's mother and father are on the doorstep, Nikhil faces them just inside. Down the room the sheeted daybed holds Kabir, Savitri and Reena, with Maansi standing behind Kabir.",
+       "end_moment": "The latch is freed and the street door stands open. All four visitors are at the threshold: Varsha's mother and father on the doorstep, Tauji and Taiji a step behind them in the lane, seen between their shoulders. Nikhil faces them just inside. Down the room the sheeted daybed holds Kabir, Savitri and Reena, with Maansi standing behind Kabir. Vimla, Gopal, Vinay and the folded chair are just outside frame-left.",
        "on_screen": [
         {
          "who": "MAANSI",
          "look": "maansi",
-         "position": "MS, standing in the strip behind Kabir, frame-left edge, mid-depth",
+         "position": "stand-M; frame-left edge, mid-depth, standing behind Kabir",
          "pose": "standing, hands loosely clasped, looking towards the street door"
         },
         {
          "who": "KABIR",
          "look": "kabir-four",
-         "position": "D2, left of centre, mid-depth",
+         "position": "bed-2; left of centre, mid-depth",
          "pose": "seated on the daybed, turned towards the street door"
         },
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, left of centre, beyond Kabir",
+         "position": "bed-3; left of centre, beyond Kabir",
          "pose": "seated upright, looking towards the street door"
         },
         {
          "who": "REENA",
          "look": "reena-four",
-         "position": "D4, centre-left, far end of the daybed",
+         "position": "bed-4; centre-left, far end of the daybed",
          "pose": "seated, half-turned towards the street door"
         },
         {
          "who": "NIKHIL",
          "look": "nikhil-four",
-         "position": "DOOR-IN, centre-right, far, at the open street door",
+         "position": "door-in; centre-right, far, at the open street door",
          "pose": "standing, back three-quarter to camera, right hand just off the freed latch, facing the guests"
         },
         {
          "who": "VARSHA'S MOTHER",
          "look": "varsha-mother",
-         "position": "on the doorstep in the doorway, centre-right, far",
+         "position": "on the doorstep in the doorway; centre-right, far",
          "pose": "standing, facing into the room towards Nikhil"
         },
         {
          "who": "VARSHA'S FATHER",
          "look": "varsha-father",
-         "position": "on the doorstep beside his wife, just right of her, far",
+         "position": "on the doorstep beside his wife; just right of her, far",
          "pose": "standing, facing into the room"
+        },
+        {
+         "who": "TAUJI",
+         "look": "tauji",
+         "position": "in the lane a step behind Varsha's parents; far, his face seen between their shoulders",
+         "pose": "standing, looking in"
+        },
+        {
+         "who": "TAIJI",
+         "look": "taiji",
+         "position": "in the lane beside Tauji; far, seen past Varsha's father's shoulder at the door jamb",
+         "pose": "standing, looking in"
         }
        ],
-       "head_count": 7,
+       "head_count": 9,
        "empty_seats_visible": [
-        "D1",
-        "S2",
-        "S3",
-        "S4"
+        "bed-1",
+        "sofa-2",
+        "sofa-3",
+        "sofa-4"
        ],
        "mirror_shows": "nothing",
        "props": [
@@ -96,7 +108,7 @@
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
@@ -116,57 +128,69 @@
       },
       {
        "n": 142,
-       "end_moment": "Same composition: Nikhil greets the guests on the doorstep; the family on the daybed watch the door.",
+       "end_moment": "Same composition: Nikhil greets the four guests at the threshold; the family on the daybed watch the door.",
        "on_screen": [
         {
          "who": "MAANSI",
          "look": "maansi",
-         "position": "MS, standing in the strip behind Kabir, frame-left edge, mid-depth",
+         "position": "stand-M; frame-left edge, mid-depth, standing behind Kabir",
          "pose": "standing, hands loosely clasped, looking towards the street door"
         },
         {
          "who": "KABIR",
          "look": "kabir-four",
-         "position": "D2, left of centre, mid-depth",
+         "position": "bed-2; left of centre, mid-depth",
          "pose": "seated on the daybed, turned towards the street door"
         },
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, left of centre, beyond Kabir",
+         "position": "bed-3; left of centre, beyond Kabir",
          "pose": "seated upright, looking towards the street door"
         },
         {
          "who": "REENA",
          "look": "reena-four",
-         "position": "D4, centre-left, far end of the daybed",
+         "position": "bed-4; centre-left, far end of the daybed",
          "pose": "seated, half-turned towards the street door"
         },
         {
          "who": "NIKHIL",
          "look": "nikhil-four",
-         "position": "DOOR-IN, centre-right, far, at the open street door",
+         "position": "door-in; centre-right, far, at the open street door",
          "pose": "standing, back three-quarter to camera, right hand just off the freed latch, facing the guests"
         },
         {
          "who": "VARSHA'S MOTHER",
          "look": "varsha-mother",
-         "position": "on the doorstep in the doorway, centre-right, far",
+         "position": "on the doorstep in the doorway; centre-right, far",
          "pose": "standing, facing into the room towards Nikhil"
         },
         {
          "who": "VARSHA'S FATHER",
          "look": "varsha-father",
-         "position": "on the doorstep beside his wife, just right of her, far",
+         "position": "on the doorstep beside his wife; just right of her, far",
          "pose": "standing, facing into the room"
+        },
+        {
+         "who": "TAUJI",
+         "look": "tauji",
+         "position": "in the lane a step behind Varsha's parents; far, his face seen between their shoulders",
+         "pose": "standing, looking in"
+        },
+        {
+         "who": "TAIJI",
+         "look": "taiji",
+         "position": "in the lane beside Tauji; far, seen past Varsha's father's shoulder at the door jamb",
+         "pose": "standing, looking in"
         }
        ],
-       "head_count": 7,
+       "head_count": 9,
        "empty_seats_visible": [
-        "D1",
-        "S2",
-        "S3",
-        "S4"
+        "bed-1",
+        "sofa-2",
+        "sofa-3",
+        "sofa-4"
        ],
        "mirror_shows": "nothing",
        "props": [
@@ -180,7 +204,7 @@
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
@@ -211,31 +235,31 @@
         {
          "who": "NIKHIL",
          "look": "nikhil-four",
-         "position": "DOOR-IN, frame-left foreground, back of head and right shoulder",
+         "position": "door-in; frame-left foreground, back of head and right shoulder",
          "pose": "standing just inside the door, facing out to the guests"
         },
         {
          "who": "VARSHA'S MOTHER",
          "look": "varsha-mother",
-         "position": "on the doorstep, centre-right, in focus",
+         "position": "on the doorstep; centre-right, in focus",
          "pose": "standing, smiling back at Nikhil"
         },
         {
          "who": "VARSHA'S FATHER",
          "look": "varsha-father",
-         "position": "on the doorstep beside her, right",
+         "position": "on the doorstep beside her; right",
          "pose": "standing, looking in at Nikhil"
         },
         {
          "who": "TAUJI",
          "look": "tauji",
-         "position": "in the lane one step behind, between Varsha's parents' shoulders, far",
+         "position": "in the lane one step behind; between Varsha's parents' shoulders, far",
          "pose": "standing, looking in"
         },
         {
          "who": "TAIJI",
          "look": "taiji",
-         "position": "in the lane one step behind, beside Tauji, far right",
+         "position": "in the lane one step behind; beside Tauji, far right",
          "pose": "standing, looking in"
         }
        ],
@@ -278,37 +302,37 @@
         {
          "who": "NIKHIL",
          "look": "nikhil-four",
-         "position": "DOOR-IN, frame-left foreground, back of head and right shoulder",
+         "position": "door-in; frame-left foreground, back of head and right shoulder",
          "pose": "standing just inside the door, facing out to the guests"
         },
         {
          "who": "REENA",
          "look": "reena-four",
-         "position": "DOOR-IN, frame-left edge beside Nikhil, just inside the door",
+         "position": "door-in; frame-left edge beside Nikhil, just inside the door",
          "pose": "standing, half-turned to the guests, right hand beckoning them in towards the sofa"
         },
         {
          "who": "VARSHA'S MOTHER",
          "look": "varsha-mother",
-         "position": "on the doorstep, centre-right, in focus",
+         "position": "on the doorstep; centre-right, in focus",
          "pose": "standing, smiling back at Nikhil"
         },
         {
          "who": "VARSHA'S FATHER",
          "look": "varsha-father",
-         "position": "on the doorstep beside her, right",
+         "position": "on the doorstep beside her; right",
          "pose": "standing, looking in at Nikhil"
         },
         {
          "who": "TAUJI",
          "look": "tauji",
-         "position": "in the lane one step behind, between Varsha's parents' shoulders, far",
+         "position": "in the lane one step behind; between Varsha's parents' shoulders, far",
          "pose": "standing, looking in"
         },
         {
          "who": "TAIJI",
          "look": "taiji",
-         "position": "in the lane one step behind, beside Tauji, far right",
+         "position": "in the lane one step behind; beside Tauji, far right",
          "pose": "standing, looking in"
         }
        ],
@@ -352,52 +376,58 @@
      "frames": [
       {
        "n": 145,
-       "end_moment": "The four guests are seated in a row on the sofa; Reena is back in her place; Madhavi stands in the kitchen doorway with her palms folded in greeting. Nikhil has settled on the daybed's east corner, out of frame right.",
+       "end_moment": "Standing height from the courtyard wall, looking over the heads of the seated family. The four guests are seated in a row on the sofa; behind them Madhavi stands in the kitchen doorway with her palms folded in greeting. In the foreground, seen from behind: Savitri, then Kabir, then Nikhil, who has just settled on the daybed's corner at the right. Reena, back in her place at the street-door end of the daybed, is just past the left edge; Maansi and Vinay, behind the daybed, are beside the camera and out of frame; Vimla's armchair is just past the right edge.",
        "on_screen": [
-        {
-         "who": "REENA",
-         "look": "reena-four",
-         "position": "D4, frame-left foreground, near, back of head and shoulders",
-         "pose": "seated again on the daybed, back to camera, facing the guests"
-        },
         {
          "who": "TAIJI",
          "look": "taiji",
-         "position": "S4, frame-left, across the table",
-         "pose": "seated on the sofa, facing the family"
-        },
-        {
-         "who": "TAUJI",
-         "look": "tauji",
-         "position": "S3, centre-left, across the table",
-         "pose": "seated on the sofa, facing the family"
-        },
-        {
-         "who": "MADHAVI",
-         "look": "madhavi-four",
-         "position": "KD, centre, deepest, standing in the kitchen doorway behind the sofa between Tauji and Varsha's mother",
-         "pose": "standing in the doorway, palms folded in namaste towards the guests"
-        },
-        {
-         "who": "VARSHA'S MOTHER",
-         "look": "varsha-mother",
-         "position": "S2, centre-right, across the table, under the fan",
-         "pose": "seated on the sofa, looking up and round at Madhavi"
-        },
-        {
-         "who": "VARSHA'S FATHER",
-         "look": "varsha-father",
-         "position": "S1, right, across the table",
+         "position": "sofa-4; frame-left, across the table",
          "pose": "seated on the sofa, facing the family"
         },
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, frame-right foreground, near, three-quarter back view",
-         "pose": "seated upright, looking at the guests"
+         "position": "bed-3; left of centre, foreground, near, back of her head and shoulders low in the frame",
+         "pose": "seated upright, back to camera, looking at the guests"
+        },
+        {
+         "who": "TAUJI",
+         "look": "tauji",
+         "position": "sofa-3; left of centre, across the table",
+         "pose": "seated on the sofa, facing the family"
+        },
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-four",
+         "position": "kitchen-door; left of centre, deepest, standing in the kitchen doorway behind the sofa between Tauji and Varsha's mother",
+         "pose": "standing in the doorway, palms folded in namaste towards the guests"
+        },
+        {
+         "who": "VARSHA'S MOTHER",
+         "look": "varsha-mother",
+         "position": "sofa-2; centre, across the table, under the fan",
+         "pose": "seated on the sofa, looking up and round at Madhavi"
+        },
+        {
+         "who": "VARSHA'S FATHER",
+         "look": "varsha-father",
+         "position": "sofa-1; right of centre, across the table",
+         "pose": "seated on the sofa, facing the family"
+        },
+        {
+         "who": "KABIR",
+         "look": "kabir-four",
+         "position": "bed-2; right, foreground, near, back view low in the frame",
+         "pose": "seated on the daybed, back to camera, facing the guests"
+        },
+        {
+         "who": "NIKHIL",
+         "look": "nikhil-four",
+         "position": "bed-1; right edge, foreground, near, back three-quarter view",
+         "pose": "seated, just settled on the daybed's corner, facing the guests"
         }
        ],
-       "head_count": 7,
+       "head_count": 8,
        "empty_seats_visible": [],
        "mirror_shows": "nothing",
        "props": [
@@ -411,11 +441,11 @@
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
-         "state": "not in frame"
+         "state": "on the table in front of Nikhil, empty"
         },
         {
          "prop": "large steel platter of hot kachoris",
@@ -423,7 +453,7 @@
         },
         {
          "prop": "clean white sheet on the daybed",
-         "state": "smooth, white, covering the daybed"
+         "state": "smooth, white, covering the daybed, seen around the sitters"
         }
        ],
        "speaker": null,
@@ -431,52 +461,58 @@
       },
       {
        "n": 146,
-       "end_moment": "Savitri, speaking, has gestured towards Madhavi in the doorway and now holds her open right hand out towards Nikhil, off frame right.",
+       "end_moment": "Same view. Savitri, speaking, has gestured towards Madhavi in the doorway and now holds her open right hand out towards Nikhil on the daybed's corner at the right. Reena, back in her place at the street-door end of the daybed, is just past the left edge; Maansi and Vinay, behind the daybed, are beside the camera and out of frame; Vimla's armchair is just past the right edge.",
        "on_screen": [
-        {
-         "who": "REENA",
-         "look": "reena-four",
-         "position": "D4, frame-left foreground, near, back of head and shoulders",
-         "pose": "seated again on the daybed, back to camera, facing the guests"
-        },
         {
          "who": "TAIJI",
          "look": "taiji",
-         "position": "S4, frame-left, across the table",
-         "pose": "seated on the sofa, facing the family"
-        },
-        {
-         "who": "TAUJI",
-         "look": "tauji",
-         "position": "S3, centre-left, across the table",
-         "pose": "seated on the sofa, facing the family"
-        },
-        {
-         "who": "MADHAVI",
-         "look": "madhavi-four",
-         "position": "KD, centre, deepest, standing in the kitchen doorway behind the sofa between Tauji and Varsha's mother",
-         "pose": "standing in the doorway, palms just lowered from namaste, smiling at the guests"
-        },
-        {
-         "who": "VARSHA'S MOTHER",
-         "look": "varsha-mother",
-         "position": "S2, centre-right, across the table, under the fan",
-         "pose": "seated on the sofa, looking up and round at Madhavi"
-        },
-        {
-         "who": "VARSHA'S FATHER",
-         "look": "varsha-father",
-         "position": "S1, right, across the table",
+         "position": "sofa-4; frame-left, across the table",
          "pose": "seated on the sofa, facing the family"
         },
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, frame-right foreground, near, three-quarter back view",
-         "pose": "seated, turned slightly, right hand open towards frame-right (Nikhil), speaking"
+         "position": "bed-3; left of centre, foreground, near, back of her head and shoulders low in the frame",
+         "pose": "seated, back to camera, head turned to her right in profile, right hand open towards Nikhil at the right end of the daybed, speaking"
+        },
+        {
+         "who": "TAUJI",
+         "look": "tauji",
+         "position": "sofa-3; left of centre, across the table",
+         "pose": "seated on the sofa, facing the family"
+        },
+        {
+         "who": "MADHAVI",
+         "look": "madhavi-four",
+         "position": "kitchen-door; left of centre, deepest, standing in the kitchen doorway behind the sofa between Tauji and Varsha's mother",
+         "pose": "standing in the doorway, palms just lowered from namaste, smiling at the guests"
+        },
+        {
+         "who": "VARSHA'S MOTHER",
+         "look": "varsha-mother",
+         "position": "sofa-2; centre, across the table, under the fan",
+         "pose": "seated on the sofa, looking up and round at Madhavi"
+        },
+        {
+         "who": "VARSHA'S FATHER",
+         "look": "varsha-father",
+         "position": "sofa-1; right of centre, across the table",
+         "pose": "seated on the sofa, facing the family"
+        },
+        {
+         "who": "KABIR",
+         "look": "kabir-four",
+         "position": "bed-2; right, foreground, near, back view low in the frame",
+         "pose": "seated on the daybed, back to camera, facing the guests"
+        },
+        {
+         "who": "NIKHIL",
+         "look": "nikhil-four",
+         "position": "bed-1; right edge, foreground, near, back three-quarter view",
+         "pose": "seated on the daybed's corner, head dipped in greeting to the guests"
         }
        ],
-       "head_count": 7,
+       "head_count": 8,
        "empty_seats_visible": [],
        "mirror_shows": "nothing",
        "props": [
@@ -490,11 +526,11 @@
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
-         "state": "not in frame"
+         "state": "on the table in front of Nikhil, empty"
         },
         {
          "prop": "large steel platter of hot kachoris",
@@ -502,7 +538,7 @@
         },
         {
          "prop": "clean white sheet on the daybed",
-         "state": "smooth, white, covering the daybed"
+         "state": "smooth, white, covering the daybed, seen around the sitters"
         }
        ],
        "speaker": "SAVITRI",
@@ -516,18 +552,18 @@
      "frames": [
       {
        "n": 147,
-       "end_moment": "Varsha's mother, on the sofa, has turned back over her right shoulder to the kitchen doorway and speaks up to Madhavi standing in it.",
+       "end_moment": "Varsha's mother, on the sofa, has turned back over her right shoulder to the kitchen doorway and speaks up to Madhavi standing in it. Tauji is just past the left edge and Varsha's father just past the right edge.",
        "on_screen": [
         {
          "who": "VARSHA'S MOTHER",
          "look": "varsha-mother",
-         "position": "S2, centre-right, mid-ground",
+         "position": "sofa-2; centre-right, mid-ground",
          "pose": "seated, turned back over her right shoulder, looking up at Madhavi, speaking"
         },
         {
          "who": "MADHAVI",
          "look": "madhavi-four",
-         "position": "KD, centre-left, beyond, in the kitchen doorway",
+         "position": "kitchen-door; centre-left, beyond, in the kitchen doorway",
          "pose": "standing, listening, smiling down at her"
         }
        ],
@@ -565,18 +601,18 @@
       },
       {
        "n": 148,
-       "end_moment": "Madhavi answers from the doorway, already half-turning towards the kitchen behind her.",
+       "end_moment": "Madhavi answers from the doorway, already half-turning towards the kitchen behind her. Tauji is just past the left edge and Varsha's father just past the right edge.",
        "on_screen": [
         {
          "who": "VARSHA'S MOTHER",
          "look": "varsha-mother",
-         "position": "S2, centre-right, mid-ground",
+         "position": "sofa-2; centre-right, mid-ground",
          "pose": "seated, still turned to Madhavi, smiling"
         },
         {
          "who": "MADHAVI",
          "look": "madhavi-four",
-         "position": "KD, centre-left, beyond, in the kitchen doorway",
+         "position": "kitchen-door; centre-left, beyond, in the kitchen doorway",
          "pose": "standing, half-turned towards the kitchen, speaking over her shoulder"
         }
        ],
@@ -620,24 +656,24 @@
      "frames": [
       {
        "n": 149,
-       "end_moment": "Vimla has unfolded the borrowed chair into the gap beside her and beckons past camera towards the kitchen; Madhavi has already gone back through the kitchen doorway, out of frame. The courtyard doorway glows behind the grandparents.",
+       "end_moment": "Vimla has unfolded the borrowed chair into the gap beside her and beckons past camera towards the kitchen; Madhavi has already gone back through the kitchen doorway, out of frame. The courtyard doorway glows behind the grandparents. Nikhil, on the daybed's corner beside Vimla, is just past the right edge.",
        "on_screen": [
         {
          "who": "GOPAL",
          "look": "gopal",
-         "position": "GA, frame-left",
+         "position": "arm-G; frame-left",
          "pose": "seated in his armchair, looking frame-right towards the kitchen doorway"
         },
         {
          "who": "VIMLA",
          "look": "vimla",
-         "position": "VA, frame-right",
+         "position": "arm-V; frame-right",
          "pose": "seated, right hand still on the opened chair's backrest, left hand raised beckoning frame-right, past camera, towards the kitchen"
         }
        ],
        "head_count": 2,
        "empty_seats_visible": [
-        "FC"
+        "gap-chair"
        ],
        "mirror_shows": "nothing",
        "props": [
@@ -647,7 +683,7 @@
         },
         {
          "prop": "borrowed metal folding chair stencilled 'Nafees Tailors, Aminabad'",
-         "state": "open, standing in the gap FC between the two armchairs, facing the gathering, empty"
+         "state": "open, standing in the gap between the two armchairs, facing the gathering, empty; the white stencilled words run across its backrest"
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
@@ -671,24 +707,24 @@
       },
       {
        "n": 150,
-       "end_moment": "Vimla's beckoning hand drops to her lap; the opened chair stands empty between her and Gopal. Savitri speaks from off screen.",
+       "end_moment": "Vimla's beckoning hand drops to her lap; the opened chair stands empty between her and Gopal. Savitri speaks from off screen. Nikhil is just past the right edge.",
        "on_screen": [
         {
          "who": "GOPAL",
          "look": "gopal",
-         "position": "GA, frame-left",
+         "position": "arm-G; frame-left",
          "pose": "seated in his armchair, looking frame-right towards the kitchen doorway"
         },
         {
          "who": "VIMLA",
          "look": "vimla",
-         "position": "VA, frame-right",
+         "position": "arm-V; frame-right",
          "pose": "seated, hand dropping to her lap, still looking frame-right towards the kitchen"
         }
        ],
        "head_count": 2,
        "empty_seats_visible": [
-        "FC"
+        "gap-chair"
        ],
        "mirror_shows": "nothing",
        "props": [
@@ -698,7 +734,7 @@
         },
         {
          "prop": "borrowed metal folding chair stencilled 'Nafees Tailors, Aminabad'",
-         "state": "open, standing in the gap FC between the two armchairs, facing the gathering, empty"
+         "state": "open, standing in the gap between the two armchairs, facing the gathering, empty; the white stencilled words run across its backrest"
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
@@ -728,18 +764,18 @@
      "frames": [
       {
        "n": 151,
-       "end_moment": "Reena has settled more firmly onto the daybed and speaks to her mother, latticed courtyard windows behind them.",
+       "end_moment": "Reena has settled more firmly onto the daybed and speaks to her mother, latticed courtyard windows behind them. Kabir, and Maansi standing behind the daybed beside him, are just past the left edge.",
        "on_screen": [
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, frame-left",
+         "position": "bed-3; frame-left",
          "pose": "seated, turned to Reena"
         },
         {
          "who": "REENA",
          "look": "reena-four",
-         "position": "D4, frame-right",
+         "position": "bed-4; frame-right",
          "pose": "seated well back, settled firmly, speaking to Savitri"
         }
        ],
@@ -777,18 +813,18 @@
       },
       {
        "n": 152,
-       "end_moment": "Savitri gives way with a wave and turns frame-left towards Nikhil, off frame.",
+       "end_moment": "Savitri gives way with a wave and turns frame-left towards Nikhil, off frame. Kabir, and Maansi standing behind the daybed beside him, are just past the left edge.",
        "on_screen": [
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, frame-left",
+         "position": "bed-3; frame-left",
          "pose": "seated, turned frame-left towards Nikhil, one hand lifted in mock surrender, speaking"
         },
         {
          "who": "REENA",
          "look": "reena-four",
-         "position": "D4, frame-right",
+         "position": "bed-4; frame-right",
          "pose": "seated, smiling, looking frame-left with her mother"
         }
        ],
@@ -837,19 +873,19 @@
         {
          "who": "NIKHIL",
          "look": "nikhil-four",
-         "position": "D1, frame-left foreground, back of head and right shoulder, soft",
+         "position": "bed-1; frame-left foreground, back of head and right shoulder, soft",
          "pose": "seated on the daybed corner, head turned frame-left towards Reena, speaking"
         },
         {
          "who": "VARSHA'S MOTHER",
          "look": "varsha-mother",
-         "position": "S2, centre-left, beyond Nikhil's head, across the table",
+         "position": "sofa-2; centre-left, beyond Nikhil's head, across the table",
          "pose": "seated, smiling, watching Nikhil"
         },
         {
          "who": "VARSHA'S FATHER",
          "look": "varsha-father",
-         "position": "S1, centre-right, across the table, in focus",
+         "position": "sofa-1; centre-right, across the table, in focus",
          "pose": "seated, watching Nikhil, a smile starting"
         }
        ],
@@ -871,7 +907,7 @@
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
-         "state": "on the table in front of D1, empty"
+         "state": "on the table in front of Nikhil's place, empty"
         },
         {
          "prop": "large steel platter of hot kachoris",
@@ -892,19 +928,19 @@
         {
          "who": "NIKHIL",
          "look": "nikhil-four",
-         "position": "D1, frame-left foreground, back of head and right shoulder, soft",
+         "position": "bed-1; frame-left foreground, back of head and right shoulder, soft",
          "pose": "seated on the daybed corner, grinning, facing the guests"
         },
         {
          "who": "VARSHA'S MOTHER",
          "look": "varsha-mother",
-         "position": "S2, centre-left, beyond Nikhil's head, across the table",
+         "position": "sofa-2; centre-left, beyond Nikhil's head, across the table",
          "pose": "seated, leaning back against the sofa, laughing"
         },
         {
          "who": "VARSHA'S FATHER",
          "look": "varsha-father",
-         "position": "S1, centre-right, across the table, in focus",
+         "position": "sofa-1; centre-right, across the table, in focus",
          "pose": "seated, sitting back against the sofa, laughing openly"
         }
        ],
@@ -926,7 +962,7 @@
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
-         "state": "on the table in front of D1, empty"
+         "state": "on the table in front of Nikhil's place, empty"
         },
         {
          "prop": "large steel platter of hot kachoris",
@@ -953,37 +989,37 @@
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, frame-left edge, across the table",
+         "position": "bed-3; frame-left edge, across the table",
          "pose": "seated, listening, facing the guests"
         },
         {
          "who": "REENA",
          "look": "reena-four",
-         "position": "D4, left of centre, across the table, far end of the daybed",
+         "position": "bed-4; left of centre, across the table, far end of the daybed",
          "pose": "seated, smiling at the guests"
         },
         {
          "who": "VARSHA'S FATHER",
          "look": "varsha-father",
-         "position": "S1, centre-right, nearest on the sofa",
+         "position": "sofa-1; centre-right, nearest on the sofa",
          "pose": "seated, half-turned towards his wife"
         },
         {
          "who": "VARSHA'S MOTHER",
          "look": "varsha-mother",
-         "position": "S2, centre-right, beyond her husband",
+         "position": "sofa-2; centre-right, beyond her husband",
          "pose": "seated, speaking, left hand open towards Tauji and Taiji"
         },
         {
          "who": "TAUJI",
          "look": "tauji",
-         "position": "S3, centre, further along the sofa",
+         "position": "sofa-3; centre, further along the sofa",
          "pose": "seated, palms folded in namaste towards the family"
         },
         {
          "who": "TAIJI",
          "look": "taiji",
-         "position": "S4, centre, furthest along the sofa, the shut street door behind her",
+         "position": "sofa-4; centre, furthest along the sofa, the shut street door behind her",
          "pose": "seated, palms folded in namaste towards the family"
         }
        ],
@@ -1001,7 +1037,7 @@
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
@@ -1026,37 +1062,37 @@
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, frame-left edge, across the table",
+         "position": "bed-3; frame-left edge, across the table",
          "pose": "seated, speaking to the guests, one hand lifted"
         },
         {
          "who": "REENA",
          "look": "reena-four",
-         "position": "D4, left of centre, across the table, far end of the daybed",
+         "position": "bed-4; left of centre, across the table, far end of the daybed",
          "pose": "seated, smiling at the guests"
         },
         {
          "who": "VARSHA'S FATHER",
          "look": "varsha-father",
-         "position": "S1, centre-right, nearest on the sofa",
+         "position": "sofa-1; centre-right, nearest on the sofa",
          "pose": "seated, half-turned towards his wife"
         },
         {
          "who": "VARSHA'S MOTHER",
          "look": "varsha-mother",
-         "position": "S2, centre-right, beyond her husband",
+         "position": "sofa-2; centre-right, beyond her husband",
          "pose": "seated, hands back in her lap, looking at Savitri"
         },
         {
          "who": "TAUJI",
          "look": "tauji",
-         "position": "S3, centre, further along the sofa",
+         "position": "sofa-3; centre, further along the sofa",
          "pose": "seated, palms lowered, looking at Savitri"
         },
         {
          "who": "TAIJI",
          "look": "taiji",
-         "position": "S4, centre, furthest along the sofa, the shut street door behind her",
+         "position": "sofa-4; centre, furthest along the sofa, the shut street door behind her",
          "pose": "seated, palms lowered, looking at Savitri"
         }
        ],
@@ -1074,7 +1110,7 @@
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
@@ -1100,30 +1136,30 @@
      "frames": [
       {
        "n": 157,
-       "end_moment": "Vimla and Gopal listen in their armchairs, the opened borrowed chair standing empty between them; Nikhil sits on the daybed corner beside his grandmother. Varsha's mother speaks from outside this frame.",
+       "end_moment": "Vimla and Gopal listen in their armchairs, the opened borrowed chair standing empty between them; Nikhil sits on the daybed corner beside his grandmother. Varsha's mother speaks from outside this frame. The frame's right edge falls just past Nikhil: Kabir, and Vinay behind the daybed, are outside it.",
        "on_screen": [
         {
          "who": "GOPAL",
          "look": "gopal",
-         "position": "GA, frame-left, far",
+         "position": "arm-G; frame-left, far",
          "pose": "seated, listening, looking frame-right towards the guests"
         },
         {
          "who": "VIMLA",
          "look": "vimla",
-         "position": "VA, right of centre",
+         "position": "arm-V; right of centre",
          "pose": "seated, listening, looking frame-right towards the guests"
         },
         {
          "who": "NIKHIL",
          "look": "nikhil-four",
-         "position": "D1, frame-right, nearest, on the daybed corner beside Vimla",
+         "position": "bed-1; frame-right, nearest, on the daybed corner beside Vimla",
          "pose": "seated, looking frame-right towards the guests"
         }
        ],
        "head_count": 3,
        "empty_seats_visible": [
-        "FC"
+        "gap-chair"
        ],
        "mirror_shows": "nothing",
        "props": [
@@ -1133,15 +1169,15 @@
         },
         {
          "prop": "borrowed metal folding chair stencilled 'Nafees Tailors, Aminabad'",
-         "state": "open, standing in the gap FC between the two armchairs, facing the gathering, empty"
+         "state": "open, standing in the gap between the two armchairs, facing the gathering, empty; the white stencilled words run across its backrest"
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
-         "state": "on the table in front of D1, empty"
+         "state": "on the table in front of Nikhil's place, empty"
         },
         {
          "prop": "large steel platter of hot kachoris",
@@ -1157,30 +1193,30 @@
       },
       {
        "n": 158,
-       "end_moment": "Savitri, out of frame, has drawn everyone's eyes to the grandparents; Vimla and Gopal look up towards her, Vimla smiling at Nikhil.",
+       "end_moment": "Savitri, out of frame, has drawn everyone's eyes to the grandparents; Vimla and Gopal look up towards her, Vimla smiling at Nikhil. The frame's right edge falls just past Nikhil: Kabir, and Vinay behind the daybed, are outside it.",
        "on_screen": [
         {
          "who": "GOPAL",
          "look": "gopal",
-         "position": "GA, frame-left, far",
+         "position": "arm-G; frame-left, far",
          "pose": "seated, smiling, looking frame-right towards Savitri"
         },
         {
          "who": "VIMLA",
          "look": "vimla",
-         "position": "VA, right of centre",
+         "position": "arm-V; right of centre",
          "pose": "seated, turning from Savitri to smile at Nikhil"
         },
         {
          "who": "NIKHIL",
          "look": "nikhil-four",
-         "position": "D1, frame-right, nearest, on the daybed corner beside Vimla",
+         "position": "bed-1; frame-right, nearest, on the daybed corner beside Vimla",
          "pose": "seated, grinning at his grandmother"
         }
        ],
        "head_count": 3,
        "empty_seats_visible": [
-        "FC"
+        "gap-chair"
        ],
        "mirror_shows": "nothing",
        "props": [
@@ -1190,15 +1226,15 @@
         },
         {
          "prop": "borrowed metal folding chair stencilled 'Nafees Tailors, Aminabad'",
-         "state": "open, standing in the gap FC between the two armchairs, facing the gathering, empty"
+         "state": "open, standing in the gap between the two armchairs, facing the gathering, empty; the white stencilled words run across its backrest"
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
-         "state": "on the table in front of D1, empty"
+         "state": "on the table in front of Nikhil's place, empty"
         },
         {
          "prop": "large steel platter of hot kachoris",
@@ -1214,30 +1250,30 @@
       },
       {
        "n": 159,
-       "end_moment": "Vimla answers, looking fondly at Nikhil.",
+       "end_moment": "Vimla answers, looking fondly at Nikhil. The frame's right edge falls just past Nikhil: Kabir, and Vinay behind the daybed, are outside it.",
        "on_screen": [
         {
          "who": "GOPAL",
          "look": "gopal",
-         "position": "GA, frame-left, far",
+         "position": "arm-G; frame-left, far",
          "pose": "seated, chuckling"
         },
         {
          "who": "VIMLA",
          "look": "vimla",
-         "position": "VA, right of centre",
+         "position": "arm-V; right of centre",
          "pose": "seated, looking at Nikhil, speaking"
         },
         {
          "who": "NIKHIL",
          "look": "nikhil-four",
-         "position": "D1, frame-right, nearest, on the daybed corner beside Vimla",
+         "position": "bed-1; frame-right, nearest, on the daybed corner beside Vimla",
          "pose": "seated, smiling at her"
         }
        ],
        "head_count": 3,
        "empty_seats_visible": [
-        "FC"
+        "gap-chair"
        ],
        "mirror_shows": "nothing",
        "props": [
@@ -1247,15 +1283,15 @@
         },
         {
          "prop": "borrowed metal folding chair stencilled 'Nafees Tailors, Aminabad'",
-         "state": "open, standing in the gap FC between the two armchairs, facing the gathering, empty"
+         "state": "open, standing in the gap between the two armchairs, facing the gathering, empty; the white stencilled words run across its backrest"
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
-         "state": "on the table in front of D1, empty"
+         "state": "on the table in front of Nikhil's place, empty"
         },
         {
          "prop": "large steel platter of hot kachoris",
@@ -1271,30 +1307,30 @@
       },
       {
        "n": 160,
-       "end_moment": "Nikhil has leaned over and pressed his shoulder to Vimla's; she leans into him. The borrowed chair stays empty.",
+       "end_moment": "Nikhil has leaned over and pressed his shoulder to Vimla's; she leans into him. The borrowed chair stays empty. The frame's right edge falls just past Nikhil: Kabir, and Vinay behind the daybed, are outside it.",
        "on_screen": [
         {
          "who": "GOPAL",
          "look": "gopal",
-         "position": "GA, frame-left, far",
+         "position": "arm-G; frame-left, far",
          "pose": "seated, smiling at the two of them"
         },
         {
          "who": "VIMLA",
          "look": "vimla",
-         "position": "VA, right of centre",
+         "position": "arm-V; right of centre",
          "pose": "seated, leaning into Nikhil's shoulder, smiling"
         },
         {
          "who": "NIKHIL",
          "look": "nikhil-four",
-         "position": "D1, frame-right, nearest, on the daybed corner beside Vimla",
+         "position": "bed-1; frame-right, nearest, on the daybed corner beside Vimla",
          "pose": "seated, leaning sideways, his shoulder pressed to Vimla's"
         }
        ],
        "head_count": 3,
        "empty_seats_visible": [
-        "FC"
+        "gap-chair"
        ],
        "mirror_shows": "nothing",
        "props": [
@@ -1304,15 +1340,15 @@
         },
         {
          "prop": "borrowed metal folding chair stencilled 'Nafees Tailors, Aminabad'",
-         "state": "open, standing in the gap FC between the two armchairs, facing the gathering, empty"
+         "state": "open, standing in the gap between the two armchairs, facing the gathering, empty; the white stencilled words run across its backrest"
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
-         "state": "on the table in front of D1, empty"
+         "state": "on the table in front of Nikhil's place, empty"
         },
         {
          "prop": "large steel platter of hot kachoris",
@@ -1339,17 +1375,23 @@
         {
          "who": "KABIR",
          "look": "kabir-four",
-         "position": "D2, frame-left, near; right hand low in the foreground, face upper left on one diagonal",
+         "position": "bed-2; frame-left, near; right hand low in the foreground, face upper left on one diagonal",
          "pose": "seated, empty right hand drawn back towards his knee, eyes flicking to Savitri"
+        },
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "stand-M; centre, behind Kabir's shoulder, soft: only her torso and clasped hands in the white floral kurta; head above the top edge; face not in frame",
+         "pose": "standing behind the daybed, hands loosely clasped"
         },
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, frame-right, slightly soft",
+         "position": "bed-3; frame-right, slightly soft",
          "pose": "seated, eyes on Kabir's hand, one eyebrow raised"
         }
        ],
-       "head_count": 2,
+       "head_count": 3,
        "empty_seats_visible": [],
        "mirror_shows": "nothing",
        "props": [
@@ -1363,7 +1405,7 @@
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
@@ -1388,17 +1430,23 @@
         {
          "who": "KABIR",
          "look": "kabir-four",
-         "position": "D2, frame-left, near",
+         "position": "bed-2; frame-left, near",
          "pose": "seated, hands on his knees, looking down"
+        },
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "stand-M; centre, behind Kabir's shoulder, soft: only her torso and clasped hands in the white floral kurta; head above the top edge; face not in frame",
+         "pose": "standing behind the daybed, hands loosely clasped"
         },
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, frame-right",
+         "position": "bed-3; frame-right",
          "pose": "seated, open hand towards Kabir, looking out at the guests, speaking"
         }
        ],
-       "head_count": 2,
+       "head_count": 3,
        "empty_seats_visible": [],
        "mirror_shows": "nothing",
        "props": [
@@ -1412,7 +1460,7 @@
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
@@ -1443,19 +1491,19 @@
         {
          "who": "MAANSI",
          "look": "maansi",
-         "position": "MS, frame-left, standing behind Kabir, beyond him",
+         "position": "stand-M; left of centre, standing behind Kabir's left shoulder, beyond him",
          "pose": "standing, looking down at Kabir, amused"
         },
         {
          "who": "KABIR",
          "look": "kabir-four",
-         "position": "D2, frame-left",
+         "position": "bed-2; frame-left",
          "pose": "seated, looking up at Savitri, speaking"
         },
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, frame-right",
+         "position": "bed-3; frame-right",
          "pose": "seated, beaming at him"
         }
        ],
@@ -1473,7 +1521,7 @@
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
@@ -1498,19 +1546,19 @@
         {
          "who": "MAANSI",
          "look": "maansi",
-         "position": "MS, frame-left, standing behind Kabir, beyond him",
+         "position": "stand-M; left of centre, standing behind Kabir's left shoulder, beyond him",
          "pose": "standing, looking down at Kabir, amused"
         },
         {
          "who": "KABIR",
          "look": "kabir-four",
-         "position": "D2, frame-left",
+         "position": "bed-2; frame-left",
          "pose": "seated, wary, glancing at her"
         },
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, frame-right",
+         "position": "bed-3; frame-right",
          "pose": "seated, eyes bright, leaning towards Kabir, speaking"
         }
        ],
@@ -1528,7 +1576,7 @@
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
@@ -1553,19 +1601,19 @@
         {
          "who": "MAANSI",
          "look": "maansi",
-         "position": "MS, frame-left, standing behind Kabir, beyond him",
+         "position": "stand-M; left of centre, standing behind Kabir's left shoulder, beyond him",
          "pose": "standing, looking down at Kabir, amused"
         },
         {
          "who": "KABIR",
          "look": "kabir-four",
-         "position": "D2, frame-left",
+         "position": "bed-2; frame-left",
          "pose": "seated, palms up, protesting to Savitri"
         },
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, frame-right",
+         "position": "bed-3; frame-right",
          "pose": "seated, smiling, unmoved"
         }
        ],
@@ -1583,7 +1631,7 @@
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
@@ -1609,36 +1657,36 @@
      "frames": [
       {
        "n": 166,
-       "end_moment": "Vinay, behind the brothers, tilts his chin at the waiting serving plate as he speaks; the brothers turn to him.",
+       "end_moment": "Vinay, seated behind the daybed between the two brothers, tilts his chin at the waiting serving plate as he speaks; the brothers turn to him.",
        "on_screen": [
-        {
-         "who": "VINAY",
-         "look": "vinay",
-         "position": "WC, left of centre, beyond Nikhil's right shoulder, in the strip behind the daybed",
-         "pose": "seated on the wooden chair, chin tilted towards the plate, speaking"
-        },
         {
          "who": "NIKHIL",
          "look": "nikhil-four",
-         "position": "D1, left of centre, foreground",
+         "position": "bed-1; left, foreground",
          "pose": "seated, half-turned to Vinay, smiling"
         },
         {
-         "who": "MAANSI",
-         "look": "maansi",
-         "position": "MS, centre, beyond and between the brothers, standing behind Kabir",
-         "pose": "standing, smiling"
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "chair-W; left of centre, beyond and between the two brothers, seated behind the daybed",
+         "pose": "seated on the wooden chair, chin tilted towards the plate, speaking"
         },
         {
          "who": "KABIR",
          "look": "kabir-four",
-         "position": "D2, right of centre, foreground",
+         "position": "bed-2; right of centre, foreground",
          "pose": "seated, half-turned to Vinay"
+        },
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "stand-M; right, standing behind Kabir's left shoulder, beyond him",
+         "pose": "standing, smiling"
         },
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, frame-right edge, shoulder and profile",
+         "position": "bed-3; frame-right edge, shoulder and profile",
          "pose": "seated, looking at Vinay"
         }
        ],
@@ -1656,11 +1704,11 @@
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, full"
+         "state": "on the table in front of Kabir, full"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
-         "state": "on the table in front of D1, empty"
+         "state": "on the table in front of Nikhil's place, empty"
         },
         {
          "prop": "large steel platter of hot kachoris",
@@ -1679,33 +1727,33 @@
        "end_moment": "Kabir has taken the first kachori from the serving plate with his right hand and set it on Nikhil's plate; his hand is drawing back as everyone laughs.",
        "on_screen": [
         {
-         "who": "VINAY",
-         "look": "vinay",
-         "position": "WC, left of centre, beyond Nikhil's right shoulder, in the strip behind the daybed",
-         "pose": "seated, laughing"
-        },
-        {
          "who": "NIKHIL",
          "look": "nikhil-four",
-         "position": "D1, left of centre, foreground",
+         "position": "bed-1; left, foreground",
          "pose": "seated, laughing, looking at the kachori on his plate"
         },
         {
-         "who": "MAANSI",
-         "look": "maansi",
-         "position": "MS, centre, beyond and between the brothers, standing behind Kabir",
-         "pose": "standing, laughing"
+         "who": "VINAY",
+         "look": "vinay",
+         "position": "chair-W; left of centre, beyond and between the two brothers, seated behind the daybed",
+         "pose": "seated, laughing"
         },
         {
          "who": "KABIR",
          "look": "kabir-four",
-         "position": "D2, right of centre, foreground",
+         "position": "bed-2; right of centre, foreground",
          "pose": "seated, right hand drawing back from Nikhil's plate, laughing"
+        },
+        {
+         "who": "MAANSI",
+         "look": "maansi",
+         "position": "stand-M; right, standing behind Kabir's left shoulder, beyond him",
+         "pose": "standing, laughing"
         },
         {
          "who": "SAVITRI",
          "look": "savitri",
-         "position": "D3, frame-right edge, shoulder and profile",
+         "position": "bed-3; frame-right edge, shoulder and profile",
          "pose": "seated, laughing"
         }
        ],
@@ -1723,11 +1771,11 @@
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, one kachori fewer"
+         "state": "on the table in front of Kabir, one kachori fewer"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
-         "state": "on the table in front of D1, holding one kachori"
+         "state": "on the table in front of Nikhil's place, holding one kachori"
         },
         {
          "prop": "large steel platter of hot kachoris",
@@ -1754,49 +1802,49 @@
         {
          "who": "NIKHIL",
          "look": "nikhil-four",
-         "position": "D1, frame-left edge, shoulder and side of face only",
+         "position": "bed-1; frame-left edge, shoulder and side of face only",
          "pose": "seated, laughing"
         },
         {
          "who": "VIMLA",
          "look": "vimla",
-         "position": "VA, left of centre, near, three-quarter back view beside the empty chair",
+         "position": "arm-V; left of centre, near, three-quarter back view beside the empty chair",
          "pose": "seated, laughing, facing the guests"
         },
         {
          "who": "TAIJI",
          "look": "taiji",
-         "position": "S4, left of centre, across the table",
+         "position": "sofa-4; left of centre, across the table",
          "pose": "seated, laughing"
         },
         {
          "who": "TAUJI",
          "look": "tauji",
-         "position": "S3, centre-left, across the table",
+         "position": "sofa-3; centre-left, across the table",
          "pose": "seated, laughing"
         },
         {
          "who": "VARSHA'S MOTHER",
          "look": "varsha-mother",
-         "position": "S2, centre, across the table",
+         "position": "sofa-2; centre, across the table",
          "pose": "seated, laughing"
         },
         {
          "who": "MADHAVI",
          "look": "madhavi-four",
-         "position": "KD, centre, deepest, standing in the kitchen doorway behind the sofa between Varsha's mother and father, above the chair's backrest",
+         "position": "kitchen-door; centre, deepest, standing in the kitchen doorway behind the sofa between Varsha's mother and father, above the chair's backrest",
          "pose": "standing, just come out of the kitchen, carrying the hot platter in both hands, looking at the laughing room"
         },
         {
          "who": "VARSHA'S FATHER",
          "look": "varsha-father",
-         "position": "S1, centre-right, across the table",
+         "position": "sofa-1; centre-right, across the table",
          "pose": "seated, laughing"
         }
        ],
        "head_count": 7,
        "empty_seats_visible": [
-        "FC"
+        "gap-chair"
        ],
        "mirror_shows": "nothing",
        "props": [
@@ -1806,15 +1854,15 @@
         },
         {
          "prop": "borrowed metal folding chair stencilled 'Nafees Tailors, Aminabad'",
-         "state": "open and empty, filling the lower centre foreground (back of the backrest and the empty seat), in sharp focus"
+         "state": "open and empty, filling the lower centre foreground (the back of its backrest and the empty seat), in sharp focus; the white stencilled words run across the backrest"
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, one kachori fewer"
+         "state": "on the table in front of Kabir, one kachori fewer"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
-         "state": "on the table in front of D1, holding one kachori"
+         "state": "on the table in front of Nikhil's place, holding one kachori"
         },
         {
          "prop": "large steel platter of hot kachoris",
@@ -1835,49 +1883,49 @@
         {
          "who": "NIKHIL",
          "look": "nikhil-four",
-         "position": "D1, frame-left edge, shoulder and side of face only",
+         "position": "bed-1; frame-left edge, shoulder and side of face only",
          "pose": "seated, laughing"
         },
         {
          "who": "VIMLA",
          "look": "vimla",
-         "position": "VA, left of centre, near, three-quarter back view beside the empty chair",
+         "position": "arm-V; left of centre, near, three-quarter back view beside the empty chair",
          "pose": "seated, laughing, facing the guests"
         },
         {
          "who": "TAIJI",
          "look": "taiji",
-         "position": "S4, left of centre, across the table",
+         "position": "sofa-4; left of centre, across the table",
          "pose": "seated, laughing"
         },
         {
          "who": "TAUJI",
          "look": "tauji",
-         "position": "S3, centre-left, across the table",
+         "position": "sofa-3; centre-left, across the table",
          "pose": "seated, laughing"
         },
         {
          "who": "VARSHA'S MOTHER",
          "look": "varsha-mother",
-         "position": "S2, centre, across the table",
+         "position": "sofa-2; centre, across the table",
          "pose": "seated, laughing"
         },
         {
          "who": "MADHAVI",
          "look": "madhavi-four",
-         "position": "KD, centre, deepest, standing in the kitchen doorway behind the sofa between Varsha's mother and father, above the chair's backrest",
+         "position": "kitchen-door; centre, deepest, standing in the kitchen doorway behind the sofa between Varsha's mother and father, above the chair's backrest",
          "pose": "standing, just come out of the kitchen, carrying the hot platter in both hands, looking at the laughing room"
         },
         {
          "who": "VARSHA'S FATHER",
          "look": "varsha-father",
-         "position": "S1, centre-right, across the table",
+         "position": "sofa-1; centre-right, across the table",
          "pose": "seated, laughing"
         }
        ],
        "head_count": 7,
        "empty_seats_visible": [
-        "FC"
+        "gap-chair"
        ],
        "mirror_shows": "nothing",
        "props": [
@@ -1887,15 +1935,15 @@
         },
         {
          "prop": "borrowed metal folding chair stencilled 'Nafees Tailors, Aminabad'",
-         "state": "open and empty, filling the lower centre foreground (back of the backrest and the empty seat), in sharp focus"
+         "state": "open and empty, filling the lower centre foreground (the back of its backrest and the empty seat), in sharp focus; the white stencilled words run across the backrest"
         },
         {
          "prop": "round steel serving plate of crisp kachoris (first batch) on the low table",
-         "state": "on the table in front of D2, one kachori fewer"
+         "state": "on the table in front of Kabir, one kachori fewer"
         },
         {
          "prop": "Nikhil's small steel plate on the low table",
-         "state": "on the table in front of D1, holding one kachori"
+         "state": "on the table in front of Nikhil's place, holding one kachori"
         },
         {
          "prop": "large steel platter of hot kachoris",
@@ -1913,22 +1961,25 @@
     }
    ],
    "assumptions": [
-    "Room plan and compass labels are a staging choice; the script gives only: kitchen door beyond the visiting party, daybed facing the sofa, Vimla and Gopal together, courtyard light, entrance nearby.",
-    "Two halves: VISITORS' HALF = sofa side (S1-S4, kitchen doorway, street door); FAMILY'S HALF = daybed side (D1-D4, the strip with Vinay and Maansi, the grandparents' corner). The half each setup sees: 63 both, looking down the room; 64 doorway (visitors); 65 visitors' half, with Reena and Savitri in the foreground; 66 visitors' half; 67 family half (grandparents' corner); 68 family half; 69 visitors' half over Nikhil; 70 visitors' half along the sofa, with Savitri and Reena at the left; 71-74 family half; 75 visitors' half through the grandparents' corner.",
-    "Axis: no setup stands at the street-door end looking east. Frames that look down the room look west, with the sofa screen-right and the daybed screen-left.",
-    "Seat order is chosen from the beats: Nikhil next to Vimla (shoulder press), Kabir next to Nikhil (kachori hand-off), Savitri next to Kabir (catches his hand) and next to Reena (two-shot). Varsha's father sits opposite Nikhil (CAM 69) and Varsha's mother sits beside him (CAM 70).",
+    "The room plan is a staging choice; the script gives only: kitchen door beyond the visiting party, daybed facing the sofa, Vimla and Gopal together, courtyard light, entrance nearby. Script supervisor: the walls are named by what is on them (kitchen wall, courtyard wall, street-door end, far end) and compass words are removed, so the picture-maker never reads a direction it cannot see.",
+    "Two halves: the visitors' half is the sofa side (the four sofa seats, the kitchen doorway, the street door); the family's half is the daybed side (the four daybed places, the strip with Vinay and Maansi, the grandparents' corner). The half each setup sees: 63 both, looking down the room; 64 the street doorway; 65 the visitors, over the family's heads; 66 the visitors; 67 the grandparents' corner; 68 the family; 69 the visitors over Nikhil; 70 the visitors along the sofa, with Savitri and Reena at the left; 71-74 the family; 75 the visitors through the grandparents' corner.",
+    "Axis: no setup looks down the room from the street-door end. Frames that look down the room look toward the street door, with the sofa screen-right and the daybed screen-left.",
+    "Seat order is chosen from the beats: Nikhil next to Vimla (shoulder press), Kabir next to Nikhil (kachori hand-off), Savitri next to Kabir (catches his hand) and next to Reena (two-shot). Varsha's father sits opposite Nikhil (CAM 69) and Varsha's mother sits beside him (CAM 70), under the fan (Reena's line).",
     "'Vimla and Gopal sit together': their two armchairs stand side by side with a one-chair gap between them. The borrowed chair leans folded in that gap against Vimla's armrest, so it is 'beside Vimla'. Vimla opens it into the gap at row 149, and it stays open and empty to the fade.",
-    "The stencil 'Nafees Tailors, Aminabad' is across the chair's backrest. Picture-makers should treat it as painted white lettering and not render readable text unless asked.",
-    "Wide honesty, CAM 63: Tauji and Taiji stand a step back in the lane, hidden from the far end of the room by Varsha's parents and the door jamb, so they are not drawn. Vimla, Gopal, Vinay and the folded chair are just outside frame-left. Madhavi is still in the kitchen.",
-    "Wide honesty, CAM 65: the camera stands at the courtyard wall behind Reena, so Nikhil's settling onto the daybed's east corner happens out of frame right. Kabir, Maansi, Vinay, Vimla, Gopal and the street door are out of frame.",
-    "Wide honesty, CAM 75: the camera sits at seated height behind the open chair, so Gopal is just outside frame-right and Kabir, Savitri, Reena, Maansi and Vinay are outside frame-left. Seven people are visible.",
-    "Reena walks from D4 to the street door during row 143 (not in CAM 64's frame), and after guiding the guests to the sofa she sits back at D4 by the end of row 145.",
+    "Script supervisor: the white stencil 'Nafees Tailors, Aminabad' is the only lettering in this scene. It runs across the folding chair's backrest. That it reads from both sides (the front in CAM 67 and 71, the back in CAM 75, where focus shifts to it) is a choice: neither this script nor Scene 1 says which face carries it. No calendar, newspaper or other writing is in the room.",
+    "Script supervisor: the folded chair is out of frame in every row before Vimla opens it (rows 141-148), so the 'arrives folded' state of LOGIC is never drawn. This is left as the plan had it; CAM 63 could take in Vimla's corner at its left edge if the folded chair should be seen.",
+    "Script supervisor, CAM 63: all four visitors are drawn at the threshold (OPENING: 'The four visitors are outside'; row 141: 'Varsha's family is at the threshold'). Tauji and Taiji stand a step back in the lane and are seen between and beside Varsha's parents. Vimla, Gopal, Vinay and the folded chair are just outside frame-left. Madhavi is still in the kitchen.",
+    "Script supervisor, CAM 65: row 145's blocking puts 'Nikhil settles on a corner of the daybed' in this wide, and in row 146 Savitri gestures to him, so the frame holds Savitri, Kabir and Nikhil from behind, the four guests and Madhavi (8 people). It is drawn from standing height over the family's heads, a little wider than 32 mm gives. The cost: Reena, whose guiding opens row 145, is just past the left edge, back in her place. The first plan chose the other way (Reena in, Nikhil out). Maansi and Vinay are beside the camera.",
+    "CAM 75: the camera sits at seated height behind the open chair, so Gopal is just outside frame-right and Kabir, Savitri, Reena, Maansi and Vinay are outside frame-left. Seven people are visible. From this angle the kitchen doorway appears between Varsha's mother and father.",
+    "Reena walks from her place to the street door during row 143 (not in CAM 64's frame until row 144), and after guiding the guests to the sofa she sits back in her place by the end of row 145.",
     "Nikhil pushes the street door shut behind the guests in row 145; from then on it is shut (seen in CAM 70).",
-    "Madhavi never comes past the sofa: rows 145-148 she stands in the kitchen doorway; at row 149 she has gone back into the kitchen (not drawn from 149 to 167); at row 168 she reappears in the doorway with the platter.",
-    "In CAM 71 Varsha's mother (row 157) and Savitri (row 158) speak from outside this setup's frame. They are not O.S. in the script, but this frame does not show them.",
-    "Nikhil's plate stays on the table in front of D1; Kabir puts the kachori on it there (row 167). The serving plate stays in front of Kabir.",
+    "Madhavi never comes past the sofa: rows 145-148 she stands in the kitchen doorway; at row 149 she has gone back into the kitchen. Script supervisor: the stove is out of sight to one side inside the kitchen, so she is not seen through the doorway in any frame from row 149 to row 167 and 'appears' at row 168 with the platter, as the script says.",
+    "Script supervisor: in CAM 71 Varsha's mother (row 157) and Savitri (row 158) speak with no '(O.S.)' in the script, and row 158 also gives Savitri an action ('includes the maternal grandparents with a look'). But the camera line points 'across the daybed towards Vimla and Gopal'; holding Savitri as well needs a diagonal view with about seven people. The camera line is followed: the two are heard, not drawn, and the grandparents are shown answering her look. This is the one place in the nine scripts where an unmarked speaker is outside the frame. Open for the lead to rule.",
+    "Script supervisor: Vinay's wooden chair is behind the join between Nikhil's and Kabir's places, so he is seen between the two brothers in CAM 74 ('two brothers in foreground and Vinay beyond'). Maansi stands behind Kabir's other shoulder, a full place from Vinay's chair. In CAM 72 her torso is behind Kabir (listed on screen, face not in frame); in CAM 73 and 74 her face is in frame.",
+    "Nikhil's plate stays on the table in front of his place; Kabir puts the kachori on it there with his right hand (row 167). The serving plate stays in front of Kabir.",
     "Row 169 (fade to black) is drawn as the last picture before black, the same as row 168.",
-    "Everyone with spectacles in their look wears them throughout: Madhavi, Vinay, Nikhil, Maansi, Vimla, Gopal, Varsha's father and Tauji. Meethi is not in this scene's references and is not drawn."
+    "Everyone with spectacles in their look wears them throughout: Madhavi, Vinay, Nikhil, Maansi, Vimla, Gopal, Varsha's father and Tauji. Meethi, Avinash, Rashmi and Varsha are not in this scene and are not drawn.",
+    "Script supervisor: a person seen from behind (Nikhil in CAM 64 and 69; Savitri, Kabir and Nikhil in CAM 65) is listed on screen and counted in head_count."
    ]
   }
  ]
