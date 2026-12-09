@@ -116,7 +116,7 @@ dialog button{margin-top:8px;font:600 15px Barlow,sans-serif;background:#fff;col
 @media(max-width:640px){.sp-name{margin-left:6ch}.sp-dialogue{margin:0 0 14px 3ch}#eb{gap:4px 10px;padding-block:6px}#eb p span{display:none}#eb button{padding:8px 12px}}
 .pic{position:relative;display:block}
 .pic::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom left,rgba(0,0,0,.45),transparent 45%);opacity:0;transition:opacity .15s;pointer-events:none}
-.pen{position:absolute;top:8px;right:8px;z-index:1;width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;cursor:pointer;opacity:0;transition:opacity .15s}
+.pen{position:absolute;top:8px;right:8px;z-index:1;width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;cursor:pointer;opacity:.45;transition:opacity .15s}
 .pen svg{width:20px;height:20px}
 .who .pen{width:32px;height:32px;top:4px;right:4px}.who .pen svg{width:16px;height:16px}
 .pic:hover::after,.pic:hover .pen,.pen:focus-visible{opacity:1}
@@ -191,7 +191,7 @@ const hash=async src=>{const b=await (await fetch(src,{cache:'no-store'})).array
 const PEN='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 17.25V21h3.75L17.8 9.94l-3.75-3.75L3 17.25zM20.7 7.04a1 1 0 0 0 0-1.41l-2.33-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.82-1.83z"/></svg>';
 const wrapPics=()=>document.querySelectorAll('main img').forEach(im=>{const src=im.getAttribute('src'),t=im.closest('.zoom')||im,w=document.createElement('span');w.className='pic';w.dataset.p=src;t.replaceWith(w);w.append(t);w.insertAdjacentHTML('beforeend',`<button type="button" class="pen" data-p="${esc(src)}" data-l="${esc(im.alt)}" aria-label="Replace the picture: ${esc(im.alt)}" title="Replace this picture">${PEN}</button>`)});
 const showPic=(src,blob)=>{const u=URL.createObjectURL(blob);document.querySelectorAll(`.pic[data-p="${CSS.escape(src)}"]`).forEach(w=>{w.classList.add('chg');w.querySelector('img').src=u;const z=w.querySelector('.zoom');if(z)z.dataset.src=u})};
-const loadPics=()=>{for(const k in DR){const p=JSON.parse(k);if(p[0]!=='picture')continue;const src=p[1];hash(src).then(h=>{if(h!==DR[k].was){delete DR[k];saveDR();pics('readwrite',s=>s.delete(src))}else pics('readonly',s=>s.get(src)).then(b=>b&&showPic(src,b))}).catch(()=>{})}};// the published picture changed since: saved (or replaced by someone else), so drop the local one
+const loadPics=()=>{for(const k in DR){const p=JSON.parse(k);if(p[0]!=='picture')continue;const src=p[1];hash(src).then(h=>{if(DR[k].was&&h!==DR[k].was){delete DR[k];saveDR();pics('readwrite',s=>s.delete(src))}else pics('readonly',s=>s.get(src)).then(v=>v&&showPic(src,v instanceof Blob?v:new Blob([v.b],{type:v.t})))}).catch(()=>{})}};// the published picture changed since: saved (or replaced by someone else), so drop the local one
 const render=d=>{
   const panels=d.board.filter(b=>b.img).length;
   document.getElementById('counts').innerHTML=`<li><b>16</b> cast</li><li><b>${d.scenes.length}</b> scene scripts</li><li><b>${d.places.length}</b> location pictures</li><li><b>${d.props.length}</b> hero props</li><li><b>${panels}</b> of ${d.board.length} storyboard panels</li><li>Seedream 5.5, 2K</li>`;
@@ -239,9 +239,10 @@ document.getElementById('ebu').addEventListener('click',()=>{const n=Object.keys
 const fi=Object.assign(document.createElement('input'),{type:'file',accept:'image/*'});
 document.addEventListener('click',e=>{const b=e.target.closest('.pen');if(b){fi.dataset.p=b.dataset.p;fi.dataset.l=b.dataset.l;fi.value='';fi.click()}});
 fi.addEventListener('change',async()=>{const f=fi.files[0],src=fi.dataset.p;if(!f)return;
- const name=`episode1-${src.split('/').pop().replace(/\.\w+$/,'')}-${new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,16).replace(/\D/g,'')}.${(/\.(\w+)$/.exec(f.name)?.[1]||'jpg').toLowerCase()}`;
+ const name=`episode1-${src.split('/').pop().replace(/\.\w+$/,'')}-${new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,19).replace(/\D/g,'')}.${(/\.(\w+)$/.exec(f.name)?.[1]||'jpg').toLowerCase()}`;
  Object.assign(document.createElement('a'),{href:URL.createObjectURL(f),download:name}).click();// the assistant takes this copy from the Downloads folder
- try{await pics('readwrite',s=>s.put(f,src));DR[JSON.stringify(['picture',src])]={label:'New picture: '+fi.dataset.l,was:await hash(src),now:name};saveDR();showPic(src,f)}catch(err){alert('That picture could not be kept on this page ('+err.message+'). A copy is in your Downloads folder as '+name+'; give it to your assistant.')}});
+ try{const b=await f.arrayBuffer();await pics('readwrite',s=>s.put({b,t:f.type},src))}catch(_){}// shortcut: a private window may refuse to keep it; the change still counts and shows until reload
+ DR[JSON.stringify(['picture',src])]={label:'New picture: '+fi.dataset.l,was:await hash(src).catch(()=>null),now:name};saveDR();showPic(src,f)});
 fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{render(applyDrafts(d));wrapPics();loadPics();show()}).catch(err=>{document.querySelector('main .wrap').insertAdjacentHTML('afterbegin','<p>The page data did not load ('+esc(err.message)+'). Reload the page.</p>');show()});
 show();
 }
