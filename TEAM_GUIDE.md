@@ -28,7 +28,7 @@
 - a storyboard frame (the drawing for one line of the script);
 - the words of a line of dialogue under a frame;
 - a scene's description text;
-- the screenplay and the auteur script, by typing straight on the dashboard (see "Edit text on the dashboard itself" below).
+- any picture, with the pencil on it, and the screenplay and the auteur script, by typing, straight on the dashboard (see "Edit text on the dashboard itself" below).
 
 **These stay fixed. Ask the founder first if you think one must change:**
 - the page's layout and tabs;
@@ -72,6 +72,8 @@ On the **Screenplay** tab, and in the auteur script boxes on the **Storyboard** 
 1. Click a line and type. Changed text turns lightly coloured. It is kept on your computer, so a reload keeps it.
 2. Nobody else sees it yet. When you are done, press **Send to my AI assistant** in the bar at the bottom, then **Copy**.
 3. Paste it to your agent. It saves your changes for everyone and tells you when the dashboard shows them.
+
+**Pictures work the same way.** Point at any picture and click the pencil in its corner, then choose a new picture from your computer. It shows in place straight away, outlined in red. A copy is saved in your Downloads folder, which is where your assistant picks it up after you send.
 
 **Undo my changes** in the same bar throws away the changes you have not sent yet.
 

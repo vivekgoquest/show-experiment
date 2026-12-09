@@ -114,6 +114,14 @@ dialog button{margin-top:8px;font:600 15px Barlow,sans-serif;background:#fff;col
 .sp-dialogue{margin:0 8ch 14px 9ch}
 .sp-end{text-align:right;margin:32px 0}
 @media(max-width:640px){.sp-name{margin-left:6ch}.sp-dialogue{margin:0 0 14px 3ch}#eb{gap:4px 10px;padding-block:6px}#eb p span{display:none}#eb button{padding:8px 12px}}
+.pic{position:relative;display:block}
+.pic::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom left,rgba(0,0,0,.45),transparent 45%);opacity:0;transition:opacity .15s;pointer-events:none}
+.pen{position:absolute;top:8px;right:8px;z-index:1;width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;cursor:pointer;opacity:0;transition:opacity .15s}
+.pen svg{width:20px;height:20px}
+.pic:hover::after,.pic:hover .pen,.pen:focus-visible{opacity:1}
+.pen:focus-visible{outline:3px solid #fff}
+@media(hover:none){.pen{opacity:.85}}
+.pic.chg{outline:4px solid var(--acc);outline-offset:-4px}.pic.chg .pen{opacity:1;background:var(--acc)}
 body.eb{padding-bottom:110px}
 #eb{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--ink);color:var(--bg);display:none;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:10px max(5vw,16px)}
 body.eb #eb{display:flex}
@@ -131,6 +139,7 @@ body.eb #eb{display:flex}
 <h1>Episode 1: the production bible</h1>
 <p class="lede">Everything the team needs to see the episode before video: who plays whom, the families and their world, how each scene looks, the rooms and the hero props, every shot as a graphic-novel panel with its dialogue, and the screenplay itself. Story, shots, clothes and looks come only from the episode's auteur script in ScriptFlow (the nine R1 scene scripts).</p>
 <ul class="counts" id="counts"></ul>
+<p class="small" style="margin-top:10px">To change a picture, click the pencil on it. To change the screenplay or the auteur script, click the text and type. Your changes stay on this computer until you send them to your AI assistant.</p>
 </div></header>
 <nav class="tabs" aria-label="Sections">
 <a href="#casting">Casting</a><a href="#story-world">Story world</a><a href="#look">Look and feel</a><a href="#design">Production design</a><a href="#storyboard">Storyboard</a><a href="#screenplay">Screenplay</a>
@@ -156,7 +165,7 @@ body.eb #eb{display:flex}
 <div class="sp" id="sp"></div></section>
 </div></main>
 <div id="eb" role="region" aria-label="Your unsent changes"><p><b id="ebn"></b> kept on this computer only.<span> Nobody else sees your changes until your AI assistant saves them.</span></p><button type="button" id="ebs">Send to my AI assistant</button><button type="button" class="un" id="ebu">Undo my changes</button></div>
-<dialog id="sd" aria-labelledby="sdh"><h3 id="sdh">Paste this to your AI assistant</h3><p class="small">It lists each change, with the text before and after. Your assistant saves it to the shared page for everyone.</p><textarea id="sdt" readonly aria-label="Your changes, ready to copy"></textarea><p><button type="button" id="sdc">Copy</button> <button type="button" id="sdx">Close</button></p></dialog>
+<dialog id="sd" aria-labelledby="sdh"><h3 id="sdh">Paste this to your AI assistant</h3><p class="small">It lists each change. New pictures are already in your Downloads folder; your assistant takes them from there and saves everything to the shared page for everyone.</p><textarea id="sdt" readonly aria-label="Your changes, ready to copy"></textarea><p><button type="button" id="sdc">Copy</button> <button type="button" id="sdx">Close</button></p></dialog>
 <dialog id="z" aria-label="Enlarged picture"><img id="zi" alt=""><button type="button" id="zc">Close</button></dialog>
 <script>
 {
@@ -173,7 +182,15 @@ const T={a:[v=>String(v||'').split(' -> ').slice(1).join('\n'),(t,pub)=>[String(
 const ed=(path,label,cls='',t='')=>{const k=JSON.stringify(path);LAB[k]=label;const v=get(D,path)??'';return `<div class="ed ${cls}${DR[k]&&get(D,path)===DR[k].now?' chg':''}" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-multiline="true" aria-label="${esc(label)}" data-k="${esc(k)}" data-t="${t}">${esc(t?T[t][0](v):v)}</div>`};
 const bar=()=>{const n=Object.keys(DR).length;document.body.classList.toggle('eb',n>0);document.getElementById('ebn').textContent=n+(n===1?' change':' changes')};
 const saveDR=()=>{try{localStorage.setItem(SK,JSON.stringify(DR))}catch(_){}bar()};
-const applyDrafts=d=>{P=d;D=structuredClone(d);for(const k in DR){const p=JSON.parse(k),pub=get(P,p);if(norm(pub)===norm(DR[k].now))delete DR[k];else if(pub===DR[k].was)get(D,p.slice(0,-1))[p.at(-1)]=DR[k].now}saveDR();return D};// a draft whose text someone else changed since stays in the send list but is not shown over their save
+const applyDrafts=d=>{P=d;D=structuredClone(d);for(const k in DR){const p=JSON.parse(k),pub=get(P,p);if(p[0]==='picture')continue;if(norm(pub)===norm(DR[k].now))delete DR[k];else if(pub===DR[k].was)get(D,p.slice(0,-1))[p.at(-1)]=DR[k].now}saveDR();return D};// a draft whose text someone else changed since stays in the send list but is not shown over their save
+// Pictures: the chosen file is kept in this browser (IndexedDB) for the preview, and a copy is downloaded for the assistant.
+const IDB=new Promise((r,j)=>{const q=indexedDB.open('show-experiment',1);q.onupgradeneeded=()=>q.result.createObjectStore('pics');q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error)});
+const pics=(mode,f)=>IDB.then(db=>new Promise((r,j)=>{const q=f(db.transaction('pics',mode).objectStore('pics'));q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error)}));
+const hash=async src=>{const b=await (await fetch(src,{cache:'no-store'})).arrayBuffer();return [...new Uint8Array(await crypto.subtle.digest('SHA-256',b))].map(x=>x.toString(16).padStart(2,'0')).join('')};
+const PEN='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 17.25V21h3.75L17.8 9.94l-3.75-3.75L3 17.25zM20.7 7.04a1 1 0 0 0 0-1.41l-2.33-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.82-1.83z"/></svg>';
+const wrapPics=()=>document.querySelectorAll('main img').forEach(im=>{const src=im.getAttribute('src'),t=im.closest('.zoom')||im,w=document.createElement('span');w.className='pic';w.dataset.p=src;t.replaceWith(w);w.append(t);w.insertAdjacentHTML('beforeend',`<button type="button" class="pen" data-p="${esc(src)}" data-l="${esc(im.alt)}" aria-label="Replace the picture: ${esc(im.alt)}" title="Replace this picture">${PEN}</button>`)});
+const showPic=(src,blob)=>{const u=URL.createObjectURL(blob);document.querySelectorAll(`.pic[data-p="${CSS.escape(src)}"]`).forEach(w=>{w.classList.add('chg');w.querySelector('img').src=u;const z=w.querySelector('.zoom');if(z)z.dataset.src=u})};
+const loadPics=()=>{for(const k in DR){const p=JSON.parse(k);if(p[0]!=='picture')continue;const src=p[1];hash(src).then(h=>{if(h!==DR[k].was){delete DR[k];saveDR();pics('readwrite',s=>s.delete(src))}else pics('readonly',s=>s.get(src)).then(b=>b&&showPic(src,b))}).catch(()=>{})}};// the published picture changed since: saved (or replaced by someone else), so drop the local one
 const render=d=>{
   const panels=d.board.filter(b=>b.img).length;
   document.getElementById('counts').innerHTML=`<li><b>16</b> cast</li><li><b>${d.scenes.length}</b> scene scripts</li><li><b>${d.places.length}</b> location pictures</li><li><b>${d.props.length}</b> hero props</li><li><b>${panels}</b> of ${d.board.length} storyboard panels</li><li>Seedream 5.5, 2K</li>`;
@@ -214,11 +231,17 @@ const dz=document.getElementById('z'),zi=document.getElementById('zi');
 document.addEventListener('click',e=>{const b=e.target.closest('.zoom');if(b){zi.src=b.dataset.src;try{dz.showModal()}catch(_){dz.setAttribute('open','')}return}if(e.target.id==='zc'||e.target===dz){dz.close?dz.close():dz.removeAttribute('open')}});
 document.addEventListener('input',e=>{const el=e.target.closest&&e.target.closest('.ed');if(!el)return;const k=el.dataset.k,p=JSON.parse(k),pub=get(P,p);let v=norm(el.innerText);if(el.dataset.t)v=T[el.dataset.t][1](v,pub);if(v===norm(pub))delete DR[k];else DR[k]={label:LAB[k],was:pub??null,now:v};el.classList.toggle('chg',k in DR);saveDR()});
 const sd=document.getElementById('sd'),sdt=document.getElementById('sdt'),sdc=document.getElementById('sdc');
-document.getElementById('ebs').addEventListener('click',()=>{sdt.value='Please save these changes I made on the Episode 1 dashboard ('+location.origin+location.pathname+') into the show-experiment repo. Follow AGENTS.md section 0b, "Changes sent from the dashboard".\n\n'+Object.entries(DR).map(([k,x],i)=>`${i+1}. ${x.label}\n   Where: docs/data.json ${k}\n   Before: ${x.was??'(not on the page any more)'}\n   After: ${x.now}`).join('\n\n');sdc.textContent='Copy';sd.showModal()});
+document.getElementById('ebs').addEventListener('click',()=>{sdt.value='Please save these changes I made on the Episode 1 dashboard ('+location.origin+location.pathname+') into the show-experiment repo. Follow AGENTS.md section 0b, "Changes sent from the dashboard".\n\n'+Object.entries(DR).map(([k,x],i)=>{const p=JSON.parse(k);return p[0]==='picture'?`${i+1}. ${x.label}\n   Replace: docs/${p[1]}\n   With: ${x.now} (in my Downloads folder)`:`${i+1}. ${x.label}\n   Where: docs/data.json ${k}\n   Before: ${x.was??'(not on the page any more)'}\n   After: ${x.now}`}).join('\n\n');sdc.textContent='Copy';sd.showModal()});
 sdc.addEventListener('click',()=>{navigator.clipboard.writeText(sdt.value).then(()=>{sdc.textContent='Copied. Now paste it to your assistant'},()=>{sdt.select();sdc.textContent='Press Ctrl+C (Cmd+C on a Mac) to copy'})});
 document.getElementById('sdx').addEventListener('click',()=>sd.close());
-document.getElementById('ebu').addEventListener('click',()=>{const n=Object.keys(DR).length;if(confirm('Undo all '+n+' of your unsent changes on this computer? This cannot be undone.')){DR={};saveDR();location.reload()}});
-fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{render(applyDrafts(d));show()}).catch(err=>{document.querySelector('main .wrap').insertAdjacentHTML('afterbegin','<p>The page data did not load ('+esc(err.message)+'). Reload the page.</p>');show()});
+document.getElementById('ebu').addEventListener('click',()=>{const n=Object.keys(DR).length;if(confirm('Undo all '+n+' of your unsent changes on this computer? This cannot be undone.')){DR={};saveDR();pics('readwrite',s=>s.clear()).finally(()=>location.reload())}});
+const fi=Object.assign(document.createElement('input'),{type:'file',accept:'image/*'});
+document.addEventListener('click',e=>{const b=e.target.closest('.pen');if(b){fi.dataset.p=b.dataset.p;fi.dataset.l=b.dataset.l;fi.value='';fi.click()}});
+fi.addEventListener('change',async()=>{const f=fi.files[0],src=fi.dataset.p;if(!f)return;
+ const name=`episode1-${src.split('/').pop().replace(/\.\w+$/,'')}-${new Date().toISOString().slice(0,16).replace(/\D/g,'')}.${(/\.(\w+)$/.exec(f.name)?.[1]||'jpg').toLowerCase()}`;
+ Object.assign(document.createElement('a'),{href:URL.createObjectURL(f),download:name}).click();// the assistant takes this copy from the Downloads folder
+ try{await pics('readwrite',s=>s.put(f,src));DR[JSON.stringify(['picture',src])]={label:'New picture: '+fi.dataset.l,was:await hash(src),now:name};saveDR();showPic(src,f)}catch(err){alert('That picture could not be kept on this page ('+err.message+'). A copy is in your Downloads folder as '+name+'; give it to your assistant.')}});
+fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{render(applyDrafts(d));wrapPics();loadPics();show()}).catch(err=>{document.querySelector('main .wrap').insertAdjacentHTML('afterbegin','<p>The page data did not load ('+esc(err.message)+'). Reload the page.</p>');show()});
 show();
 }
 </script>
