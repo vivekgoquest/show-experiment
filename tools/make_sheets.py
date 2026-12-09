@@ -141,19 +141,23 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
                 for o in fr["on_screen"]:
                     if (o["who"], o["look"]) not in people: people.append((o["who"], o["look"]))
                     partial[o["who"]] = partial.get(o["who"], True) and bool(PART.search(o["position"] + " " + o["pose"]))
+            # 10 pictures at most: everyone's costume first, then props, then face close-ups by prominence (speaking, then nearest)
             for who, look in people:
                 if look not in REG["looks"] or not REG["looks"][look].get("job"): warn.append(f"{key} unknown look {look}"); continue
-                if partial[who]:
-                    add(REG["looks"][look]["job"], f"is {title(who)}'s costume for this scene, for the sleeves and hands: only {title(who)}'s hands, forearms and cuffs are in this shot, entering from the frame edge.")
-                    continue
-                fk = "MADHAVI_BATH" if look.startswith("madhavi-bath") else who.upper()
-                if fk in REG["faces"]: add(REG["faces"][fk], f"is {title(who)}'s face, close up: match this face exactly, its age, shape and features.")
-                else: warn.append(f"{key} no face for {who}")
-                add(REG["looks"][look]["job"], f"is {title(who)} in this scene's costume: {wear(look)}. Match the clothes, hair and build.")
+                add(REG["looks"][look]["job"], f"is {title(who)}'s costume for this scene, for the sleeves and hands: only {title(who)}'s hands, forearms and cuffs are in this shot, entering from the frame edge." if partial[who]
+                    else f"is {title(who)} in this scene's costume: {wear(look)}. Match the clothes, hair and build.")
             names = {p["prop"].lower() for fr in frames for p in fr["props"] if shown(p)}
             for k, rx in PROP_RE.items():
                 if any(re.search(rx, n) for n in names) and k in REG["props"]: add(REG["props"][k], f"is a prop in this shot ({k}): match that exact object.")
-
+            def prominence(w):
+                o = [x for fr in frames for x in fr["on_screen"] if x["who"] == w]
+                return (-sum(fr.get("speaker") == w for fr in frames), -sum(bool(re.search(r"\b(near|foreground|close)\b", x["position"], re.I)) for x in o))
+            for who, look in sorted(people, key=lambda p: prominence(p[0])):
+                if partial[who]: continue
+                fk = "MADHAVI_BATH" if look.startswith("madhavi-bath") else who.upper()
+                if fk not in REG["faces"]: warn.append(f"{key} no face for {who}"); continue
+                if len(medias) >= 10: warn.append(f"{key} no room for {title(who)}'s face close-up (costume picture kept)"); continue
+                add(REG["faces"][fk], f"is {title(who)}'s face, close up: match this face exactly, its age, shape and features.")
             fr_txt = []
             for j, fr in enumerate(frames):
                 on = " ".join(f"{title(o['who'])}: {positive(o['position'])} {positive(o['pose'])[:1].upper() + positive(o['pose'])[1:]}"
