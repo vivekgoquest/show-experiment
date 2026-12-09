@@ -162,10 +162,12 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
             if any(re.search(r"\b(hand|shoulder|torso|forefinger|wrist)\b", p["prop"] + " " + p["state"], re.I) for fr in frames for p in fr["props"] if shown(p)):
                 who_line += " Hands named under Props enter from the frame edge, hands and forearms only."
             ar, head = LAYOUT[N]
-            stencil = any(re.search(PROP_RE["nafees"], n) for n in names)
+            # the only lettering the script calls for: the chair stencil (01 CAM 01-02, 09) and the pencil note on the jamb (01 CAM 02)
+            letters = (["the chair's white stencil: Nafees Tailors, Aminabad"] if any(re.search(PROP_RE["nafees"], n) for n in names) else []) + \
+                      (["the pencil note on the jamb: Press the bell hard."] if any(n.startswith("pencil note") for n in names) else [])
             prompt = (head + (" All frames are one camera setup, one continuous take of a naturalistic family drama: the same camera position, lens, framing, room, light and props, the same people in the same places with the same faces and clothes; only what each frame's moment says changes." if N > 1 else " A naturalistic family drama.")
                       + " The furniture is exactly the furniture in the first reference image, one of each piece. A mirror reflects only what stands in front of it, in line with it. "
-                      + ("The only lettering is the chair's white stencil: Nafees Tailors, Aminabad." if stencil else "Clean photography from edge to edge.") + "\n\n"
+                      + (("The only lettering is " + " and ".join(letters)) if letters else "Clean photography from edge to edge.") + "\n\n"
                       + "REFERENCES. " + " ".join(refs) + "\n\n"
                       + f"INTENT. {positive(B.get('INTENT',''))}\n\nLOGIC. {logic(B.get('LOGIC',''))}\n\nROOM. {room}\n\n{look_line}\n\nSTATE IN. {state_in}\n\n"
                       + f"SHOT. [CAM {u['cam']}] {u['shot']}. {cam_text}\n\n" + "\n".join(fr_txt) + "\n\nWHO APPEARS. " + who_line)
