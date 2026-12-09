@@ -1,5 +1,7 @@
 # show-experiment: Episode 1 pre-production package
 
+**Start here, fresh session or new teammate:** `README.md` (this file), then `AGENTS.md`, then [notes/handoff.md](notes/handoff.md), then the work board [notes/status.md](notes/status.md). This repo is the source of truth.
+
 **What this is:** everything needed to see and continue the pre-production of Episode 1: casting, story world, look and feel, locations and props, and a storyboard drawn as a graphic novel. It is built only from the auteur script.
 
 **Open the page:** https://vivekgoquest.github.io/show-experiment/
