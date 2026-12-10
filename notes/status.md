@@ -19,6 +19,7 @@ Setups and frames are counted from the shot plans. All 9 scripts have checked pl
 **Totals:** 76 setups, 169 frames.
 
 ## Log
+- 10 Dec: Jimmy (via Codex) claimed the 16 approved Hindi casting portrait replacements.
 - 10 Dec: invited Jimmy's GitHub account as a write collaborator (for cloud/GitHub-App agents where outbound SSH is blocked), kept the shared SSH team key active for Nishant, and updated `AGENTS.md`, `JOIN_THE_TEAM.md`, `TEAM_GUIDE.md`, and `README.md` to support both GitHub-account/HTTPS and SSH (with port 443 fallback) plus Pillow image resizing.
 - 9 Dec: dashboard auto-refresh done (open pages pick up published changes within about 15 s, clashes flagged, drafts kept); see TEAM_GUIDE §3–§4.
 - 9 Dec: Vivek's agent claimed the dashboard auto-refresh (Nishant's request): pick up published changes every 15 s and on return to the tab; flag same-line clashes and keep drafts. Nishant: not starting his own version.
