@@ -11,7 +11,7 @@
 | **The dashboard** | The web page https://vivekgoquest.github.io/show-experiment/ with casting, story world, look and feel, locations and props, the storyboard and the screenplay | The team's single, shared "bible" for Episode 1 |
 | **The repo** | The online folder that holds everything behind the dashboard: every picture and every piece of text | A shared folder that remembers every version of every file |
 | **Your AI agent** | Claude Code, Codex or a similar assistant on your computer | Your assistant who does all the technical work |
-| **The team key** | The file `show_experiment_team` the founder sent you | The key that lets your agent save changes. Keep it private |
+| **Write access** | Either your own GitHub account (invited by the founder, works in cloud/web assistants) or the shared file `show_experiment_team` on a local computer | The key that lets your agent save changes. Keep the key file private |
 | **The work board** | A list of open jobs, `notes/status.md` | The team's to-do list, so two people never do the same job |
 
 **Every change is kept.** If something goes wrong, your agent can bring back any earlier version: "put back yesterday's photo of Madhavi".
@@ -102,5 +102,5 @@ You do not need to refresh. Publishing takes about a minute, and every open dash
 - **Pictures:** a clear photo or image file is enough. Your agent handles size and format.
 - **Two people editing at once** is fine. If you both changed the very same line, your agent shows you both versions and asks which to keep.
 - **Big changes** (a new character, a new scene, a different layout): ask the founder first.
-- **Keep the team key private.** Never post it anywhere or send it outside the team.
+- **If you use the shared team key file, keep it private.** Never post it anywhere or send it outside the team. (If your assistant connects via your own GitHub account, you do not need the key file.)
 - **Questions about the story, casting or look:** the founder decides. Your agent can suggest, but it brings recommendations, not decisions.

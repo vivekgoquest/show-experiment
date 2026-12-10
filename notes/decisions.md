@@ -4,6 +4,7 @@ The founder's decisions, newest first. Follow them. To propose a change, add a l
 
 | Date | Decision | Why |
 |---|---|---|
+| 10 Dec 2026 | Support both personal GitHub write collaborators and the shared team SSH write key | Cloud/sandboxed AI workspaces block outbound SSH ports 22 and 443; personal collaborator invites let connected GitHub apps save directly to `main` without breaking local SSH setups |
 | 9 Dec 2026 | The production page is the team's single, persistent dashboard. Its structure is locked; only components (a picture or a text detail) change. The characters never change | The team aligns on one stable page |
 | 9 Dec 2026 | One line of work only: `main`. No branches, no worktrees. The team are not coders; their agents do all git work and never ask them to | Nobody on the team should need to know git |
 | 9 Dec 2026 | One shared team write key; the founder sends its file to the team privately. Removing it in the repo's settings cuts everyone's write access at once | Fastest start; no per-person setup |

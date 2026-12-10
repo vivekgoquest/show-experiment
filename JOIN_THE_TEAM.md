@@ -8,21 +8,28 @@
   - It is the one place the whole team aligns to.
 - **The project folder behind it:** https://github.com/vivekgoquest/show-experiment
   - It holds every picture and every piece of text. It remembers every version, so anything can be undone.
-- Anyone can **look** at both links now. To **change** things, you need the team key (step 2).
+- Anyone can **look** at both links now. To **change** things, you need write access from Vivek (step 2).
 
-## 2. What you get separately from Vivek
-- One file called **`show_experiment_team`**: the team key. It lets your assistant save changes.
-- Save it in your **Downloads** folder.
-- **Keep it private:** don't post it anywhere or forward it outside the team.
+## 2. Getting write access from Vivek (two ways)
+Pick whichever fits the AI assistant you use:
+
+- **Option A — Your own GitHub account (recommended for web/cloud assistants like ChatGPT, Codex or Claude with the GitHub app):**
+  1. Send Vivek your GitHub username.
+  2. Accept his invite at https://github.com/vivekgoquest/show-experiment/invitations (one click).
+  3. Connect your GitHub account inside your AI assistant. You do not need any key file.
+- **Option B — The shared team key file (for a local assistant on your Mac/PC without a GitHub account):**
+  1. Vivek sends you one file called **`show_experiment_team`**.
+  2. Save it in your **Downloads** folder.
+  3. **Keep it private:** don't post it anywhere or forward it outside the team.
 
 ## 3. One-time setup (about 5 minutes)
-1. Open your AI assistant on your computer: Claude Code, Codex or similar.
+1. Open your AI assistant (Codex, Claude, ChatGPT with GitHub, or similar).
 2. Copy everything in the box below and paste it in as your first message.
 
 > I'm joining my team's Episode 1 project. I am not a developer and have never used git or GitHub, so please handle all the technical work yourself and talk to me in plain words.
 >
-> 1. The project is the GitHub repo https://github.com/vivekgoquest/show-experiment. Our team key file is in my Downloads folder, named `show_experiment_team`.
-> 2. Read `README.md`, `TEAM_GUIDE.md` and `AGENTS.md` in the repo, and follow `AGENTS.md` exactly, including the one-time setup with the key.
+> 1. The project is the GitHub repo https://github.com/vivekgoquest/show-experiment.
+> 2. Read `README.md`, `TEAM_GUIDE.md` and `AGENTS.md` in the repo, and follow `AGENTS.md` exactly. Use my connected GitHub account if it already has write access; otherwise use the team key file `show_experiment_team` in my Downloads folder (see `AGENTS.md` §0).
 > 3. Then, before doing any work, explain back to me in simple words:
 >    - what the dashboard is and what the repo is;
 >    - what I can change (pictures and text) and what stays fixed;

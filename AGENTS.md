@@ -10,8 +10,18 @@ Read this whole file before you change anything. It applies to every agent and e
 
 **There is one line of work: `main`. No branches, no worktrees, no forks, ever.** GitHub enforces part of this: it refuses new branches, deleting `main`, and rewriting its history.
 
-**First time on a machine** (once only):
-1. Your person has a file from the founder called `show_experiment_team`: the team's write key. Save it as `~/.ssh/show_experiment_team` and run `chmod 600 ~/.ssh/show_experiment_team`.
+**How to connect and save (two ways — pick what works in your environment):**
+
+Both ways save to the exact same `main` branch. Check **Way A** first whenever your workspace already has a connected GitHub app or GitHub login, or if SSH is blocked (common in cloud/web AI workspaces).
+
+**Way A — Connected GitHub account / GitHub App / HTTPS** *(no SSH key needed; works in cloud workspaces and behind firewalls)*:
+1. Check whether your person's GitHub account has write (`push`) access to `vivekgoquest/show-experiment` (via the connected GitHub app or `gh api repos/vivekgoquest/show-experiment --jq .permissions.push`).
+2. If access is **read-only**, do **not** loop retrying SSH. Tell your person in plain words to send their GitHub username to the founder for a write invite, accept it at https://github.com/vivekgoquest/show-experiment/invitations, and tell you once accepted.
+3. Once write access is active, clone and push over HTTPS (`https://github.com/vivekgoquest/show-experiment.git`), or save directly to **`main`** through the connected GitHub app / GitHub API. Do **not** ask for or retry the SSH key.
+4. **Always save directly to `main` — never create a branch or pull request** (GitHub refuses non-`main` branches by rule). Batch related files (for example, all 16 casting portraits plus a log line in `notes/status.md`) into **one commit** whenever possible so GitHub publishes once instead of queueing many builds.
+
+**Way B — Shared team SSH key (`show_experiment_team`)** *(one-time setup on a local Mac/Linux/Windows computer when your person does not use a GitHub account)*:
+1. Your person has a file from the founder called `show_experiment_team`: the team's write key. Look in `~/Downloads` for `show_experiment_team*` (browsers or WhatsApp may add `.txt` or `(1)`), strip any `\r` line endings if needed, save it as `~/.ssh/show_experiment_team`, and run `chmod 600 ~/.ssh/show_experiment_team`.
    - Never put this file in the repo, a message to anyone else, or any public place. The repo is public.
 2. Tell ssh to use it for this repo. Add to `~/.ssh/config`:
    ```
@@ -21,17 +31,29 @@ Read this whole file before you change anything. It applies to every agent and e
      IdentityFile ~/.ssh/show_experiment_team
      IdentitiesOnly yes
    ```
-3. Trust GitHub once, then clone: `ssh-keyscan github.com >> ~/.ssh/known_hosts`, then `git clone show-experiment:vivekgoquest/show-experiment.git`.
-4. Set a plain name so the history shows who saved what: `git config user.name "<your person's first name> (via <your agent's name>)"` and `git config user.email "team@show-experiment.invalid"`.
+3. Trust GitHub once and test: `ssh-keyscan github.com >> ~/.ssh/known_hosts`, then `ssh -T show-experiment`.
+   - **If port 22 times out or is blocked** (common on office or hotel Wi-Fi), switch the `Host show-experiment` block to GitHub's port-443 SSH endpoint:
+     ```
+     Host show-experiment
+       HostName ssh.github.com
+       Port 443
+       User git
+       IdentityFile ~/.ssh/show_experiment_team
+       IdentitiesOnly yes
+     ```
+     Then run `ssh-keyscan -p 443 ssh.github.com >> ~/.ssh/known_hosts` and retest `ssh -T show-experiment`.
+   - **If both port 22 and port 443 fail**, your workspace blocks outbound SSH completely — switch to **Way A** (connected GitHub account / HTTPS).
+4. Clone: `git clone show-experiment:vivekgoquest/show-experiment.git`.
+5. Set a plain name so the history shows who saved what: `git config user.name "<your person's first name> (via <your agent's name>)"` and `git config user.email "team@show-experiment.invalid"`.
 
 **Every working session:**
-1. **Start:** `git pull --rebase` on `main`.
-2. **Claim:** add your person's name and the date to a free task in `notes/status.md`. Commit and push that one line before any other work, so two people never do the same job.
+1. **Start:** `git pull --rebase` on `main` (or fetch the latest `main` via the connected GitHub app).
+2. **Claim:** for multi-step work (a scene, plates, or a feature), add your person's name and the date to a free task in `notes/status.md`, and commit and push that one line first so two people never do the same job. For a quick ready-to-save edit (such as dashboard edits or replacing casting photos you already have ready), you may add a one-line entry under `## Log` in `notes/status.md` in the **same commit** as the change.
 3. **Work in small steps.** After each finished step:
-   1. `python3 tools/page_lock.py check` must pass.
+   1. `python3 tools/page_lock.py check` must pass (if saving through a GitHub API without local git, still verify every rule in §7: `docs/index.html` untouched, exact file paths, real JPEG/PNG > 2 KB, locked JSON keys untouched).
    2. `git status`, and read `git diff --stat`: only the files you meant to change, nothing secret, nothing huge.
    3. Commit with a plain sentence saying what changed and why.
-   4. `git pull --rebase`, then `git push`.
+   4. `git pull --rebase`, then `git push` (or commit directly to `main` via the connected GitHub app).
 4. **If the push is refused because someone saved first:**
    1. `git pull --rebase`.
    2. Keep both people's changes. If two edits clash on the same line and you cannot tell which is right, stop and ask your person in plain words, showing both versions.
@@ -42,7 +64,7 @@ Read this whole file before you change anything. It applies to every agent and e
    2. Undo it with `git revert --no-edit <its id>`. This adds a new save; nothing is lost.
    3. Run the check, then push.
    4. Tell your person and the founder in plain words what was undone and why.
-7. **End:** after your push, the page republishes in about a minute. Open https://vivekgoquest.github.io/show-experiment/ and confirm your change shows. Then tell your person what changed, with the link.
+7. **End:** after your push, the page republishes in about a minute. Confirm the `Check and publish the production page` workflow succeeded and verify your change on https://vivekgoquest.github.io/show-experiment/ (in a browser, or by fetching the live page/file in headless workspaces). Then tell your person what changed, with the link.
 8. **If the page does not update** after two minutes:
    1. Reload without the cache.
    2. Run `gh run list --limit 3` if the GitHub tool is available, or read the repo's Actions page.
@@ -74,7 +96,8 @@ Your person will ask in plain words (see `TEAM_GUIDE.md` §3 for the kinds of re
 | **Undo** ("put back the previous photo") | §7, "Bring back an older version". For text, restore only that one field |
 | **Something fixed** (a new character, scene, frame, or the layout) | Do not do it. Tell your person it needs the founder's yes, and offer to write the founder a short note explaining the request |
 
-**Tools on their machine:** if `magick` (ImageMagick) or `python3` is missing, install it yourself (on a Mac: `brew install imagemagick`) and tell your person in one plain line what you installed and why.
+**Tools on their machine:** if `magick` (ImageMagick) is missing — for example in a cloud workspace where `brew` is unavailable — resize and centre-crop with Python Pillow instead:
+`python3 -c 'from PIL import Image, ImageOps; ImageOps.fit(Image.open("in.jpg").convert("RGB"), (524, 700), method=Image.Resampling.LANCZOS).save("out.jpg", "JPEG", quality=85)'` (swap `(524, 700)` for `(389, 520)` costumes, `(1400, 790)` locations, or `(900, 673)` props). On a local Mac, if you need `magick` (for `tools/caption.py` or `tools/crop.py`), install it yourself (`brew install imagemagick`) and tell your person in one plain line what you installed and why.
 
 ## 1. The one rule above the others
 **The auteur script in `script/` is the only source.** Where anything disagrees with the script (a plan, a room picture, a costume, an older storyboard), the script wins. On clothes the founder has ruled explicitly: the script beats the cast book.
