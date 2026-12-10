@@ -19,6 +19,7 @@ Setups and frames are counted from the shot plans. All 9 scripts have checked pl
 **Totals:** 76 setups, 169 frames.
 
 ## Log
+- 10 Dec: Jimmy (via Codex) claimed the 169-frame Episode 1 storyboard redraw with the approved Hindi cast and final Lucknow locations.
 - 10 Dec: Jimmy (via Codex) updated all 11 dashboard location cards from the final Lucknow location references for Scenes 1–8. Paired cards share the supplied room view when the cast and crew have one reference.
 - 10 Dec: Jimmy (via Codex) replaced all 16 casting portraits with the approved Hindi portraits from the cast book.
 - 10 Dec: invited Jimmy's GitHub account as a write collaborator (for cloud/GitHub-App agents where outbound SSH is blocked), kept the shared SSH team key active for Nishant, and updated `AGENTS.md`, `JOIN_THE_TEAM.md`, `TEAM_GUIDE.md`, and `README.md` to support both GitHub-account/HTTPS and SSH (with port 443 fallback) plus Pillow image resizing.
