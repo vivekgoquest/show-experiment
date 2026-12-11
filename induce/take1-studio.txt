@@ -1,7 +1,7 @@
 TAKE 1 (b): clip 11, Induce Studio, Seedance 2.5, 16:9, 25 s, 720p, sound on. The button reads 200 credits (8 a second).
 Spoken: Rashmi 29 words, Vimla 8 words = 37 words in 25 s (1.5 a second; the guide's budget is about 2).
-Spoken lines, by line id and speaker (the same ids as hindi-scene4.md):
-  r1-04:L26:1 Rashmi = pieces 1 and 2 | r1-04:L27:1 Vimla = pieces 3 and 4 | r1-04:L28:1 Rashmi = pieces 5 to 8
+Spoken lines, by line id and speaker (the same ids as hindi-scene4.md), each one unbroken piece:
+  r1-04:L26:1 Rashmi = piece 1 | r1-04:L27:1 Vimla = piece 2 | r1-04:L28:1 Rashmi = piece 3
 Pictures: the 9 copies that tools/take-pictures.sh makes. Upload them one at a time, in this order, before pasting:
   vimla-face, vimla-full, gopal-face, gopal-full, avinash-face, avinash-full, rashmi-face, rashmi-full,
   chowk-dining-room (room fix 3: the fish taken out of the dish)
@@ -11,45 +11,40 @@ Tags: the 5 lines under [REFERENCES] start with Induce's own picture tags (@ and
   opens no list), then "@" and the name, and click the match. Never press Enter. 9 clicks in all.
   A tag attaches its picture, and deleting the tag does not detach it: the bottom strip must end with
   exactly the 9 pictures above, in that order, and nothing else.
-Cameras: the contract's own CAM 17 and CAM 18 (script/r1-04.txt). Rashmi's first line is on screen,
-  as the contract has it: CAM 17 sees her hand and the ladle from beside her right elbow at the window corner.
-  Lens changed to fit the room: CAM 17 is 35 mm, because a 65 mm lens has no room to back off against the
-  window wall. CAM 18 keeps its 50 mm, set a step back from the near-right corner of the table.
+Cameras: the contract's own CAM 17 and CAM 18 (script/r1-04.txt), each written as its shot size and what it
+  must show, with no lenses or camera positions (Induce's guide). Rashmi's first line is on screen, as the
+  contract has it: CAM 17 shows her face while she speaks. CAM 18 keeps both women's faces and Vimla's small
+  bowl in view for the pour.
 Paste ONLY the text below the dashed line. Do not paste these notes.
 ----------------------------------------------------------------------
 
 [INTENT]
-Create a naturalistic present-day Hindi family drama scene at lunch in a green upstairs dining room in Chowk, Lucknow, where Rashmi offers her mother-in-law Vimla the best piece of fish, Vimla refuses it and asks only for gravy, and Rashmi grumbles while her father-in-law Gopal and husband Avinash eat.
+Create a naturalistic present-day Hindi family drama scene at lunch in the Chowk dining room in Lucknow, while Rashmi's father-in-law Gopal and her husband Avinash eat: Rashmi offers her mother-in-law Vimla the best piece of fish; Vimla turns it down and asks only for a little gravy; Rashmi pours only the gravy, keeps the fish in the ladle, and grumbles that it is always this way. Format: 16:9, about 25 s, Hindi, for a streaming drama series.
 
 [REFERENCES]
-@vimla-face @vimla-full as Vimla, her face, and her full length in the clothes she wears here
-@gopal-face @gopal-full as Gopal, his face, and his full length in the clothes he wears here
-@avinash-face @avinash-full as Avinash, his face, and his full length in the clothes he wears here
-@rashmi-face @rashmi-full as Rashmi, her face, and her full length in the clothes she wears here
-@chowk-dining-room as the dining room, its walls, window, shutters, furniture and daylight
+@vimla-face @vimla-full as Vimla, 73, her face, and her full length in the clothes she wears here: full-figured, grey hair, thin metal-rim glasses, a small dark maroon bindi; quietly defiant, she protests with a pushed-away bowl, not a speech, and her few words close the subject
+@gopal-face @gopal-full as Gopal, 78, his face, and his full length in the clothes he wears here: slim, thin white hair combed back, a white moustache, thin gold oval wire glasses; a man of few words who sees clearly, expects little, and stands by his wife without fuss
+@avinash-face @avinash-full as Avinash, 48, his face, and his full length in the clothes he wears here: heavy-set, a thick black moustache, wavy hair greying at the temples, dark square glasses; practical and protective, he wants lunch to pass without trouble
+@rashmi-face @rashmi-full as Rashmi, 42, her face, and her full length in the clothes she wears here: dark hair centre-parted into a low bun, a small red bindi, gold studs; hardworking and keeps score of it, helpful on the surface, pointed underneath, and stung when her care is refused
+@chowk-dining-room as the dining room, its walls, window, shutters, furniture, the table as laid, and its daylight
 
 [LOGIC]
-Keep every camera on the armchair side of the line from the window to Gopal's place. Keep Vimla seated in the cushioned armchair, Gopal at the near place so the two share the near corner, and Avinash on the sideboard side across from Vimla. Keep Rashmi standing at the serving corner, the window-side corner of the table beside Vimla's armchair, with the open green-shuttered window behind her and her own chair at the window place pushed in and empty. Keep Rashmi left of Vimla in every shot. Start the table exactly as laid in the dining room picture, with only the curry ladle in the curry pot under Rashmi's right hand and the fish in the curry added. Keep the same ladle and the same piece of fish from offer to refusal, the fish in the ladle in Rashmi's right hand to the end. Keep every shot inside this dining room. No subtitles appear on screen.
+Keep Rashmi left of Vimla in every shot, with both shots on the serving side of the table. Vimla sits in the cushioned armchair, Gopal at the near place beside her, and Avinash across from her on the sideboard side. Rashmi stands at the window-side corner of the table beside Vimla's armchair, close enough to reach over Vimla's plate, her own chair at the window place pushed in and empty. As at any Indian family lunch, everyone serves and eats with the right hand. The same ladle holds the same piece of fish from the offer to the end, and the shallow serving dish stays empty and untouched throughout. The spoken lines are fixed word for word; the silent beats can give to fit about 25 s. Take only faces, figures and clothes from the people's pictures; the room comes from the dining room picture alone. Keep every shot inside this dining room. No subtitles appear on screen.
 
 [AESTHETIC]
-Medium: Naturalistic live-action family drama, 35mm film photography, soft natural grain
-Palette: green paint, blue cotton, red gravy, dark wood, polished steel
-Lighting: Soft afternoon daylight through the open window, the room's only light, the louvres throwing thin stripes on the sill and the window frame
-Location: Small upstairs dining room in an old house in Chowk, Lucknow, with sage-green painted walls and a red oxide floor; one wide barred window in the far wall, its two green louvred shutters folded open at either side, looking onto the upper storey of the old house across the lane; a small dark wooden table set for four, cane-backed chairs at the window place, at the near place and on the sideboard side, a cushioned wooden armchair on the other side; a dark wooden sideboard with steel canisters and a glass-fronted wall cabinet on the side wall, an open doorway to the next room on the near side of the sideboard
-Set Dressing: Steel plates of plain white rice with small empty steel katoris inside their rims, on woven mats at all four places; three steel tumblers of water placed as in the dining room picture, one beside the window-side corner of Vimla's mat; a wide steel pot of fish curry in the middle of the table on a round woven trivet, every piece of fish lying in the curry, the curry ladle resting in the pot; a smaller steel bowl of green vegetables beside the curry pot; a clean, empty, shallow steel serving dish with a short flat handle just in front of the curry pot, between Gopal's plate and Vimla's, its handle toward Vimla's plate; Vimla's two small empty katoris inside the rim of her plate on the side nearer the curry pot, her rice on her own side; Rashmi's own plate of rice untouched at the window place
+Look: Naturalistic present-day family drama in soft, even daylight from the open window, the room's only light, with green paint, blue cotton and golden gravy. No music.
+Location: The Chowk dining room, exactly as in the dining room picture: a small upstairs room in an old house in Chowk, Lucknow, with green walls, a barred window with its green shutters folded open, a dark wooden table set for four, cane chairs and one cushioned armchair.
+Set Dressing: The table laid exactly as in the dining room picture, with only the curry ladle and the fish added; a wide steel pot of golden fish curry in the middle of the table, every piece of fish lying in the curry and the curry ladle resting in the pot beside Rashmi; Vimla's steel plate of plain white rice with two small empty steel bowls inside its rim, on the side nearer the curry pot; a clean, empty, shallow steel serving dish with a short flat handle just in front of the curry pot, between Gopal's plate and Vimla's, its handle toward Vimla's plate; Rashmi's own plate of rice untouched at the window place
 Wardrobe: Vimla in a blue sari and glasses, the sari indigo cotton with a teal border, worn with a blue blouse; Gopal in a pale rose shirt and wire glasses, the shirt short-sleeved, with white trousers; Avinash in a small-print kurta and square glasses, the kurta cream, with white pyjamas; Rashmi in a cream print sari and a brick-red blouse, the sari edged in rust red
-Audio: Serving ladle, ordinary eating, softened street noise from the lane below
+Audio: The one sound that matters is the brief scrape of Vimla's small steel bowl on her steel plate as she nudges it
+Pronunciation: In Vimla's line, bahu ends on a long "oo" (ba-hoo), never a short "u"; zara begins with a "z" sound, never a "j"
 
 [OPENING]
-Medium detail, 35 mm, table-height oblique on Rashmi's ladle and Vimla's place, Gopal and Avinash visible in depth, from the window corner beside Rashmi's right elbow. Vimla's plain rice and two empty katoris sit in the foreground at frame-left, her right hand resting beside the plate. From frame-left, Rashmi's right hand holds the ladle handle in the curry pot at centre. Across the table Gopal sits left of centre and Avinash at frame-right, heads bowed over their rice.
+Medium shot of the serving corner at lunch: Rashmi stands at the corner of the table beside Vimla's armchair, her face clear, her hand on the curry ladle resting in the pot of golden fish curry; Vimla sits before her plain white rice and two small empty steel bowls; Gopal and Avinash are at their places, eating.
 
 [EXECUTION]
-[CAM 17] Medium detail, 35 mm, table-height oblique on Rashmi's ladle and Vimla's place, Gopal and Avinash visible in depth, from the window corner beside Rashmi's right elbow -> [ACT] Rashmi lifts one piece of fish out of the curry in the ladle with her right hand -> <ladle clinks on the steel rim of the pot> -> [ACT] Rashmi brings the ladle level over Vimla's plate in her right hand, the fish in it, passing above the bowl of green vegetables -> [ACT] Vimla nudges one empty katori a little along the inner rim of her plate with one finger of her right hand while Gopal and Avinash keep eating -> <steel katori scrapes briefly on her steel plate> -> [ACT] Vimla rests her right hand back beside her plate
-[CAM 17] -> [ACT] Rashmi holds the ladle steady and level over Vimla's plate in her right hand, the fish in it -> Rashmi says in Hindi (coaxing) {अम्मा, बीच का टुकड़ा है।} -> [ACT] Vimla's right hand stays resting beside her plate while Gopal and Avinash keep eating
-[CAM 17] -> [ACT] Rashmi lowers the ladle a little closer to Vimla's plate in her right hand, keeping it level with the fish still in it -> Rashmi says in Hindi {इसमें काँटा भी कम है।} -> [ACT] Avinash glances at the fish and goes back to his rice
-[CAM 18] Medium two-shot, 50 mm, table-height across the serving side, set a step back from the near-right corner of the table, looking up to Rashmi standing at the serving corner left of centre with the open window behind her, Vimla in profile in the cushioned armchair at frame-right foreground -> [ACT] Vimla raises her right hand a little beside her plate and turns her palm down, looking up at Rashmi while the ladle stays suspended above her place -> Vimla says in Hindi (quiet, firm) {रहने दे, बहू।} -> [ACT] Rashmi keeps the ladle still over Vimla's plate in her right hand
-[CAM 18] -> Vimla says in Hindi {मुझे ज़रा-सी तरी दे दे।} -> [ACT] Vimla lowers her right hand to the table beside her plate -> [ACT] Rashmi moves the ladle in her right hand over the katori Vimla nudged and tilts it so a little gravy runs in, the fish staying in the ladle
-[CAM 18] -> [ACT] Rashmi levels the ladle over Vimla's plate in her right hand, the fish still in it, and looks from the katori to Vimla -> Rashmi says in Hindi (grumbling) {हर बार यही।} -> [ACT] Vimla bows her head back over her rice
-[CAM 18] -> Rashmi says in Hindi {मछली वाले से टुकड़े भी} -> [ACT] Rashmi shakes her head once, the ladle steady in her right hand
-[CAM 18] -> Rashmi says in Hindi {मैं आपके हिसाब से कटवाऊँ,} -> [ACT] Vimla's right hand rests still beside her plate
-[CAM 18] -> Rashmi says in Hindi {फिर सबके हिस्से में बाँटती फिरूँ।} -> [ACT] Rashmi draws the ladle back from Vimla's plate in her right hand, the fish still in it, her arm still moving as Vimla sits still over her rice
+[CAM 17] Medium shot of the offer: Rashmi's face clear while she offers the fish and speaks, the ladle, the fish and Vimla's plate with its small bowls clearly seen, Gopal and Avinash at their places, eating -> [ACT] (easy, lunch under way) Rashmi lifts the choice piece of fish out of the curry in the ladle and holds it over Vimla's plate, pleased with the piece she has kept for her -> [ACT] Without looking up, her mind already made up, Vimla nudges one of her small empty bowls along the rim of her plate -> <the small steel bowl scrapes briefly on her steel plate>
+[CAM 17] -> [ACT] (warm, coaxing) Rashmi leans in with the ladle, sure this piece will win her mother-in-law over -> Rashmi says in Hindi (coaxing, to Vimla) {अम्मा, बीच का टुकड़ा है। इसमें काँटा भी कम है।}
+[CAM 18] Medium two-shot of the two women: Rashmi's and Vimla's faces both clear, with Vimla's plate and the small bowl she nudged in view under the ladle -> [ACT] (slow, quiet) Vimla looks up at Rashmi and turns her palm down over her plate, quietly firm that she will not take the fish -> Vimla says in Hindi (quiet, firm, to Rashmi) {रहने दे, बहू। मुझे ज़रा-सी तरी दे दे।}
+[CAM 18] -> [ACT] (slow, the payoff) Rashmi, tight-lipped, tips the ladle over the small bowl Vimla nudged, just enough for a thin trickle of golden gravy to run in, the fish staying back in the ladle; Vimla does not look at the fish
+[CAM 18] -> [ACT] (quick, grumbling) Rashmi looks from the small bowl to Vimla, the fish still in the ladle, stung that her care has been turned down again -> Rashmi says in Hindi (grumbling, to Vimla) {हर बार यही। मछली वाले से टुकड़े भी मैं आपके हिसाब से कटवाऊँ, फिर सबके हिस्से में बाँटती फिरूँ।} -> [ACT] (a beat) Rashmi draws the ladle back from Vimla's plate, the fish still in it, while Vimla, unmoved, turns back to her rice
