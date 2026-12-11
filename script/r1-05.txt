@@ -27,27 +27,27 @@ Medium close, 58 mm, pot in foreground. The nearly empty serving pot is within V
 
 [EXECUTION]
 [CAM 26] Medium close, 58 mm, pot in foreground -> [PROP] Vinay receives the pot with both hands and tilts it so the last spoonful of dal collects at the edge. He sets the pot level.
-[CAM 26] -> [DIAL] VINAY: "Arey, hotel mein achhi cheez kha aao toh hafte bhar uska naam sunoon main. Ghar mein degchi khaali, aur banaanewali ko ek shabd nahin?"
-[CAM 26] -> [DIAL] MAANSI: "Main kab se yahi keh rahi hoon, Chacha." -> [AUDIO] spoon catches the rim.
-[CAM 27] Medium wide, 40 mm, bench and kitchen doorway -> [ACT] Kabir follows the spoon with his eyes. -> [DIAL] KABIR: "Maa, daal achhi thi. Ab Chacha se kaho woh aakhri chammach chhod dein."
-[CAM 27] -> [ACT] Savitri directs Nikhil to the clock. -> [DIAL] SAVITRI: "Tum log utho toh hum donon bhi khaayen. Nikhil, ghadi dekh. Chaar baje Varsha ke gharwale aa jaayenge."
-[CAM 27] -> [ACT] Nikhil looks toward the clock. -> [DIAL] NIKHIL: "Arey, do baj gaye!"
-[CAM 28] Medium two-shot, 50 mm, Madhavi with Vinay -> [ACT] Vinay begins to rise. -> [DIAL] VINAY: "Chalo bhai. Dahi rehne do, baad mein kha lenge."
-[CAM 28] -> [ACT] Madhavi offers the yoghurt bowl. -> [DIAL] MADHAVI: "Do chammach dahi mein kitni der lagegi? Jama hua achha hai aaj."
-[CAM 28] -> [DIAL] VINAY: "Aapke do chammach jaanta hoon, Bhabhi. Katori rakhiye, lautkar khaoonga."
-[CAM 29] Wide, 32 mm, fixed from the courtyard side -> [ACT] Reena stretches one shoulder. -> [DIAL] REENA: "Main bhi das minute aankh laga loon. Ladke ki bua jamhaai leti mili toh bhateeje ka kya raub reh jaayega?"
+[CAM 26] -> [DIAL] VINAY: "अरे, होटल में अच्छी चीज़ खा आओ तो हफ़्ते भर उसका नाम सुनूँ मैं। घर में देगची ख़ाली, और बनानेवाली को एक शब्द नहीं?"
+[CAM 26] -> [DIAL] MAANSI: "मैं कब से यही कह रही हूँ, चाचा।" -> [AUDIO] spoon catches the rim.
+[CAM 27] Medium wide, 40 mm, bench and kitchen doorway -> [ACT] Kabir follows the spoon with his eyes. -> [DIAL] KABIR: "माँ, दाल अच्छी थी। अब चाचा से कहो वो आख़िरी चम्मच छोड़ दें।"
+[CAM 27] -> [ACT] Savitri directs Nikhil to the clock. -> [DIAL] SAVITRI: "तुम लोग उठो तो हम दोनों भी खाएँ। निखिल, घड़ी देख। चार बजे वर्षा के घरवाले आ जाएँगे।"
+[CAM 27] -> [ACT] Nikhil looks toward the clock. -> [DIAL] NIKHIL: "अरे, दो बज गए!"
+[CAM 28] Medium two-shot, 50 mm, Madhavi with Vinay -> [ACT] Vinay begins to rise. -> [DIAL] VINAY: "चलो भाई। दही रहने दो, बाद में खा लेंगे।"
+[CAM 28] -> [ACT] Madhavi offers the yoghurt bowl. -> [DIAL] MADHAVI: "दो चम्मच दही में कितनी देर लगेगी? जमा हुआ अच्छा है आज।"
+[CAM 28] -> [DIAL] VINAY: "आपके दो चम्मच जानता हूँ, भाभी। कटोरी रखिए, लौटकर खाऊँगा।"
+[CAM 29] Wide, 32 mm, fixed from the courtyard side -> [ACT] Reena stretches one shoulder. -> [DIAL] REENA: "मैं भी दस मिनट आँख लगा लूँ। लड़के की बुआ जम्हाई लेती मिली तो भतीजे का क्या रौब रह जाएगा?"
 [CAM 29] -> [ACT] The diners push their chairs back. Nikhil carries his glass away; Reena and the others who have finished leave the table, while Maansi remains nearby. Madhavi gathers the loose rice from the daybed and wipes the seating area with a damp cloth. -> [AUDIO] wooden chairs scrape.
-[CAM 30] Medium, 50 mm, down the partly cleared table -> [ACT] Savitri counts the preparations on her fingers. -> [DIAL] SAVITRI: "Bahu, baithak mein dhuli chaadar bichhwa dena. Aur khasta kachauriyaan abhi se talkar mat rakh dena. Aate-aate naram pad jaayengi."
-[CAM 30] -> [DIAL] MADHAVI: "Bharaavan taiyaar hai, Amma. Nikhil se keh rakha hai. Ye log phone karenge toh main kadhaai chadha doongi."
+[CAM 30] Medium, 50 mm, down the partly cleared table -> [ACT] Savitri counts the preparations on her fingers. -> [DIAL] SAVITRI: "बहू, बैठक में धुली चादर बिछवा देना। और ख़स्ता कचौरियाँ अभी से तलकर मत रख देना। आते-आते नरम पड़ जाएँगी।"
+[CAM 30] -> [DIAL] MADHAVI: "भरावन तैयार है, अम्मा। निखिल से कह रखा है। ये लोग फ़ोन करेंगे तो मैं कढ़ाई चढ़ा दूँगी।"
 [CAM 31] Close two-shot, 65 mm, hands foreground then faces -> [ACT] Vinay returns to the table and takes the damp cloth from Madhavi’s hand with his right hand. -> [STATE OUT] Damp cloth in Vinay’s right hand.
-[CAM 31] -> [DIAL] VINAY: "Aap baithiye, main donon thaaliyaan laga deta hoon."
-[CAM 31] -> [DIAL] SAVITRI (O.S.): "Arey Vinay, idhar aa. Saare hafte daudta hai. Itwaar ko bhi tujhe meri rasoi mein khatna hai?"
-[CAM 32] Medium, 50 mm, Vinay flanked by the wiped seat and Madhavi -> [ACT] Vinay gestures across the short gap to the table. -> [DIAL] VINAY: "Do thaaliyaan hain, Mausi. Dilli tak thode hi le jaani hain."
-[CAM 32] -> [ACT] Madhavi holds out her left hand for the cloth. -> [DIAL] MADHAVI: "Laaiye. Aapki baithne ki jagah bhi toh maine hi ponchhi hai. Thodi der us par baith bhi jaaiye." -> [ACT] Vinay returns the cloth to her left hand; she places it on the cleared counter.
-[CAM 33] Medium three-shot, 50 mm, across Maansi towards Vinay and Savitri -> [ACT] Maansi looks from Vinay to the fish. -> [DIAL] MAANSI: "Chacha, aapne machhli ka ek tukda bhi nahin liya. Pasand nahin hai?"
-[CAM 33] -> [DIAL] SAVITRI: "Pehle isi ke liye alag se mangaani padti thi. Ab machhli, gosht, anda, sab chhod rakha hai."
-[CAM 33] -> [ACT] Vinay answers Maansi directly, without displaying any rash. -> [DIAL] VINAY: "Deh par daane nikal aate the. Do-teen baar hua. Phir man hi uth gaya."
+[CAM 31] -> [DIAL] VINAY: "आप बैठिए, मैं दोनों थालियाँ लगा देता हूँ।"
+[CAM 31] -> [DIAL] SAVITRI (O.S.): "अरे विनय, इधर आ। सारे हफ़्ते दौड़ता है। इतवार को भी तुझे मेरी रसोई में खटना है?"
+[CAM 32] Medium, 50 mm, Vinay flanked by the wiped seat and Madhavi -> [ACT] Vinay gestures across the short gap to the table. -> [DIAL] VINAY: "दो थालियाँ हैं, मौसी। दिल्ली तक थोड़े ही ले जानी हैं।"
+[CAM 32] -> [ACT] Madhavi holds out her left hand for the cloth. -> [DIAL] MADHAVI: "लाइए। आपकी बैठने की जगह भी तो मैंने ही पोंछी है। थोड़ी देर उस पर बैठ भी जाइए।" -> [ACT] Vinay returns the cloth to her left hand; she places it on the cleared counter.
+[CAM 33] Medium three-shot, 50 mm, across Maansi towards Vinay and Savitri -> [ACT] Maansi looks from Vinay to the fish. -> [DIAL] MAANSI: "चाचा, आपने मछली का एक टुकड़ा भी नहीं लिया। पसंद नहीं है?"
+[CAM 33] -> [DIAL] SAVITRI: "पहले इसी के लिए अलग से मँगानी पड़ती थी। अब मछली, गोश्त, अंडा, सब छोड़ रखा है।"
+[CAM 33] -> [ACT] Vinay answers Maansi directly, without displaying any rash. -> [DIAL] VINAY: "देह पर दाने निकल आते थे। दो-तीन बार हुआ। फिर मन ही उठ गया।"
 [CAM 34] High medium detail, 60 mm, down at the women’s places with Madhavi’s torso and hands visible -> [ACT] Madhavi sets out two plates, uses the separate ladle to serve Savitri’s dal, returns that ladle to its own bowl and sits. -> [AUDIO] Two steel plates settle.
 [CAM 34] -> [ACT] Madhavi mixes her own rice and dal with her right fingertips and gathers her first mouthful, lifting it toward her lips.
-[CAM 35] Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth -> [ACT] Savitri watches the first mouthful. -> [DIAL] SAVITRI: "Bahu, ek baat bataana. Machhli talne ke baad nahaai thi tum?"
+[CAM 35] Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth -> [ACT] Savitri watches the first mouthful. -> [DIAL] SAVITRI: "बहू, एक बात बताना। मछली तलने के बाद नहाई थी तुम?"
 [CAM 35] -> [ACT] Madhavi’s right fingers stop short of her lips; Vinay’s right hand comes to rest on the chair back. -> [STATE OUT] Madhavi seated, right fingertips holding first mouthful below lips, left hand beside plate; Vinay standing, right hand on chair back; Savitri faces Madhavi; no food enters Madhavi’s mouth. -> [AUDIO] The table goes quiet.

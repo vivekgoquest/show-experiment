@@ -21,45 +21,45 @@ Medium, 50 mm, mirror angle with open door reflected. Madhavi faces the mirror w
 
 [EXECUTION]
 [CAM 44] Medium, 50 mm, mirror angle with open door reflected -> [ACT] Madhavi places a black bindi without her glasses. -> [ACT] Vinay appears in the reflection, stops with both hands on the tray and taps the open door with his elbow. -> [AUDIO] Elbow taps wood.
-[CAM 44] -> [DIAL] MADHAVI: "Darwaaza khula hai, Vinay. Ye kya utha laaye?"
+[CAM 44] -> [DIAL] MADHAVI: "दरवाज़ा खुला है, विनय। ये क्या उठा लाए?"
 [CAM 45] Insert, 60 mm, side view at sewing-machine height -> [PROP] Vinay lowers the tray with both hands onto the sewing-machine cover; milk glass, bowl of flattened rice and sliced banana remain upright on the tray.
-[CAM 45] -> [DIAL] MADHAVI (O.S.): "Ye toh Meethi ke liye kele rakhe the maine." -> [AUDIO] tray meets the wooden cover.
-[CAM 46] Medium two-shot, 50 mm, sewing machine between the two -> [ACT] Vinay looks at the banana and back to Madhavi. -> [DIAL] VINAY: "Chhe rakhe the. Ek uski maa kha legi toh usse main nipat loonga."
-[CAM 46] -> [DIAL] MADHAVI: "Kachauriyaan taloongi abhi. Wahin kuchh kha leti."
-[CAM 47] Medium close, 65 mm, held on Madhavi over Vinay's shoulder -> [ACT] Vinay speaks from just off Madhavi’s eyeline; she looks toward the tray. -> [DIAL] VINAY (O.S.): "Wahaan aap kehti, pehle mehmaan kha lein. Phir kehti, tel ki mehak mein bhookh mar gayi. Koi daleel chhoot gayi ho toh woh bhi sun loon?"
+[CAM 45] -> [DIAL] MADHAVI (O.S.): "ये तो मीठी के लिए केले रखे थे मैंने।" -> [AUDIO] tray meets the wooden cover.
+[CAM 46] Medium two-shot, 50 mm, sewing machine between the two -> [ACT] Vinay looks at the banana and back to Madhavi. -> [DIAL] VINAY: "छह रखे थे। एक उसकी माँ खा लेगी तो उससे मैं निपट लूँगा।"
+[CAM 46] -> [DIAL] MADHAVI: "कचौरियाँ तलूँगी अभी। वहीं कुछ खा लेती।"
+[CAM 47] Medium close, 65 mm, held on Madhavi over Vinay's shoulder -> [ACT] Vinay speaks from just off Madhavi’s eyeline; she looks toward the tray. -> [DIAL] VINAY (O.S.): "वहाँ आप कहती, पहले मेहमान खा लें। फिर कहती, तेल की महक में भूख मर गई। कोई दलील छूट गई हो तो वो भी सुन लूँ?"
 [CAM 47] -> [ACT] Madhavi laughs and picks up one slice of banana with her right hand. -> [ACT] Vinay turns his gaze aside; Madhavi eats the slice.
-[CAM 48] Medium close, 65 mm, slightly off Vinay's eyeline -> [ACT] Vinay looks at the slice she has just eaten. -> [DIAL] VINAY: "Bhabhi, aaj thaali uthaakar jab aap gayin… Amma ko dobaara paroste waqt apne liye bhi toh rakh sakti thi. Das saal aur aise hi nikaal dengi?"
-[CAM 48] -> [DIAL] MADHAVI (O.S.): "Das saal? Aaj chaar baje tak ka toh soch nahin paa rahi hoon main."
+[CAM 48] Medium close, 65 mm, slightly off Vinay's eyeline -> [ACT] Vinay looks at the slice she has just eaten. -> [DIAL] VINAY: "भाभी, आज थाली उठाकर जब आप गईं… अम्मा को दोबारा परोसते वक़्त अपने लिए भी तो रख सकती थी। दस साल और ऐसे ही निकाल देंगी?"
+[CAM 48] -> [DIAL] MADHAVI (O.S.): "दस साल? आज चार बजे तक का तो सोच नहीं पा रही हूँ मैं।"
 [CAM 49] Medium, 55 mm, straight across the tray on Madhavi -> [ACT] Vinay smiles back; Madhavi nudges the remaining slices to one side with her right fingertips.
-[CAM 49] -> [ACT] Madhavi lets the banana pieces lie. -> [DIAL] MADHAVI: "Aapse kya chhipaana, Vinay. Aaj subah se sab poochh rahe hain, kitne log aayenge, kya banaaogi, kaun kahaan baithega. Kisi ne ye nahin poochha ki apne bete ka rishta tay hote waqt main kahaan baithoongi."
-[CAM 50] Medium two-shot, 50 mm, level with the dressing table -> [ACT] Vinay leans towards the dressing table. -> [DIAL] VINAY: "Aap chaahti hain main Amma se kahoon?"
-[CAM 50] -> [DIAL] MADHAVI: "Kehne se kursi toh mil jaayegi. Baat woh nahin hai."
+[CAM 49] -> [ACT] Madhavi lets the banana pieces lie. -> [DIAL] MADHAVI: "आपसे क्या छिपाना, विनय। आज सुबह से सब पूछ रहे हैं, कितने लोग आएँगे, क्या बनाओगी, कौन कहाँ बैठेगा। किसी ने ये नहीं पूछा कि अपने बेटे का रिश्ता तय होते वक़्त मैं कहाँ बैठूँगी।"
+[CAM 50] Medium two-shot, 50 mm, level with the dressing table -> [ACT] Vinay leans towards the dressing table. -> [DIAL] VINAY: "आप चाहती हैं मैं अम्मा से कहूँ?"
+[CAM 50] -> [DIAL] MADHAVI: "कहने से कुर्सी तो मिल जाएगी। बात वो नहीं है।"
 [CAM 50] -> [PROP] Madhavi closes the bindi packet, opens the drawer, places the packet inside and closes the drawer.
-[CAM 51] Close, 85 mm, fixed on Madhavi's face -> [ACT] Madhavi looks at the drawer she just closed. -> [DIAL] MADHAVI: "Kabhi-kabhi lagta hai, main kal yahaan na hoon toh bas ek din poochhenge ki chaabi kahaan rakhi thi. Phir mil jaayegi."
-[CAM 51] -> [DIAL] VINAY (O.S.): "Mujhe bhi aap unhin logon mein ginti hain?"
+[CAM 51] Close, 85 mm, fixed on Madhavi's face -> [ACT] Madhavi looks at the drawer she just closed. -> [DIAL] MADHAVI: "कभी-कभी लगता है, मैं कल यहाँ न हूँ तो बस एक दिन पूछेंगे कि चाबी कहाँ रखी थी। फिर मिल जाएगी।"
+[CAM 51] -> [DIAL] VINAY (O.S.): "मुझे भी आप उन्हीं लोगों में गिनती हैं?"
 [CAM 52] Medium two-shot, 55 mm, her profile and his hands -> [ACT] Madhavi turns to look at Vinay. He meets her eyes briefly, does not repeat the question, and pushes the tray a little further onto the sewing-machine cover.
-[CAM 52] -> [ACT] She turns slightly towards the cupboard. -> [DIAL] MADHAVI: "Shekhar hote toh aaj mere paas baithte. Kehte, “Ladke ki maa ho, zara dhang ki saari toh nikaalo.” Peechhe pad jaate jab tak badal na loon. Ab almaari kholti hoon toh haath apne aap safed par jaata hai."
-[CAM 53] Medium close, 65 mm, two faces on one plane -> [ACT] Vinay catches her eye over the tray. -> [DIAL] VINAY: "Aapki woh jaamuni saari yaad hai? Meethi ko god mein liye thi. Tasveer mein uska poora munh usi ke pallu se ponchha tha."
-[CAM 53] -> [DIAL] MADHAVI: "Aapko saari yaad reh gayi? Mujhe toh bas ye yaad hai ki halwe ka daag kabhi nikla nahin uska."
+[CAM 52] -> [ACT] She turns slightly towards the cupboard. -> [DIAL] MADHAVI: "शेखर होते तो आज मेरे पास बैठते। कहते, “लड़के की माँ हो, ज़रा ढंग की साड़ी तो निकालो।” पीछे पड़ जाते जब तक बदल न लूँ। अब अलमारी खोलती हूँ तो हाथ अपने आप सफ़ेद पर जाता है।"
+[CAM 53] Medium close, 65 mm, two faces on one plane -> [ACT] Vinay catches her eye over the tray. -> [DIAL] VINAY: "आपकी वो जामुनी साड़ी याद है? मीठी को गोद में लिए थी। तस्वीर में उसका पूरा मुँह उसी के पल्लू से पोंछा था।"
+[CAM 53] -> [DIAL] MADHAVI: "आपको साड़ी याद रह गई? मुझे तो बस ये याद है कि हलवे का दाग़ कभी निकला नहीं उसका।"
 [CAM 54] Medium close, 85 mm, Vinay in three-quarter view with Madhavi visible at frame edge -> [ACT] Madhavi laughs freely; Vinay picks up her spectacles from the dressing surface with his left hand, raises them to the window light and peers over his own pair.
-[CAM 54] -> [ACT] Vinay angles the lens towards daylight. -> [DIAL] VINAY: "Aapko meri shakl saaf dikhti bhi hai? Ek taraf aate ka angootha laga hai."
-[CAM 55] Medium close, 65 mm, side view across both hands -> [ACT] Madhavi smiles at the blur behind the raised lens. -> [DIAL] MADHAVI: "Toh us taraf se zara bhale dikhte honge aap."
+[CAM 54] -> [ACT] Vinay angles the lens towards daylight. -> [DIAL] VINAY: "आपको मेरी शक्ल साफ़ दिखती भी है? एक तरफ़ आटे का अँगूठा लगा है।"
+[CAM 55] Medium close, 65 mm, side view across both hands -> [ACT] Madhavi smiles at the blur behind the raised lens. -> [DIAL] MADHAVI: "तो उस तरफ़ से ज़रा भले दिखते होंगे आप।"
 [CAM 55] -> [PROP] Vinay takes his handkerchief from his pocket with his right hand, polishes the lenses held in his left hand, returns the cloth to his pocket, opens both arms and hands the spectacles to Madhavi. -> [ACT] Madhavi receives them with both hands, puts them on and looks straight at Vinay. -> [STATE OUT] Madhavi wears her clean spectacles; Vinay still wears his own. -> [AUDIO] cotton rubs glass.
-[CAM 56] Close, 85 mm, on Madhavi through the corrected eyeline -> [ACT] She looks straight at him through her clean lenses. -> [DIAL] MADHAVI: "Aapne aadat bigaad di hai meri. Ab chashma dhundhla hota hai toh sabse pehle aapko dhoondhti hoon."
-[CAM 56] -> [DIAL] VINAY (O.S.): "Aaj khaane ki mez par bhi toh saamne hi tha main. Kis kaam aaya?"
+[CAM 56] Close, 85 mm, on Madhavi through the corrected eyeline -> [ACT] She looks straight at him through her clean lenses. -> [DIAL] MADHAVI: "आपने आदत बिगाड़ दी है मेरी। अब चश्मा धुँधला होता है तो सबसे पहले आपको ढूँढती हूँ।"
+[CAM 56] -> [DIAL] VINAY (O.S.): "आज खाने की मेज़ पर भी तो सामने ही था मैं। किस काम आया?"
 [CAM 56] -> [PROP] Madhavi draws the milk closer.
-[CAM 57] Medium two-shot, 50 mm, sewing machine foreground -> [ACT] Madhavi rests her fingertips on the glass. -> [DIAL] MADHAVI: "Ab aaye na. Rakhiye, pee loongi. Aur suniye, aapka kurta-pyjama oopar palang par nikaal diya hai. Dekh liya?"
-[CAM 57] -> [ACT] Vinay glances down briefly, without checking the clothes laid out upstairs. -> [DIAL] VINAY: "Dekhne ki kya zaroorat hai? Roomaal daahini jeb mein hoga. Baayaan cuff dheela tha, uska button bhi tank gaya hoga."
-[CAM 57] -> [DIAL] MADHAVI: "Bahut bharosa hai."
-[CAM 58] Medium, 55 mm, fixed towards the threshold -> [DIAL] VINAY: "Jaakar dekh loon?"
+[CAM 57] Medium two-shot, 50 mm, sewing machine foreground -> [ACT] Madhavi rests her fingertips on the glass. -> [DIAL] MADHAVI: "अब आए ना। रखिए, पी लूँगी। और सुनिए, आपका कुर्ता-पायजामा ऊपर पलंग पर निकाल दिया है। देख लिया?"
+[CAM 57] -> [ACT] Vinay glances down briefly, without checking the clothes laid out upstairs. -> [DIAL] VINAY: "देखने की क्या ज़रूरत है? रूमाल दाहिनी जेब में होगा। बायाँ कफ़ ढीला था, उसका बटन भी टँक गया होगा।"
+[CAM 57] -> [DIAL] MADHAVI: "बहुत भरोसा है।"
+[CAM 58] Medium, 55 mm, fixed towards the threshold -> [DIAL] VINAY: "जाकर देख लूँ?"
 [CAM 58] -> [ACT] Vinay turns toward the doorway, takes a step to it and rests his right hand on the frame.
-[CAM 58] -> [ACT] Madhavi calls him back from the door. -> [DIAL] MADHAVI: "Vinay. Pehle toh aapko rangeen kurton ka bada shauq tha. Woh katthai wala yaad hai? Ab jab dekho safed. Aapne kisliye rang pehenna chhod diya?"
+[CAM 58] -> [ACT] Madhavi calls him back from the door. -> [DIAL] MADHAVI: "विनय। पहले तो आपको रंगीन कुर्तों का बड़ा शौक़ था। वो कत्थई वाला याद है? अब जब देखो सफ़ेद। आपने किसलिए रंग पहनना छोड़ दिया?"
 [CAM 59] Close, 75 mm, low three-quarter angle on Vinay -> [ACT] Vinay looks down at his white sleeve and takes one step back into the room, keeping his right hand within reach of the doorframe.
-[CAM 59] -> [ACT] Vinay keeps his eyes on the white sleeve. -> [DIAL] VINAY: "Pehli baar woh katthai kurta pehna tha toh aapne kaha tha, “Achha lag raha hai.” Phir ek din aapke saamne pehenkar aaya… aap apni rangeen saariyaan teh karke oopar rakh rahi thi."
-[CAM 60] Over-shoulder close, 85 mm, past Madhavi to Vinay -> [DIAL] MADHAVI (O.S.): "Toh?"
-[CAM 60] -> [ACT] Vinay lifts his eyes toward Madhavi and answers softly; his right hand rests on the doorframe. -> [DIAL] VINAY: "Toh us din badal liya tha. Uske baad aapne aaj poochha hai."
+[CAM 59] -> [ACT] Vinay keeps his eyes on the white sleeve. -> [DIAL] VINAY: "पहली बार वो कत्थई कुर्ता पहना था तो आपने कहा था, “अच्छा लग रहा है।” फिर एक दिन आपके सामने पहनकर आया… आप अपनी रंगीन साड़ियाँ तह करके ऊपर रख रही थी।"
+[CAM 60] Over-shoulder close, 85 mm, past Madhavi to Vinay -> [DIAL] MADHAVI (O.S.): "तो?"
+[CAM 60] -> [ACT] Vinay lifts his eyes toward Madhavi and answers softly; his right hand rests on the doorframe. -> [DIAL] VINAY: "तो उस दिन बदल लिया था। उसके बाद आपने आज पूछा है।"
 [CAM 60] -> [AUDIO] A chair scrapes downstairs. -> [ACT] Vinay takes his right hand off the doorframe.
-[CAM 61] Medium mirror shot, 55 mm, Madhavi and reflected doorway, Vinay initially at threshold -> [DIAL] VINAY: "Main zara neeche dekh loon. Aap doodh pee leejiyega."
+[CAM 61] Medium mirror shot, 55 mm, Madhavi and reflected doorway, Vinay initially at threshold -> [DIAL] VINAY: "मैं ज़रा नीचे देख लूँ। आप दूध पी लीजिएगा।"
 [CAM 61] -> [ACT] Vinay exits through the doorway. Madhavi holds her gaze on the now-empty doorway, then turns back to the mirror. -> [ACT] Seeing the crooked bindi through her glasses, she smiles and straightens it.
-[CAM 61] -> [DIAL] MADHAVI: "Kamaal ke aadmi hain. Itne baras mein ek baar khud bhi toh keh sakte the."
+[CAM 61] -> [DIAL] MADHAVI: "कमाल के आदमी हैं। इतने बरस में एक बार ख़ुद भी तो कह सकते थे।"
 [CAM 62] Close, 75 mm, side light through glass -> [ACT] Madhavi lifts the glass with her right hand and drinks. -> [AUDIO] A quiet swallow.

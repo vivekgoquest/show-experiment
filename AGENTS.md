@@ -190,7 +190,7 @@ Why it looks like this is in `notes/thinking.md`.
 - **A structure change** (a new character, scene or frame, a new layout): ask the founder first. Then run `python3 tools/page_lock.py write` and save.
 
 ## 8. Files you must not edit
-- `script/`: read only, except two cases: a person's change to the auteur script sent from the dashboard (§0b), made word for word; and the founder's 11 Dec instruction to write dialogue in Devanagari. Dialogue in `script/` is in Devanagari, with English words in Latin letters; storyboard captions and the page's Screenplay tab stay in Roman script as the reading copy.
+- `script/`: read only, except two cases: a person's change to the auteur script sent from the dashboard (§0b), made word for word; and the founder's 11 Dec instruction to write dialogue in Devanagari. Dialogue in `script/` is in Devanagari. English words are written in their everyday Hindi spelling (स्वेटर); storyboard captions and the page's Screenplay tab stay in Roman script as the reading copy.
 - Another person's claimed task in `notes/status.md`.
 - `docs/data.json` entries for scenes you have not claimed.
 - `docs/index.html`, `docs/structure.lock.json` and `.github/`, unless the founder asks.
