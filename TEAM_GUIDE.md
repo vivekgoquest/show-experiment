@@ -14,7 +14,7 @@
 | **Write access** | Either your own GitHub account (invited by the founder, works in cloud/web assistants) or the shared file `show_experiment_team` on a local computer | The key that lets your agent save changes. Keep the key file private |
 | **The work board** | A list of open jobs, `notes/status.md` | The team's to-do list, so two people never do the same job |
 
-**Every change is kept.** If something goes wrong, your agent can bring back any earlier version: "put back yesterday's photo of Madhavi".
+**Every change is kept.** If something goes wrong, your agent can bring back any earlier version: "put back yesterday's costume picture of Madhavi".
 
 ---
 
@@ -80,7 +80,7 @@ On the **Screenplay** tab, and in the auteur script boxes on the **Storyboard** 
 **If someone else changes the same line you are editing,** your text is kept and the box gets a dashed red outline, with their version shown under it. The bar at the bottom says so; **Show me** takes you to the line. Send it as usual; your assistant will ask which version to keep.
 
 **Undo something**
-> "Put back the previous photo of Savitri."
+> "Put back the previous costume picture of Savitri."
 > "Undo my last change."
 
 **See what's open to work on**

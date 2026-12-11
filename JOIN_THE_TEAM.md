@@ -45,24 +45,24 @@ Pick whichever fits the AI assistant you use:
 ## 4. Everyday use: just tell your assistant
 | You want to | Say something like |
 |---|---|
-| Change a casting photo | "Replace Savitri's casting photo with the picture in my Downloads called savitri-new.jpg." |
 | Change a character's description | "In Kabir's profile, change what he wants to: 'to be taken seriously by his grandmother'." |
 | Add a detail to a character | "Add a fact to Meethi: she sings while she cooks." |
 | Change a costume picture | "Use this picture as Reena's costume for the lunch scenes." |
 | Change a location or prop picture | "Replace the picture of the roti tin with this photo." |
 | Change a storyboard drawing | "Here is a better drawing for frame 102. Put it on the dashboard with its dialogue under it." |
 | Change dialogue words | "Under frame 63, change Nikhil's line to: 'Arre, aa gaye aap log!'" |
-| Undo something | "Put back the previous photo of Savitri." |
+| Undo something | "Put back the previous costume picture of Reena." |
 | Find work to do | "Show me the open tasks and suggest one for me." |
 
 Your assistant makes the change and publishes it. The dashboard updates in 1 to 2 minutes, and the assistant shows you the link. If you don't see the change, refresh the page; if it still isn't there, tell your assistant "my change is not showing".
 
 ## 5. What stays fixed
+- The 16 casting faces: Jimmy's, final (founder, 11 Dec).
 - The dashboard's layout.
 - The list of 16 characters, 9 scenes and 169 storyboard frames.
 - Who speaks each line and who is in each frame, because these come from the script.
 
-**Pictures and text can change freely.** If you think something fixed needs to change, ask Vivek first. Your assistant can help you write him a note.
+**Other pictures and text can change freely.** If you think something fixed needs to change, ask Vivek first. Your assistant can help you write him a note.
 
 ## 6. Help
 - If something isn't working, tell your assistant what you see, in plain words.

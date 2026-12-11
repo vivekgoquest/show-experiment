@@ -93,14 +93,14 @@ Your person will ask in plain words (see `TEAM_GUIDE.md` §3 for the kinds of re
 | **Change dialogue words** | Edit `dial[].line` for that frame in `docs/data.json` → `board[]` (find it by `n`), and in `storyboard/dialogue.json`. If the frame's picture carries the old words, re-caption it as above |
 | **Change scene text** | `docs/data.json` → `scenes[]` (`intent`, `logic`, `aes`) or `scene_blocks[<title>]` |
 | **Changes sent from the dashboard** (they paste a list that starts "Please save these changes I made on the Episode 1 dashboard") | Each item names a field in `docs/data.json` (a list of keys, e.g. `["screenplay",2,"text"]`) with its text Before and After. For each: if the field still holds Before, set it to After; if it already holds After, skip it; if it holds anything else, someone changed it since: show your person both texts and ask which to keep. A change to `scene_blocks` or to a frame's `auteur` line is a change to the auteur script: make the same change, word for word, in `script/r1-NN.txt` (NN is the scene number; the block under its `[INTENT]`, `[LOGIC]`, `[AESTHETIC]`, `[OPENING]` or `[REFERENCES]` heading, or the frame's line under `[EXECUTION]`), and for intent or logic also in `scenes[]` (`intent`, `logic`), so the next drawings follow it. A picture item says "Replace: docs/img/<file>" and "With: <file name> (in my Downloads folder)": take that file from `~/Downloads` (if it is not there, ask your person where it is), then treat it exactly as the matching picture row in this table (size, and for a storyboard frame the dialogue caption) and overwrite the named file. Save all of it as one commit, "Dashboard changes from <name>: <what>". Once the page republishes, their saved changes clear from their browser by themselves |
-| **Undo** ("put back the previous photo") | §7, "Bring back an older version". For text, restore only that one field |
+| **Undo** ("put back the previous picture") | §7, "Bring back an older version". For text, restore only that one field. Never bring back a picture of the old cast or the old rooms (an earlier casting face, or a costume card, frame, prop or reference made before Jimmy's cast book): Jimmy's 16 faces are final and the founder had the old cast removed (11 Dec) |
 | **Something fixed** (a new character, scene, frame, or the layout) | Do not do it. Tell your person it needs the founder's yes, and offer to write the founder a short note explaining the request |
 
 **Tools on their machine:** if `magick` (ImageMagick) is missing — for example in a cloud workspace where `brew` is unavailable — resize and centre-crop with Python Pillow instead:
 `python3 -c 'from PIL import Image, ImageOps; ImageOps.fit(Image.open("in.jpg").convert("RGB"), (524, 700), method=Image.Resampling.LANCZOS).save("out.jpg", "JPEG", quality=85)'` (swap `(524, 700)` for `(389, 520)` costumes, `(1400, 790)` locations, or `(900, 673)` props). On a local Mac, if you need `magick` (for `tools/caption.py` or `tools/crop.py`), install it yourself (`brew install imagemagick`) and tell your person in one plain line what you installed and why.
 
 ## 1. The one rule above the others
-**The auteur script in `script/` (Taruma's script) is the only source, and the core contract for every tool: prompts for Induce, Higgsfield or any other tool are derived from it.** Where anything disagrees with the script (a plan, a room picture, a costume, an older storyboard), the script wins. Jimmy's cast book is final for every face and costume (founder, 11 Dec): never change a face, and the scripts' Wardrobe lines describe his pictures. Where a scene changes a look (a towel, spectacles on or off, a bindi), the script's words say how.
+**The auteur script in `script/` (Taruma's script) is the only source, and the core contract for every tool: prompts for Induce, Higgsfield or any other tool are derived from it.** Where anything disagrees with the script (a plan, a room picture, a costume, an older storyboard), the script wins. Jimmy's 16 faces are final (founder, 11 Dec): never change a face. His full-length pictures are each person's one costume for now; new costumes are added as later takes need them (founder, 11 Dec). The scripts' Wardrobe lines describe his pictures. Where a scene changes a look (a towel, spectacles on or off, a bindi), the script's words say how.
 The page's Screenplay tab is the supplied screenplay, for reading and editing. Drawing follows the auteur script; where the two disagree, the auteur script wins. People may now edit the auteur script from the page (§0b, "Changes sent from the dashboard").
 
 ## 2. Before you add anything (this repo is public)
@@ -158,6 +158,7 @@ Why it looks like this is in `notes/thinking.md`.
 5. **A full-length costume picture makes the face small.** Attach a face close-up as well.
    - Where the scene changes the head (a towel, spectacles), use a head crop of that scene's costume picture (`look_faces` in the registry). A plain face close-up brings back the plain hair.
    - Setups with more than 5 people use the scene's cast lineup (`lineups` in the registry), a montage of the real costume pictures. That keeps them under the 10-picture limit with props included.
+   - Both are empty until they are remade from Jimmy's pictures.
 6. **Never write "subtitles", and never use tall 9:16 sheets.** Both produced made-up captions under the frames.
 7. **Lettering:** the only words allowed anywhere are the folding chair's stencil, "Nafees Tailors, Aminabad", where the script calls for it.
 8. **No children** at the Saxena lunch scenes (scripts 02 and 05).
@@ -186,11 +187,12 @@ Why it looks like this is in `notes/thinking.md`.
   4. Commit "Restore frame 102 to the drawing of <date>: <why>" and push.
   - **For text, never restore the whole `docs/data.json`:** that undoes everyone's later edits. Read the old value with `git show <id>:docs/data.json`, then retype only that one field.
   - This adds a new saved version. Never rewrite or delete history.
+  - Never bring back a picture of the old cast or the old rooms (an earlier casting face, or a costume card, frame, prop or reference made before Jimmy's cast book); the founder had them removed on 11 Dec. Jimmy's own earlier pictures may come back.
   - Tell your person in plain words what came back, and show them the page.
 - **A structure change** (a new character, scene or frame, a new layout): ask the founder first. Then run `python3 tools/page_lock.py write` and save.
 
 ## 8. Files you must not edit
-- `script/`: read only, except two cases: a person's change to the auteur script sent from the dashboard (§0b), made word for word; and the founder's 11 Dec instruction to write dialogue in Devanagari. Dialogue in `script/` is in Devanagari. English words are written in their everyday Hindi spelling (स्वेटर); storyboard captions and the page's Screenplay tab stay in Roman script as the reading copy.
+- `script/`: read only, except two cases: a person's change to the auteur script sent from the dashboard (§0b), made word for word; and the founder's 11 Dec instruction to write dialogue in Devanagari. Dialogue in `script/` is in Devanagari; storyboard captions and the page's Screenplay tab stay in Roman script as the reading copy. English words follow the proposed convention, awaiting the founder (`notes/decisions.md`): their everyday Hindi spelling (स्वेटर).
 - Another person's claimed task in `notes/status.md`.
 - `docs/data.json` entries for scenes you have not claimed.
 - `docs/index.html`, `docs/structure.lock.json` and `.github/`, unless the founder asks.

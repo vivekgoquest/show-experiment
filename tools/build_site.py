@@ -21,6 +21,7 @@ rows = json.load(open(SB + "/rows.json"))
 panels = json.load(open(SB + "/panels.json"))
 chars = json.load(open(ROOT + "/characters.json"))["characters"]
 prompts = json.load(open(REF + "/prompts.json"))
+# History only: the old cast's 8 Dec face revisions. Jimmy's 16 faces replaced that cast and are final (founder, 11 Dec).
 RECAST = {"madhavi", "vinay", "savitri", "kabir", "meethi", "gopal", "avinash", "varsha-ki-maa"}
 
 # scenes (from the auteur script)
