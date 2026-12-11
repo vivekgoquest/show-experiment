@@ -19,6 +19,7 @@ Setups and frames are counted from the shot plans. All 9 scripts have checked pl
 **Totals:** 76 setups, 169 frames.
 
 ## Log
+- 11 Dec: Vivek's agent claimed the recast clean-up, on Vivek's instruction: add Jimmy's 16 full-length cast pictures, upscale his 7 small portraits, rewrite the look and costume text in the scripts and dashboard to match his cast book, and blank every old-cast or old-room picture (costume cards, storyboard frames, references). Jimmy's storyboard-redraw claim stands: his new frames overwrite the blanks.
 - 10 Dec: Jimmy (via Codex) claimed the 169-frame Episode 1 storyboard redraw with the approved Hindi cast and final Lucknow locations.
 - 10 Dec: Jimmy (via Codex) updated all 11 dashboard location cards from the final Lucknow location references for Scenes 1–8. Paired cards share the supplied room view when the cast and crew have one reference.
 - 10 Dec: Jimmy (via Codex) replaced all 16 casting portraits with the approved Hindi portraits from the cast book.
