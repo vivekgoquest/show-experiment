@@ -1,5 +1,5 @@
 [INTENT]
-Create a quiet naturalistic courtyard transition at the Saxena house in late afternoon, where Madhavi’s wet sari and the remaining sunlight on the woven rug establish the consequence of her second bath.
+Create a quiet naturalistic courtyard transition at the Saxena house in mid-afternoon, after the two o’clock lunch and before the four o’clock visit, where Madhavi’s wet sari and the remaining sunlight on the woven rug establish the consequence of her second bath.
 
 [LOGIC]
 Hold the empty courtyard. Water falls from the sari to the ground. Afternoon sunlight occupies only a small patch on the rug. Spoken language: Hindi. No subtitles.
@@ -7,12 +7,12 @@ Hold the empty courtyard. Water falls from the sari to the ground. Afternoon sun
 [AESTHETIC]
 Medium: Naturalistic single-camera family drama, 16:9.
 Palette: wet grey, sun-bleached ochre.
-Lighting: a small square of low sun amid shade.
+Lighting: a small square of daylight through the courtyard opening at about three o’clock; the surrounding floor is shaded.
 Location: Saxena house courtyard. Clothesline crosses above a woven rug.
 Audio: drops against the courtyard floor.
 
 [OPENING]
-Low medium wide, 40 mm, still courtyard composition. A wet sari hangs still above the rug. One small square of sunlight lies on the woven rug below.
+Low medium wide, 40 mm, still courtyard composition. In the midafternoon courtyard, the wet grey sari hangs over the flagstones beside the woven rug. Droplets gather at its hem. A small square of sunlight already falls on the dry rug.
 
 [EXECUTION]
-[CAM 43] Low medium wide, 40 mm, still courtyard composition -> [ENV] Water drips from the wet sari; the small square of sunlight remains on the woven rug. -> [AUDIO] water hitting the courtyard floor.
+[CAM 43] Low medium wide, 40 mm, still courtyard composition -> [ENV] Water drips from the wet sari; the small square of sunlight remains on the woven rug. -> [AUDIO] water hitting the courtyard floor. -> [STATE IN] Low medium wide, 40 mm, still courtyard composition. In the midafternoon courtyard, the wet grey sari hangs over the flagstones beside the woven rug. Droplets gather at its hem. A small square of sunlight already falls on the dry rug. -> [STATE OUT] Still, low view of the empty courtyard: the wet grey sari hangs motionless over the clothesline above the woven rug, dripping onto the bare floor at the rug's edge; one small square of mid-afternoon daylight lies on the rug amid shade.

@@ -215,6 +215,7 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
             else:
                 st = [f"{p['prop']}: {positive(re.split(r'\s+—\s+', p['state'])[0])}" for p in last["props"] if p["prop"].lower() in names]
                 state_in = "Where things stand as this shot begins: " + (" ".join(st) if st else "as the previous shot ended.")
+            state_in = u.get("state_in", state_in)
             mirror_only = {o["who"] for fr in frames for o in fr["on_screen"] if re.match(r"\s*(?:seen )?only (?:in the mirror|as a reflection)", o["position"], re.I)}
             mirror_only -= {o["who"] for fr in frames for o in fr["on_screen"] if not re.match(r"\s*(?:seen )?only (?:in the mirror|as a reflection)", o["position"], re.I)}
             cast = ", ".join(title(w) + (" (hands and forearms only)" if partial[w] else " (only as a reflection inside the mirror glass; the real person stands outside the frame)" if w in mirror_only else "") for w, _ in people)
@@ -229,7 +230,7 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
             prompt = (head + (" All frames are one camera setup, one continuous take of a naturalistic family drama: the same camera position, lens, framing, room, light and props, the same people in the same places with the same faces and clothes; only what each frame's moment says changes." if N > 1 else " A naturalistic family drama.")
                       + " The furniture is exactly the furniture in the first reference image, one of each piece, and every object rests on furniture that the first reference image already shows. Each object named under Props appears exactly once in a frame. "
                       + ("A mirror reflects only what stands in front of it, in line with it. " if has_mirror or VARIANT == "full" else "")
-                      + "Each frame is a full-bleed film still, picture from edge to edge. " + (("The only lettering is " + " and ".join(letters)) if letters else "") + "\n\n"
+                      + "Each frame is a photorealistic live-action cinematography still with natural skin texture and photographic light, picture edge to edge. " + (("The only lettering is " + " and ".join(letters)) if letters else "") + "\n\n"
                       + "REFERENCES. " + " ".join(refs) + "\n\n"
                       + f"INTENT. {positive(B.get('INTENT',''))}\n\n"
                       + (f"LOGIC. {logic(B.get('LOGIC',''))}\n\nROOM. {room}\n\n{look_line}\n\nSTATE IN. {state_in}\n\n" if VARIANT == "full" else

@@ -7,6 +7,8 @@
 - Up to 3 takes in each format, so at most about 1,200 credits. Every retake is agreed at the table first.
 - Vivek presses every paid button. Jimmy reads each price aloud first. Nobody ever presses "Film and cut →".
 
+For voice generation and lip-sync, use the Devanagari text in [voice-lines.json](voice-lines.json), indexed by panel, speaker and line. Off-screen dialogue is flagged. The screenplay’s Roman Hindi is a reading copy.
+
 ## Read in this order
 1. `SESSION.md`: the run sheet. Page one is the numbered run; the appendix holds the detail.
 2. `CHECKLIST.md`: what must be ticked before the first press.

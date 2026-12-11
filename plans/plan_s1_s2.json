@@ -45,7 +45,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Wide, 28 mm, curb-height locked view. At the far bend, the rickshaw's front wheel and mudguard enter the curb-height view. The corner hides the driver. The shut Saxena door and two folded chairs are farther along the near wall.",
+     "state_out": "The empty lane from curb height. At the far bend a cycle rickshaw has just rolled to a full stop: only its front wheel, mudguard and the front lip of its footboard show past the corner of the near (right) wall; its seat and rider are hidden round the turn. Middle distance on the right: the Saxena doorway recess with its shut timber door and, just beyond it, the two folded chairs leaning side by side against the wall."
     },
     {
      "cam": "02",
@@ -87,7 +89,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Medium detail, 65 mm, shallow diagonal into the doorway, both folded chairs and adjacent jamb visible. Both folded chairs fill the near plane beside the shut timber door. Focus starts on the nearer backrest's white stencil, “Nafees Tailors, Aminabad.” The pencil instruction “Press the bell hard.” is visible on the adjacent jamb, soft enough for the focus to move there.",
+     "state_out": "A closer diagonal look along the near wall into the Saxena doorway, from three steps short of it at chest height. From left to right: the plaster wall; the two folded chairs leaning side by side against it, soft, the white stencilled words on the backrest of the chair nearer the door out of focus now; just right of centre, the door's far jamb, where focus sits on a small bell push and, under it, the pencilled line 'Press the bell hard.'; then the timber door, shut, seen at a slant in its recess across the right third. At the far left edge, small and soft, the near wall runs on to the bend, where the rickshaw's front wheel still shows at the corner."
     }
    ],
    "assumptions": [
@@ -105,7 +109,7 @@
    "title": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
    "geography": {
     "room": "Saxena dining room off the courtyard",
-    "layout": "A plaster-walled room about five metres wide and four deep, walls in mustard and sage, steel utensils on a shelf on the far wall. LEFT wall: a wide open threshold (two timber pillars, a low step) onto the sunlit courtyard; the opening wraps round the near-left corner, and the master camera stands in it. Courtyard daylight is the key light and always comes from frame left, lying across the table toward the right. RIGHT wall, from the far corner toward the camera: first the open kitchen doorway (no door, a cotton curtain tied back) near the far-right corner, dimmer, steel vessels glimpsed inside; then plain wall; then, close to the near-right corner, a brass wall tap over a low stone ledge with one upturned steel glass on the ledge. FAR wall: plain; in the far-right corner, beside the kitchen doorway, a waist-high bare stone counter stands against it. In the middle stands a four-seater wooden dining table, its long side parallel to the far wall. A low, backless dark-wood daybed with a cotton cover stands against the far side of the table as the far bench; it is a little longer than the table and seats four side by side, all facing the camera side. Behind the daybed, between it and the far wall, a clear aisle about a metre wide runs its whole length: whoever serves walks there and leans in over the low daybed between the sitters, facing the camera side. At the left the aisle opens round the daybed's end to the courtyard-end chair; at the right it opens round the daybed's end to the counter, the kitchen doorway and the kitchen-end chair. Wooden chairs, two only: one at the table's left (courtyard) end, one at its right (kitchen) end. The near side of the table has no seat: it is open floor where every camera stands, and it runs clear from the courtyard-end chair past the kitchen-end chair to the tap. A wall clock hangs on the near (camera-side) wall behind the cameras and is never in frame. No mirror in the room. On the table: a steel plate (rice, dal, roti), a small steel bowl of dal and a water glass at each of the six places: Reena's at the left end, Meethi's, Nikhil's, Kabir's and Maansi's along the far edge, Vinay's at the right end; the steel rice pot with its spoon rest at the centre; a steel dish of fried fish just left of it; the dal degchi with a rest for its ladle at the right-centre, in front of Maansi's place and within Vinay's reach; one round lidded steel roti tin. The roti tin, the rice spoon, the dal ladle and Nikhil's bowl are handled during the scene: there is only one of each, and it is wherever that frame's props put it. Meethi, Nikhil and Kabir are grown siblings in their twenties and Maansi is a friend of their age; everyone in the room is an adult. Axis: every setup stays on the near (courtyard) side of the table's long axis and looks into the room, from straight across to diagonally toward either end; nothing is shot from the daybed side or from inside the kitchen doorway. So the kitchen doorway is always toward frame right and the courtyard light always from frame left.",
+    "layout": "A plaster-walled room about five metres wide and four deep, walls in mustard and sage, steel utensils on a shelf on the far wall. LEFT wall: a wide open threshold (two timber pillars, a low step) onto the sunlit courtyard; the opening wraps round the near-left corner, and the master camera stands in it. Courtyard daylight is the key light and always comes from frame left, lying across the table toward the right. RIGHT wall, from the far corner toward the camera: first the open kitchen doorway (no door, a cotton curtain tied back) near the far-right corner, dimmer, steel vessels glimpsed inside; then plain wall; then, close to the near-right corner, a brass wall tap over a low stone ledge with one upturned steel glass on the ledge. FAR wall: plain; in the far-right corner, beside the kitchen doorway, a waist-high bare stone counter stands against it. In the middle stands a four-seater wooden dining table, its long side parallel to the far wall. A low, backless dark-wood daybed with a cotton cover stands against the far side of the table as the far bench; it is a little longer than the table and seats four side by side, all facing the camera side. Behind the daybed, between it and the far wall, a clear aisle about a metre wide runs its whole length: whoever serves walks there and leans in over the low daybed between the sitters, facing the camera side. At the left the aisle opens round the daybed's end to the courtyard-end chair; at the right it opens round the daybed's end to the counter, the kitchen doorway and the kitchen-end chair. Wooden chairs, two only: one at the table's left (courtyard) end, one at its right (kitchen) end. The near side of the table has no seat: it is open floor where every camera stands, and it runs clear from the courtyard-end chair past the kitchen-end chair to the tap. A wall clock hangs on the near (camera-side) wall behind the cameras and is never in frame. No mirror in the room. On the table: a steel plate (rice, dal, roti), a small steel bowl of dal and a water glass at each of the six places: Reena's at the left end, Meethi's, Nikhil's, Kabir's and Maansi's along the far edge, Vinay's at the right end; the steel rice pot with its spoon rest at the centre; a steel dish of fried fish just left of it; the dal degchi with a rest for its ladle at the right-centre, in front of Maansi's place and within Vinay's reach; one round lidded steel roti tin. The roti tin, the rice spoon, the dal ladle and Nikhil's bowl are handled during the scene: there is only one of each, and it is wherever that frame's props put it. Meethi, Nikhil and Kabir are grown siblings in their twenties and Maansi is a friend of their age; everyone in the room is an adult. Axis: every setup stays on the near (courtyard) side of the table's long axis and looks into the room, from straight across to diagonally toward either end; nothing is shot from the daybed side or from inside the kitchen doorway. So the kitchen doorway is always toward frame right and the courtyard light always from frame left. The children's bench is the far-side daybed. Six diners sit at the first sitting. Madhavi serves and Savitri watches at the kitchen jamb.",
     "seats": {
      "end-L": "wooden chair at the left (courtyard) end, facing right along the table: REENA",
      "bed-1": "courtyard end of the daybed, its first place from the left, facing the camera side: MEETHI",
@@ -213,12 +217,18 @@
         {
          "prop": "bowls and glasses",
          "state": "a small steel bowl of dal and a water glass at each place, all upright"
+        },
+        {
+         "prop": "Savitri’s separate dal",
+         "state": "covered steel bowl at the kitchen end, its own ladle beside it"
         }
        ],
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Wide, 28 mm, eye-level from courtyard threshold. Six places are set. Reena sits at the courtyard end, Meethi, Nikhil, Kabir and Maansi along the daybed, and Vinay at the kitchen end. Madhavi stands behind the daybed with a loaded rice spoon in her right hand. Savitri watches from the kitchen jamb. Fried fish sits left of the rice pot. The common dal and roti tin are on the table, and Savitri's own dal is covered at the kitchen end with its separate ladle.",
+     "state_out": "The whole lunch from the courtyard threshold, sunlight from the left. All six diners are eating at their places: Reena in the chair at the courtyard end, nearest to us; Meethi, Nikhil, Kabir and Maansi side by side on the daybed, facing us; Vinay in the chair at the kitchen end. Madhavi stands in the aisle behind the daybed at its courtyard end, leaning in over the table's corner and tipping a spoonful of rice onto Reena's plate with her right hand. Savitri watches from the kitchen doorway, beyond Vinay."
     },
     {
      "cam": "04",
@@ -330,11 +340,13 @@
        "speaker": "NIKHIL",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium group, 50 mm, courtyard-side diagonal along the children's bench, Nikhil and Meethi prominent with Kabir, Reena and Maansi in depth. Meethi and Nikhil sit nearest the courtyard-side lens. Nikhil is upright beside her. Farther down the daybed, Kabir has both hands at his roti and Maansi is eating.",
+     "state_out": "Same view. Nikhil has tilted in toward Meethi and is talking to her; Meethi listens, looking at him. Kabir eats the torn piece of roti beside Maansi. Reena, in the end chair, is beside the lens just past the left edge, and Madhavi, behind the daybed's courtyard end, is past the left edge too; Vinay and Savitri are past the right edge."
     },
     {
      "cam": "05",
-     "shot": "Medium close, 65 mm, over Nikhil's soft shoulder",
+     "shot": "Medium close, 65 mm, courtyard-side oblique across the table toward Madhavi; Nikhil's shoulder grazes the near edge of her sightline",
      "frames": [
       {
        "n": 6,
@@ -383,7 +395,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium close, 65 mm, courtyard-side oblique across the table toward Madhavi; Nikhil's shoulder grazes the near edge of her sightline. Nikhil's blue shoulder and turned head are soft at the near edge. Beyond him Madhavi holds a spoonful of rice in her right hand and looks down toward his untouched roti. Kabir sits farther along the daybed.",
+     "state_out": "Seated eye height from the middle of the table's near edge, tilted a little up, looking straight across the table. Madhavi has come along the aisle and stands behind the daybed, behind the gap between Nikhil and Kabir, at Nikhil's left shoulder. Nikhil has twisted round to look up at her, so his shoulder and the back of his turned head fill the left edge, soft; his face is not shown. Madhavi has glanced at the untouched roti on his plate, gives him a brief smile and goes on serving with the rice spoon in her right hand as she speaks. Kabir, next along the daybed, sits low in the right quarter, soft, eating. Meethi is just past the left edge."
     },
     {
      "cam": "06",
@@ -518,11 +532,13 @@
        "speaker": "REENA",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium, 50 mm, seated eye-level on Nikhil, Reena at edge of composition. Nikhil sits beside Meethi, with Reena at the edge. The closed steel roti tin is on the table within reach of his right hand. His left hand is free for the imitation.",
+     "state_out": "Same view. Reena joins in from the left edge, turned toward Nikhil; Nikhil, tin still in his right hand, grins at her as its lid rattles. Kabir is just past the right edge; Madhavi has moved on along the aisle to the table's far kitchen corner, beside Vinay, well out of frame right."
     },
     {
      "cam": "07",
-     "shot": "Medium three-shot, 40 mm, bench-side",
+     "shot": "Medium three-shot, 40 mm, looking toward the daybed from the courtyard-side half",
      "frames": [
       {
        "n": 10,
@@ -610,7 +626,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Medium three-shot, 40 mm, looking toward the daybed from the courtyard-side half. Nikhil holds the closed tin in his right hand in front of him. His left hand comes toward it. Meethi sits on one side with her water glass, Kabir on the other, watching him.",
+     "state_out": "Tin in Kabir’s lap; Meethi’s glass upright in her hand. Madhavi keeps the rice spoon in her right hand."
     },
     {
      "cam": "08",
@@ -719,7 +737,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 50 mm, facing mother and son. Nikhil sits empty-handed and looks up toward Madhavi as she serves with the spoon in her right hand. The tin stays in Kabir's lap and Meethi has steadied her glass beyond the two-shot.",
+     "state_out": "Same view. Madhavi answers him softly, spoon held still; Nikhil looks up at her, quiet. Meethi is just past the left edge and Kabir just past the right edge. The tin stays in Kabir’s lap. Madhavi keeps the rice spoon in her right hand."
     },
     {
      "cam": "09",
@@ -920,7 +940,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 50 mm, Meethi foreground and Savitri behind. Meethi steadies her water glass in the near plane and looks down the room toward Savitri at the kitchen jamb. The others sit along the daybed, with Vinay at the kitchen end. Kabir still has the tin in his lap. Madhavi's voice will come from the kitchen.",
+     "state_out": "Same view. Madhavi's voice comes from inside the kitchen, through the doorway at the right edge, with the candle story; Meethi and Savitri both smile, listening. Madhavi is not in the picture; Reena is just past the left edge. The tin stays in Kabir’s lap. Madhavi keeps the rice spoon in her right hand."
     },
     {
      "cam": "10",
@@ -972,7 +994,9 @@
        "speaker": "SAVITRI",
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Medium close, 65 mm, seated profile on Reena. Reena sits in profile against the light from the courtyard. Her hand is at her plate and she still wears the smile from the candle story. The reply will come from beyond the frame.",
+     "state_out": "Same view. Savitri answers from off frame right; Reena listens in profile, the softened smile still there, eyes down at her plate. Savitri is not in the picture. The tin stays in Kabir’s lap. Madhavi keeps the rice spoon in her right hand."
     },
     {
      "cam": "11",
@@ -1054,7 +1078,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Tight two-shot, 85 mm, shoulder and hands in frame. Reena's near shoulder and right forearm lead toward her plate at the edge of the frame. Beyond them Meethi looks at her aunt before leaning in. Madhavi has yet to touch Reena's shoulder.",
+     "state_out": "Same view. Reena's fingers have stopped in her plate. Madhavi has reached the courtyard end of the aisle and paused close at Reena's far shoulder, outside the left edge; her free left arm comes across Reena's back from the top left and the hand rests on top of Reena's near shoulder, the one that fills the left edge, in clear view: only that hand, her forearm and the grey sari edge are in frame. Meethi, still half-leaning, has parted her lips and closed them again without speaking. The tin stays in Kabir’s lap. Madhavi keeps the rice spoon in her right hand."
     },
     {
      "cam": "12",
@@ -1304,7 +1330,9 @@
        "speaker": "MEETHI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium wide, 35 mm, across the children's bench. Nikhil looks across to Reena. Madhavi stands behind the daybed with her left hand on Reena's shoulder and the rice spoon in her right. Beside Nikhil, Kabir still holds the tin below table level, ready to bring it back up.",
+     "state_out": "Same view. Meethi, grinning, delivers her tease; Kabir's hand is back down by his plate. Vinay and Savitri are just past the right edge. The tin is on the table beside Maansi. The rice spoon is still in Madhavi's right hand."
     },
     {
      "cam": "13",
@@ -1429,7 +1457,9 @@
        "speaker": "MAANSI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium, 50 mm, across Maansi's place. Maansi is looking down at her plate. Madhavi has reached the kitchen half of the daybed and stands behind her with the rice spoon in her right hand. The roti tin has returned to the table beside Maansi.",
+     "state_out": "Same view. Maansi turns her gaze from Madhavi to Kabir, Nikhil and Meethi along the daybed (off frame left) and asks about the dal; Madhavi, hands free, stands behind her. Kabir is just past the left edge and Vinay just past the right edge. The rice spoon rests beside the rice pot. The roti tin stays on the table with its lid ajar."
     },
     {
      "cam": "14",
@@ -1529,7 +1559,9 @@
        "speaker": "NIKHIL",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 55 mm, down the line of bowls. The row of bowls leads from Vinay toward Nikhil, with Kabir and Maansi between. The nearly empty dal pot is by Maansi. Nikhil's empty katori is still at his own place. The rice spoon is on its rest and the tin lid is ajar.",
+     "state_out": "Same view. Nikhil has slid his empty bowl along the table toward the degchi; it has stopped between Kabir's and Maansi's places. He asks his mother for more; Vinay smiles. Madhavi has stepped to the table's far kitchen corner, just past the right edge; the kitchen doorway and Savitri are past the right edge and Meethi is past the left edge."
     },
     {
      "cam": "15",
@@ -1674,7 +1706,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 50 mm, courtyard-side diagonal toward the kitchen doorway. The kitchen doorway and counter frame Madhavi and Savitri, who are turning to each other. Maansi and Vinay sit at this end of the table. Nikhil's empty katori has reached Maansi's place. The dal ladle is still on its rest.",
+     "state_out": "Same view. Savitri bursts out laughing at the jamb. Madhavi has turned to the table, taken the dal ladle from its rest and, leaning in beside Maansi, is pouring the last of the dal into Nikhil's bowl; Maansi watches it fill, Vinay smiles. Kabir is just past the left edge."
     }
    ],
    "assumptions": [

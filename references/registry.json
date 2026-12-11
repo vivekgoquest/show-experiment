@@ -2,7 +2,7 @@
  "_how": "Higgsfield ids (generation job or upload ids). Pass one as a reference image (role image_references) to Seedream 5.5. 'preview' gives, for every key, the JPG in references/ that shows exactly what that id draws; 'source' says where it came from. A null id is a picture not uploaded yet: tools/make_sheets.py stops and names it. The ids of the earlier cast and rooms were cleared on 11 Dec 2026, when the repo was matched to Jimmy's cast book.",
  "faces": {
   "MADHAVI": null,
-  "VINAY": null,
+  "VINAY": "5d68e8b9-c17e-4d75-80e2-d2b23403e05b",
   "SAVITRI": null,
   "REENA": null,
   "NIKHIL": null,
@@ -13,8 +13,8 @@
   "GOPAL": null,
   "AVINASH": null,
   "RASHMI": null,
-  "VARSHA'S MOTHER": null,
-  "VARSHA'S FATHER": null,
+  "VARSHA KI MAA": null,
+  "VARSHA KE PAPA": null,
   "TAUJI": null,
   "TAIJI": null
  },
@@ -35,7 +35,7 @@
     "08 before the CAM 55 handover"
    ],
    "wear": "clean grey handloom cotton sari with a slate-blue border, grey elbow-sleeve blouse, damp hair wrapped in a beige towel, no spectacles (bare eyes), a small round black bindi, pearl stud earrings",
-   "job": null
+   "job": "c8ba7716-68b8-4f50-a89a-4ec83acf43f7"
   },
   "madhavi-bath-specs": {
    "who": "MADHAVI",
@@ -43,7 +43,7 @@
     "08 from the CAM 55 handover on"
    ],
    "wear": "clean grey handloom cotton sari with a slate-blue border, grey elbow-sleeve blouse, damp hair wrapped in a beige towel, dark tortoiseshell rectangular spectacles with clear lenses, a small round black bindi, pearl stud earrings",
-   "job": null
+   "job": "6256cfa5-1035-4d6b-97d0-4c1a340049b8"
   },
   "madhavi-four": {
    "who": "MADHAVI",
@@ -63,7 +63,7 @@
     "09"
    ],
    "wear": "white handloom cotton kurta with a band collar and sleeves rolled to the forearm, white pyjama, clean-shaven, thick wavy black hair with grey strands, thin oval wire-rim spectacles with clear lenses worn on his face",
-   "job": null
+   "job": "923b8920-0ebb-4788-b763-295eed56b559"
   },
   "savitri": {
    "who": "SAVITRI",
@@ -178,11 +178,11 @@
    "scenes": [
     "04"
    ],
-   "wear": "cream cotton sari with a small red-and-grey flower print and a red printed border, brick-red elbow-sleeve blouse, dark hair centre-parted in a low bun, a small red bindi, gold ball stud earrings, one thin gold bangle",
-   "job": "dc4f17a8-af30-409c-994b-393da8d32f1d"
+   "wear": "cream cotton sari with rust-red floral motifs and a red printed border, brick-red elbow-sleeve blouse, dark hair centre-parted in a low bun, a small red bindi, gold jhumka earrings, one thin gold bangle",
+   "job": null
   },
   "varsha-mother": {
-   "who": "VARSHA'S MOTHER",
+   "who": "VARSHA KI MAA",
    "scenes": [
     "09"
    ],
@@ -190,7 +190,7 @@
    "job": null
   },
   "varsha-father": {
-   "who": "VARSHA'S FATHER",
+   "who": "VARSHA KE PAPA",
    "scenes": [
     "09"
    ],
@@ -240,8 +240,8 @@
    "GOPAL": "cast/gopal/face.jpg",
    "AVINASH": "cast/avinash/face.jpg",
    "RASHMI": "cast/rashmi/face.jpg",
-   "VARSHA'S MOTHER": "cast/varsha-ki-maa/face.jpg",
-   "VARSHA'S FATHER": "cast/varsha-ke-papa/face.jpg",
+   "VARSHA KI MAA": "cast/varsha-ki-maa/face.jpg",
+   "VARSHA KE PAPA": "cast/varsha-ke-papa/face.jpg",
    "TAUJI": "cast/tauji/face.jpg",
    "TAIJI": "cast/taiji/face.jpg"
   },
@@ -265,7 +265,9 @@
    "varsha-mother": "cast/varsha-ki-maa/outfit.jpg",
    "varsha-father": "cast/varsha-ke-papa/outfit.jpg",
    "tauji": "cast/tauji/outfit.jpg",
-   "taiji": "cast/taiji/outfit.jpg"
+   "taiji": "cast/taiji/outfit.jpg",
+   "madhavi-bath-bare": "cast/madhavi/madhavi-bath-bare.jpg",
+   "madhavi-bath-specs": "cast/madhavi/madhavi-bath-specs.jpg"
   }
  },
  "setup_plates": {},
@@ -274,7 +276,7 @@
  "source": {
   "faces": {
    "MADHAVI": "Jimmy's cast book, 01-madhavi-portrait.jpg (his photograph, not generated)",
-   "VINAY": "Jimmy's cast book, 02-vinay-portrait.jpg (his photograph, not generated)",
+   "VINAY": "Approved Vinay identity, photographed with thin oval wire-rim spectacles worn.",
    "SAVITRI": "Jimmy's cast book, 03-savitri-portrait.jpg (his photograph, not generated)",
    "REENA": "Jimmy's cast book, 04-reena-portrait.jpg (his photograph, not generated)",
    "NIKHIL": "Jimmy's cast book, 05-nikhil-portrait.jpg, upscaled by Higgsfield job 92d4fe51-9d6e-4e57-b2ef-bf859b15d990 (same face, checked 11 Dec 2026)",
@@ -284,18 +286,18 @@
    "VIMLA": "Jimmy's cast book, 09-vimla-portrait.jpg (his photograph, not generated)",
    "GOPAL": "Jimmy's cast book, 10-gopal-portrait.jpg (his photograph, not generated)",
    "AVINASH": "Jimmy's cast book, 11-avinash-portrait.jpg (his photograph, not generated)",
-   "RASHMI": "Jimmy's cast book, 12-rashmi-portrait.jpg (his photograph, not generated)",
-   "VARSHA'S MOTHER": "Jimmy's cast book, 13-varsha-ki-maa-portrait.jpg (his photograph, not generated)",
-   "VARSHA'S FATHER": "Jimmy's cast book, 14-varsha-ke-papa-portrait.jpg, upscaled by Higgsfield job 6a3c6d4d-49a2-46ae-9cf0-d57b159091e9 (same face, checked 11 Dec 2026)",
+   "RASHMI": "Jimmy’s replacement portrait, Rashmi at the Chowk family table (11 Dec 2026)",
+   "VARSHA KI MAA": "Jimmy's cast book, 13-varsha-ki-maa-portrait.jpg (his photograph, not generated)",
+   "VARSHA KE PAPA": "Jimmy's cast book, 14-varsha-ke-papa-portrait.jpg, upscaled by Higgsfield job 6a3c6d4d-49a2-46ae-9cf0-d57b159091e9 (same face, checked 11 Dec 2026)",
    "TAUJI": "Jimmy's cast book, 15-tauji-portrait.jpg (his photograph, not generated)",
    "TAIJI": "Jimmy's cast book, 16-taiji-portrait.jpg, upscaled by Higgsfield job 31b7f2b4-5a5b-4fcc-ab58-3fbe180d0591 (same face, checked 11 Dec 2026)"
   },
   "looks": {
    "madhavi-lunch": "Jimmy's cast book, 01-madhavi-fulllength.jpg (his photograph, not generated)",
-   "madhavi-bath-bare": "no picture yet: Jimmy's cast book has no picture of Madhavi with a towel",
-   "madhavi-bath-specs": "no picture yet: Jimmy's cast book has no picture of Madhavi with a towel",
+   "madhavi-bath-bare": "Panels 98–121 and the opening of 122. During 122 Madhavi receives her pair and puts it on.",
+   "madhavi-bath-specs": "End of panel 122, then panels 123–140. Madhavi wears her own pair.",
    "madhavi-four": "Jimmy's cast book, 01-madhavi-fulllength.jpg (his photograph, not generated)",
-   "vinay": "Jimmy's cast book, 02-vinay-fulllength.jpg (his photograph, not generated)",
+   "vinay": "Vinay in his white cotton kurta and worn spectacles.",
    "savitri": "Jimmy's cast book, 03-savitri-fulllength.jpg (his photograph, not generated)",
    "reena-lunch": "Jimmy's cast book, 04-reena-fulllength.jpg (his photograph, not generated)",
    "reena-four": "Jimmy's cast book, 04-reena-fulllength.jpg (his photograph, not generated)",
@@ -308,7 +310,7 @@
    "vimla": "character sheet cast/vimla/sheet.jpg, made on Higgsfield from Jimmy's face and full-length (Higgsfield job a7878f57-a6f3-46e3-9c9b-636f19aa2387); it passed its face check on 11 Dec 2026",
    "gopal": "character sheet cast/gopal/sheet.jpg, made on Higgsfield from Jimmy's face and full-length (Higgsfield job a06a4217-c1d0-4ebb-a31c-ddf5338857c3); it passed its face check on 11 Dec 2026",
    "avinash": "character sheet cast/avinash/sheet.jpg, made on Higgsfield from Jimmy's face and full-length (Higgsfield job c4871e9f-19cf-4bea-ba3b-90035ff8ac58); it passed its face check on 11 Dec 2026",
-   "rashmi": "character sheet cast/rashmi/sheet.jpg, made on Higgsfield from Jimmy's face and full-length (Higgsfield job dc4f17a8-af30-409c-994b-393da8d32f1d); it passed its face check on 11 Dec 2026",
+   "rashmi": "Jimmy’s replacement portrait and the matching full-length wardrobe reference, 11 Dec 2026",
    "varsha-mother": "Jimmy's cast book, 13-varsha-ki-maa-fulllength.jpg (his photograph, not generated)",
    "varsha-father": "Jimmy's cast book, 14-varsha-ke-papa-fulllength.jpg (his photograph, not generated)",
    "tauji": "Jimmy's cast book, 15-tauji-fulllength.jpg (his photograph, not generated)",

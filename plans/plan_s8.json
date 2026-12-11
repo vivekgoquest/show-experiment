@@ -8,8 +8,8 @@
     "room": "Saxena sitting room near the street entrance, ground floor, four o'clock. The room is split into two halves along the sofa/daybed axis: the VISITORS' HALF (kitchen-wall side: sofa, kitchen doorway, street door) and the FAMILY'S HALF (courtyard side: daybed, the strip behind it, the grandparents' corner).",
     "layout": "A long room about nine paces by five (a pace is about 75 cm). Its two long walls are the KITCHEN WALL and, facing it, the COURTYARD WALL; its two short walls are the STREET-DOOR END and the FAR END. KITCHEN WALL: lime-washed, two framed pictures; in its middle the kitchen doorway (no leaf, cotton curtain tied back), slightly dimmer inside, steel utensils on shelves seen through it. The stove and its kadhaai are out of sight to one side inside the kitchen, so anyone cooking there is not seen from the sitting room. The sofa stands a pace out from this wall, so the kitchen doorway is seen directly behind and above the seated visitors, between the sofa's two middle seats; a walkway runs behind the sofa. COURTYARD WALL: two tall latticed wooden windows and, at its far end, an open doorway onto the courtyard; the low four-o'clock sun comes in from here, warm, raking across the family's backs onto the visitors' faces. STREET-DOOR END: the street door at the kitchen-wall corner (two wooden leaves opening inwards, a sliding iron latch at chest height that sticks, the doorbell above); a glass-fronted cabinet at the courtyard-wall corner. FAR END: plain plaster with one framed picture. FURNITURE: a four-seat wooden-framed cushioned sofa (the visitors') along the kitchen-wall side, facing the courtyard wall; a long low wooden table down the middle; a daybed with a clean white sheet, four sitting places, along the courtyard-wall side facing the sofa, an arm's length out from the courtyard wall, leaving a strip behind it; beyond the daybed's far end, continuing its line, the grandparents' corner: Vimla's wooden armchair touching the daybed's corner, then a gap one chair wide, then Gopal's wooden armchair, both angled a little towards the gathering. In the strip behind the daybed a plain wooden chair stands behind the join of the daybed's corner place and second place. A ceiling fan turns above the sofa. CAMERA SIDE: three kinds of setup. Looking down the room toward the street-door end: the visitors' sofa is screen-right and the family's daybed screen-left. From the courtyard side, looking across the family to the visitors' faces: the kitchen wall is behind the visitors and the street-door end is to screen-left. From the kitchen side, looking across the table to the family's faces: the courtyard windows are behind the family and the street-door end is to screen-right. No setup looks down the room from the street-door end.",
     "seats": {
-     "sofa-1": "sofa's far-end seat: VARSHA'S FATHER, opposite the daybed's corner place",
-     "sofa-2": "sofa's second seat from its far end: VARSHA'S MOTHER, under the fan, the kitchen doorway behind her right shoulder",
+     "sofa-1": "sofa's far-end seat: VARSHA KE PAPA, opposite the daybed's corner place",
+     "sofa-2": "sofa's second seat from its far end: VARSHA KI MAA, under the fan, the kitchen doorway behind her right shoulder",
      "sofa-3": "sofa's third seat from its far end: TAUJI, the kitchen doorway behind his left shoulder",
      "sofa-4": "sofa's street-door-end seat: TAIJI",
      "bed-1": "daybed's corner place beside Vimla's armchair: NIKHIL from row 145, empty before",
@@ -32,7 +32,7 @@
      "frames": [
       {
        "n": 141,
-       "end_moment": "Seated height from the far end of the room. The latch is freed and the street door stands open. All four visitors are at the threshold: Varsha's mother and father on the doorstep, Tauji and Taiji a step behind them in the lane, seen between their shoulders. Nikhil faces them just inside. Down the room the sheeted daybed holds Kabir, Savitri and Reena, with Maansi standing behind Kabir. In the left foreground Vimla sits in her armchair, seen from behind, and the borrowed chair leans folded against her armrest in the gap beside her, its lettered backrest facing the room. Gopal, in his armchair on the other side of that gap, is just outside frame-left; Vinay, on his chair behind the daybed, is hidden by Vimla.",
+       "end_moment": "Seated height from the far end of the room. The latch is freed and the street door stands open. All four visitors are at the threshold: Varsha Ki Maa and father on the doorstep, Tauji and Taiji a step behind them in the lane, seen between their shoulders. Nikhil faces them just inside. Down the room the sheeted daybed holds Kabir, Savitri and Reena, with Maansi standing behind Kabir. In the left foreground Vimla sits in her armchair, seen from behind, and the borrowed chair leans folded against her armrest in the gap beside her, its lettered backrest facing the room. Gopal, in his armchair on the other side of that gap, is just outside frame-left; Vinay, on his chair behind the daybed, is hidden by Vimla.",
        "on_screen": [
         {
          "who": "VIMLA",
@@ -71,13 +71,13 @@
          "pose": "standing, back three-quarter to camera, right hand just off the freed latch, facing the guests"
         },
         {
-         "who": "VARSHA'S MOTHER",
+         "who": "VARSHA KI MAA",
          "look": "varsha-mother",
          "position": "on the doorstep in the doorway; centre-right, far",
          "pose": "standing, facing into the room towards Nikhil"
         },
         {
-         "who": "VARSHA'S FATHER",
+         "who": "VARSHA KE PAPA",
          "look": "varsha-father",
          "position": "on the doorstep beside his wife; just right of her, far",
          "pose": "standing, facing into the room"
@@ -91,7 +91,7 @@
         {
          "who": "TAIJI",
          "look": "taiji",
-         "position": "in the lane beside Tauji; far, seen past Varsha's father's shoulder at the door jamb",
+         "position": "in the lane beside Tauji; far, seen past Varsha Ke Papa's shoulder at the door jamb",
          "pose": "standing, looking in"
         }
        ],
@@ -173,13 +173,13 @@
          "pose": "standing, back three-quarter to camera, right hand just off the freed latch, facing the guests"
         },
         {
-         "who": "VARSHA'S MOTHER",
+         "who": "VARSHA KI MAA",
          "look": "varsha-mother",
          "position": "on the doorstep in the doorway; centre-right, far",
          "pose": "standing, facing into the room towards Nikhil"
         },
         {
-         "who": "VARSHA'S FATHER",
+         "who": "VARSHA KE PAPA",
          "look": "varsha-father",
          "position": "on the doorstep beside his wife; just right of her, far",
          "pose": "standing, facing into the room"
@@ -193,7 +193,7 @@
         {
          "who": "TAIJI",
          "look": "taiji",
-         "position": "in the lane beside Tauji; far, seen past Varsha's father's shoulder at the door jamb",
+         "position": "in the lane beside Tauji; far, seen past Varsha Ke Papa's shoulder at the door jamb",
          "pose": "standing, looking in"
         }
        ],
@@ -234,15 +234,17 @@
        "speaker": "NIKHIL",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium wide, 35 mm, looking out from sitting room. Nikhil stands inside the street door with his right hand at the sticking latch. The four guests wait in the lane beyond it. On the room side, kachoris are ready, the clean sheet covers the daybed, Maansi stands behind Kabir, and the labelled chair is folded beside Vimla.",
+     "state_out": "Same composition: Nikhil greets the four guests at the threshold; the family on the daybed and Vimla in the left foreground watch the door. The folded chair still leans at Vimla's armrest."
     },
     {
      "cam": "64",
-     "shot": "Medium reverse, 50 mm, past Nikhil towards Varsha's mother",
+     "shot": "Medium reverse, 50 mm, past Nikhil towards Varsha Ki Maa",
      "frames": [
       {
        "n": 143,
-       "end_moment": "Over Nikhil's shoulder, Varsha's mother smiles back at him from the doorstep, her husband beside her and Tauji and Taiji a step behind in the lane.",
+       "end_moment": "Over Nikhil's shoulder, Varsha Ki Maa smiles back at him from the doorstep, her husband beside her and Tauji and Taiji a step behind in the lane.",
        "on_screen": [
         {
          "who": "NIKHIL",
@@ -251,13 +253,13 @@
          "pose": "standing just inside the door, facing out to the guests"
         },
         {
-         "who": "VARSHA'S MOTHER",
+         "who": "VARSHA KI MAA",
          "look": "varsha-mother",
          "position": "on the doorstep; centre-right, in focus",
          "pose": "standing, smiling back at Nikhil"
         },
         {
-         "who": "VARSHA'S FATHER",
+         "who": "VARSHA KE PAPA",
          "look": "varsha-father",
          "position": "on the doorstep beside her; right",
          "pose": "standing, looking in at Nikhil"
@@ -304,7 +306,7 @@
          "state": "not in frame"
         }
        ],
-       "speaker": "VARSHA'S MOTHER",
+       "speaker": "VARSHA KI MAA",
        "speaker_on_screen": true
       },
       {
@@ -324,13 +326,13 @@
          "pose": "standing, half-turned to the guests, right hand beckoning them in towards the sofa"
         },
         {
-         "who": "VARSHA'S MOTHER",
+         "who": "VARSHA KI MAA",
          "look": "varsha-mother",
          "position": "on the doorstep; centre-right, in focus",
          "pose": "standing, smiling back at Nikhil"
         },
         {
-         "who": "VARSHA'S FATHER",
+         "who": "VARSHA KE PAPA",
          "look": "varsha-father",
          "position": "on the doorstep beside her; right",
          "pose": "standing, looking in at Nikhil"
@@ -380,7 +382,9 @@
        "speaker": "REENA",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium reverse, 50 mm, past Nikhil towards Varsha Ki Maa. Beyond Nikhil's shoulder, Varsha Ki Maa and Varsha Ke Papa stand at the open street threshold with Tauji and Taiji behind them. Nikhil has just greeted them. Reena is inside, ready to come up beside him.",
+     "state_out": "Reena has come up beside Nikhil inside the door and beckons the guests in; they are still on the doorstep."
     },
     {
      "cam": "65",
@@ -411,17 +415,17 @@
         {
          "who": "MADHAVI",
          "look": "madhavi-four",
-         "position": "kitchen-door; left of centre, deepest, standing in the kitchen doorway behind the sofa between Tauji and Varsha's mother",
+         "position": "kitchen-door; left of centre, deepest, standing in the kitchen doorway behind the sofa between Tauji and Varsha Ki Maa",
          "pose": "standing in the doorway, palms folded in namaste towards the guests"
         },
         {
-         "who": "VARSHA'S MOTHER",
+         "who": "VARSHA KI MAA",
          "look": "varsha-mother",
          "position": "sofa-2; centre, across the table, under the fan",
          "pose": "seated on the sofa, looking up and round at Madhavi"
         },
         {
-         "who": "VARSHA'S FATHER",
+         "who": "VARSHA KE PAPA",
          "look": "varsha-father",
          "position": "sofa-1; right of centre, across the table",
          "pose": "seated on the sofa, facing the family"
@@ -496,17 +500,17 @@
         {
          "who": "MADHAVI",
          "look": "madhavi-four",
-         "position": "kitchen-door; left of centre, deepest, standing in the kitchen doorway behind the sofa between Tauji and Varsha's mother",
+         "position": "kitchen-door; left of centre, deepest, standing in the kitchen doorway behind the sofa between Tauji and Varsha Ki Maa",
          "pose": "standing in the doorway, palms just lowered from namaste, smiling at the guests"
         },
         {
-         "who": "VARSHA'S MOTHER",
+         "who": "VARSHA KI MAA",
          "look": "varsha-mother",
          "position": "sofa-2; centre, across the table, under the fan",
          "pose": "seated on the sofa, looking up and round at Madhavi"
         },
         {
-         "who": "VARSHA'S FATHER",
+         "who": "VARSHA KE PAPA",
          "look": "varsha-father",
          "position": "sofa-1; right of centre, across the table",
          "pose": "seated on the sofa, facing the family"
@@ -556,18 +560,20 @@
        "speaker": "SAVITRI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Wide, 32 mm, courtyard-side of the room. From the courtyard side, the guests' sofa and the family daybed face each other. Reena is leading the four visitors in from the open street door toward their seats. Nikhil is beside the daybed. Madhavi waits at the interior kitchen doorway behind the sofa, ready to greet them.",
+     "state_out": "Same view. Savitri, speaking, has gestured towards Madhavi in the doorway and now holds her open right hand out towards Nikhil on the daybed's corner at the right. Reena, back in her place at the street-door end of the daybed, is just past the left edge; Maansi and Vinay, behind the daybed, are beside the camera and out of frame; Vimla's armchair is just past the right edge."
     },
     {
      "cam": "66",
-     "shot": "Medium two-shot, 55 mm, across the meeting towards the doorway",
+     "shot": "Medium two-shot, 55 mm, across the visitors toward the interior kitchen doorway",
      "frames": [
       {
        "n": 147,
-       "end_moment": "Varsha's mother, on the sofa, has turned back over her right shoulder to the kitchen doorway and speaks up to Madhavi standing in it. Tauji is just past the left edge and Varsha's father just past the right edge.",
+       "end_moment": "Varsha Ki Maa, on the sofa, has turned back over her right shoulder to the kitchen doorway and speaks up to Madhavi standing in it. Tauji is just past the left edge and Varsha Ke Papa just past the right edge.",
        "on_screen": [
         {
-         "who": "VARSHA'S MOTHER",
+         "who": "VARSHA KI MAA",
          "look": "varsha-mother",
          "position": "sofa-2; centre-right, mid-ground",
          "pose": "seated, turned back over her right shoulder, looking up at Madhavi, speaking"
@@ -608,15 +614,15 @@
          "state": "not in frame"
         }
        ],
-       "speaker": "VARSHA'S MOTHER",
+       "speaker": "VARSHA KI MAA",
        "speaker_on_screen": true
       },
       {
        "n": 148,
-       "end_moment": "Madhavi answers from the doorway, already half-turning towards the kitchen behind her. Tauji is just past the left edge and Varsha's father just past the right edge.",
+       "end_moment": "Madhavi answers from the doorway, already half-turning towards the kitchen behind her. Tauji is just past the left edge and Varsha Ke Papa just past the right edge.",
        "on_screen": [
         {
-         "who": "VARSHA'S MOTHER",
+         "who": "VARSHA KI MAA",
          "look": "varsha-mother",
          "position": "sofa-2; centre-right, mid-ground",
          "pose": "seated, still turned to Madhavi, smiling"
@@ -660,7 +666,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 55 mm, across the visitors toward the interior kitchen doorway. Varsha Ki Maa sits on the visitors' sofa. Over her shoulder, Madhavi stands at the interior kitchen opening with the utensils behind her. They can see each other as Varsha Ki Maa begins to turn. The street entrance is outside this view.",
+     "state_out": "Madhavi answers from the doorway, already half-turning towards the kitchen behind her. Tauji is just past the left edge and Varsha Ke Papa just past the right edge."
     },
     {
      "cam": "67",
@@ -768,7 +776,9 @@
        "speaker": "SAVITRI",
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Medium low, 50 mm, eye-level with Vimla seated. From Vimla's seated eye level, the labelled folding chair is still folded beside her wooden armchair, between her and Gopal. Her fingers are on its frame before the hinge opens. Madhavi is heading back into the kitchen beyond her eyeline.",
+     "state_out": "Vimla's beckoning hand drops to her lap; the opened chair stands empty between her and Gopal. Savitri speaks from off screen. Nikhil is just past the right edge."
     },
     {
      "cam": "68",
@@ -872,15 +882,17 @@
        "speaker": "SAVITRI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 55 mm, facing Reena and Savitri. Reena and Savitri sit shoulder to shoulder on the white-covered daybed. Reena turns toward her mother before settling back. The borrowed chair has been opened beside Vimla and remains empty outside this two-shot.",
+     "state_out": "Savitri gives way with a wave and turns frame-left towards Nikhil, off frame. Kabir, and Maansi standing behind the daybed beside him, are just past the left edge."
     },
     {
      "cam": "69",
-     "shot": "Medium reverse, 55 mm, Varsha's father in focus beyond Nikhil",
+     "shot": "Medium reverse, 55 mm, Varsha Ke Papa in focus beyond Nikhil",
      "frames": [
       {
        "n": 153,
-       "end_moment": "Over Nikhil's shoulder, Varsha's father in focus on the sofa; Nikhil has turned his head towards his aunt (frame-left, off frame) as he speaks. The kitchen doorway behind the sofa is empty.",
+       "end_moment": "Over Nikhil's shoulder, Varsha Ke Papa in focus on the sofa; Nikhil has turned his head towards his aunt (frame-left, off frame) as he speaks. The kitchen doorway behind the sofa is empty.",
        "on_screen": [
         {
          "who": "NIKHIL",
@@ -889,13 +901,13 @@
          "pose": "seated on the daybed corner, head turned frame-left towards Reena, speaking"
         },
         {
-         "who": "VARSHA'S MOTHER",
+         "who": "VARSHA KI MAA",
          "look": "varsha-mother",
          "position": "sofa-2; centre-left, beyond Nikhil's head, across the table",
          "pose": "seated, smiling, watching Nikhil"
         },
         {
-         "who": "VARSHA'S FATHER",
+         "who": "VARSHA KE PAPA",
          "look": "varsha-father",
          "position": "sofa-1; centre-right, across the table, in focus",
          "pose": "seated, watching Nikhil, a smile starting"
@@ -935,7 +947,7 @@
       },
       {
        "n": 154,
-       "end_moment": "Varsha's father has laughed first and sits back laughing; his wife leans back laughing beside him; Nikhil grins.",
+       "end_moment": "Varsha Ke Papa has laughed first and sits back laughing; his wife leans back laughing beside him; Nikhil grins.",
        "on_screen": [
         {
          "who": "NIKHIL",
@@ -944,13 +956,13 @@
          "pose": "seated on the daybed corner, grinning, facing the guests"
         },
         {
-         "who": "VARSHA'S MOTHER",
+         "who": "VARSHA KI MAA",
          "look": "varsha-mother",
          "position": "sofa-2; centre-left, beyond Nikhil's head, across the table",
          "pose": "seated, leaning back against the sofa, laughing"
         },
         {
-         "who": "VARSHA'S FATHER",
+         "who": "VARSHA KE PAPA",
          "look": "varsha-father",
          "position": "sofa-1; centre-right, across the table, in focus",
          "pose": "seated, sitting back against the sofa, laughing openly"
@@ -988,7 +1000,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Medium reverse, 55 mm, Varsha Ke Papa in focus beyond Nikhil. Nikhil sits in the foreground, his clear frames catching the light as he turns toward Reena. Beyond him Varsha Ke Papa is sharp on the guests' sofa, with Varsha Ki Maa beside him. The laugh has yet to start.",
+     "state_out": "Varsha Ke Papa has laughed first and sits back laughing; his wife leans back laughing beside him; Nikhil grins."
     },
     {
      "cam": "70",
@@ -996,7 +1010,7 @@
      "frames": [
       {
        "n": 155,
-       "end_moment": "Varsha's mother, speaking, has indicated her husband and then his elder brother and sister-in-law; Tauji and Taiji hold their palms folded towards the family.",
+       "end_moment": "Varsha Ki Maa, speaking, has indicated her husband and then his elder brother and sister-in-law; Tauji and Taiji hold their palms folded towards the family.",
        "on_screen": [
         {
          "who": "SAVITRI",
@@ -1011,13 +1025,13 @@
          "pose": "seated, smiling at the guests"
         },
         {
-         "who": "VARSHA'S FATHER",
+         "who": "VARSHA KE PAPA",
          "look": "varsha-father",
          "position": "sofa-1; centre-right, nearest on the sofa",
          "pose": "seated, half-turned towards his wife"
         },
         {
-         "who": "VARSHA'S MOTHER",
+         "who": "VARSHA KI MAA",
          "look": "varsha-mother",
          "position": "sofa-2; centre-right, beyond her husband",
          "pose": "seated, speaking, left hand open towards Tauji and Taiji"
@@ -1064,7 +1078,7 @@
          "state": "smooth, white, covering the daybed"
         }
        ],
-       "speaker": "VARSHA'S MOTHER",
+       "speaker": "VARSHA KI MAA",
        "speaker_on_screen": true
       },
       {
@@ -1084,13 +1098,13 @@
          "pose": "seated, smiling at the guests"
         },
         {
-         "who": "VARSHA'S FATHER",
+         "who": "VARSHA KE PAPA",
          "look": "varsha-father",
          "position": "sofa-1; centre-right, nearest on the sofa",
          "pose": "seated, half-turned towards his wife"
         },
         {
-         "who": "VARSHA'S MOTHER",
+         "who": "VARSHA KI MAA",
          "look": "varsha-mother",
          "position": "sofa-2; centre-right, beyond her husband",
          "pose": "seated, hands back in her lap, looking at Savitri"
@@ -1140,7 +1154,9 @@
        "speaker": "SAVITRI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium wide, 40 mm, along the visitors' seats. The camera looks down the sofa from Varsha Ke Papa past Varsha Ki Maa, Tauji and Taiji. The guests have just settled back after the laugh. Across from them Savitri and Reena look on. Varsha Ki Maa's hands are free for the introductions.",
+     "state_out": "Savitri answers across the table; the guests turn to her."
     },
     {
      "cam": "71",
@@ -1148,7 +1164,7 @@
      "frames": [
       {
        "n": 157,
-       "end_moment": "Vimla and Gopal listen in their armchairs, the opened borrowed chair standing empty between them; Nikhil sits on the daybed corner beside his grandmother. Varsha's mother speaks from outside the frame and is not drawn. The frame's right edge falls just past Nikhil: Kabir, and Vinay behind the daybed, are outside it.",
+       "end_moment": "Vimla and Gopal listen in their armchairs, the opened borrowed chair standing empty between them; Nikhil sits on the daybed corner beside his grandmother. Varsha Ki Maa speaks from outside the frame and is not drawn. The frame's right edge falls just past Nikhil: Kabir, and Vinay behind the daybed, are outside it.",
        "on_screen": [
         {
          "who": "GOPAL",
@@ -1200,7 +1216,7 @@
          "state": "smooth, white, covering the daybed"
         }
        ],
-       "speaker": "VARSHA'S MOTHER",
+       "speaker": "VARSHA KI MAA",
        "speaker_on_screen": false
       },
       {
@@ -1374,7 +1390,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Medium group, 45 mm, across the daybed towards Vimla and Gopal. Across the daybed, Gopal and Vimla sit in their wooden armchairs with the unfolded borrowed chair empty between them. Nikhil sits beside Vimla. All three are listening toward the visitors across the room.",
+     "state_out": "Nikhil has leaned over and pressed his shoulder to Vimla's; she leans into him. The borrowed chair stays empty. The frame's right edge falls just past Nikhil: Kabir, and Vinay behind the daybed, are outside it."
     },
     {
      "cam": "72",
@@ -1490,7 +1508,9 @@
        "speaker": "SAVITRI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium close, 65 mm, Kabir's hand and face on one diagonal. The diagonal runs from Kabir's empty right hand to his face. His fingers reach toward the intact stack of kachoris, just short of the first one. Savitri sits beside him watching, with Maansi standing behind him.",
+     "state_out": "Savitri, speaking, gestures to Kabir and turns the room's attention onto him; Kabir lowers his eyes."
     },
     {
      "cam": "73",
@@ -1661,7 +1681,9 @@
        "speaker": "KABIR",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 55 mm, towards Kabir and his proud grandmother. Kabir sits looking down toward the untouched pastries, his empty right hand drawn back. Savitri sits beside him and has just turned the room's attention to him. Maansi is standing behind him.",
+     "state_out": "Kabir protests to his grandmother."
     },
     {
      "cam": "74",
@@ -1801,7 +1823,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Medium, 50 mm, two brothers in foreground and Vinay beyond. The brothers sit in the foreground with Vinay standing beyond them. Kabir's right hand is empty after his protest. The kachoris are still on the serving plate, within reach and untouched, as Vinay looks toward them.",
+     "state_out": "Kabir has taken the first kachori from the serving plate with his right hand and set it on Nikhil's plate; his hand is drawing back as everyone laughs."
     },
     {
      "cam": "75",
@@ -1836,7 +1860,7 @@
          "pose": "seated, laughing"
         },
         {
-         "who": "VARSHA'S MOTHER",
+         "who": "VARSHA KI MAA",
          "look": "varsha-mother",
          "position": "sofa-2; centre, across the table",
          "pose": "seated, laughing"
@@ -1844,11 +1868,11 @@
         {
          "who": "MADHAVI",
          "look": "madhavi-four",
-         "position": "kitchen-door; centre, deepest, standing in the kitchen doorway behind the sofa between Varsha's mother and father, above the chair's backrest",
+         "position": "kitchen-door; centre, deepest, standing in the kitchen doorway behind the sofa between Varsha Ki Maa and father, above the chair's backrest",
          "pose": "standing, just come out of the kitchen, carrying the hot platter in both hands, looking at the laughing room"
         },
         {
-         "who": "VARSHA'S FATHER",
+         "who": "VARSHA KE PAPA",
          "look": "varsha-father",
          "position": "sofa-1; centre-right, across the table",
          "pose": "seated, laughing"
@@ -1890,7 +1914,7 @@
       },
       {
        "n": 169,
-       "end_moment": "The same picture as the fade to black begins: the borrowed chair empty and sharp, Madhavi soft in the doorway with the platter.",
+       "end_moment": "The empty stencilled folding chair is immediately beside seated Vimla. One Madhavi at the kitchen doorway holds the platter in both hands in depth as focus moves onto the chair.",
        "on_screen": [
         {
          "who": "NIKHIL",
@@ -1917,7 +1941,7 @@
          "pose": "seated, laughing"
         },
         {
-         "who": "VARSHA'S MOTHER",
+         "who": "VARSHA KI MAA",
          "look": "varsha-mother",
          "position": "sofa-2; centre, across the table",
          "pose": "seated, laughing"
@@ -1925,11 +1949,11 @@
         {
          "who": "MADHAVI",
          "look": "madhavi-four",
-         "position": "kitchen-door; centre, deepest, standing in the kitchen doorway behind the sofa between Varsha's mother and father, above the chair's backrest",
+         "position": "kitchen-door; centre, deepest, standing in the kitchen doorway behind the sofa between Varsha Ki Maa and father, above the chair's backrest",
          "pose": "standing, just come out of the kitchen, carrying the hot platter in both hands, looking at the laughing room"
         },
         {
-         "who": "VARSHA'S FATHER",
+         "who": "VARSHA KE PAPA",
          "look": "varsha-father",
          "position": "sofa-1; centre-right, across the table",
          "pose": "seated, laughing"
@@ -1969,28 +1993,30 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Wide, 35 mm, seated height through the empty chair towards kitchen. The empty unfolded chair beside Vimla frames the route to the interior kitchen. The first kachori now rests on Nikhil's plate and Kabir's right hand is drawing back. In depth Madhavi reaches the kitchen opening with a fresh platter supported in both hands.",
+     "state_out": "The empty stencilled folding chair is immediately beside seated Vimla. One Madhavi at the kitchen doorway holds the platter in both hands in depth as focus moves onto the chair."
     }
    ],
    "assumptions": [
     "The room plan is a staging choice; the script gives only: kitchen door beyond the visiting party, daybed facing the sofa, Vimla and Gopal together, courtyard light, entrance nearby. Script supervisor: the walls are named by what is on them (kitchen wall, courtyard wall, street-door end, far end) and compass words are removed, so the picture-maker never reads a direction it cannot see.",
     "Two halves: the visitors' half is the sofa side (the four sofa seats, the kitchen doorway, the street door); the family's half is the daybed side (the four daybed places, the strip with Vinay and Maansi, the grandparents' corner). The half each setup sees: 63 both, looking down the room; 64 the street doorway; 65 the visitors, over the family's heads; 66 the visitors; 67 the grandparents' corner; 68 the family; 69 the visitors over Nikhil; 70 the visitors along the sofa, with Savitri and Reena at the left; 71-74 the family; 75 the visitors through the grandparents' corner.",
     "Axis: no setup looks down the room from the street-door end. Frames that look down the room look toward the street door, with the sofa screen-right and the daybed screen-left.",
-    "Seat order is chosen from the beats: Nikhil next to Vimla (shoulder press), Kabir next to Nikhil (kachori hand-off), Savitri next to Kabir (catches his hand) and next to Reena (two-shot). Varsha's father sits opposite Nikhil (CAM 69) and Varsha's mother sits beside him (CAM 70), under the fan (Reena's line).",
+    "Seat order is chosen from the beats: Nikhil next to Vimla (shoulder press), Kabir next to Nikhil (kachori hand-off), Savitri next to Kabir (catches his hand) and next to Reena (two-shot). Varsha Ke Papa sits opposite Nikhil (CAM 69) and Varsha Ki Maa sits beside him (CAM 70), under the fan (Reena's line).",
     "'Vimla and Gopal sit together': their two armchairs stand side by side with a one-chair gap between them. The borrowed chair leans folded in that gap against Vimla's armrest, so it is 'beside Vimla'. Vimla opens it into the gap at row 149, and it stays open and empty to the fade.",
     "Script supervisor: the white stencil 'Nafees Tailors, Aminabad' is the only lettering in this scene. It runs across the folding chair's backrest. That it reads from both sides (the front in CAM 67 and 71, the back in CAM 75, where focus shifts to it) is a choice: neither this script nor Scene 1 says which face carries it. No calendar, newspaper or other writing is in the room. Production ruling, 9 Dec: accepted.",
     "Production ruling, 9 Dec: the folded chair must be seen before Vimla opens it (OPENING: 'The labelled folding chair rests folded beside Vimla'; CAM 67: 'Vimla unfolds the labelled borrowed chair beside her'). No frame before row 149 showed Vimla's armchair, so CAM 63 (rows 141-142) now takes in Vimla's corner at its left edge: Vimla seated, seen from behind, and the chair folded flat against her armrest in the gap between her armchair and Gopal's, stencil facing the room. Rows 143-148 do not show her armchair, so the chair stays out of those frames. At row 149 it stands open in that same gap.",
     "Script supervisor, CAM 63: all four visitors are drawn at the threshold (OPENING: 'The four visitors are outside'; row 141: 'Varsha's family is at the threshold'). Tauji and Taiji stand a step back in the lane and are seen between and beside Varsha's parents. The frame is at seated height and a little wider than 35 mm gives, so it holds the street door at the right and Vimla's corner at the left (10 people). Gopal is just outside frame-left; Vinay is hidden by Vimla. Madhavi is still in the kitchen.",
     "Script supervisor, CAM 65: row 145's blocking puts 'Nikhil settles on a corner of the daybed' in this wide, and in row 146 Savitri gestures to him, so the frame holds Savitri, Kabir and Nikhil from behind, the four guests and Madhavi (8 people). It is drawn from standing height over the family's heads, a little wider than 32 mm gives. The cost: Reena, whose guiding opens row 145, is just past the left edge, back in her place. The first plan chose the other way (Reena in, Nikhil out). Maansi and Vinay are beside the camera. Production ruling, 9 Dec: accepted (Nikhil in, Reena out).",
-    "CAM 75: the camera sits at seated height behind the open chair, so Gopal is just outside frame-right and Kabir, Savitri, Reena, Maansi and Vinay are outside frame-left. Seven people are visible. From this angle the kitchen doorway appears between Varsha's mother and father.",
+    "CAM 75: the camera sits at seated height behind the open chair, so Gopal is just outside frame-right and Kabir, Savitri, Reena, Maansi and Vinay are outside frame-left. Seven people are visible. From this angle the kitchen doorway appears between Varsha Ki Maa and father.",
     "Reena walks from her place to the street door during row 143 (not in CAM 64's frame until row 144), and after guiding the guests to the sofa she sits back in her place by the end of row 145.",
     "Nikhil pushes the street door shut behind the guests in row 145; from then on it is shut (seen in CAM 70).",
     "Madhavi never comes past the sofa: rows 145-148 she stands in the kitchen doorway; at row 149 she has gone back into the kitchen. Script supervisor: the stove is out of sight to one side inside the kitchen, so she is not seen through the doorway in any frame from row 149 to row 167 and 'appears' at row 168 with the platter, as the script says.",
-    "Script supervisor: in CAM 71 Varsha's mother (row 157) and Savitri (row 158) speak with no '(O.S.)' in the script, and row 158 also gives Savitri an action ('includes the maternal grandparents with a look'). But the camera line points 'across the daybed towards Vimla and Gopal'; holding Savitri as well needs a diagonal view with about seven people. The camera line is followed: the two are heard, not drawn, and the grandparents are shown answering her look. This is the one place in the nine scripts where an unmarked speaker is outside the frame. Production ruling, 9 Dec: accepted; both frames say the speaker speaks from outside the frame.",
+    "Script supervisor: in CAM 71 Varsha Ki Maa (row 157) and Savitri (row 158) speak with no '(O.S.)' in the script, and row 158 also gives Savitri an action ('includes the maternal grandparents with a look'). But the camera line points 'across the daybed towards Vimla and Gopal'; holding Savitri as well needs a diagonal view with about seven people. The camera line is followed: the two are heard, not drawn, and the grandparents are shown answering her look. This is the one place in the nine scripts where an unmarked speaker is outside the frame. Production ruling, 9 Dec: accepted; both frames say the speaker speaks from outside the frame.",
     "Script supervisor: Vinay's wooden chair is behind the join between Nikhil's and Kabir's places, so he is seen between the two brothers in CAM 74 ('two brothers in foreground and Vinay beyond'). Maansi stands behind Kabir's other shoulder, a full place from Vinay's chair. In CAM 72 her torso is behind Kabir (listed on screen, face not in frame); in CAM 73 and 74 her face is in frame.",
     "Nikhil's plate stays on the table in front of his place; Kabir puts the kachori on it there with his right hand (row 167). The serving plate stays in front of Kabir.",
     "Row 169 (fade to black) is drawn as the last picture before black, the same as row 168.",
-    "Everyone with spectacles in their look wears them throughout: Madhavi, Vinay, Nikhil, Maansi, Vimla, Gopal, Varsha's father and Tauji. Meethi, Avinash, Rashmi and Varsha are not in this scene and are not drawn.",
+    "Everyone with spectacles in their look wears them throughout: Madhavi, Vinay, Nikhil, Maansi, Vimla, Gopal, Varsha Ke Papa and Tauji. Meethi, Avinash, Rashmi and Varsha are not in this scene and are not drawn.",
     "Script supervisor: a person seen from behind (Nikhil in CAM 64 and 69; Savitri, Kabir and Nikhil in CAM 65) is listed on screen and counted in head_count."
    ]
   }

@@ -12,7 +12,7 @@ Location: Chowk, Lucknow. Upper-storey wooden window looking onto a narrower sid
 Audio: a single ladle against a bowl.
 
 [OPENING]
-Wide, 40 mm, low street angle on upper storey. Two green shutters stand open above a quiet lane. The room beyond is in shadow.
+Wide, 40 mm, low street angle on upper storey. The low street view looks up the coral Chowk facade. Both green shutters stand open and sharp against the darker room beyond. The interior stays in shadow.
 
 [EXECUTION]
-[CAM 16] Wide, 40 mm, low street angle on upper storey -> [FOCUS] Keep the open green shutters sharp; the interior remains unreadable. -> [AUDIO] ladle against a steel bowl.
+[CAM 16] Wide, 40 mm, low street angle on upper storey -> [FOCUS] Keep the open green shutters sharp; the interior remains unreadable. -> [AUDIO] ladle against a steel bowl. -> [STATE IN] Wide, 40 mm, low street angle on upper storey. The low street view looks up the coral Chowk facade. Both green shutters stand open and sharp against the darker room beyond. The interior stays in shadow. -> [STATE OUT] Low view up from the empty lane: in the sunlit upper storey, the two open green shutters are sharp; the room behind them is dark and nothing inside can be made out.

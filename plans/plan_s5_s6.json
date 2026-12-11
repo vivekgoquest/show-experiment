@@ -3,7 +3,7 @@
  "scenes": [
   {
    "script_id": "draft-chiroshokha-r1-05",
-   "title": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "title": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "geography": {
     "room": "Saxena dining room off the courtyard (the same room, seats and axis as Scene 2)",
     "layout": "A plaster-walled room about five metres wide and four deep, walls in mustard and sage, steel utensils on a shelf on the far wall. LEFT wall: a wide open threshold (two timber pillars, a low step) onto the sunlit courtyard; the opening wraps round the near-left corner, and the master camera stands in it. Courtyard daylight is the key light and always comes from frame left, lying across the table toward the right. RIGHT wall, from the far corner toward the camera: first the open kitchen doorway (no door, a cotton curtain tied back) near the far-right corner, dimmer, steel vessels glimpsed inside; then plain wall; then, close to the near-right corner, a brass wall tap over a low stone ledge with one upturned steel glass on the ledge. FAR wall: plain; in the far-right corner, beside the kitchen doorway, a waist-high bare stone counter stands against it. In the middle stands a four-seater wooden dining table, its long side parallel to the far wall. A low, backless dark-wood daybed with a cotton cover stands against the far side of the table as the far bench; it is a little longer than the table and seats four side by side, all facing the camera side. Behind the daybed, between it and the far wall, a clear aisle about a metre wide runs its whole length: whoever serves walks there and leans in over the low daybed between the sitters, facing the camera side. At the left the aisle opens round the daybed's end to the courtyard-end chair; at the right it opens round the daybed's end to the counter, the kitchen doorway and the kitchen-end chair. Wooden chairs, two only: one at the table's left (courtyard) end, one at its right (kitchen) end. The near side of the table has no seat: it is open floor where every camera stands, and it runs clear from the courtyard-end chair past the kitchen-end chair to the tap. A wall clock hangs on the near (camera-side) wall behind the cameras and is never in frame. No mirror in the room. The table carries on from the end of Scene 2: the steel rice pot with the rice spoon on its rest at the centre; a steel dish with a few pieces of fried fish just left of it; the lidded roti tin just right of centre; the nearly empty dal degchi at the right-centre before the kitchen-end chair. While the family is still seated, their used steel plates, bowls and glasses are at the six places; once they have left the table, those are cleared away. The degchi's serving spoon, the small steel bowl of set yoghurt and the damp cloth are handled during the scene: there is only one of each, and it is wherever that frame's props put it. Meethi, Nikhil and Kabir are grown siblings in their twenties and Maansi is a friend of their age; everyone in the room is an adult. Axis: every setup stays on the near (courtyard) side of the table's long axis and looks into the room, from straight across to diagonally toward either end; nothing is shot from the daybed side or from inside the kitchen doorway. So the kitchen doorway is always toward frame right and the courtyard light always from frame left.",
@@ -139,7 +139,9 @@
        "speaker": "MAANSI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium close, 58 mm, pot in foreground. Maansi offers the nearly empty dal pot across the foreground. Vinay sits at the kitchen end with both hands coming to its sides. Only the last spoonful is left at the bottom.",
+     "state_out": "Vinay's right hand has taken the serving spoon and scrapes it against the pot's rim; Maansi, beside him, answers him. Kabir is just past the left edge and Madhavi, in the aisle behind Nikhil and Kabir, is past the left edge too; the kitchen doorway and Savitri are just past the right edge."
     },
     {
      "cam": "27",
@@ -352,7 +354,9 @@
        "speaker": "NIKHIL",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium wide, 40 mm, bench and kitchen doorway. Kabir watches Vinay's serving spoon at the kitchen end. Nikhil and Maansi sit on the daybed, Madhavi stands empty-handed behind the brothers, and Savitri is at the jamb. The last dal is in the spoon.",
+     "state_out": "Nikhil turns his head up toward the camera side, off frame left, at the clock, startled at the time; Savitri's arm still points that way. The clock is not in frame. Meethi and Reena are past the left edge."
     },
     {
      "cam": "28",
@@ -469,7 +473,9 @@
        "speaker": "VINAY",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 50 mm, Madhavi with Vinay. Vinay is still at the edge of his seat, hands braced to rise. Madhavi stands across the kitchen corner in his view. The set-yoghurt katori is within her reach before she offers it.",
+     "state_out": "Same: Madhavi still holds the yoghurt out; Vinay, half-risen, declines with a smile. The kitchen doorway shows behind Vinay; Savitri, at its jamb, is covered by him and is not seen. Maansi, on the daybed's end, is just past the left edge."
     },
     {
      "cam": "29",
@@ -635,7 +641,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Wide, 32 mm, fixed from the courtyard side. Reena sits at the near end, her shoulder still relaxed. The four younger adults remain at their plates on the daybed. Vinay has risen beside his chair after declining the yoghurt. Madhavi is at the kitchen end and Savitri at the jamb.",
+     "state_out": "The room has emptied: both chairs pushed back, the five who have finished gone. Savitri has come along the aisle from the kitchen doorway and has just sat down on the daybed's wiped courtyard end. Madhavi, in the aisle behind the middle of the daybed, has gathered the loose rice off it and bends over it, wiping the seat with the damp cloth in her left hand. Maansi stands just behind the pushed-back courtyard-end chair, at the far left, watching."
     },
     {
      "cam": "30",
@@ -731,7 +739,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium, 50 mm, down the partly cleared table. Across the partly cleared table, Savitri sits at the freshly wiped courtyard end of the daybed, hands at rest before she counts. Madhavi stands farther along with the damp cloth in her left hand. The two end chairs are empty.",
+     "state_out": "Same: Madhavi answers Savitri down the length of the daybed, cloth still in her left hand; Savitri's counting hand pauses. Maansi stands just past the left edge."
     },
     {
      "cam": "31",
@@ -836,7 +846,9 @@
        "speaker": "SAVITRI",
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Close two-shot, 65 mm, hands foreground then faces. Madhavi and Vinay stand facing each other at the kitchen corner. Her left hand holds the damp cloth in the foreground. His empty right hand comes toward it after he has washed his hands.",
+     "state_out": "Same: both hold still as Savitri calls Vinay from off frame left; the cloth stays in his right hand. Savitri, seated at the far courtyard end of the daybed, is off frame left."
     },
     {
      "cam": "32",
@@ -924,7 +936,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium, 50 mm, Vinay flanked by the wiped seat and Madhavi. Vinay stands between his wiped chair and Madhavi at the counter. He holds the one damp cloth in his right hand. His left is free to gesture toward the table.",
+     "state_out": "Vinay has returned the cloth to Madhavi's outstretched left hand and she has laid it folded on the bare counter behind her; both stand with empty hands. She speaks, tipping her head at his wiped chair. Savitri, seated at the far courtyard end of the daybed, is off frame left."
     },
     {
      "cam": "33",
@@ -1089,7 +1103,9 @@
        "speaker": "VINAY",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium three-shot, 50 mm, across Maansi towards Vinay and Savitri. Maansi stands nearest, looking toward Vinay beyond Savitri's seat. Fried fish lies in a dish between them. Vinay stands behind his own wiped chair, empty-handed. The folded cloth has been left on the kitchen counter.",
+     "state_out": "Same: Vinay answers Maansi directly, arms at his sides, sleeves rolled to the forearm, forearms clear; no rash is shown. Madhavi has gone into the kitchen for the plates and is not in the room."
     },
     {
      "cam": "34",
@@ -1169,15 +1185,17 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "High medium detail, 60 mm, down at the women’s places with Madhavi’s torso and hands visible. At the two adjoining places, Madhavi is standing with both steel thalis held low. Savitri sits at the daybed corner. Her separate dal and its ladle are together, away from the fried fish, ready for Madhavi to serve.",
+     "state_out": "Madhavi has mixed rice and dal with her right fingertips and lifts her first mouthful toward her lips; her left hand rests beside the plate. Savitri's hands stay in her lap. Maansi, standing behind Madhavi's chair, is just past the left edge."
     },
     {
      "cam": "35",
-     "shot": "Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth",
+     "shot": "Close two-plane composition, 28 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth",
      "frames": [
       {
        "n": 79,
-       "end_moment": "Production ruling: this frame is a 28 mm wide view, wider than the shot line's 85 mm, so that all three stay in frame. The lens is on the near side beside Madhavi's chair at the courtyard end, just above table height and tilted a little down, looking along the length of the table toward its kitchen end. Madhavi's raised right fingertips with the mouthful come in at the left edge, nearest, above her plate; her face is not in frame. Just beyond them, at the left, Savitri sits on the daybed's courtyard end, watches the mouthful and asks her question. The table and the empty daybed run away across the frame; at the table's far end, at the right edge, stands Vinay's empty chair, with Vinay behind it seen only as a white kurta torso.",
+       "end_moment": "Madhavi holds the first mouthful below her lips. Savitri watches Madhavi, hands empty. Vinay's right hand rests on the back of his empty chair.",
        "on_screen": [
         {
          "who": "MADHAVI",
@@ -1195,7 +1213,7 @@
          "who": "VINAY",
          "look": "vinay",
          "position": "by-end-R; right edge, far: only his white kurta torso and right hand; head above the top edge; face not in frame",
-         "pose": "standing behind his chair, hands at his sides"
+         "pose": "stands with his right hand resting on his chair back"
         }
        ],
        "head_count": 3,
@@ -1295,7 +1313,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Close two-plane composition, 28 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth. Madhavi's right fingertips hold her first mouthful of rice and dal below her lips, clear of her mouth. Her left hand rests beside her plate. Savitri faces her with empty hands. Beyond them Vinay stands with his right hand already on his own empty chair back.",
+     "state_out": "Madhavi seated, right fingertips holding first mouthful below lips, left hand beside plate; Vinay standing, right hand on chair back; Savitri faces Madhavi; no food enters Madhavi’s mouth."
     }
    ],
    "assumptions": [
@@ -1326,7 +1346,7 @@
   },
   {
    "script_id": "draft-chiroshokha-r1-06",
-   "title": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "title": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "geography": {
     "room": "Saxena dining room off the courtyard (the same room, seats and axis as Scene 2)",
     "layout": "A plaster-walled room about five metres wide and four deep, walls in mustard and sage, steel utensils on a shelf on the far wall. LEFT wall: a wide open threshold (two timber pillars, a low step) onto the sunlit courtyard; the opening wraps round the near-left corner, and the master camera stands in it. Courtyard daylight is the key light and always comes from frame left, lying across the table toward the right. RIGHT wall, from the far corner toward the camera: first the open kitchen doorway (no door, a cotton curtain tied back) near the far-right corner, dimmer, steel vessels glimpsed inside; then plain wall; then, close to the near-right corner, a brass wall tap over a low stone ledge with one upturned steel glass on the ledge. FAR wall: plain; in the far-right corner, beside the kitchen doorway, a waist-high bare stone counter stands against it. In the middle stands a four-seater wooden dining table, its long side parallel to the far wall. A low, backless dark-wood daybed with a cotton cover stands against the far side of the table as the far bench; it is a little longer than the table and seats four side by side, all facing the camera side. Behind the daybed, between it and the far wall, a clear aisle about a metre wide runs its whole length: whoever serves walks there and leans in over the low daybed between the sitters, facing the camera side. At the left the aisle opens round the daybed's end to the courtyard-end chair; at the right it opens round the daybed's end to the counter, the kitchen doorway and the kitchen-end chair. Wooden chairs, two only: one at the table's left (courtyard) end, one at its right (kitchen) end. The near side of the table has no seat: it is open floor where every camera stands, and it runs clear from the courtyard-end chair past the kitchen-end chair to the tap. A wall clock hangs on the near (camera-side) wall behind the cameras and is never in frame. No mirror in the room. The table is partly cleared: the rice pot, the fish dish, the lidded roti tin, the nearly empty dal degchi and the yoghurt bowl stand mid-table. Madhavi's place is at the left (courtyard) end; Savitri's place is on the far edge at the courtyard-end corner, in front of her seat on the daybed, with her own covered dal bowl and its own ladle beside it. Madhavi's plate and Savitri's small bowl of dal are handled during the scene: there is only one of each, and it is wherever that frame's props put it. Only four adults are in the room: Madhavi, Savitri, Vinay and Maansi. Axis: every setup stays on the near (courtyard) side of the table's long axis and looks into the room, from straight across to diagonally toward either end; nothing is shot from the daybed side or from inside the kitchen doorway. So the kitchen doorway is always toward frame right and the courtyard light always from frame left.",
@@ -1349,7 +1369,7 @@
    "setups": [
     {
      "cam": "35",
-     "shot": "Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth",
+     "shot": "Close two-plane composition, 28 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth",
      "frames": [
       {
        "n": 81,
@@ -1471,7 +1491,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Close two-plane composition, 28 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth. The held position continues across the cut. Madhavi's uneaten mouthful is suspended below her lips in her right fingertips, a bead of dal still clinging above the thali. Her left hand stays beside it. Savitri watches and Vinay's right hand stays on the chair back.",
+     "state_out": "Same wide frame held while Madhavi answers off screen; her fingertips stay raised with the rice."
     },
     {
      "cam": "36",
@@ -1576,7 +1598,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Medium close, 65 mm, across Madhavi towards Savitri. Over Madhavi's shoulder, Savitri is the face in focus. She looks directly at Madhavi, her own hands low and the dal katori still on her thali. Madhavi is still holding the first mouthful below her lips.",
+     "state_out": "Savitri retains bowl in left hand; Madhavi’s right fingertips remain raised with rice."
     },
     {
      "cam": "37",
@@ -1654,7 +1678,9 @@
        "speaker": "VINAY",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium group, 50 mm, courtyard-side diagonal across the seated women toward Vinay and the route to the tap. Across the seated women, Savitri now holds her katori in her left hand. Madhavi's right fingertips still hold the uneaten rice below her lips. Beyond them Vinay stands upright with his right hand on the chair back. The open floor leads to the tap.",
+     "state_out": "Seated eye height from the courtyard, one step outside the room's opening, looking in along the length of the table toward the kitchen doorway. Savitri, at the left beyond the table's corner, on the daybed's courtyard end, is turned toward Madhavi, and so nearly toward us, and holds her katori; Madhavi, left of centre and near, sits in the end chair seen from behind her right shoulder, her right hand still raised below her lips; at the far end of the table, right of centre, Vinay, right hand on the back of his empty chair, leans slightly forward and speaks. Past his chair the open floor on the near side runs to the brass tap in the right quarter. Maansi has stepped aside to the threshold and is outside the left edge."
     },
     {
      "cam": "38",
@@ -1706,7 +1732,9 @@
        "speaker": "VINAY",
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Close, 75 mm, seated eye-level on Savitri. Savitri holds her small steel katori in her left hand at chest height. Her eyes are raised toward Vinay outside the close frame. Madhavi continues to hold the mouthful.",
+     "state_out": "Same: Savitri listens, katori held close, while Vinay answers from off screen."
     },
     {
      "cam": "39",
@@ -1786,7 +1814,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Medium close, 70 mm, Savitri with Madhavi in profile. Savitri holds the katori in her left hand and looks toward Vinay. Beside her in profile, Madhavi holds the uneaten rice in her right fingertips clear of her lips, with her thali below.",
+     "state_out": "Rice returned to plate; Madhavi has not eaten; Savitri retains bowl in left hand."
     },
     {
      "cam": "40",
@@ -1850,7 +1880,9 @@
        "speaker": "MAANSI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 55 mm, at Madhavi's seat. Madhavi has released the rice onto her plate and remains seated, hands lowered. Maansi stands behind her chair, ready to lean toward her. Savitri retains her katori outside the two-shot.",
+     "state_out": "Maansi leans down over the back of Madhavi's chair toward her, coaxing her to eat; Madhavi looks at her plate."
     },
     {
      "cam": "41",
@@ -1902,7 +1934,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Close, 85 mm, held on Savitri. Savitri's face fills the frame as she addresses Madhavi. The separate katori is still in her left hand. Madhavi has returned her uneaten mouthful to the plate.",
+     "state_out": "Savitri has gone silent, the katori still in her left hand."
     },
     {
      "cam": "37",
@@ -1977,7 +2011,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Medium group, 50 mm, courtyard-side diagonal across the seated women toward Vinay and the route to the tap. Madhavi holds the sides of her thali at the courtyard-end chair, her weight moving forward to rise. Savitri sits with the katori in her left hand. Vinay stands with his right hand on his chair back. The near side of the table offers a clear route to the tap.",
+     "state_out": "Back on the view from the courtyard along the table: Madhavi has risen with her plate in both hands and walks along the open near side of the table, just passing Vinay's chair on her way to the tap, near the right edge; Vinay, right of centre, right hand still on the back of his chair, follows her hands with his eyes. Savitri sits at the left on the daybed's corner with her katori; the courtyard-end chair stands empty, left of centre and near, seen from behind. Maansi has stepped aside to the threshold and is outside the left edge."
     },
     {
      "cam": "42",
@@ -2014,7 +2050,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Close insert, 65 mm, oblique from the dining-room side toward the tap, plate and glass visible. Madhavi's hands and the ledge fill the frame. Her left hand brings the thali of uneaten rice and dal over the stone. At the tap her right hand is ready with the steel glass, before the water goes onto the food.",
+     "state_out": "Close insert at the tap: Madhavi's plate sits on the stone ledge flooded with water from the glass; the yellow dal has spread to the plate's edges. Only her hands and forearms are in frame."
     }
    ],
    "assumptions": [
@@ -2032,10 +2070,10 @@
   },
   {
    "script_id": "draft-chiroshokha-r1-07",
-   "title": "Scene 6. EXT. SAXENA HOUSE – COURTYARD – LATE AFTERNOON",
+   "title": "Scene 6. EXT. SAXENA HOUSE – COURTYARD – MID-AFTERNOON",
    "geography": {
     "room": "Saxena house courtyard, open to the sky",
-    "layout": "Open-to-sky courtyard paved in worn stone, enclosed by the house's plain plastered walls and shaded doorways (one of them the dining room's courtyard doorway, in shadow). A cotton clothesline is strung wall to wall across the frame at head height. Directly beneath it a woven cotton rug (durrie), sun-bleached ochre, lies flat on the floor. The courtyard is in late-afternoon shade except for one small square of low sun falling on the rug. The camera is low, a still medium wide looking across the rug toward the hanging sari. No seats, no mirror, no people.",
+    "layout": "Open-to-sky courtyard paved in worn stone, enclosed by the house's plain plastered walls and shaded doorways (one of them the dining room's courtyard doorway, in shadow). A cotton clothesline is strung wall to wall across the frame at head height. Directly beneath it a woven cotton rug (durrie), sun-bleached ochre, lies flat on the floor. The courtyard is shaded at three o’clock except for one small square of mid-afternoon light falling on the rug. The camera is low, a still medium wide looking across the rug toward the hanging sari. No seats, no mirror, no people.",
     "seats": {}
    },
    "setups": [
@@ -2045,7 +2083,7 @@
      "frames": [
       {
        "n": 97,
-       "end_moment": "Still, low view of the empty courtyard: the wet grey sari hangs motionless over the clothesline above the woven rug, dripping onto the bare floor at the rug's edge; one small square of low sun lies on the rug amid shade.",
+       "end_moment": "Still, low view of the empty courtyard: the wet grey sari hangs motionless over the clothesline above the woven rug, dripping onto the bare floor at the rug's edge; one small square of mid-afternoon daylight lies on the rug amid shade.",
        "on_screen": [],
        "head_count": 0,
        "empty_seats_visible": [],
@@ -2065,7 +2103,7 @@
         },
         {
          "prop": "sunlight",
-         "state": "one small square of low sun on the rug; everything else in shade"
+         "state": "one small square of mid-afternoon daylight on the rug; everything else in shade"
         },
         {
          "prop": "courtyard floor",
@@ -2075,7 +2113,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Low medium wide, 40 mm, still courtyard composition. In the midafternoon courtyard, the wet grey sari hangs over the flagstones beside the woven rug. Droplets gather at its hem. A small square of sunlight already falls on the dry rug.",
+     "state_out": "Still, low view of the empty courtyard: the wet grey sari hangs motionless over the clothesline above the woven rug, dripping onto the bare floor at the rug's edge; one small square of mid-afternoon daylight lies on the rug amid shade."
     }
    ],
    "assumptions": [

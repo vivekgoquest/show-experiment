@@ -12,7 +12,7 @@ frame, place, prop, picture or file. `python3 tools/page_lock.py check` must pas
 | Scene costume look | `img/look-<look id>.jpg` | 389 × 520 |
 | Place | `img/place-<name>.jpg` | 1400 × 790 |
 | Prop | `img/prop-<name>.jpg` | 900 × 673 |
-| Storyboard frame | `img/sb-<NNN>.jpg` | 1600 wide, with the dialogue strip from `tools/caption.py` |
+| Storyboard frame | `img/sb-<NNN>.jpg` | 1600 × 900 clean video frame |
 
 ## Text fields
 
@@ -80,7 +80,7 @@ drawings, add its Higgsfield job id to `references/registry.json` too.
 
 ## Storyboard: 169 frames (fixed numbers)
 
-To publish a new drawing of frame n: it must pass its independent check; caption it; overwrite its picture (below).
+To publish a new drawing of frame n: it must pass its independent check; export it at 1600 × 900; overwrite its picture (below).
 
 | Frame | Scene | CAM | Picture |
 |---|---|---|---|
@@ -139,47 +139,47 @@ To publish a new drawing of frame n: it must pass its independent check; caption
 | 53 | Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – | 24 | `docs/img/sb-053.jpg` |
 | 54 | Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – | 24 | `docs/img/sb-054.jpg` |
 | 55 | Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – | 25 | `docs/img/sb-055.jpg` |
-| 56 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 26 | `docs/img/sb-056.jpg` |
-| 57 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 26 | `docs/img/sb-057.jpg` |
-| 58 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 26 | `docs/img/sb-058.jpg` |
-| 59 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 27 | `docs/img/sb-059.jpg` |
-| 60 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 27 | `docs/img/sb-060.jpg` |
-| 61 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 27 | `docs/img/sb-061.jpg` |
-| 62 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 28 | `docs/img/sb-062.jpg` |
-| 63 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 28 | `docs/img/sb-063.jpg` |
-| 64 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 28 | `docs/img/sb-064.jpg` |
-| 65 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 29 | `docs/img/sb-065.jpg` |
-| 66 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 29 | `docs/img/sb-066.jpg` |
-| 67 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 30 | `docs/img/sb-067.jpg` |
-| 68 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 30 | `docs/img/sb-068.jpg` |
-| 69 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 31 | `docs/img/sb-069.jpg` |
-| 70 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 31 | `docs/img/sb-070.jpg` |
-| 71 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 31 | `docs/img/sb-071.jpg` |
-| 72 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 32 | `docs/img/sb-072.jpg` |
-| 73 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 32 | `docs/img/sb-073.jpg` |
-| 74 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 33 | `docs/img/sb-074.jpg` |
-| 75 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 33 | `docs/img/sb-075.jpg` |
-| 76 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 33 | `docs/img/sb-076.jpg` |
-| 77 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 34 | `docs/img/sb-077.jpg` |
-| 78 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 34 | `docs/img/sb-078.jpg` |
-| 79 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 35 | `docs/img/sb-079.jpg` |
-| 80 | Scene 5. INT. SAXENA HOUSE – DINING ROOM | 35 | `docs/img/sb-080.jpg` |
-| 81 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 35 | `docs/img/sb-081.jpg` |
-| 82 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 35 | `docs/img/sb-082.jpg` |
-| 83 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 36 | `docs/img/sb-083.jpg` |
-| 84 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 36 | `docs/img/sb-084.jpg` |
-| 85 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 36 | `docs/img/sb-085.jpg` |
-| 86 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 37 | `docs/img/sb-086.jpg` |
-| 87 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 38 | `docs/img/sb-087.jpg` |
-| 88 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 38 | `docs/img/sb-088.jpg` |
-| 89 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 39 | `docs/img/sb-089.jpg` |
-| 90 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 39 | `docs/img/sb-090.jpg` |
-| 91 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 40 | `docs/img/sb-091.jpg` |
-| 92 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 40 | `docs/img/sb-092.jpg` |
-| 93 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 41 | `docs/img/sb-093.jpg` |
-| 94 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 41 | `docs/img/sb-094.jpg` |
-| 95 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 37 | `docs/img/sb-095.jpg` |
-| 96 | Scene 5 (CONTINUED). INT. SAXENA HOUSE – | 42 | `docs/img/sb-096.jpg` |
+| 56 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 26 | `docs/img/sb-056.jpg` |
+| 57 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 26 | `docs/img/sb-057.jpg` |
+| 58 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 26 | `docs/img/sb-058.jpg` |
+| 59 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 27 | `docs/img/sb-059.jpg` |
+| 60 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 27 | `docs/img/sb-060.jpg` |
+| 61 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 27 | `docs/img/sb-061.jpg` |
+| 62 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 28 | `docs/img/sb-062.jpg` |
+| 63 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 28 | `docs/img/sb-063.jpg` |
+| 64 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 28 | `docs/img/sb-064.jpg` |
+| 65 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 29 | `docs/img/sb-065.jpg` |
+| 66 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 29 | `docs/img/sb-066.jpg` |
+| 67 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 30 | `docs/img/sb-067.jpg` |
+| 68 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 30 | `docs/img/sb-068.jpg` |
+| 69 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 31 | `docs/img/sb-069.jpg` |
+| 70 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 31 | `docs/img/sb-070.jpg` |
+| 71 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 31 | `docs/img/sb-071.jpg` |
+| 72 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 32 | `docs/img/sb-072.jpg` |
+| 73 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 32 | `docs/img/sb-073.jpg` |
+| 74 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 33 | `docs/img/sb-074.jpg` |
+| 75 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 33 | `docs/img/sb-075.jpg` |
+| 76 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 33 | `docs/img/sb-076.jpg` |
+| 77 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 34 | `docs/img/sb-077.jpg` |
+| 78 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 34 | `docs/img/sb-078.jpg` |
+| 79 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 35 | `docs/img/sb-079.jpg` |
+| 80 | Scene 5A. INT. SAXENA HOUSE – DINING ROOM | 35 | `docs/img/sb-080.jpg` |
+| 81 | Scene 5B. INT. SAXENA HOUSE – | 35 | `docs/img/sb-081.jpg` |
+| 82 | Scene 5B. INT. SAXENA HOUSE – | 35 | `docs/img/sb-082.jpg` |
+| 83 | Scene 5B. INT. SAXENA HOUSE – | 36 | `docs/img/sb-083.jpg` |
+| 84 | Scene 5B. INT. SAXENA HOUSE – | 36 | `docs/img/sb-084.jpg` |
+| 85 | Scene 5B. INT. SAXENA HOUSE – | 36 | `docs/img/sb-085.jpg` |
+| 86 | Scene 5B. INT. SAXENA HOUSE – | 37 | `docs/img/sb-086.jpg` |
+| 87 | Scene 5B. INT. SAXENA HOUSE – | 38 | `docs/img/sb-087.jpg` |
+| 88 | Scene 5B. INT. SAXENA HOUSE – | 38 | `docs/img/sb-088.jpg` |
+| 89 | Scene 5B. INT. SAXENA HOUSE – | 39 | `docs/img/sb-089.jpg` |
+| 90 | Scene 5B. INT. SAXENA HOUSE – | 39 | `docs/img/sb-090.jpg` |
+| 91 | Scene 5B. INT. SAXENA HOUSE – | 40 | `docs/img/sb-091.jpg` |
+| 92 | Scene 5B. INT. SAXENA HOUSE – | 40 | `docs/img/sb-092.jpg` |
+| 93 | Scene 5B. INT. SAXENA HOUSE – | 41 | `docs/img/sb-093.jpg` |
+| 94 | Scene 5B. INT. SAXENA HOUSE – | 41 | `docs/img/sb-094.jpg` |
+| 95 | Scene 5B. INT. SAXENA HOUSE – | 37 | `docs/img/sb-095.jpg` |
+| 96 | Scene 5B. INT. SAXENA HOUSE – | 42 | `docs/img/sb-096.jpg` |
 | 97 | Scene 6. EXT. SAXENA HOUSE – COURTYARD – | 43 | `docs/img/sb-097.jpg` |
 | 98 | Scene 7. INT. SAXENA HOUSE – MADHAVI’S R | 44 | `docs/img/sb-098.jpg` |
 | 99 | Scene 7. INT. SAXENA HOUSE – MADHAVI’S R | 44 | `docs/img/sb-099.jpg` |

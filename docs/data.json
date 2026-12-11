@@ -19,13 +19,13 @@
    "id": "02",
    "title": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
    "intent": "Create an affectionate Hindi family lunch in the Saxena dining room, where Madhavi, Vinay, Savitri, Reena, Nikhil, Kabir, Meethi and Maansi share familiar jokes, briefly encounter a painful memory and return to warmth.",
-   "logic": "Keep the cooking doorway to camera right and the courtyard to camera left. From the courtyard side, the children occupy the far bench; Madhavi can walk its length. The roti tin is the only object in the imitation. All conversational coverage remains on the courtyard side of the principal table axis, including the angle directed toward the kitchen. Nikhil and Kabir sit within arm’s reach. Reena sits within Madhavi’s serving reach; Meethi is adjacent to Nikhil and can address Reena. Kashmir and the sweater stay in the telling. Spoken language: Hindi. No subtitles.",
+   "logic": "Keep the cooking doorway to camera right and the courtyard to camera left. From the courtyard side, the four younger diners share one far-side daybed; Madhavi can walk its length. The roti tin is the only object in the imitation. All conversational coverage remains on the courtyard side of the principal table axis, including the angle directed toward the kitchen. Nikhil and Kabir sit within arm’s reach. Reena sits within Madhavi’s serving reach; Meethi is adjacent to Nikhil and can address Reena. Kashmir and the sweater stay in the telling. Spoken language: Hindi. No subtitles.",
    "aes": {
     "medium": "Naturalistic single-camera family drama, 16:9.",
     "palette": "mustard, turquoise, sage, steel.",
     "lighting": "daylight from the courtyard on camera left.",
-    "location": "Saxena dining room. A low daybed against one side of a four-seater table, open kitchen at the right, courtyard at the left.",
-    "wardrobe": "Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Meethi — teal embroidered kurta, long side plait; Maansi — white floral kurta and thin black-framed glasses.",
+    "location": "Saxena dining room. A rectangular family table, open kitchen at right, courtyard at left. The children's bench is the far-side daybed: Meethi, Nikhil, Kabir and Maansi share it. Reena and Vinay take the end chairs. Six sit at the first serving; Madhavi serves and Savitri stands.",
+    "wardrobe": "Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin oval wire-rim spectacles worn on his face; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Meethi — teal embroidered kurta, long side plait; Maansi — white floral kurta and thin black-framed glasses.",
     "audio": "shared laughter, tin lids, steel bowls."
    },
    "rows": 31,
@@ -64,7 +64,7 @@
   },
   {
    "id": "05",
-   "title": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "title": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "intent": "Create a Hindi domestic drama in the Saxena dining room, where the family’s affectionate lunch gives way to preparations for a marriage visit and Madhavi’s first mouthful becomes the focus of a ritual disagreement.",
    "logic": "Resume the dining-room axis from scene 2. The family finishes its first sitting before the women eat. Preserve Savitri’s separate dal and the damp cloth. Keep the courtyard-side table axis and the established kitchen and tap direction; Maansi remains within speaking distance. Madhavi handles rice with her right hand; Vinay’s right hand rests on the chair back at the interruption. End with Vinay's hand on the chair back and Madhavi's right fingers holding rice. Spoken language: Hindi. No subtitles.",
    "aes": {
@@ -72,7 +72,7 @@
     "palette": "steel, grey, pale sage, dal yellow.",
     "lighting": "same courtyard bounce as lunch.",
     "location": "Saxena dining room. Daybed and table unchanged. The tap is on the kitchen side.",
-    "wardrobe": "Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Meethi — teal embroidered kurta, long side plait; Maansi — white floral kurta and thin black-framed glasses.",
+    "wardrobe": "Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin oval wire-rim spectacles worn on his face; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Meethi — teal embroidered kurta, long side plait; Maansi — white floral kurta and thin black-framed glasses.",
     "audio": "the room gradually empties; spoons and moving chairs."
    },
    "rows": 25,
@@ -80,15 +80,15 @@
   },
   {
    "id": "06",
-   "title": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "title": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "intent": "Create a continuous domestic drama in the Saxena dining room, where Madhavi, Savitri, Vinay and Maansi negotiate conflicting obligations around the interrupted meal and Madhavi quietly withdraws without eating from her plate.",
-   "logic": "Pick up the terminal composition and hand positions from Part One without a time jump. Keep the bowl in Savitri's hand once lifted. Vinay stays by the chair as Madhavi carries her own plate to the tap. The meal ends uneaten. Spoken language: Hindi. No subtitles.",
+   "logic": "Pick up the terminal composition and hand positions from Scene 5A, panel 80 without a time jump. Keep the bowl in Savitri's hand once lifted. Vinay stays by the chair as Madhavi carries her own plate to the tap. Madhavi’s meal ends uneaten. CAM 35 continues the preceding angle; the two visits to CAM 37 share one camera position. Spoken language: Hindi. No subtitles.",
    "aes": {
     "medium": "Naturalistic single-camera family drama, 16:9.",
     "palette": "steel, grey, pale sage, dal yellow.",
     "lighting": "unchanged afternoon bounce from the courtyard.",
     "location": "Saxena dining room and adjacent tap. The empty chairs leave a clear line to the kitchen.",
-    "wardrobe": "Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Maansi — white floral kurta and thin black-framed glasses.",
+    "wardrobe": "Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin oval wire-rim spectacles worn on his face; Savitri — pale sage sari, silver hair in a low bun; Maansi — white floral kurta and thin black-framed glasses.",
     "audio": "long silences, water against steel."
    },
    "rows": 16,
@@ -96,13 +96,13 @@
   },
   {
    "id": "07",
-   "title": "Scene 6. EXT. SAXENA HOUSE – COURTYARD – LATE AFTERNOON",
-   "intent": "Create a quiet naturalistic courtyard transition at the Saxena house in late afternoon, where Madhavi’s wet sari and the remaining sunlight on the woven rug establish the consequence of her second bath.",
+   "title": "Scene 6. EXT. SAXENA HOUSE – COURTYARD – MID-AFTERNOON",
+   "intent": "Create a quiet naturalistic courtyard transition at the Saxena house in mid-afternoon, after the two o’clock lunch and before the four o’clock visit, where Madhavi’s wet sari and the remaining sunlight on the woven rug establish the consequence of her second bath.",
    "logic": "Hold the empty courtyard. Water falls from the sari to the ground. Afternoon sunlight occupies only a small patch on the rug. Spoken language: Hindi. No subtitles.",
    "aes": {
     "medium": "Naturalistic single-camera family drama, 16:9.",
     "palette": "wet grey, sun-bleached ochre.",
-    "lighting": "a small square of low sun amid shade.",
+    "lighting": "a small square of daylight through the courtyard opening at about three o’clock; the surrounding floor is shaded.",
     "location": "Saxena house courtyard. Clothesline crosses above a woven rug.",
     "audio": "drops against the courtyard floor."
    },
@@ -118,8 +118,8 @@
     "medium": "Naturalistic single-camera family drama, 16:9.",
     "palette": "soft grey, white cotton, tobacco wood.",
     "lighting": "soft side light on the mirror and sewing table.",
-    "location": "Madhavi's room. Mirror and drawers beside the covered sewing machine; open door to the landing at right.",
-    "wardrobe": "Madhavi — clean grey sari, wet hair wrapped in a towel; her spectacles begin on the dressing surface; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses.",
+    "location": "Madhavi's room. Mirror and drawers beside the covered sewing machine; an oval mirror angled toward the landing door at screen-right, a closed clothes cupboard on the solid wall beyond Vinay, and a barred side window lighting the sewing surface and lenses.",
+    "wardrobe": "Madhavi — clean grey sari, wet hair wrapped in a towel; her spectacles begin on the dressing surface; Vinay — white cotton kurta, clean-shaven, thin oval wire-rim spectacles worn on his face.",
     "audio": "quiet landing, glass, cotton, furniture moving below."
    },
    "rows": 43,
@@ -129,13 +129,13 @@
    "id": "09",
    "title": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
    "intent": "Create a warm Hindi family marriage gathering in the Saxena sitting room, where the visiting relatives and proud family celebrate Nikhil’s prospective match while the seat offered to Madhavi remains empty.",
-   "logic": "The kitchen door is beyond the visiting party, the daybed faces the sofa, Vimla and Gopal sit together. Varsha is discussed and stays off screen. Her mother, father, father's elder brother and his wife attend. The labelled folding chair is opened beside Vimla and stays empty through the fade. The first kachori travels from the serving plate to Nikhil’s plate via Kabir’s hand. Keep the guest group together and the daybed/sofa axis stable. The labelled chair arrives folded beside Vimla before she opens it; its transport from the entrance occurs in the elapsed time between scenes. Spoken language: Hindi. No subtitles.",
+   "logic": "The kitchen door is beyond the visiting party, the daybed faces the sofa, Vimla and Gopal sit together. Varsha is discussed and stays off screen. Her mother, father, father's elder brother and his wife attend. The labelled folding chair is opened beside Vimla and stays empty through the fade. The first kachori travels from the serving plate to Nikhil’s plate via Kabir’s hand. Keep the guest group together and the daybed/sofa axis stable. The second, unlabelled borrowed chair stays folded by the entrance, outside the sitting-room coverage. Meethi has no entrance, action or dialogue in this meeting and remains off camera. The labelled chair arrives folded beside Vimla before she opens it; its transport from the entrance occurs in the elapsed time between scenes. Spoken language: Hindi. No subtitles.",
    "aes": {
     "medium": "Naturalistic single-camera family drama, 16:9.",
     "palette": "indigo, white, pink, ochre.",
     "lighting": "four-o’clock light from the courtyard.",
     "location": "Saxena sitting room near the entrance, courtyard and kitchen visible in depth.",
-    "wardrobe": "Madhavi — clean grey sari, dry hair in low bun, tortoiseshell glasses and straight black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Maansi — white floral kurta and thin black-framed glasses; Vimla — blue sari and glasses; Gopal — pale rose shirt and wire glasses; Varsha’S Mother — deep blue sari and small gold earrings; Varsha’S Father — ivory printed kurta, moustache, black glasses; Tauji — dusty rose kurta, rimless glasses; Taiji — cream-and-burgundy sari, hair in a bun.",
+    "wardrobe": "Madhavi — clean grey sari, dry hair in low bun, tortoiseshell glasses and straight black bindi; Vinay — white cotton kurta, clean-shaven, thin oval wire-rim spectacles worn on his face; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Maansi — white floral kurta and thin black-framed glasses; Vimla — indigo checked sari with teal trim, silver hair and glasses; Gopal — pale rose short-sleeved shirt, white moustache and oval gold wire glasses; Varsha Ki Maa — deep indigo sari with a narrow gold border and small gold earrings; Varsha Ke Papa — ivory printed kurta, moustache, black glasses; Tauji — dusty rose striped long-sleeved kurta, rimless glasses; Taiji — cream-and-burgundy sari, hair in a bun.",
     "audio": "ceiling fan, doorbell, seated voices, laughter."
    },
    "rows": 29,
@@ -612,7 +612,7 @@
      "Outwardly helpful, inwardly pointed",
      "Worried about what outsiders will say"
     ],
-    "recognise_them_by": "Dark hair centre-parted into a low bun, a small red bindi and small gold jhumka earrings, and a brick-red blouse under a cream printed sari."
+    "recognise_them_by": "Dark hair centre-parted into a low bun, a round dark-red bindi and small gold jhumka earrings, and a brick-red blouse under a cream sari with rust-red floral motifs."
    },
    "who": "The bahu of the Chowk house, in her early forties, married to Avinash (strong inference). She runs its kitchen: she has the fish cut to her mother-in-law's liking and serves everyone. Helpful on the surface, she sets the ladle down to say what the neighbourhood might say about Vinay and her Didi.",
    "wants": "Credit for her work (42). The designer's reading: a firmer place in a house where her mother-in-law's loyalty runs to her own daughter.",
@@ -627,8 +627,8 @@
     "Gender: female",
     "Age: 42",
     "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh",
-    "Face, hair and build: dark hair, centre-parted, smoothed back into a low bun at the nape; small red bindi; gold ball stud earrings; average build",
-    "Costume (every scene, one for now): cream cotton sari with a small red-and-grey flower print and a red printed border and pallu; brick-red elbow-sleeve blouse; one thin gold bangle on the right wrist; tan sandals"
+    "Face, hair and build: dark hair, centre-parted, smoothed back into a low bun at the nape; small red bindi; gold jhumka earrings; average build",
+    "Costume (every scene, one for now): cream cotton sari with rust-red floral motifs and a red printed border and pallu; brick-red elbow-sleeve blouse; one thin gold bangle on the right wrist; tan sandals"
    ]
   },
   {
@@ -637,7 +637,7 @@
    "face": "img/face-varsha-ki-maa.jpg",
    "revised": false,
    "card": {
-    "one_line": "Varsha's mother, who speaks for her joint household at the Saxenas' door.",
+    "one_line": "Varsha Ki Maa, who speaks for her joint household at the Saxenas' door.",
     "age": "Reads 52 (not stated)",
     "role_in_family": "Mother of the prospective bride; the voice of the visiting family; the younger daughter-in-law of her own joint household.",
     "three_traits": [
@@ -647,7 +647,7 @@
     ],
     "recognise_them_by": "A deep indigo handloom sari with a thin gold border, sindoor in the parting, a small red bindi and small gold drop earrings."
    },
-   "who": "Varsha's mother. She has come with her husband, his elder brother and his elder brother's wife to settle Varsha's match with Nikhil (148, 152, 162). She has spoken to Savitri on the phone many times, and today they meet face to face (153). She is the only one of the four guests who speaks, and she speaks for all of them, including the grandparents who stayed home (162).",
+   "who": "Varsha Ki Maa. She has come with her husband, his elder brother and his elder brother's wife to settle Varsha's match with Nikhil (148, 152, 162). She has spoken to Savitri on the phone many times, and today they meet face to face (153). She is the only one of the four guests who speaks, and she speaks for all of them, including the grandparents who stayed home (162).",
    "wants": "To see for herself that Varsha will be at home here, above all with Nikhil's mother, which is Varsha's biggest worry (154). And to keep 'the remaining things' for a calm sit-down later (164).",
    "manner": "Easy and friendly from her first words. She says 'Haan beta' to Nikhil and praises his exact directions (150), so she notices precision and says so. She speaks to Madhavi directly and frankly about Varsha's fear (154). She introduces her family strictly by seniority (162) and ends on a measured 'aaraam se baithkar' (164). R1 staging: she smiles back at Nikhil (L143), turns to Madhavi at the kitchen door (L147) and points out her relatives with an open hand (L155). Designer's proposal: she sits tall on the front of her seat, her hands move as she talks, and her voice carries across the room.",
    "wardrobe": [
@@ -670,7 +670,7 @@
    "face": "img/face-varsha-ke-papa.jpg",
    "revised": false,
    "card": {
-    "one_line": "Varsha's father: silent all visit, and the first guest to laugh.",
+    "one_line": "Varsha Ke Papa: silent all visit, and the first guest to laugh.",
     "age": "Reads 56 (not stated)",
     "role_in_family": "Father of the prospective bride; Tauji's younger brother; Varsha Ki Maa's husband.",
     "three_traits": [
@@ -680,7 +680,7 @@
     ],
     "recognise_them_by": "A heavy-set man with a broad smile under a thick black moustache and black rectangular spectacles, in a cream kurta with small multicoloured flowers."
    },
-   "who": "Varsha's father and Tauji's younger brother. He has come with his wife and his elder brother to settle his daughter's match (152, 162). He says nothing all afternoon. His one beat is the laugh, after Nikhil's joke about his bua, that breaks the formality (161).",
+   "who": "Varsha Ke Papa and Tauji's younger brother. He has come with his wife and his elder brother to settle his daughter's match (152, 162). He says nothing all afternoon. His one beat is the laugh, after Nikhil's joke about his bua, that breaks the formality (161).",
    "wants": "For the visit to go easily and for his daughter to be happy. His laugh says he already likes the boy.",
    "manner": "He laughs first and openly (161; R1 L154: he laughs first and the laugh spreads round the room). Otherwise he is silent (147-174). Designer's proposal: he sits back with his knees apart and his hands on his knees, nods along with his wife, and laughs with his shoulders, his eyes crinkling behind his spectacles.",
    "wardrobe": [
@@ -703,7 +703,7 @@
    "face": "img/face-tauji.jpg",
    "revised": false,
    "card": {
-    "one_line": "Varsha's father's elder brother: the senior man of the visiting party.",
+    "one_line": "Varsha Ke Papa's elder brother: the senior man of the visiting party.",
     "age": "Reads 64 (not stated)",
     "role_in_family": "Eldest son of the visiting joint household; Varsha's tauji; Varsha Ki Maa's jeth.",
     "three_traits": [
@@ -713,7 +713,7 @@
     ],
     "recognise_them_by": "A slim, clean-shaven man with thinning hair and thin gold rimless spectacles, in a dusty rose striped kurta."
    },
-   "who": "The elder brother of Varsha's father and the senior man of a family that lives as one household (152, 162). He has come to witness his niece's match and says nothing. His younger brother's wife introduces him and his wife first, as her 'jeth-jethaani' (162).",
+   "who": "The elder brother of Varsha Ke Papa and the senior man of a family that lives as one household (152, 162). He has come to witness his niece's match and says nothing. His younger brother's wife introduces him and his wife first, as her 'jeth-jethaani' (162).",
    "wants": "That the proper forms are kept, and that his family's standing is respected in a new house.",
    "manner": "Silent throughout (147-174). R1 staging: he folds his palms during the introduction (L155). The guests settle back after the laugh (161). Designer's proposal: he sits very upright with both hands resting on one knee, nods once rather than smiling broadly, and is the last of the guests to laugh.",
    "wardrobe": [
@@ -872,7 +872,7 @@
    "people": [],
    "dial": [],
    "img": "img/sb-001.jpg",
-   "auteur": "[CAM 01] Wide, 28 mm, curb-height locked view -> [ACT] A cycle rickshaw rolls to a full stop at the bend. -> [AUDIO] cycle freewheel ticks."
+   "auteur": "[CAM 01] Wide, 28 mm, curb-height locked view -> [ACT] A cycle rickshaw rolls to a full stop at the bend. -> [AUDIO] cycle freewheel ticks. -> [STATE IN] Wide, 28 mm, curb-height locked view. At the far bend, the rickshaw's front wheel and mudguard enter the curb-height view. The corner hides the driver. The shut Saxena door and two folded chairs are farther along the near wall. -> [STATE OUT] The empty lane from curb height. At the far bend a cycle rickshaw has just rolled to a full stop: only its front wheel, mudguard and the front lip of its footboard show past the corner of the near (right) wall; its seat and rider are hidden round the turn. Middle distance on the right: the Saxena doorway recess with its shut timber door and, just beyond it, the two folded chairs leaning side by side against the wall."
   },
   {
    "n": 2,
@@ -882,7 +882,7 @@
    "people": [],
    "dial": [],
    "img": "img/sb-002.jpg",
-   "auteur": "[CAM 02] Medium detail, 65 mm, shallow diagonal into the doorway, both folded chairs and adjacent jamb visible -> [FOCUS] Hold the white lettering on one folded metal chair: “Nafees Tailors, Aminabad.” -> [FOCUS] Shift to the pencil instruction on the jamb: “Press the bell hard.” -> [AUDIO] family laughter through the door."
+   "auteur": "[CAM 02] Medium detail, 65 mm, shallow diagonal into the doorway, both folded chairs and adjacent jamb visible -> [FOCUS] Hold the white lettering on one folded metal chair: “Nafees Tailors, Aminabad.” -> [FOCUS] Shift to the pencil instruction on the jamb: “Press the bell hard.” -> [AUDIO] family laughter through the door. -> [STATE IN] Medium detail, 65 mm, shallow diagonal into the doorway, both folded chairs and adjacent jamb visible. Both folded chairs fill the near plane beside the shut timber door. Focus starts on the nearer backrest's white stencil, “Nafees Tailors, Aminabad.” The pencil instruction “Press the bell hard.” is visible on the adjacent jamb, soft enough for the focus to move there. -> [STATE OUT] A closer diagonal look along the near wall into the Saxena doorway, from three steps short of it at chest height. From left to right: the plaster wall; the two folded chairs leaning side by side against it, soft, the white stencilled words on the backrest of the chair nearer the door out of focus now; just right of centre, the door's far jamb, where focus sits on a small bell push and, under it, the pencilled line 'Press the bell hard.'; then the timber door, shut, seen at a slant in its recess across the right third. At the far left edge, small and soft, the near wall runs on to the bend, where the rickshaw's front wheel still shows at the corner."
   },
   {
    "n": 3,
@@ -901,7 +901,7 @@
    ],
    "dial": [],
    "img": "img/sb-003.jpg",
-   "auteur": "[CAM 03] Wide, 28 mm, eye-level from courtyard threshold -> [ACT] Madhavi serves rice with her right hand beside the daybed, moving within reach of the seated diners. -> [AUDIO] soft overlap of steel dishes."
+   "auteur": "[CAM 03] Wide, 28 mm, eye-level from courtyard threshold -> [ACT] Madhavi serves rice with her right hand beside the daybed, moving within reach of the seated diners. -> [AUDIO] soft overlap of steel dishes. -> [STATE IN] Wide, 28 mm, eye-level from courtyard threshold. Six places are set. Reena sits at the courtyard end, Meethi, Nikhil, Kabir and Maansi along the daybed, and Vinay at the kitchen end. Madhavi stands behind the daybed with a loaded rice spoon in her right hand. Savitri watches from the kitchen jamb. Fried fish sits left of the rice pot. The common dal and roti tin are on the table, and Savitri's own dal is covered at the kitchen end with its separate ladle. -> [STATE OUT] The whole lunch from the courtyard threshold, sunlight from the left. All six diners are eating at their places: Reena in the chair at the courtyard end, nearest to us; Meethi, Nikhil, Kabir and Maansi side by side on the daybed, facing us; Vinay in the chair at the kitchen end. Madhavi stands in the aisle behind the daybed at its courtyard end, leaning in over the table's corner and tipping a spoonful of rice onto Reena's plate with her right hand. Savitri watches from the kitchen doorway, beyond Vinay."
   },
   {
    "n": 4,
@@ -917,7 +917,7 @@
    ],
    "dial": [],
    "img": "img/sb-004.jpg",
-   "auteur": "[CAM 04] Medium group, 50 mm, courtyard-side diagonal along the children's bench, Nikhil and Meethi prominent with Kabir, Reena and Maansi in depth -> [ACT] Nikhil leans towards Meethi. -> [ACT] Kabir tears off a piece of roti beside Maansi and Reena."
+   "auteur": "[CAM 04] Medium group, 50 mm, courtyard-side diagonal along the children's bench, Nikhil and Meethi prominent with Kabir, Reena and Maansi in depth -> [ACT] Nikhil leans towards Meethi. -> [ACT] Kabir tears off a piece of roti beside Maansi and Reena. -> [STATE IN] Medium group, 50 mm, courtyard-side diagonal along the children's bench, Nikhil and Meethi prominent with Kabir, Reena and Maansi in depth. Meethi and Nikhil sit nearest the courtyard-side lens. Nikhil is upright beside her. Farther down the daybed, Kabir has both hands at his roti and Maansi is eating."
   },
   {
    "n": 5,
@@ -939,13 +939,13 @@
     }
    ],
    "img": "img/sb-005.jpg",
-   "auteur": "[CAM 04] -> [ACT] Nikhil tilts towards his little sister. -> [DIAL] NIKHIL: \"मीठी, अभी तुम माँ से कह रही थीं ना कि वही तुम्हारा स्वेटर ख़रीदेंगी? पहले इनसे कश्मीर वाला क़िस्सा सुन लो।\" -> [AUDIO] roti tears."
+   "auteur": "[CAM 04] -> [ACT] Nikhil tilts towards his little sister. -> [DIAL] NIKHIL: \"मीठी, अभी तुम माँ से कह रही थीं ना कि वही तुम्हारा स्वेटर ख़रीदेंगी? पहले इनसे कश्मीर वाला क़िस्सा सुन लो।\" -> [AUDIO] roti tears. -> [STATE OUT] Same view. Nikhil has tilted in toward Meethi and is talking to her; Meethi listens, looking at him. Kabir eats the torn piece of roti beside Maansi. Reena, in the end chair, is beside the lens just past the left edge, and Madhavi, behind the daybed's courtyard end, is past the left edge too; Vinay and Savitri are past the right edge."
   },
   {
    "n": 6,
    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
    "cam": "05",
-   "shot": "Medium close, 65 mm, over Nikhil's soft shoulder",
+   "shot": "Medium close, 65 mm, courtyard-side oblique across the table toward Madhavi; Nikhil's shoulder grazes the near edge of her sightline",
    "people": [
     "Madhavi",
     "Nikhil"
@@ -958,7 +958,7 @@
     }
    ],
    "img": "img/sb-006.jpg",
-   "auteur": "[CAM 05] Medium close, 65 mm, over Nikhil's soft shoulder -> [ACT] Madhavi glances at Nikhil’s roti, gives him a brief smile and continues serving with the spoon in her right hand. -> [DIAL] MADHAVI: \"हाँ, सुनाओ। पहली रोटी ठंडी हो गई तुम्हारी, दूसरी भी हो जाने दो।\""
+   "auteur": "[CAM 05] Medium close, 65 mm, courtyard-side oblique across the table toward Madhavi; Nikhil's shoulder grazes the near edge of her sightline -> [ACT] Madhavi glances at Nikhil’s roti, gives him a brief smile and continues serving with the spoon in her right hand. -> [DIAL] MADHAVI: \"हाँ, सुनाओ। पहली रोटी ठंडी हो गई तुम्हारी, दूसरी भी हो जाने दो।\" -> [STATE IN] Medium close, 65 mm, courtyard-side oblique across the table toward Madhavi; Nikhil's shoulder grazes the near edge of her sightline. Nikhil's blue shoulder and turned head are soft at the near edge. Beyond him Madhavi holds a spoonful of rice in her right hand and looks down toward his untouched roti. Kabir sits farther along the daybed. -> [STATE OUT] Seated eye height from the middle of the table's near edge, tilted a little up, looking straight across the table. Madhavi has come along the aisle and stands behind the daybed, behind the gap between Nikhil and Kabir, at Nikhil's left shoulder. Nikhil has twisted round to look up at her, so his shoulder and the back of his turned head fill the left edge, soft; his face is not shown. Madhavi has glanced at the untouched roti on his plate, gives him a brief smile and goes on serving with the rice spoon in her right hand as she speaks. Kabir, next along the daybed, sits low in the right quarter, soft, eating. Meethi is just past the left edge."
   },
   {
    "n": 7,
@@ -971,7 +971,7 @@
    ],
    "dial": [],
    "img": "img/sb-007.jpg",
-   "auteur": "[CAM 06] Medium, 50 mm, seated eye-level on Nikhil, Reena at edge of composition -> [ACT] Nikhil extends his left hand like his mother. -> [ACT] He lifts the roti tin with his right hand as the sweater. -> [STATE OUT] Tin held in Nikhil’s right hand, left hand extended."
+   "auteur": "[CAM 06] Medium, 50 mm, seated eye-level on Nikhil, Reena at edge of composition -> [ACT] Nikhil extends his left hand like his mother. -> [ACT] He lifts the roti tin with his right hand as the sweater. -> [STATE OUT] Tin held in Nikhil’s right hand, left hand extended. -> [STATE IN] Medium, 50 mm, seated eye-level on Nikhil, Reena at edge of composition. Nikhil sits beside Meethi, with Reena at the edge. The closed steel roti tin is on the table within reach of his right hand. His left hand is free for the imitation."
   },
   {
    "n": 8,
@@ -1009,13 +1009,13 @@
     }
    ],
    "img": "img/sb-009.jpg",
-   "auteur": "[CAM 06] -> [DIAL] REENA: \"और भाभी ने फिर वही कहा। बड़े प्यार से। “बस, ये वाला रख दीजिए।”\" -> [AUDIO] a tin lid shifts."
+   "auteur": "[CAM 06] -> [DIAL] REENA: \"और भाभी ने फिर वही कहा। बड़े प्यार से। “बस, ये वाला रख दीजिए।”\" -> [AUDIO] a tin lid shifts. -> [STATE OUT] Same view. Reena joins in from the left edge, turned toward Nikhil; Nikhil, tin still in his right hand, grins at her as its lid rattles. Kabir is just past the right edge; Madhavi has moved on along the aisle to the table's far kitchen corner, beside Vinay, well out of frame right."
   },
   {
    "n": 10,
    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
    "cam": "07",
-   "shot": "Medium three-shot, 40 mm, bench-side",
+   "shot": "Medium three-shot, 40 mm, looking toward the daybed from the courtyard-side half",
    "people": [
     "Meethi",
     "Nikhil",
@@ -1029,13 +1029,13 @@
     }
    ],
    "img": "img/sb-010.jpg",
-   "auteur": "[CAM 07] Medium three-shot, 40 mm, bench-side -> [ACT] Nikhil hugs the tin to his chest with both hands. -> [DIAL] NIKHIL: \"इस बार उसने स्वेटर सीने से लगा लिया। बोला, “बहनजी, रखूँ कहाँ? ये भर बता दीजिए।”\""
+   "auteur": "[CAM 07] Medium three-shot, 40 mm, looking toward the daybed from the courtyard-side half -> [ACT] Nikhil hugs the tin to his chest with both hands. -> [DIAL] NIKHIL: \"इस बार उसने स्वेटर सीने से लगा लिया। बोला, “बहनजी, रखूँ कहाँ? ये भर बता दीजिए।”\" -> [STATE IN] Medium three-shot, 40 mm, looking toward the daybed from the courtyard-side half. Nikhil holds the closed tin in his right hand in front of him. His left hand comes toward it. Meethi sits on one side with her water glass, Kabir on the other, watching him."
   },
   {
    "n": 11,
    "scene": "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON",
    "cam": "07",
-   "shot": "Medium three-shot, 40 mm, bench-side",
+   "shot": "Medium three-shot, 40 mm, looking toward the daybed from the courtyard-side half",
    "people": [
     "Nikhil",
     "Kabir",
@@ -1043,7 +1043,7 @@
    ],
    "dial": [],
    "img": "img/sb-011.jpg",
-   "auteur": "[CAM 07] -> [ACT] Kabir takes the tin from Nikhil’s hands and hides it in his lap. Meethi catches her tipping glass as she laughs. -> [STATE OUT] Tin in Kabir’s lap; Meethi’s glass upright in her hand. -> [AUDIO] glass base taps wood."
+   "auteur": "[CAM 07] -> [ACT] Kabir takes the tin from Nikhil’s hands and hides it in his lap. Meethi catches her tipping glass as she laughs. -> [STATE OUT] Tin in Kabir’s lap; Meethi’s glass upright in her hand. Madhavi keeps the rice spoon in her right hand. -> [AUDIO] glass base taps wood."
   },
   {
    "n": 12,
@@ -1062,7 +1062,7 @@
     }
    ],
    "img": "img/sb-012.jpg",
-   "auteur": "[CAM 08] Medium two-shot, 50 mm, facing mother and son -> [ACT] Madhavi catches his eye across the food, pauses her serving for the punchline, then resumes. -> [DIAL] MADHAVI: \"इतना सब याद है तो ये भी बता दो, स्वेटर पहनकर सोता कौन था? मई में भी अलमारी में नहीं रखने देता था।\""
+   "auteur": "[CAM 08] Medium two-shot, 50 mm, facing mother and son -> [ACT] Madhavi catches his eye across the food, pauses her serving for the punchline, then resumes. -> [DIAL] MADHAVI: \"इतना सब याद है तो ये भी बता दो, स्वेटर पहनकर सोता कौन था? मई में भी अलमारी में नहीं रखने देता था।\" -> [STATE IN] Medium two-shot, 50 mm, facing mother and son. Nikhil sits empty-handed and looks up toward Madhavi as she serves with the spoon in her right hand. The tin stays in Kabir's lap and Meethi has steadied her glass beyond the two-shot."
   },
   {
    "n": 13,
@@ -1100,7 +1100,7 @@
     }
    ],
    "img": "img/sb-014.jpg",
-   "auteur": "[CAM 08] -> [DIAL] MADHAVI: \"कहीं नहीं। मेरी संदूक़ची में है। कुहनी वाला छेद भी वैसा ही है।\""
+   "auteur": "[CAM 08] -> [DIAL] MADHAVI: \"कहीं नहीं। मेरी संदूक़ची में है। कुहनी वाला छेद भी वैसा ही है।\" -> [STATE OUT] Same view. Madhavi answers him softly, spoon held still; Nikhil looks up at her, quiet. Meethi is just past the left edge and Kabir just past the right edge. The tin stays in Kabir’s lap. Madhavi keeps the rice spoon in her right hand."
   },
   {
    "n": 15,
@@ -1119,7 +1119,7 @@
     }
    ],
    "img": "img/sb-015.jpg",
-   "auteur": "[CAM 09] Medium two-shot, 50 mm, Meethi foreground and Savitri behind -> [ACT] Meethi steadies her water glass. -> [DIAL] MEETHI: \"और मुझे कुछ याद क्यों नहीं है उस दुकान का?\""
+   "auteur": "[CAM 09] Medium two-shot, 50 mm, Meethi foreground and Savitri behind -> [ACT] Meethi steadies her water glass. -> [DIAL] MEETHI: \"और मुझे कुछ याद क्यों नहीं है उस दुकान का?\" -> [STATE IN] Medium two-shot, 50 mm, Meethi foreground and Savitri behind. Meethi steadies her water glass in the near plane and looks down the room toward Savitri at the kitchen jamb. The others sit along the daybed, with Vinay at the kitchen end. Kabir still has the tin in his lap. Madhavi's voice will come from the kitchen."
   },
   {
    "n": 16,
@@ -1157,7 +1157,7 @@
     }
    ],
    "img": "img/sb-017.jpg",
-   "auteur": "[CAM 09] -> [DIAL] MADHAVI (O.S.): \"तीन मोमबत्तियाँ थीं। फूँक मारने की जगह इसने एक को चुटकी से बुझा दिया था।\""
+   "auteur": "[CAM 09] -> [DIAL] MADHAVI (O.S.): \"तीन मोमबत्तियाँ थीं। फूँक मारने की जगह इसने एक को चुटकी से बुझा दिया था।\" -> [STATE OUT] Same view. Madhavi's voice comes from inside the kitchen, through the doorway at the right edge, with the candle story; Meethi and Savitri both smile, listening. Madhavi is not in the picture; Reena is just past the left edge. The tin stays in Kabir’s lap. Madhavi keeps the rice spoon in her right hand."
   },
   {
    "n": 18,
@@ -1175,7 +1175,7 @@
     }
    ],
    "img": "img/sb-018.jpg",
-   "auteur": "[CAM 10] Medium close, 65 mm, seated profile on Reena -> [ACT] Reena’s smile softens as she mentions her brother; she continues without stopping the conversation. -> [DIAL] REENA: \"भैया के जाने के बाद पहली बार घर से निकले थे हम। भाभी ने तो कपड़े भी नहीं बाँधे थे। विनय ने गाड़ी बुला ली, तब जाके मानीं।\""
+   "auteur": "[CAM 10] Medium close, 65 mm, seated profile on Reena -> [ACT] Reena’s smile softens as she mentions her brother; she continues without stopping the conversation. -> [DIAL] REENA: \"भैया के जाने के बाद पहली बार घर से निकले थे हम। भाभी ने तो कपड़े भी नहीं बाँधे थे। विनय ने गाड़ी बुला ली, तब जाके मानीं।\" -> [STATE IN] Medium close, 65 mm, seated profile on Reena. Reena sits in profile against the light from the courtyard. Her hand is at her plate and she still wears the smile from the candle story. The reply will come from beyond the frame."
   },
   {
    "n": 19,
@@ -1193,7 +1193,7 @@
     }
    ],
    "img": "img/sb-019.jpg",
-   "auteur": "[CAM 10] -> [DIAL] SAVITRI (O.S.): \"दो बरस से बक्से के ऊपर बिस्तर रखे थे। कहीं जाना ही किसे था?\""
+   "auteur": "[CAM 10] -> [DIAL] SAVITRI (O.S.): \"दो बरस से बक्से के ऊपर बिस्तर रखे थे। कहीं जाना ही किसे था?\" -> [STATE OUT] Same view. Savitri answers from off frame right; Reena listens in profile, the softened smile still there, eyes down at her plate. Savitri is not in the picture. The tin stays in Kabir’s lap. Madhavi keeps the rice spoon in her right hand."
   },
   {
    "n": 20,
@@ -1211,7 +1211,7 @@
     }
    ],
    "img": "img/sb-020.jpg",
-   "auteur": "[CAM 11] Tight two-shot, 85 mm, shoulder and hands in frame -> [ACT] Meethi leans towards her aunt. -> [DIAL] MEETHI: \"बुआ, बबलू भैया से वहीं मेरी लड़ाई हुई थी ना? उनकी टोपी पहने मेरी एक तस्वीर है।\""
+   "auteur": "[CAM 11] Tight two-shot, 85 mm, shoulder and hands in frame -> [ACT] Meethi leans towards her aunt. -> [DIAL] MEETHI: \"बुआ, बबलू भैया से वहीं मेरी लड़ाई हुई थी ना? उनकी टोपी पहने मेरी एक तस्वीर है।\" -> [STATE IN] Tight two-shot, 85 mm, shoulder and hands in frame. Reena's near shoulder and right forearm lead toward her plate at the edge of the frame. Beyond them Meethi looks at her aunt before leaning in. Madhavi has yet to touch Reena's shoulder."
   },
   {
    "n": 21,
@@ -1225,7 +1225,7 @@
    ],
    "dial": [],
    "img": "img/sb-021.jpg",
-   "auteur": "[CAM 11] -> [ACT] Reena’s fingers stop in her plate. -> [ACT] Madhavi pauses beside Reena and touches her shoulder with her free left hand; Meethi parts her lips then closes them without speaking. -> [AUDIO] Laughter falls away; faint room and eating sounds continue."
+   "auteur": "[CAM 11] -> [ACT] Reena’s fingers stop in her plate. -> [ACT] Madhavi pauses beside Reena and touches her shoulder with her free left hand; Meethi parts her lips then closes them without speaking. -> [AUDIO] Laughter falls away; faint room and eating sounds continue. -> [STATE OUT] Same view. Reena's fingers have stopped in her plate. Madhavi has reached the courtyard end of the aisle and paused close at Reena's far shoulder, outside the left edge; her free left arm comes across Reena's back from the top left and the hand rests on top of Reena's near shoulder, the one that fills the left edge, in clear view: only that hand, her forearm and the grey sari edge are in frame. Meethi, still half-leaning, has parted her lips and closed them again without speaking. The tin stays in Kabir’s lap. Madhavi keeps the rice spoon in her right hand."
   },
   {
    "n": 22,
@@ -1247,7 +1247,7 @@
     }
    ],
    "img": "img/sb-022.jpg",
-   "auteur": "[CAM 12] Medium wide, 35 mm, across the children's bench -> [ACT] Nikhil glances toward Reena, then turns to Madhavi and picks up the shopping joke. Kabir returns the roti tin to the table. -> [DIAL] NIKHIL: \"माँ, इस बार नैनीताल चलेंगे तो स्वेटर की दुकान में मैं तुम्हारे साथ चलूँगा।\""
+   "auteur": "[CAM 12] Medium wide, 35 mm, across the children's bench -> [ACT] Nikhil glances toward Reena, then turns to Madhavi and picks up the shopping joke. Kabir returns the roti tin to the table. -> [DIAL] NIKHIL: \"माँ, इस बार नैनीताल चलेंगे तो स्वेटर की दुकान में मैं तुम्हारे साथ चलूँगा।\" -> [STATE IN] Medium wide, 35 mm, across the children's bench. Nikhil looks across to Reena. Madhavi stands behind the daybed with her left hand on Reena's shoulder and the rice spoon in her right. Beside Nikhil, Kabir still holds the tin below table level, ready to bring it back up."
   },
   {
    "n": 23,
@@ -1310,7 +1310,7 @@
     }
    ],
    "img": "img/sb-025.jpg",
-   "auteur": "[CAM 12] -> [DIAL] MEETHI: \"हाँ, बस ये पहले बता देना कि रखना कहाँ है।\""
+   "auteur": "[CAM 12] -> [DIAL] MEETHI: \"हाँ, बस ये पहले बता देना कि रखना कहाँ है।\" -> [STATE OUT] Same view. Meethi, grinning, delivers her tease; Kabir's hand is back down by his plate. Vinay and Savitri are just past the right edge. The tin is on the table beside Maansi. The rice spoon is still in Madhavi's right hand."
   },
   {
    "n": 26,
@@ -1328,7 +1328,7 @@
     }
    ],
    "img": "img/sb-026.jpg",
-   "auteur": "[CAM 13] Medium, 50 mm, across Maansi's place -> [ACT] Maansi looks up from her plate. -> [DIAL] MAANSI: \"चाची, आप मेरे साथ चलिएगा। इन तीनों को दुकान के बाहर भुट्टा पकड़ा देंगे। आराम से ख़रीदेंगे।\""
+   "auteur": "[CAM 13] Medium, 50 mm, across Maansi's place -> [ACT] Maansi looks up from her plate. -> [DIAL] MAANSI: \"चाची, आप मेरे साथ चलिएगा। इन तीनों को दुकान के बाहर भुट्टा पकड़ा देंगे। आराम से ख़रीदेंगे।\" -> [STATE IN] Medium, 50 mm, across Maansi's place. Maansi is looking down at her plate. Madhavi has reached the kitchen half of the daybed and stands behind her with the rice spoon in her right hand. The roti tin has returned to the table beside Maansi."
   },
   {
    "n": 27,
@@ -1360,7 +1360,7 @@
     }
    ],
    "img": "img/sb-028.jpg",
-   "auteur": "[CAM 13] -> [ACT] Maansi turns her gaze from Madhavi to the children. -> [DIAL] MAANSI: \"और सुनो, तुम लोगों से चाची की नक़ल तो जब चाहो करवा लो। कोई ये भी बताएगा कि आज की दाल कैसी बनी है?\""
+   "auteur": "[CAM 13] -> [ACT] Maansi turns her gaze from Madhavi to the children. -> [DIAL] MAANSI: \"और सुनो, तुम लोगों से चाची की नक़ल तो जब चाहो करवा लो। कोई ये भी बताएगा कि आज की दाल कैसी बनी है?\" -> [STATE OUT] Same view. Maansi turns her gaze from Madhavi to Kabir, Nikhil and Meethi along the daybed (off frame left) and asks about the dal; Madhavi, hands free, stands behind her. Kabir is just past the left edge and Vinay just past the right edge. The rice spoon rests beside the rice pot. The roti tin stays on the table with its lid ajar."
   },
   {
    "n": 29,
@@ -1379,7 +1379,7 @@
     }
    ],
    "img": "img/sb-029.jpg",
-   "auteur": "[CAM 14] Medium two-shot, 55 mm, down the line of bowls -> [ACT] Vinay tips his chin towards the emptied pot. -> [DIAL] VINAY: \"निखिल बाबू? आधी देगची तुम्हारी तरफ़ गई है। कुछ कहोगे?\""
+   "auteur": "[CAM 14] Medium two-shot, 55 mm, down the line of bowls -> [ACT] Vinay tips his chin towards the emptied pot. -> [DIAL] VINAY: \"निखिल बाबू? आधी देगची तुम्हारी तरफ़ गई है। कुछ कहोगे?\" -> [STATE IN] Medium two-shot, 55 mm, down the line of bowls. The row of bowls leads from Vinay toward Nikhil, with Kabir and Maansi between. The nearly empty dal pot is by Maansi. Nikhil's empty katori is still at his own place. The rice spoon is on its rest and the tin lid is ajar."
   },
   {
    "n": 30,
@@ -1398,7 +1398,7 @@
     }
    ],
    "img": "img/sb-030.jpg",
-   "auteur": "[CAM 14] -> [ACT] Nikhil slides his bowl closer. -> [DIAL] NIKHIL: \"इतना तो मैं बाहर पैसे देकर भी नहीं खाता। माँ, कटोरी इधर कर देना ज़रा।\" -> [AUDIO] steel bowl slides."
+   "auteur": "[CAM 14] -> [ACT] Nikhil slides his bowl closer. -> [DIAL] NIKHIL: \"इतना तो मैं बाहर पैसे देकर भी नहीं खाता। माँ, कटोरी इधर कर देना ज़रा।\" -> [AUDIO] steel bowl slides. -> [STATE OUT] Same view. Nikhil has slid his empty bowl along the table toward the degchi; it has stopped between Kabir's and Maansi's places. He asks his mother for more; Vinay smiles. Madhavi has stepped to the table's far kitchen corner, just past the right edge; the kitchen doorway and Savitri are past the right edge and Meethi is past the left edge."
   },
   {
    "n": 31,
@@ -1417,7 +1417,7 @@
     }
    ],
    "img": "img/sb-031.jpg",
-   "auteur": "[CAM 15] Medium two-shot, 50 mm, courtyard-side diagonal toward the kitchen doorway -> [ACT] Savitri and Madhavi catch each other’s eye. -> [DIAL] SAVITRI: \"अब बड़ी अच्छी बनाती है। पहले दिन की दाल याद है, बहू? पानी ऊपर तैर रहा था, दाल नीचे बैठी थी।\""
+   "auteur": "[CAM 15] Medium two-shot, 50 mm, courtyard-side diagonal toward the kitchen doorway -> [ACT] Savitri and Madhavi catch each other’s eye. -> [DIAL] SAVITRI: \"अब बड़ी अच्छी बनाती है। पहले दिन की दाल याद है, बहू? पानी ऊपर तैर रहा था, दाल नीचे बैठी थी।\" -> [STATE IN] Medium two-shot, 50 mm, courtyard-side diagonal toward the kitchen doorway. The kitchen doorway and counter frame Madhavi and Savitri, who are turning to each other. Maansi and Vinay sit at this end of the table. Nikhil's empty katori has reached Maansi's place. The dal ladle is still on its rest."
   },
   {
    "n": 32,
@@ -1450,7 +1450,7 @@
    ],
    "dial": [],
    "img": "img/sb-033.jpg",
-   "auteur": "[CAM 15] -> [ACT] Savitri bursts out laughing. -> [ACT] Madhavi takes the dal ladle from its rest and quietly refills Nikhil’s bowl. -> [AUDIO] Savitri's open laugh."
+   "auteur": "[CAM 15] -> [ACT] Savitri bursts out laughing. -> [ACT] Madhavi takes the dal ladle from its rest and quietly refills Nikhil’s bowl. -> [AUDIO] Savitri's open laugh. -> [STATE OUT] Same view. Savitri bursts out laughing at the jamb. Madhavi has turned to the table, taken the dal ladle from its rest and, leaning in beside Maansi, is pouring the last of the dal into Nikhil's bowl; Maansi watches it fill, Vinay smiles. Kabir is just past the left edge."
   },
   {
    "n": 34,
@@ -1460,7 +1460,7 @@
    "people": [],
    "dial": [],
    "img": "img/sb-034.jpg",
-   "auteur": "[CAM 16] Wide, 40 mm, low street angle on upper storey -> [FOCUS] Keep the open green shutters sharp; the interior remains unreadable. -> [AUDIO] ladle against a steel bowl."
+   "auteur": "[CAM 16] Wide, 40 mm, low street angle on upper storey -> [FOCUS] Keep the open green shutters sharp; the interior remains unreadable. -> [AUDIO] ladle against a steel bowl. -> [STATE IN] Wide, 40 mm, low street angle on upper storey. The low street view looks up the coral Chowk facade. Both green shutters stand open and sharp against the darker room beyond. The interior stays in shadow. -> [STATE OUT] Low view up from the empty lane: in the sunlit upper storey, the two open green shutters are sharp; the room behind them is dark and nothing inside can be made out."
   },
   {
    "n": 35,
@@ -1475,7 +1475,7 @@
    ],
    "dial": [],
    "img": "img/sb-035.jpg",
-   "auteur": "[CAM 17] Medium detail, 65 mm, table-height oblique on Rashmi’s ladle and Vimla’s place, Gopal and Avinash visible in depth -> [ACT] Rashmi lifts a choice piece of fish in the ladle with her right hand over Vimla’s plate. -> [ACT] Vimla nudges her bowl aside with one finger; Gopal and Avinash continue eating."
+   "auteur": "[CAM 17] Medium detail, 65 mm, table-height oblique on Rashmi’s ladle and Vimla’s place, Gopal and Avinash visible in depth -> [ACT] Rashmi lifts a choice piece of fish in the ladle with her right hand over Vimla’s plate. -> [ACT] Vimla nudges her bowl aside with one finger; Gopal and Avinash continue eating. -> [STATE IN] Medium detail, 65 mm, table-height oblique on Rashmi’s ladle and Vimla’s place, Gopal and Avinash visible in depth. At table height, Rashmi's right hand holds the ladle at the curry pot. Vimla's katori sits beside the rice on her thali, her fingers within reach. Avinash and Gopal are eating in depth."
   },
   {
    "n": 36,
@@ -1496,7 +1496,7 @@
     }
    ],
    "img": "img/sb-036.jpg",
-   "auteur": "[CAM 17] -> [ACT] Rashmi holds the ladle steady. -> [DIAL] RASHMI: \"अम्मा, बीच का टुकड़ा है। इसमें काँटा भी कम है।\" -> [AUDIO] the bowl scrapes briefly."
+   "auteur": "[CAM 17] -> [ACT] Rashmi holds the ladle steady. -> [DIAL] RASHMI: \"अम्मा, बीच का टुकड़ा है। इसमें काँटा भी कम है।\" -> [AUDIO] the bowl scrapes briefly. -> [STATE OUT] Same frame: Rashmi's hand holds the ladle steady over Vimla's rice, the fish still in it; the bowl stays where Vimla pushed it and her finger has left it. Avinash and Gopal eat on."
   },
   {
    "n": 37,
@@ -1515,7 +1515,7 @@
     }
    ],
    "img": "img/sb-037.jpg",
-   "auteur": "[CAM 18] Medium two-shot, 50 mm, table-height across the serving side -> [ACT] Vimla turns her palm down; the ladle remains suspended above her place. -> [DIAL] VIMLA: \"रहने दे, बहू। मुझे ज़रा-सी तरी दे दे।\" -> [ACT] Rashmi tilts the ladle to let a little gravy run into Vimla’s bowl, retaining the fish."
+   "auteur": "[CAM 18] Medium two-shot, 50 mm, table-height across the serving side -> [ACT] Vimla turns her palm down; the ladle remains suspended above her place. -> [DIAL] VIMLA: \"रहने दे, बहू। मुझे ज़रा-सी तरी दे दे।\" -> [ACT] Rashmi tilts the ladle to let a little gravy run into Vimla’s bowl, retaining the fish. -> [STATE IN] Medium two-shot, 50 mm, table-height across the serving side. Rashmi stands on the window side, holding one piece of fish in the level ladle over Vimla's place. Vimla looks up from the armchair. Her katori has shifted beside her rice and her hand has withdrawn."
   },
   {
    "n": 38,
@@ -1534,7 +1534,7 @@
     }
    ],
    "img": "img/sb-038.jpg",
-   "auteur": "[CAM 18] -> [ACT] Rashmi looks from the bowl to Vimla, keeping the ladle in her right hand. -> [DIAL] RASHMI: \"हर बार यही। मछली वाले से टुकड़े भी मैं आपके हिसाब से कटवाऊँ, फिर सबके हिस्से में बाँटती फिरूँ।\""
+   "auteur": "[CAM 18] -> [ACT] Rashmi looks from the bowl to Vimla, keeping the ladle in her right hand. -> [DIAL] RASHMI: \"हर बार यही। मछली वाले से टुकड़े भी मैं आपके हिसाब से कटवाऊँ, फिर सबके हिस्से में बाँटती फिरूँ।\" -> [STATE OUT] Rashmi has lifted her eyes from the bowl to Vimla's face; the ladle, fish still in it, stays in her right hand just above the bowl. Vimla looks up at her."
   },
   {
    "n": 39,
@@ -1553,7 +1553,7 @@
     }
    ],
    "img": "img/sb-039.jpg",
-   "auteur": "[CAM 19] Medium two-shot, 55 mm, over the near edge -> [ACT] Avinash leans forward over his plate. -> [DIAL] AVINASH: \"अम्मा, थोड़ा ढंग से खा लिया करो। फिर कहोगी सीढ़ी चढ़ते घुटने काँपते हैं।\""
+   "auteur": "[CAM 19] Medium two-shot, 55 mm, over the near edge -> [ACT] Avinash leans forward over his plate. -> [DIAL] AVINASH: \"अम्मा, थोड़ा ढंग से खा लिया करो। फिर कहोगी सीढ़ी चढ़ते घुटने काँपते हैं।\" -> [STATE IN] Medium two-shot, 55 mm, over the near edge. Across the near edge, Avinash sits upright facing Vimla with his spoon still in hand. She is turned toward the server. A little gravy is in her katori, while Rashmi retains the fish in the ladle."
   },
   {
    "n": 40,
@@ -1572,7 +1572,7 @@
     }
    ],
    "img": "img/sb-040.jpg",
-   "auteur": "[CAM 19] -> [DIAL] VIMLA: \"मेरे घुटनों को छोड़। अपनी थाली देख।\""
+   "auteur": "[CAM 19] -> [DIAL] VIMLA: \"मेरे घुटनों को छोड़। अपनी थाली देख।\" -> [STATE OUT] Vimla answers him; Avinash stays leaning forward over his plate, spoon in hand, eyes on her. Rashmi's hand and the ladle are unchanged at the left edge."
   },
   {
    "n": 41,
@@ -1591,7 +1591,7 @@
     }
    ],
    "img": "img/sb-041.jpg",
-   "auteur": "[CAM 20] Medium close, 65 mm, across Vimla's shoulder onto Gopal -> [ACT] Gopal glances from the fish to his wife. -> [DIAL] GOPAL: \"इस टुकड़े का किसको शौक़ था, वो भूल गए तुम लोग। ये कैसे खा ले?\""
+   "auteur": "[CAM 20] Medium close, 65 mm, across Vimla's shoulder onto Gopal -> [ACT] Gopal glances from the fish to his wife. -> [DIAL] GOPAL: \"इस टुकड़े का किसको शौक़ था, वो भूल गए तुम लोग। ये कैसे खा ले?\" -> [STATE IN] Medium close, 65 mm, across Vimla's shoulder onto Gopal. Vimla's shoulder softens the near edge. Beyond it Gopal sits looking down toward the fish before looking up at her. His hand stays at his own plate."
   },
   {
    "n": 42,
@@ -1610,13 +1610,13 @@
     }
    ],
    "img": "img/sb-042.jpg",
-   "auteur": "[CAM 20] -> [DIAL] VIMLA: \"माधवी को तो मछली के बिना चावल ही नहीं सुहाते थे। अब सबके लिए अपने हाथ से बनाती है। अपनी कटोरी में दाल।\""
+   "auteur": "[CAM 20] -> [DIAL] VIMLA: \"माधवी को तो मछली के बिना चावल ही नहीं सुहाते थे। अब सबके लिए अपने हाथ से बनाती है। अपनी कटोरी में दाल।\" -> [STATE OUT] Vimla, her back to camera, answers Gopal; he keeps his eyes on her, hand still on his plate."
   },
   {
    "n": 43,
    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
    "cam": "21",
-   "shot": "Medium group, 40 mm, seated side of the table",
+   "shot": "Medium group, 40 mm, from Rashmi’s serving-side half toward the seated diners",
    "people": [
     "Vimla",
     "Avinash",
@@ -1630,13 +1630,13 @@
     }
    ],
    "img": "img/sb-043.jpg",
-   "auteur": "[CAM 21] Medium group, 40 mm, seated side of the table -> [ACT] Avinash looks up from his plate toward Vimla. -> [DIAL] AVINASH: \"आज वहाँ पहुँचकर ये बात मत छेड़ देना। निखिल का रिश्ता तय करने लोग आ रहे हैं। चार बजे बुलाया है। चार बजकर दो मिनट हुए कि समधनजी घड़ी देखने लगेंगी।\""
+   "auteur": "[CAM 21] Medium group, 40 mm, from Rashmi’s serving-side half toward the seated diners -> [ACT] Avinash looks up from his plate toward Vimla. -> [DIAL] AVINASH: \"आज वहाँ पहुँचकर ये बात मत छेड़ देना। निखिल का रिश्ता तय करने लोग आ रहे हैं। चार बजे बुलाया है। चार बजकर दो मिनट हुए कि समधनजी घड़ी देखने लगेंगी।\" -> [STATE IN] Medium group, 40 mm, from Rashmi’s serving-side half toward the seated diners. From the serving side, Avinash sits near the sideboard, eyes on his plate. Vimla and Gopal sit across from him. At the serving edge Rashmi still has the ladle with the fish over Vimla's place."
   },
   {
    "n": 44,
    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
    "cam": "21",
-   "shot": "Medium group, 40 mm, seated side of the table",
+   "shot": "Medium group, 40 mm, from Rashmi’s serving-side half toward the seated diners",
    "people": [
     "Vimla",
     "Avinash",
@@ -1656,7 +1656,7 @@
    "n": 45,
    "scene": "Scene 4. INT. MADHAVI’S PARENTS’ HOUSE – DINING ROOM – AFTERNOON",
    "cam": "21",
-   "shot": "Medium group, 40 mm, seated side of the table",
+   "shot": "Medium group, 40 mm, from Rashmi’s serving-side half toward the seated diners",
    "people": [
     "Gopal",
     "Avinash",
@@ -1670,7 +1670,7 @@
     }
    ],
    "img": "img/sb-045.jpg",
-   "auteur": "[CAM 21] -> [DIAL] GOPAL: \"विनय की नहीं चली उस घर में, नई बच्ची की क्या चलेगी?\""
+   "auteur": "[CAM 21] -> [DIAL] GOPAL: \"विनय की नहीं चली उस घर में, नई बच्ची की क्या चलेगी?\" -> [STATE OUT] Gopal has looked up from his plate to Vimla and speaks, his hand resting on his plate; Vimla and Avinash listen. Rashmi's hand and the ladle are unchanged at the left edge."
   },
   {
    "n": 46,
@@ -1682,7 +1682,7 @@
    ],
    "dial": [],
    "img": "img/sb-046.jpg",
-   "auteur": "[CAM 22] Medium, 50 mm, fixed serving-side diagonal with Rashmi, window and serving dish in frame -> [ACT] Rashmi turns her head toward the window, keeping the fish in the ladle."
+   "auteur": "[CAM 22] Medium, 50 mm, fixed serving-side diagonal with Rashmi, window and serving dish in frame -> [ACT] Rashmi turns her head toward the window, keeping the fish in the ladle. -> [STATE IN] Medium, 50 mm, fixed serving-side diagonal with Rashmi, window and serving dish in frame. Rashmi faces the diners at the table, with the barred window to her side. She holds the fish ladle above Vimla's katori in her right hand. The shallow handled serving dish waits within reach."
   },
   {
    "n": 47,
@@ -1732,7 +1732,7 @@
     }
    ],
    "img": "img/sb-049.jpg",
-   "auteur": "[CAM 22] -> [ACT] Rashmi looks toward Vimla and speaks in the same conversational register as her earlier remarks. -> [DIAL] RASHMI: \"वैसे अम्मा, दीदी की सास के साथ ज़रा ना-इंसाफ़ी भी करती हैं आप। विनय भैया को देखिए। उनके लिए ऊपर का कमरा हमेशा तैयार। तौलिया तक दीदी को मालूम है कौन-सा चाहिए। कितनी सासें इतना करने देती हैं?\" -> [AUDIO] ladle settles on its rest."
+   "auteur": "[CAM 22] -> [ACT] Rashmi looks toward Vimla and speaks in the same conversational register as her earlier remarks. -> [DIAL] RASHMI: \"वैसे अम्मा, दीदी की सास के साथ ज़रा ना-इंसाफ़ी भी करती हैं आप। विनय भैया को देखिए। उनके लिए ऊपर का कमरा हमेशा तैयार। तौलिया तक दीदी को मालूम है कौन-सा चाहिए। कितनी सासें इतना करने देती हैं?\" -> [AUDIO] ladle settles on its rest. -> [STATE OUT] Rashmi faces Vimla (out of frame right) and talks to her in an easy, everyday way; the ladle lies at rest in the serving dish with the fish in it."
   },
   {
    "n": 50,
@@ -1752,7 +1752,7 @@
     }
    ],
    "img": "img/sb-050.jpg",
-   "auteur": "[CAM 23] Over-shoulder, 65 mm, Rashmi foreground facing Vimla and Avinash -> [ACT] Vimla looks over her lenses. -> [DIAL] VIMLA: \"तुझे ऊपर के कमरे की बड़ी फ़िक्र हो गई आज?\""
+   "auteur": "[CAM 23] Over-shoulder, 65 mm, Rashmi foreground facing Vimla and Avinash -> [ACT] Vimla looks over her lenses. -> [DIAL] VIMLA: \"तुझे ऊपर के कमरे की बड़ी फ़िक्र हो गई आज?\" -> [STATE IN] Over-shoulder, 65 mm, Rashmi foreground facing Vimla and Avinash. Rashmi's shoulder frames Vimla seated facing her. Vimla looks through her glasses while Avinash holds his spoon. The fish is still in the ladle, now resting in the shallow serving dish."
   },
   {
    "n": 51,
@@ -1792,7 +1792,7 @@
     }
    ],
    "img": "img/sb-052.jpg",
-   "auteur": "[CAM 23] -> [ACT] Avinash sets his spoon down and looks directly at Rashmi. -> [DIAL] AVINASH: \"किसी ने पूछा भी है तुमसे?\""
+   "auteur": "[CAM 23] -> [ACT] Avinash sets his spoon down and looks directly at Rashmi. -> [DIAL] AVINASH: \"किसी ने पूछा भी है तुमसे?\" -> [STATE OUT] Avinash has set his spoon down on his plate and looks straight at Rashmi; Gopal eats; Vimla still watches Rashmi over her lenses."
   },
   {
    "n": 53,
@@ -1804,7 +1804,7 @@
    ],
    "dial": [],
    "img": "img/sb-053.jpg",
-   "auteur": "[CAM 24] Close, 85 mm, fixed on Rashmi -> [ACT] Rashmi opens her mouth."
+   "auteur": "[CAM 24] Close, 85 mm, fixed on Rashmi -> [ACT] Rashmi opens her mouth. -> [STATE IN] Close, 85 mm, fixed on Rashmi. Rashmi's face fills the frame. Her eyes are on Avinash beyond its edge, her lips together before the answer catches. His spoon has been put down. The fish remains in the resting ladle."
   },
   {
    "n": 54,
@@ -1822,7 +1822,7 @@
     }
    ],
    "img": "img/sb-054.jpg",
-   "auteur": "[CAM 24] -> [DIAL] AVINASH (O.S.): \"तो फिर रहने दो, रश्मि। अम्मा को खाना खाने दो।\""
+   "auteur": "[CAM 24] -> [DIAL] AVINASH (O.S.): \"तो फिर रहने दो, रश्मि। अम्मा को खाना खाने दो।\" -> [STATE OUT] Rashmi's lips are still parted, the answer unspoken; her eyes stay on Avinash off frame right."
   },
   {
    "n": 55,
@@ -1834,11 +1834,11 @@
    ],
    "dial": [],
    "img": "img/sb-055.jpg",
-   "auteur": "[CAM 25] Insert, 85 mm, overhead detail -> [FOCUS] Hold on the thin line of gravy in Vimla's rice. -> [PROP] The piece of fish rests in the ladle beside it. -> [AUDIO] ordinary chewing resumes."
+   "auteur": "[CAM 25] Insert, 85 mm, overhead detail -> [FOCUS] Hold on the thin line of gravy in Vimla's rice. -> [PROP] The piece of fish rests in the ladle beside it. -> [AUDIO] ordinary chewing resumes. -> [STATE IN] Insert, 85 mm, overhead detail. Directly below the lens, a thin line of gravy crosses the white rice on Vimla's steel thali. Beside her katori, the shallow serving dish supports the ladle. The single piece of fish still rests in its bowl. -> [STATE OUT] Straight down on Vimla's place: white rice with a thin line of red gravy across its edge, her steel bowl beside it holding a little gravy, and next to them the ladle resting in the shallow serving dish with the piece of fish still in it. No hands in frame."
   },
   {
    "n": 56,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "26",
    "shot": "Medium close, 58 mm, pot in foreground",
    "people": [
@@ -1847,11 +1847,11 @@
    ],
    "dial": [],
    "img": "img/sb-056.jpg",
-   "auteur": "[CAM 26] Medium close, 58 mm, pot in foreground -> [PROP] Vinay receives the pot with both hands and tilts it so the last spoonful of dal collects at the edge. He sets the pot level."
+   "auteur": "[CAM 26] Medium close, 58 mm, pot in foreground -> [PROP] Vinay receives the pot with both hands and tilts it so the last spoonful of dal collects at the edge. He sets the pot level. -> [STATE IN] Medium close, 58 mm, pot in foreground. Maansi offers the nearly empty dal pot across the foreground. Vinay sits at the kitchen end with both hands coming to its sides. Only the last spoonful is left at the bottom."
   },
   {
    "n": 57,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "26",
    "shot": "Medium close, 58 mm, pot in foreground",
    "people": [
@@ -1870,7 +1870,7 @@
   },
   {
    "n": 58,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "26",
    "shot": "Medium close, 58 mm, pot in foreground",
    "people": [
@@ -1885,11 +1885,11 @@
     }
    ],
    "img": "img/sb-058.jpg",
-   "auteur": "[CAM 26] -> [DIAL] MAANSI: \"मैं कब से यही कह रही हूँ, चाचा।\" -> [AUDIO] spoon catches the rim."
+   "auteur": "[CAM 26] -> [DIAL] MAANSI: \"मैं कब से यही कह रही हूँ, चाचा।\" -> [AUDIO] spoon catches the rim. -> [STATE OUT] Vinay's right hand has taken the serving spoon and scrapes it against the pot's rim; Maansi, beside him, answers him. Kabir is just past the left edge and Madhavi, in the aisle behind Nikhil and Kabir, is past the left edge too; the kitchen doorway and Savitri are just past the right edge."
   },
   {
    "n": 59,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "27",
    "shot": "Medium wide, 40 mm, bench and kitchen doorway",
    "people": [
@@ -1905,11 +1905,11 @@
     }
    ],
    "img": "img/sb-059.jpg",
-   "auteur": "[CAM 27] Medium wide, 40 mm, bench and kitchen doorway -> [ACT] Kabir follows the spoon with his eyes. -> [DIAL] KABIR: \"माँ, दाल अच्छी थी। अब चाचा से कहो वो आख़िरी चम्मच छोड़ दें।\""
+   "auteur": "[CAM 27] Medium wide, 40 mm, bench and kitchen doorway -> [ACT] Kabir follows the spoon with his eyes. -> [DIAL] KABIR: \"माँ, दाल अच्छी थी। अब चाचा से कहो वो आख़िरी चम्मच छोड़ दें।\" -> [STATE IN] Medium wide, 40 mm, bench and kitchen doorway. Kabir watches Vinay's serving spoon at the kitchen end. Nikhil and Maansi sit on the daybed, Madhavi stands empty-handed behind the brothers, and Savitri is at the jamb. The last dal is in the spoon."
   },
   {
    "n": 60,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "27",
    "shot": "Medium wide, 40 mm, bench and kitchen doorway",
    "people": [
@@ -1929,7 +1929,7 @@
   },
   {
    "n": 61,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "27",
    "shot": "Medium wide, 40 mm, bench and kitchen doorway",
    "people": [
@@ -1945,11 +1945,11 @@
     }
    ],
    "img": "img/sb-061.jpg",
-   "auteur": "[CAM 27] -> [ACT] Nikhil looks toward the clock. -> [DIAL] NIKHIL: \"अरे, दो बज गए!\""
+   "auteur": "[CAM 27] -> [ACT] Nikhil looks toward the clock. -> [DIAL] NIKHIL: \"अरे, दो बज गए!\" -> [STATE OUT] Nikhil turns his head up toward the camera side, off frame left, at the clock, startled at the time; Savitri's arm still points that way. The clock is not in frame. Meethi and Reena are past the left edge."
   },
   {
    "n": 62,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "28",
    "shot": "Medium two-shot, 50 mm, Madhavi with Vinay",
    "people": [
@@ -1964,11 +1964,11 @@
     }
    ],
    "img": "img/sb-062.jpg",
-   "auteur": "[CAM 28] Medium two-shot, 50 mm, Madhavi with Vinay -> [ACT] Vinay begins to rise. -> [DIAL] VINAY: \"चलो भाई। दही रहने दो, बाद में खा लेंगे।\""
+   "auteur": "[CAM 28] Medium two-shot, 50 mm, Madhavi with Vinay -> [ACT] Vinay begins to rise. -> [DIAL] VINAY: \"चलो भाई। दही रहने दो, बाद में खा लेंगे।\" -> [STATE IN] Medium two-shot, 50 mm, Madhavi with Vinay. Vinay is still at the edge of his seat, hands braced to rise. Madhavi stands across the kitchen corner in his view. The set-yoghurt katori is within her reach before she offers it."
   },
   {
    "n": 63,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "28",
    "shot": "Medium two-shot, 50 mm, Madhavi with Vinay",
    "people": [
@@ -1987,7 +1987,7 @@
   },
   {
    "n": 64,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "28",
    "shot": "Medium two-shot, 50 mm, Madhavi with Vinay",
    "people": [
@@ -2002,11 +2002,11 @@
     }
    ],
    "img": "img/sb-064.jpg",
-   "auteur": "[CAM 28] -> [DIAL] VINAY: \"आपके दो चम्मच जानता हूँ, भाभी। कटोरी रखिए, लौटकर खाऊँगा।\""
+   "auteur": "[CAM 28] -> [DIAL] VINAY: \"आपके दो चम्मच जानता हूँ, भाभी। कटोरी रखिए, लौटकर खाऊँगा।\" -> [STATE OUT] Same: Madhavi still holds the yoghurt out; Vinay, half-risen, declines with a smile. The kitchen doorway shows behind Vinay; Savitri, at its jamb, is covered by him and is not seen. Maansi, on the daybed's end, is just past the left edge."
   },
   {
    "n": 65,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "29",
    "shot": "Wide, 32 mm, fixed from the courtyard side",
    "people": [
@@ -2027,11 +2027,11 @@
     }
    ],
    "img": "img/sb-065.jpg",
-   "auteur": "[CAM 29] Wide, 32 mm, fixed from the courtyard side -> [ACT] Reena stretches one shoulder. -> [DIAL] REENA: \"मैं भी दस मिनट आँख लगा लूँ। लड़के की बुआ जम्हाई लेती मिली तो भतीजे का क्या रौब रह जाएगा?\""
+   "auteur": "[CAM 29] Wide, 32 mm, fixed from the courtyard side -> [ACT] Reena stretches one shoulder. -> [DIAL] REENA: \"मैं भी दस मिनट आँख लगा लूँ। लड़के की बुआ जम्हाई लेती मिली तो भतीजे का क्या रौब रह जाएगा?\" -> [STATE IN] Wide, 32 mm, fixed from the courtyard side. Reena sits at the near end, her shoulder still relaxed. The four younger adults remain at their plates on the daybed. Vinay has risen beside his chair after declining the yoghurt. Madhavi is at the kitchen end and Savitri at the jamb."
   },
   {
    "n": 66,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "29",
    "shot": "Wide, 32 mm, fixed from the courtyard side",
    "people": [
@@ -2042,11 +2042,11 @@
    ],
    "dial": [],
    "img": "img/sb-066.jpg",
-   "auteur": "[CAM 29] -> [ACT] The diners push their chairs back. Nikhil carries his glass away; Reena and the others who have finished leave the table, while Maansi remains nearby. Madhavi gathers the loose rice from the daybed and wipes the seating area with a damp cloth. -> [AUDIO] wooden chairs scrape."
+   "auteur": "[CAM 29] -> [ACT] The diners push their chairs back. Nikhil carries his glass away; Reena and the others who have finished leave the table, while Maansi remains nearby. Madhavi gathers the loose rice from the daybed and wipes the seating area with a damp cloth. -> [AUDIO] wooden chairs scrape. -> [STATE OUT] The room has emptied: both chairs pushed back, the five who have finished gone. Savitri has come along the aisle from the kitchen doorway and has just sat down on the daybed's wiped courtyard end. Madhavi, in the aisle behind the middle of the daybed, has gathered the loose rice off it and bends over it, wiping the seat with the damp cloth in her left hand. Maansi stands just behind the pushed-back courtyard-end chair, at the far left, watching."
   },
   {
    "n": 67,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "30",
    "shot": "Medium, 50 mm, down the partly cleared table",
    "people": [
@@ -2061,11 +2061,11 @@
     }
    ],
    "img": "img/sb-067.jpg",
-   "auteur": "[CAM 30] Medium, 50 mm, down the partly cleared table -> [ACT] Savitri counts the preparations on her fingers. -> [DIAL] SAVITRI: \"बहू, बैठक में धुली चादर बिछवा देना। और ख़स्ता कचौरियाँ अभी से तलकर मत रख देना। आते-आते नरम पड़ जाएँगी।\""
+   "auteur": "[CAM 30] Medium, 50 mm, down the partly cleared table -> [ACT] Savitri counts the preparations on her fingers. -> [DIAL] SAVITRI: \"बहू, बैठक में धुली चादर बिछवा देना। और ख़स्ता कचौरियाँ अभी से तलकर मत रख देना। आते-आते नरम पड़ जाएँगी।\" -> [STATE IN] Medium, 50 mm, down the partly cleared table. Across the partly cleared table, Savitri sits at the freshly wiped courtyard end of the daybed, hands at rest before she counts. Madhavi stands farther along with the damp cloth in her left hand. The two end chairs are empty."
   },
   {
    "n": 68,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "30",
    "shot": "Medium, 50 mm, down the partly cleared table",
    "people": [
@@ -2080,11 +2080,11 @@
     }
    ],
    "img": "img/sb-068.jpg",
-   "auteur": "[CAM 30] -> [DIAL] MADHAVI: \"भरावन तैयार है, अम्मा। निखिल से कह रखा है। ये लोग फ़ोन करेंगे तो मैं कढ़ाई चढ़ा दूँगी।\""
+   "auteur": "[CAM 30] -> [DIAL] MADHAVI: \"भरावन तैयार है, अम्मा। निखिल से कह रखा है। ये लोग फ़ोन करेंगे तो मैं कढ़ाई चढ़ा दूँगी।\" -> [STATE OUT] Same: Madhavi answers Savitri down the length of the daybed, cloth still in her left hand; Savitri's counting hand pauses. Maansi stands just past the left edge."
   },
   {
    "n": 69,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "31",
    "shot": "Close two-shot, 65 mm, hands foreground then faces",
    "people": [
@@ -2093,11 +2093,11 @@
    ],
    "dial": [],
    "img": "img/sb-069.jpg",
-   "auteur": "[CAM 31] Close two-shot, 65 mm, hands foreground then faces -> [ACT] Vinay returns to the table and takes the damp cloth from Madhavi’s hand with his right hand. -> [STATE OUT] Damp cloth in Vinay’s right hand."
+   "auteur": "[CAM 31] Close two-shot, 65 mm, hands foreground then faces -> [ACT] Vinay returns to the table and takes the damp cloth from Madhavi’s hand with his right hand. -> [STATE OUT] Damp cloth in Vinay’s right hand. -> [STATE IN] Close two-shot, 65 mm, hands foreground then faces. Madhavi and Vinay stand facing each other at the kitchen corner. Her left hand holds the damp cloth in the foreground. His empty right hand comes toward it after he has washed his hands."
   },
   {
    "n": 70,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "31",
    "shot": "Close two-shot, 65 mm, hands foreground then faces",
    "people": [
@@ -2116,7 +2116,7 @@
   },
   {
    "n": 71,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "31",
    "shot": "Close two-shot, 65 mm, hands foreground then faces",
    "people": [
@@ -2131,11 +2131,11 @@
     }
    ],
    "img": "img/sb-071.jpg",
-   "auteur": "[CAM 31] -> [DIAL] SAVITRI (O.S.): \"अरे विनय, इधर आ। सारे हफ़्ते दौड़ता है। इतवार को भी तुझे मेरी रसोई में खटना है?\""
+   "auteur": "[CAM 31] -> [DIAL] SAVITRI (O.S.): \"अरे विनय, इधर आ। सारे हफ़्ते दौड़ता है। इतवार को भी तुझे मेरी रसोई में खटना है?\" -> [STATE OUT] Same: both hold still as Savitri calls Vinay from off frame left; the cloth stays in his right hand. Savitri, seated at the far courtyard end of the daybed, is off frame left."
   },
   {
    "n": 72,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "32",
    "shot": "Medium, 50 mm, Vinay flanked by the wiped seat and Madhavi",
    "people": [
@@ -2150,11 +2150,11 @@
     }
    ],
    "img": "img/sb-072.jpg",
-   "auteur": "[CAM 32] Medium, 50 mm, Vinay flanked by the wiped seat and Madhavi -> [ACT] Vinay gestures across the short gap to the table. -> [DIAL] VINAY: \"दो थालियाँ हैं, मौसी। दिल्ली तक थोड़े ही ले जानी हैं।\""
+   "auteur": "[CAM 32] Medium, 50 mm, Vinay flanked by the wiped seat and Madhavi -> [ACT] Vinay gestures across the short gap to the table. -> [DIAL] VINAY: \"दो थालियाँ हैं, मौसी। दिल्ली तक थोड़े ही ले जानी हैं।\" -> [STATE IN] Medium, 50 mm, Vinay flanked by the wiped seat and Madhavi. Vinay stands between his wiped chair and Madhavi at the counter. He holds the one damp cloth in his right hand. His left is free to gesture toward the table."
   },
   {
    "n": 73,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "32",
    "shot": "Medium, 50 mm, Vinay flanked by the wiped seat and Madhavi",
    "people": [
@@ -2169,11 +2169,11 @@
     }
    ],
    "img": "img/sb-073.jpg",
-   "auteur": "[CAM 32] -> [ACT] Madhavi holds out her left hand for the cloth. -> [DIAL] MADHAVI: \"लाइए। आपकी बैठने की जगह भी तो मैंने ही पोंछी है। थोड़ी देर उस पर बैठ भी जाइए।\" -> [ACT] Vinay returns the cloth to her left hand; she places it on the cleared counter."
+   "auteur": "[CAM 32] -> [ACT] Madhavi holds out her left hand for the cloth. -> [DIAL] MADHAVI: \"लाइए। आपकी बैठने की जगह भी तो मैंने ही पोंछी है। थोड़ी देर उस पर बैठ भी जाइए।\" -> [ACT] Vinay returns the cloth to her left hand; she places it on the cleared counter. -> [STATE OUT] Vinay has returned the cloth to Madhavi's outstretched left hand and she has laid it folded on the bare counter behind her; both stand with empty hands. She speaks, tipping her head at his wiped chair. Savitri, seated at the far courtyard end of the daybed, is off frame left."
   },
   {
    "n": 74,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "33",
    "shot": "Medium three-shot, 50 mm, across Maansi towards Vinay and Savitri",
    "people": [
@@ -2189,11 +2189,11 @@
     }
    ],
    "img": "img/sb-074.jpg",
-   "auteur": "[CAM 33] Medium three-shot, 50 mm, across Maansi towards Vinay and Savitri -> [ACT] Maansi looks from Vinay to the fish. -> [DIAL] MAANSI: \"चाचा, आपने मछली का एक टुकड़ा भी नहीं लिया। पसंद नहीं है?\""
+   "auteur": "[CAM 33] Medium three-shot, 50 mm, across Maansi towards Vinay and Savitri -> [ACT] Maansi looks from Vinay to the fish. -> [DIAL] MAANSI: \"चाचा, आपने मछली का एक टुकड़ा भी नहीं लिया। पसंद नहीं है?\" -> [STATE IN] Medium three-shot, 50 mm, across Maansi towards Vinay and Savitri. Maansi stands nearest, looking toward Vinay beyond Savitri's seat. Fried fish lies in a dish between them. Vinay stands behind his own wiped chair, empty-handed. The folded cloth has been left on the kitchen counter."
   },
   {
    "n": 75,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "33",
    "shot": "Medium three-shot, 50 mm, across Maansi towards Vinay and Savitri",
    "people": [
@@ -2213,7 +2213,7 @@
   },
   {
    "n": 76,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "33",
    "shot": "Medium three-shot, 50 mm, across Maansi towards Vinay and Savitri",
    "people": [
@@ -2229,11 +2229,11 @@
     }
    ],
    "img": "img/sb-076.jpg",
-   "auteur": "[CAM 33] -> [ACT] Vinay answers Maansi directly, without displaying any rash. -> [DIAL] VINAY: \"देह पर दाने निकल आते थे। दो-तीन बार हुआ। फिर मन ही उठ गया।\""
+   "auteur": "[CAM 33] -> [ACT] Vinay answers Maansi directly, without displaying any rash. -> [DIAL] VINAY: \"देह पर दाने निकल आते थे। दो-तीन बार हुआ। फिर मन ही उठ गया।\" -> [STATE OUT] Same: Vinay answers Maansi directly, arms at his sides, sleeves rolled to the forearm, forearms clear; no rash is shown. Madhavi has gone into the kitchen for the plates and is not in the room."
   },
   {
    "n": 77,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "34",
    "shot": "High medium detail, 60 mm, down at the women’s places with Madhavi’s torso and hands visible",
    "people": [
@@ -2242,11 +2242,11 @@
    ],
    "dial": [],
    "img": "img/sb-077.jpg",
-   "auteur": "[CAM 34] High medium detail, 60 mm, down at the women’s places with Madhavi’s torso and hands visible -> [ACT] Madhavi sets out two plates, uses the separate ladle to serve Savitri’s dal, returns that ladle to its own bowl and sits. -> [AUDIO] Two steel plates settle."
+   "auteur": "[CAM 34] High medium detail, 60 mm, down at the women’s places with Madhavi’s torso and hands visible -> [ACT] Madhavi sets out two plates, uses the separate ladle to serve Savitri’s dal, returns that ladle to its own bowl and sits. -> [AUDIO] Two steel plates settle. -> [STATE IN] High medium detail, 60 mm, down at the women’s places with Madhavi’s torso and hands visible. At the two adjoining places, Madhavi is standing with both steel thalis held low. Savitri sits at the daybed corner. Her separate dal and its ladle are together, away from the fried fish, ready for Madhavi to serve."
   },
   {
    "n": 78,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "34",
    "shot": "High medium detail, 60 mm, down at the women’s places with Madhavi’s torso and hands visible",
    "people": [
@@ -2255,13 +2255,13 @@
    ],
    "dial": [],
    "img": "img/sb-078.jpg",
-   "auteur": "[CAM 34] -> [ACT] Madhavi mixes her own rice and dal with her right fingertips and gathers her first mouthful, lifting it toward her lips."
+   "auteur": "[CAM 34] -> [ACT] Madhavi mixes her own rice and dal with her right fingertips and gathers her first mouthful, lifting it toward her lips. -> [STATE OUT] Madhavi has mixed rice and dal with her right fingertips and lifts her first mouthful toward her lips; her left hand rests beside the plate. Savitri's hands stay in her lap. Maansi, standing behind Madhavi's chair, is just past the left edge."
   },
   {
    "n": 79,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "35",
-   "shot": "Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth",
+   "shot": "Close two-plane composition, 28 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth",
    "people": [
     "Madhavi",
     "Vinay",
@@ -2275,13 +2275,13 @@
     }
    ],
    "img": "img/sb-079.jpg",
-   "auteur": "[CAM 35] Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth -> [ACT] Savitri watches the first mouthful. -> [DIAL] SAVITRI: \"बहू, एक बात बताना। मछली तलने के बाद नहाई थीं तुम?\""
+   "auteur": "[CAM 35] Close two-plane composition, 28 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth -> [ACT] Savitri watches Madhavi's raised first mouthful; Savitri's hands are empty. Vinay's right hand already rests on the chair back. -> [DIAL] SAVITRI: \"बहू, एक बात बताना। मछली तलने के बाद नहाई थीं तुम?\" -> [STATE IN] Close two-plane composition, 28 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth. Madhavi's right fingertips hold her first mouthful of rice and dal below her lips, clear of her mouth. Her left hand rests beside her plate. Savitri faces her with empty hands. Beyond them Vinay stands with his right hand already on his own empty chair back."
   },
   {
    "n": 80,
-   "scene": "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON",
+   "scene": "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE",
    "cam": "35",
-   "shot": "Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth",
+   "shot": "Close two-plane composition, 28 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth",
    "people": [
     "Madhavi",
     "Vinay",
@@ -2289,13 +2289,13 @@
    ],
    "dial": [],
    "img": "img/sb-080.jpg",
-   "auteur": "[CAM 35] -> [ACT] Madhavi’s right fingers stop short of her lips; Vinay’s right hand comes to rest on the chair back. -> [STATE OUT] Madhavi seated, right fingertips holding first mouthful below lips, left hand beside plate; Vinay standing, right hand on chair back; Savitri faces Madhavi; no food enters Madhavi’s mouth. -> [AUDIO] The table goes quiet."
+   "auteur": "[CAM 35] -> [ACT] Madhavi’s right fingers stop short of her lips; Vinay’s right hand stays on the chair back. -> [STATE OUT] Madhavi seated, right fingertips holding first mouthful below lips, left hand beside plate; Vinay standing, right hand on chair back; Savitri faces Madhavi; no food enters Madhavi’s mouth. -> [AUDIO] The table goes quiet."
   },
   {
    "n": 81,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "35",
-   "shot": "Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth",
+   "shot": "Close two-plane composition, 28 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth",
    "people": [
     "Madhavi",
     "Vinay",
@@ -2303,13 +2303,13 @@
    ],
    "dial": [],
    "img": "img/sb-081.jpg",
-   "auteur": "[CAM 35] Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth -> [STATE IN] Madhavi seated, right fingertips holding first mouthful below lips, left hand beside plate; Vinay standing, right hand on chair back; Savitri faces Madhavi; no food enters Madhavi’s mouth. -> [PROP] A drop of dal falls from Madhavi’s right fingertips to the same plate. -> [AUDIO] Faint wet tap on steel."
+   "auteur": "[CAM 35] Close two-plane composition, 28 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth -> [STATE IN] Close two-plane composition, 28 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth. The held position continues across the cut. Madhavi's uneaten mouthful is suspended below her lips in her right fingertips, a bead of dal still clinging above the thali. Her left hand stays beside it. Savitri watches and Vinay's right hand stays on the chair back. -> [PROP] A drop of dal falls from Madhavi’s right fingertips to the same plate. -> [AUDIO] Faint wet tap on steel."
   },
   {
    "n": 82,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "35",
-   "shot": "Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth",
+   "shot": "Close two-plane composition, 28 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth",
    "people": [
     "Madhavi",
     "Vinay",
@@ -2323,11 +2323,11 @@
     }
    ],
    "img": "img/sb-082.jpg",
-   "auteur": "[CAM 35] -> [DIAL] MADHAVI (O.S.): \"सुबह नहाकर ही रसोई में गई थी, अम्मा। आपकी दाल पहले उतारकर ढक दी थी। मछली के बाद चौका भी धोया, गंगाजल भी छिड़का।\""
+   "auteur": "[CAM 35] -> [DIAL] MADHAVI (O.S.): \"सुबह नहाकर ही रसोई में गई थी, अम्मा। आपकी दाल पहले उतारकर ढक दी थी। मछली के बाद चौका भी धोया, गंगाजल भी छिड़का।\" -> [STATE OUT] Same wide frame held while Madhavi answers off screen; her fingertips stay raised with the rice."
   },
   {
    "n": 83,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "36",
    "shot": "Medium close, 65 mm, across Madhavi towards Savitri",
    "people": [
@@ -2342,11 +2342,11 @@
     }
    ],
    "img": "img/sb-083.jpg",
-   "auteur": "[CAM 36] Medium close, 65 mm, across Madhavi towards Savitri -> [ACT] Savitri waits until Madhavi looks at her. -> [DIAL] SAVITRI: \"मैं चौके की नहीं पूछ रही, बहू। तुम नहाई थीं?\""
+   "auteur": "[CAM 36] Medium close, 65 mm, across Madhavi towards Savitri -> [ACT] Savitri waits until Madhavi looks at her. -> [DIAL] SAVITRI: \"मैं चौके की नहीं पूछ रही, बहू। तुम नहाई थीं?\" -> [STATE IN] Medium close, 65 mm, across Madhavi towards Savitri. Over Madhavi's shoulder, Savitri is the face in focus. She looks directly at Madhavi, her own hands low and the dal katori still on her thali. Madhavi is still holding the first mouthful below her lips."
   },
   {
    "n": 84,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "36",
    "shot": "Medium close, 65 mm, across Madhavi towards Savitri",
    "people": [
@@ -2365,7 +2365,7 @@
   },
   {
    "n": 85,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "36",
    "shot": "Medium close, 65 mm, across Madhavi towards Savitri",
    "people": [
@@ -2378,7 +2378,7 @@
   },
   {
    "n": 86,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "37",
    "shot": "Medium group, 50 mm, courtyard-side diagonal across the seated women toward Vinay and the route to the tap",
    "people": [
@@ -2395,11 +2395,11 @@
     }
    ],
    "img": "img/sb-086.jpg",
-   "auteur": "[CAM 37] Medium group, 50 mm, courtyard-side diagonal across the seated women toward Vinay and the route to the tap -> [ACT] Vinay leans slightly forward, right hand still on chair back; Madhavi’s raised hand remains below her lips. -> [DIAL] VINAY: \"मौसी, भाभी को सुबह से ज़ुकाम है। परसों आपको अस्पताल कौन ले जाएगा अगर इनका भी गला बैठ गया?\""
+   "auteur": "[CAM 37] Medium group, 50 mm, courtyard-side diagonal across the seated women toward Vinay and the route to the tap -> [ACT] Vinay leans slightly forward, right hand still on chair back; Madhavi’s raised hand remains below her lips. -> [DIAL] VINAY: \"मौसी, भाभी को सुबह से ज़ुकाम है। परसों आपको अस्पताल कौन ले जाएगा अगर इनका भी गला बैठ गया?\" -> [STATE IN] Medium group, 50 mm, courtyard-side diagonal across the seated women toward Vinay and the route to the tap. Across the seated women, Savitri now holds her katori in her left hand. Madhavi's right fingertips still hold the uneaten rice below her lips. Beyond them Vinay stands upright with his right hand on the chair back. The open floor leads to the tap. -> [STATE OUT] Seated eye height from the courtyard, one step outside the room's opening, looking in along the length of the table toward the kitchen doorway. Savitri, at the left beyond the table's corner, on the daybed's courtyard end, is turned toward Madhavi, and so nearly toward us, and holds her katori; Madhavi, left of centre and near, sits in the end chair seen from behind her right shoulder, her right hand still raised below her lips; at the far end of the table, right of centre, Vinay, right hand on the back of his empty chair, leans slightly forward and speaks. Past his chair the open floor on the near side runs to the brass tap in the right quarter. Maansi has stepped aside to the threshold and is outside the left edge."
   },
   {
    "n": 87,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "38",
    "shot": "Close, 75 mm, seated eye-level on Savitri",
    "people": [
@@ -2413,11 +2413,11 @@
     }
    ],
    "img": "img/sb-087.jpg",
-   "auteur": "[CAM 38] Close, 75 mm, seated eye-level on Savitri -> [ACT] Savitri holds the bowl in her left hand, close to herself. -> [DIAL] SAVITRI: \"तुम मेरी दवा और गाड़ी की फ़िक्र करो। मेरा खाना मुझे देखने दो। मछली तुमने अपने मन से छोड़ दी तो कोई तुम्हारे पीछे पड़ा? फिर मेरी थाली में मैं अपने मन की भी न करूँ?\""
+   "auteur": "[CAM 38] Close, 75 mm, seated eye-level on Savitri -> [ACT] Savitri holds the bowl in her left hand, close to herself. -> [DIAL] SAVITRI: \"तुम मेरी दवा और गाड़ी की फ़िक्र करो। मेरा खाना मुझे देखने दो। मछली तुमने अपने मन से छोड़ दी तो कोई तुम्हारे पीछे पड़ा? फिर मेरी थाली में मैं अपने मन की भी न करूँ?\" -> [STATE IN] Close, 75 mm, seated eye-level on Savitri. Savitri holds her small steel katori in her left hand at chest height. Her eyes are raised toward Vinay outside the close frame. Madhavi continues to hold the mouthful."
   },
   {
    "n": 88,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "38",
    "shot": "Close, 75 mm, seated eye-level on Savitri",
    "people": [
@@ -2431,11 +2431,11 @@
     }
    ],
    "img": "img/sb-088.jpg",
-   "auteur": "[CAM 38] -> [DIAL] VINAY (O.S.): \"आपके लिए अलग बना है। कल मैंने ग़लती से आपकी कलछी मछली की तरफ़ रख दी थी, भाभी ने उसे भी दोबारा धुलवाया था।\""
+   "auteur": "[CAM 38] -> [DIAL] VINAY (O.S.): \"आपके लिए अलग बना है। कल मैंने ग़लती से आपकी कलछी मछली की तरफ़ रख दी थी, भाभी ने उसे भी दोबारा धुलवाया था।\" -> [STATE OUT] Same: Savitri listens, katori held close, while Vinay answers from off screen."
   },
   {
    "n": 89,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "39",
    "shot": "Medium close, 70 mm, Savitri with Madhavi in profile",
    "people": [
@@ -2450,11 +2450,11 @@
     }
    ],
    "img": "img/sb-089.jpg",
-   "auteur": "[CAM 39] Medium close, 70 mm, Savitri with Madhavi in profile -> [ACT] Savitri’s left fingers tighten around the bowl; Madhavi’s right hand remains raised. -> [DIAL] SAVITRI: \"तुम्हें इन बातों से डर नहीं लगता होगा। मुझे लगता है। कल को भगवान के सामने तुम्हें थोड़े ही जवाब देना है मेरी जगह।\""
+   "auteur": "[CAM 39] Medium close, 70 mm, Savitri with Madhavi in profile -> [ACT] Savitri’s left fingers tighten around the bowl; Madhavi’s right hand remains raised. -> [DIAL] SAVITRI: \"तुम्हें इन बातों से डर नहीं लगता होगा। मुझे लगता है। कल को भगवान के सामने तुम्हें थोड़े ही जवाब देना है मेरी जगह।\" -> [STATE IN] Medium close, 70 mm, Savitri with Madhavi in profile. Savitri holds the katori in her left hand and looks toward Vinay. Beside her in profile, Madhavi holds the uneaten rice in her right fingertips clear of her lips, with her thali below."
   },
   {
    "n": 90,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "39",
    "shot": "Medium close, 70 mm, Savitri with Madhavi in profile",
    "people": [
@@ -2467,7 +2467,7 @@
   },
   {
    "n": 91,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "40",
    "shot": "Medium two-shot, 55 mm, at Madhavi's seat",
    "people": [
@@ -2482,11 +2482,11 @@
     }
    ],
    "img": "img/sb-091.jpg",
-   "auteur": "[CAM 40] Medium two-shot, 55 mm, at Madhavi's seat -> [ACT] Madhavi shifts on the edge of her chair. -> [DIAL] MADHAVI: \"अच्छा अम्मा। आप थोड़ा ठहर जाइए। मैं नहाकर आपकी दूसरी थाली लगा देती हूँ।\""
+   "auteur": "[CAM 40] Medium two-shot, 55 mm, at Madhavi's seat -> [ACT] Madhavi shifts on the edge of her chair. -> [DIAL] MADHAVI: \"अच्छा अम्मा। आप थोड़ा ठहर जाइए। मैं नहाकर आपकी दूसरी थाली लगा देती हूँ।\" -> [STATE IN] Medium two-shot, 55 mm, at Madhavi's seat. Madhavi has released the rice onto her plate and remains seated, hands lowered. Maansi stands behind her chair, ready to lean toward her. Savitri retains her katori outside the two-shot."
   },
   {
    "n": 92,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "40",
    "shot": "Medium two-shot, 55 mm, at Madhavi's seat",
    "people": [
@@ -2501,11 +2501,11 @@
     }
    ],
    "img": "img/sb-092.jpg",
-   "auteur": "[CAM 40] -> [ACT] Maansi leans towards her. -> [DIAL] MAANSI: \"चाची, दो कौर खा तो लीजिए। आपकी दाल भी ठंडी हो रही है।\""
+   "auteur": "[CAM 40] -> [ACT] Maansi leans towards her. -> [DIAL] MAANSI: \"चाची, दो कौर खा तो लीजिए। आपकी दाल भी ठंडी हो रही है।\" -> [STATE OUT] Maansi leans down over the back of Madhavi's chair toward her, coaxing her to eat; Madhavi looks at her plate."
   },
   {
    "n": 93,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "41",
    "shot": "Close, 85 mm, held on Savitri",
    "people": [
@@ -2519,11 +2519,11 @@
     }
    ],
    "img": "img/sb-093.jpg",
-   "auteur": "[CAM 41] Close, 85 mm, held on Savitri -> [ACT] Savitri keeps the bowl in her left hand; her voice trails off at the final phrase. -> [DIAL] SAVITRI: \"तुम रहने दो, बिटिया। जब से ये ब्याहकर आई है, इसे मालूम है मेरे यहाँ कैसे होता है। मेरा शेखर होता तो…\""
+   "auteur": "[CAM 41] Close, 85 mm, held on Savitri -> [ACT] Savitri keeps the bowl in her left hand; her voice trails off at the final phrase. -> [DIAL] SAVITRI: \"तुम रहने दो, बिटिया। जब से ये ब्याहकर आई है, इसे मालूम है मेरे यहाँ कैसे होता है। मेरा शेखर होता तो…\" -> [STATE IN] Close, 85 mm, held on Savitri. Savitri's face fills the frame as she addresses Madhavi. The separate katori is still in her left hand. Madhavi has returned her uneaten mouthful to the plate."
   },
   {
    "n": 94,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "41",
    "shot": "Close, 85 mm, held on Savitri",
    "people": [
@@ -2531,11 +2531,11 @@
    ],
    "dial": [],
    "img": "img/sb-094.jpg",
-   "auteur": "[CAM 41] -> [ACT] Savitri goes silent, bowl still in left hand."
+   "auteur": "[CAM 41] -> [ACT] Savitri goes silent, bowl still in left hand. -> [STATE OUT] Savitri has gone silent, the katori still in her left hand."
   },
   {
    "n": 95,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "37",
    "shot": "Medium group, 50 mm, courtyard-side diagonal across the seated women toward Vinay and the route to the tap",
    "people": [
@@ -2546,11 +2546,11 @@
    ],
    "dial": [],
    "img": "img/sb-095.jpg",
-   "auteur": "[CAM 37] -> [ACT] Madhavi rises with her plate held in both hands and walks toward the kitchen-side tap; Vinay follows her hands with his eyes, right hand on chair back."
+   "auteur": "[CAM 37] -> [ACT] Madhavi rises with her plate held in both hands and walks toward the kitchen-side tap; Vinay follows her hands with his eyes, right hand on chair back. -> [STATE IN] Medium group, 50 mm, courtyard-side diagonal across the seated women toward Vinay and the route to the tap. Madhavi holds the sides of her thali at the courtyard-end chair, her weight moving forward to rise. Savitri sits with the katori in her left hand. Vinay stands with his right hand on his chair back. The near side of the table offers a clear route to the tap. -> [STATE OUT] Back on the view from the courtyard along the table: Madhavi has risen with her plate in both hands and walks along the open near side of the table, just passing Vinay's chair on her way to the tap, near the right edge; Vinay, right of centre, right hand still on the back of his chair, follows her hands with his eyes. Savitri sits at the left on the daybed's corner with her katori; the courtyard-end chair stands empty, left of centre and near, seen from behind. Maansi has stepped aside to the threshold and is outside the left edge."
   },
   {
    "n": 96,
-   "scene": "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS",
+   "scene": "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO",
    "cam": "42",
    "shot": "Close insert, 65 mm, oblique from the dining-room side toward the tap, plate and glass visible",
    "people": [
@@ -2558,17 +2558,17 @@
    ],
    "dial": [],
    "img": "img/sb-096.jpg",
-   "auteur": "[CAM 42] Close insert, 65 mm, oblique from the dining-room side toward the tap, plate and glass visible -> [ACT] Madhavi sets the plate on the ledge, fills a glass with her right hand and pours the water over the rice. -> [PROP] Yellow dal spreads to the edges of the plate. -> [AUDIO] tap and water on steel."
+   "auteur": "[CAM 42] Close insert, 65 mm, oblique from the dining-room side toward the tap, plate and glass visible -> [ACT] Madhavi sets the plate on the ledge, fills a glass with her right hand and pours the water over the rice. -> [PROP] Yellow dal spreads to the edges of the plate. -> [AUDIO] tap and water on steel. -> [STATE IN] Close insert, 65 mm, oblique from the dining-room side toward the tap, plate and glass visible. Madhavi's hands and the ledge fill the frame. Her left hand brings the thali of uneaten rice and dal over the stone. At the tap her right hand is ready with the steel glass, before the water goes onto the food. -> [STATE OUT] Close insert at the tap: Madhavi's plate sits on the stone ledge flooded with water from the glass; the yellow dal has spread to the plate's edges. Only her hands and forearms are in frame."
   },
   {
    "n": 97,
-   "scene": "Scene 6. EXT. SAXENA HOUSE – COURTYARD – LATE AFTERNOON",
+   "scene": "Scene 6. EXT. SAXENA HOUSE – COURTYARD – MID-AFTERNOON",
    "cam": "43",
    "shot": "Low medium wide, 40 mm, still courtyard composition",
    "people": [],
    "dial": [],
    "img": "img/sb-097.jpg",
-   "auteur": "[CAM 43] Low medium wide, 40 mm, still courtyard composition -> [ENV] Water drips from the wet sari; the small square of sunlight remains on the woven rug. -> [AUDIO] water hitting the courtyard floor."
+   "auteur": "[CAM 43] Low medium wide, 40 mm, still courtyard composition -> [ENV] Water drips from the wet sari; the small square of sunlight remains on the woven rug. -> [AUDIO] water hitting the courtyard floor. -> [STATE IN] Low medium wide, 40 mm, still courtyard composition. In the midafternoon courtyard, the wet grey sari hangs over the flagstones beside the woven rug. Droplets gather at its hem. A small square of sunlight already falls on the dry rug. -> [STATE OUT] Still, low view of the empty courtyard: the wet grey sari hangs motionless over the clothesline above the woven rug, dripping onto the bare floor at the rug's edge; one small square of mid-afternoon daylight lies on the rug amid shade."
   },
   {
    "n": 98,
@@ -2581,7 +2581,7 @@
    ],
    "dial": [],
    "img": "img/sb-098.jpg",
-   "auteur": "[CAM 44] Medium, 50 mm, mirror angle with open door reflected -> [ACT] Madhavi places a black bindi without her glasses. -> [ACT] Vinay appears in the reflection, stops with both hands on the tray and taps the open door with his elbow. -> [AUDIO] Elbow taps wood."
+   "auteur": "[CAM 44] Medium, 50 mm, mirror angle with open door reflected -> [ACT] Madhavi places a black bindi without her glasses. -> [ACT] Vinay appears in the reflection, stops with both hands on the tray and taps the open door with his elbow. -> [AUDIO] Elbow taps wood. -> [STATE IN] Medium, 50 mm, mirror angle with open door reflected. The oval mirror catches Madhavi's bare-eyed face and towel-wrapped hair as her right fingertips hold a black bindi at her brow. Her spectacles and open packet are on the dressing surface. The open door at screen right is reflected obliquely. Vinay approaches it with the breakfast tray level in both hands."
   },
   {
    "n": 99,
@@ -2600,7 +2600,7 @@
     }
    ],
    "img": "img/sb-099.jpg",
-   "auteur": "[CAM 44] -> [DIAL] MADHAVI: \"दरवाज़ा खुला है, विनय। ये क्या उठा लाए?\""
+   "auteur": "[CAM 44] -> [DIAL] MADHAVI: \"दरवाज़ा खुला है, विनय। ये क्या उठा लाए?\" -> [STATE OUT] Madhavi, still facing the mirror, speaks to Vinay's reflection; in the mirror he stands in the doorway with the tray, elbow back at his side."
   },
   {
    "n": 100,
@@ -2612,7 +2612,7 @@
    ],
    "dial": [],
    "img": "img/sb-100.jpg",
-   "auteur": "[CAM 45] Insert, 60 mm, side view at sewing-machine height -> [PROP] Vinay lowers the tray with both hands onto the sewing-machine cover; milk glass, bowl of flattened rice and sliced banana remain upright on the tray."
+   "auteur": "[CAM 45] Insert, 60 mm, side view at sewing-machine height -> [PROP] Vinay lowers the tray with both hands onto the sewing-machine cover; milk glass, bowl of flattened rice and sliced banana remain upright on the tray. -> [STATE IN] Insert, 60 mm, side view at sewing-machine height. Vinay's white cuffs and both hands frame the steel tray immediately above the flat wooden sewing-machine cover. The full glass of milk, bowl of flattened rice and sliced banana are upright as he lowers it."
   },
   {
    "n": 101,
@@ -2630,7 +2630,7 @@
     }
    ],
    "img": "img/sb-101.jpg",
-   "auteur": "[CAM 45] -> [DIAL] MADHAVI (O.S.): \"ये तो मीठी के लिए केले रखे थे मैंने।\" -> [AUDIO] tray meets the wooden cover."
+   "auteur": "[CAM 45] -> [DIAL] MADHAVI (O.S.): \"ये तो मीठी के लिए केले रखे थे मैंने।\" -> [AUDIO] tray meets the wooden cover. -> [STATE OUT] The tray rests on the cover; Vinay's hands are lifting off its rims while Madhavi speaks off screen."
   },
   {
    "n": 102,
@@ -2649,7 +2649,7 @@
     }
    ],
    "img": "img/sb-102.jpg",
-   "auteur": "[CAM 46] Medium two-shot, 50 mm, sewing machine between the two -> [ACT] Vinay looks at the banana and back to Madhavi. -> [DIAL] VINAY: \"छह रखे थे। एक उसकी माँ खा लेगी तो उससे मैं निपट लूँगा।\""
+   "auteur": "[CAM 46] Medium two-shot, 50 mm, sewing machine between the two -> [ACT] Vinay looks at the banana and back to Madhavi. -> [DIAL] VINAY: \"छह रखे थे। एक उसकी माँ खा लेगी तो उससे मैं निपट लूँगा।\" -> [STATE IN] Medium two-shot, 50 mm, sewing machine between the two. Across the sewing-machine cover, bare-eyed Madhavi faces Vinay. The tray now rests between them with a full milk glass, flattened rice and banana slices. His hands have released the rims and his gaze is on the food."
   },
   {
    "n": 103,
@@ -2668,7 +2668,7 @@
     }
    ],
    "img": "img/sb-103.jpg",
-   "auteur": "[CAM 46] -> [DIAL] MADHAVI: \"कचौरियाँ तलूँगी अभी। वहीं कुछ खा लेती।\""
+   "auteur": "[CAM 46] -> [DIAL] MADHAVI: \"कचौरियाँ तलूँगी अभी। वहीं कुछ खा लेती।\" -> [STATE OUT] Same two-shot; Madhavi answers Vinay across the tray."
   },
   {
    "n": 104,
@@ -2687,7 +2687,7 @@
     }
    ],
    "img": "img/sb-104.jpg",
-   "auteur": "[CAM 47] Medium close, 65 mm, held on Madhavi over Vinay's shoulder -> [ACT] Vinay speaks from just off Madhavi’s eyeline; she looks toward the tray. -> [DIAL] VINAY (O.S.): \"वहाँ आप कहतीं, पहले मेहमान खा लें। फिर कहतीं, तेल की महक में भूख मर गई। कोई दलील छूट गई हो तो वो भी सुन लूँ?\""
+   "auteur": "[CAM 47] Medium close, 65 mm, held on Madhavi over Vinay's shoulder -> [ACT] Vinay speaks from just off Madhavi’s eyeline; she looks toward the tray. -> [DIAL] VINAY (O.S.): \"वहाँ आप कहतीं, पहले मेहमान खा लें। फिर कहतीं, तेल की महक में भूख मर गई। कोई दलील छूट गई हो तो वो भी सुन लूँ?\" -> [STATE IN] Medium close, 65 mm, held on Madhavi over Vinay's shoulder. Vinay's soft white shoulder borders the frame as Madhavi, still in her towel and without spectacles, glances toward the breakfast tray. The banana slices are within reach of her right hand."
   },
   {
    "n": 105,
@@ -2700,7 +2700,7 @@
    ],
    "dial": [],
    "img": "img/sb-105.jpg",
-   "auteur": "[CAM 47] -> [ACT] Madhavi laughs and picks up one slice of banana with her right hand. -> [ACT] Vinay turns his gaze aside; Madhavi eats the slice."
+   "auteur": "[CAM 47] -> [ACT] Madhavi laughs and picks up one slice of banana with her right hand. -> [ACT] Vinay turns his gaze aside; Madhavi eats the slice. -> [STATE OUT] Madhavi has laughed, taken one banana slice with her right hand and eaten it; she is still chewing, smiling. Vinay's shoulder stays soft at the right edge; he has looked aside, his face still not shown."
   },
   {
    "n": 106,
@@ -2718,7 +2718,7 @@
     }
    ],
    "img": "img/sb-106.jpg",
-   "auteur": "[CAM 48] Medium close, 65 mm, slightly off Vinay's eyeline -> [ACT] Vinay looks at the slice she has just eaten. -> [DIAL] VINAY: \"भाभी, आज थाली उठाकर जब आप गईं… अम्मा को दोबारा परोसते वक़्त अपने लिए भी तो रख सकती थीं। दस साल और ऐसे ही निकाल देंगी?\""
+   "auteur": "[CAM 48] Medium close, 65 mm, slightly off Vinay's eyeline -> [ACT] Vinay looks at the slice she has just eaten. -> [DIAL] VINAY: \"भाभी, आज थाली उठाकर जब आप गईं… अम्मा को दोबारा परोसते वक़्त अपने लिए भी तो रख सकती थीं। दस साल और ऐसे ही निकाल देंगी?\" -> [STATE IN] Medium close, 65 mm, slightly off Vinay's eyeline. Vinay's clean-shaven face and thin oval wire spectacles fill the frame. He glances down toward the tray beyond the lower edge. Madhavi has eaten one banana slice."
   },
   {
    "n": 107,
@@ -2736,7 +2736,7 @@
     }
    ],
    "img": "img/sb-107.jpg",
-   "auteur": "[CAM 48] -> [DIAL] MADHAVI (O.S.): \"दस साल? आज चार बजे तक का तो सोच नहीं पा रही हूँ मैं।\""
+   "auteur": "[CAM 48] -> [DIAL] MADHAVI (O.S.): \"दस साल? आज चार बजे तक का तो सोच नहीं पा रही हूँ मैं।\" -> [STATE OUT] Vinay listens, eyes on Madhavi off frame left, as she answers off screen."
   },
   {
    "n": 108,
@@ -2749,7 +2749,7 @@
    ],
    "dial": [],
    "img": "img/sb-108.jpg",
-   "auteur": "[CAM 49] Medium, 55 mm, straight across the tray on Madhavi -> [ACT] Vinay smiles back; Madhavi nudges the remaining slices to one side with her right fingertips."
+   "auteur": "[CAM 49] Medium, 55 mm, straight across the tray on Madhavi -> [ACT] Vinay smiles back; Madhavi nudges the remaining slices to one side with her right fingertips. -> [STATE IN] Medium, 55 mm, straight across the tray on Madhavi. The breakfast tray fills the foreground, with the milk glass and chira beside the remaining banana slices. Beyond it Madhavi looks down and brings her right fingertips to the slices. Her spectacles are still on the dressing table."
   },
   {
    "n": 109,
@@ -2768,7 +2768,7 @@
     }
    ],
    "img": "img/sb-109.jpg",
-   "auteur": "[CAM 49] -> [ACT] Madhavi lets the banana pieces lie. -> [DIAL] MADHAVI: \"आपसे क्या छिपाना, विनय। आज सुबह से सब पूछ रहे हैं, कितने लोग आएँगे, क्या बनाओगी, कौन कहाँ बैठेगा। किसी ने ये नहीं पूछा कि अपने बेटे का रिश्ता तय होते वक़्त मैं कहाँ बैठूँगी।\""
+   "auteur": "[CAM 49] -> [ACT] Madhavi lets the banana pieces lie. -> [DIAL] MADHAVI: \"आपसे क्या छिपाना, विनय। आज सुबह से सब पूछ रहे हैं, कितने लोग आएँगे, क्या बनाओगी, कौन कहाँ बैठेगा। किसी ने ये नहीं पूछा कि अपने बेटे का रिश्ता तय होते वक़्त मैं कहाँ बैठूँगी।\" -> [STATE OUT] Madhavi has let the banana pieces lie and, hand withdrawn, speaks across the tray toward Vinay just off frame right."
   },
   {
    "n": 110,
@@ -2787,7 +2787,7 @@
     }
    ],
    "img": "img/sb-110.jpg",
-   "auteur": "[CAM 50] Medium two-shot, 50 mm, level with the dressing table -> [ACT] Vinay leans towards the dressing table. -> [DIAL] VINAY: \"आप चाहती हैं मैं अम्मा से कहूँ?\""
+   "auteur": "[CAM 50] Medium two-shot, 50 mm, level with the dressing table -> [ACT] Vinay leans towards the dressing table. -> [DIAL] VINAY: \"आप चाहती हैं मैं अम्मा से कहूँ?\" -> [STATE IN] Medium two-shot, 50 mm, level with the dressing table. Madhavi stands at the dressing table beside its closed drawer. Her folded spectacles and the open bindi packet rest on top. Vinay faces her from the separate covered sewing machine, where the breakfast tray remains."
   },
   {
    "n": 111,
@@ -2819,7 +2819,7 @@
    ],
    "dial": [],
    "img": "img/sb-112.jpg",
-   "auteur": "[CAM 50] -> [PROP] Madhavi closes the bindi packet, opens the drawer, places the packet inside and closes the drawer."
+   "auteur": "[CAM 50] -> [PROP] Madhavi closes the bindi packet, opens the drawer, places the packet inside and closes the drawer. -> [STATE OUT] Madhavi has closed the bindi packet, put it in the top drawer and shut the drawer; her right hand is leaving the drawer handle. Vinay watches, still leaning in."
   },
   {
    "n": 113,
@@ -2837,7 +2837,7 @@
     }
    ],
    "img": "img/sb-113.jpg",
-   "auteur": "[CAM 51] Close, 85 mm, fixed on Madhavi's face -> [ACT] Madhavi looks at the drawer she just closed. -> [DIAL] MADHAVI: \"कभी-कभी लगता है, मैं कल यहाँ न हूँ तो बस एक दिन पूछेंगे कि चाबी कहाँ रखी थी। फिर मिल जाएगी।\""
+   "auteur": "[CAM 51] Close, 85 mm, fixed on Madhavi's face -> [ACT] Madhavi looks at the drawer she just closed. -> [DIAL] MADHAVI: \"कभी-कभी लगता है, मैं कल यहाँ न हूँ तो बस एक दिन पूछेंगे कि चाबी कहाँ रखी थी। फिर मिल जाएगी।\" -> [STATE IN] Close, 85 mm, fixed on Madhavi's face. Madhavi's bare eyes are lowered toward the drawer she has just closed. Her damp hair remains wrapped and the bindi is slightly crooked. The packet is in the drawer. Her folded spectacles remain on the dressing surface."
   },
   {
    "n": 114,
@@ -2855,7 +2855,7 @@
     }
    ],
    "img": "img/sb-114.jpg",
-   "auteur": "[CAM 51] -> [DIAL] VINAY (O.S.): \"मुझे भी आप उन्हीं लोगों में गिनती हैं?\""
+   "auteur": "[CAM 51] -> [DIAL] VINAY (O.S.): \"मुझे भी आप उन्हीं लोगों में गिनती हैं?\" -> [STATE OUT] Same close; Madhavi keeps her eyes on the drawer while Vinay speaks off screen."
   },
   {
    "n": 115,
@@ -2868,7 +2868,7 @@
    ],
    "dial": [],
    "img": "img/sb-115.jpg",
-   "auteur": "[CAM 52] Medium two-shot, 55 mm, her profile and his hands -> [ACT] Madhavi turns to look at Vinay. He meets her eyes briefly, does not repeat the question, and pushes the tray a little further onto the sewing-machine cover."
+   "auteur": "[CAM 52] Medium two-shot, 55 mm, her profile and his hands -> [ACT] Madhavi turns to look at Vinay. He meets her eyes briefly, does not repeat the question, and pushes the tray a little further onto the sewing-machine cover. -> [STATE IN] Medium two-shot, 55 mm, her profile and his hands. In profile Madhavi begins to turn from the closed drawer toward Vinay. His hands are at the edges of the tray on the sewing-machine cover. Beyond his shoulder the cupboard is in her eyeline."
   },
   {
    "n": 116,
@@ -2887,7 +2887,7 @@
     }
    ],
    "img": "img/sb-116.jpg",
-   "auteur": "[CAM 52] -> [ACT] She turns slightly towards the cupboard. -> [DIAL] MADHAVI: \"शेखर होते तो आज मेरे पास बैठते। कहते, “लड़के की माँ हो, ज़रा ढंग की साड़ी तो निकालो।” पीछे पड़ जाते जब तक बदल न लूँ। अब अलमारी खोलती हूँ तो हाथ अपने आप सफ़ेद पर जाता है।\""
+   "auteur": "[CAM 52] -> [ACT] She turns slightly towards the cupboard. -> [DIAL] MADHAVI: \"शेखर होते तो आज मेरे पास बैठते। कहते, “लड़के की माँ हो, ज़रा ढंग की साड़ी तो निकालो।” पीछे पड़ जाते जब तक बदल न लूँ। अब अलमारी खोलती हूँ तो हाथ अपने आप सफ़ेद पर जाता है।\" -> [STATE OUT] Madhavi turns slightly away from Vinay's eyes toward the wall cupboard beyond him, speaking of Shekhar; his hands rest on the tray rim."
   },
   {
    "n": 117,
@@ -2906,7 +2906,7 @@
     }
    ],
    "img": "img/sb-117.jpg",
-   "auteur": "[CAM 53] Medium close, 65 mm, two faces on one plane -> [ACT] Vinay catches her eye over the tray. -> [DIAL] VINAY: \"आपकी वो जामुनी साड़ी याद है? मीठी को गोद में लिए थीं। तस्वीर में उसका पूरा मुँह उसी के पल्लू से पोंछा था।\""
+   "auteur": "[CAM 53] Medium close, 65 mm, two faces on one plane -> [ACT] Vinay catches her eye over the tray. -> [DIAL] VINAY: \"आपकी वो जामुनी साड़ी याद है? मीठी को गोद में लिए थीं। तस्वीर में उसका पूरा मुँह उसी के पल्लू से पोंछा था।\" -> [STATE IN] Medium close, 65 mm, two faces on one plane. Their faces share a plane across the sewing table. Madhavi has been looking toward the cupboard beyond Vinay. His hands are at the tray rim and he is close enough to catch her gaze as he leans in."
   },
   {
    "n": 118,
@@ -2925,7 +2925,7 @@
     }
    ],
    "img": "img/sb-118.jpg",
-   "auteur": "[CAM 53] -> [DIAL] MADHAVI: \"आपको साड़ी याद रह गई? मुझे तो बस ये याद है कि हलवे का दाग़ कभी निकला नहीं उसका।\""
+   "auteur": "[CAM 53] -> [DIAL] MADHAVI: \"आपको साड़ी याद रह गई? मुझे तो बस ये याद है कि हलवे का दाग़ कभी निकला नहीं उसका।\" -> [STATE OUT] Same framing; Madhavi answers him, faces still level."
   },
   {
    "n": 119,
@@ -2938,7 +2938,7 @@
    ],
    "dial": [],
    "img": "img/sb-119.jpg",
-   "auteur": "[CAM 54] Medium close, 85 mm, Vinay in three-quarter view with Madhavi visible at frame edge -> [ACT] Madhavi laughs freely; Vinay picks up her spectacles from the dressing surface with his left hand, raises them to the window light and peers over his own pair."
+   "auteur": "[CAM 54] Medium close, 85 mm, Vinay in three-quarter view with Madhavi visible at frame edge -> [ACT] Madhavi laughs freely; Vinay picks up her spectacles from the dressing surface with his left hand, raises them to the window light and peers over his own pair. -> [STATE IN] Medium close, 85 mm, Vinay in three-quarter view with Madhavi visible at frame edge. Vinay is in three-quarter view, wearing his own thin wire spectacles. At the edge Madhavi starts to laugh, still bare-eyed. Her single dark pair is on the dressing surface within reach of his left hand. The bindi packet is in the closed drawer."
   },
   {
    "n": 120,
@@ -2957,7 +2957,7 @@
     }
    ],
    "img": "img/sb-120.jpg",
-   "auteur": "[CAM 54] -> [ACT] Vinay angles the lens towards daylight. -> [DIAL] VINAY: \"आपको मेरी शक्ल साफ़ दिखती भी है? एक तरफ़ आटे का अँगूठा लगा है।\""
+   "auteur": "[CAM 54] -> [ACT] Vinay angles the lens towards daylight. -> [DIAL] VINAY: \"आपको मेरी शक्ल साफ़ दिखती भी है? एक तरफ़ आटे का अँगूठा लगा है।\" -> [STATE OUT] Vinay tilts the lens toward the daylight and asks if she can even see him clearly; the flour thumbprint shows on one lens. His own glasses are on. Madhavi’s single pair is in his left hand; its former place on the dressing surface is empty."
   },
   {
    "n": 121,
@@ -2976,7 +2976,7 @@
     }
    ],
    "img": "img/sb-121.jpg",
-   "auteur": "[CAM 55] Medium close, 65 mm, side view across both hands -> [ACT] Madhavi smiles at the blur behind the raised lens. -> [DIAL] MADHAVI: \"तो उस तरफ़ से ज़रा भले दिखते होंगे आप।\""
+   "auteur": "[CAM 55] Medium close, 65 mm, side view across both hands -> [ACT] Madhavi smiles at the blur behind the raised lens. -> [DIAL] MADHAVI: \"तो उस तरफ़ से ज़रा भले दिखते होंगे आप।\" -> [STATE IN] Medium close, 65 mm, side view across both hands. Vinay's left hand holds Madhavi's single pair by the bridge between them. A flour thumbprint catches the window light. Madhavi looks through the raised lens, her own face bare. His oval wire spectacles stay on his face. His handkerchief is still in his pocket."
   },
   {
    "n": 122,
@@ -3007,7 +3007,7 @@
     }
    ],
    "img": "img/sb-123.jpg",
-   "auteur": "[CAM 56] Close, 85 mm, on Madhavi through the corrected eyeline -> [ACT] She looks straight at him through her clean lenses. -> [DIAL] MADHAVI: \"आपने आदत बिगाड़ दी है मेरी। अब चश्मा धुँधला होता है तो सबसे पहले आपको ढूँढती हूँ।\""
+   "auteur": "[CAM 56] Close, 85 mm, on Madhavi through the corrected eyeline -> [ACT] She looks straight at him through her clean lenses. -> [DIAL] MADHAVI: \"आपने आदत बिगाड़ दी है मेरी। अब चश्मा धुँधला होता है तो सबसे पहले आपको ढूँढती हूँ।\" -> [STATE IN] Close, 85 mm, on Madhavi through the corrected eyeline. Madhavi now wears her clean tortoiseshell spectacles and looks straight toward Vinay. Her damp hair is still wrapped. The handover is complete, Vinay's handkerchief is back in his pocket and his own spectacles remain on."
   },
   {
    "n": 124,
@@ -3037,7 +3037,7 @@
    ],
    "dial": [],
    "img": "img/sb-125.jpg",
-   "auteur": "[CAM 56] -> [PROP] Madhavi draws the milk closer."
+   "auteur": "[CAM 56] -> [PROP] Madhavi draws the milk closer. -> [STATE OUT] Same close; Madhavi's right hand has drawn the milk glass closer, her forearm reaching to the lower right of frame."
   },
   {
    "n": 126,
@@ -3056,7 +3056,7 @@
     }
    ],
    "img": "img/sb-126.jpg",
-   "auteur": "[CAM 57] Medium two-shot, 50 mm, sewing machine foreground -> [ACT] Madhavi rests her fingertips on the glass. -> [DIAL] MADHAVI: \"अब आए ना। रखिए, पी लूँगी। और सुनिए, आपका कुर्ता-पायजामा ऊपर पलंग पर निकाल दिया है। देख लिया?\""
+   "auteur": "[CAM 57] Medium two-shot, 50 mm, sewing machine foreground -> [ACT] Madhavi rests her fingertips on the glass. -> [DIAL] MADHAVI: \"अब आए ना। रखिए, पी लूँगी। और सुनिए, आपका कुर्ता-पायजामा ऊपर पलंग पर निकाल दिया है। देख लिया?\" -> [STATE IN] Medium two-shot, 50 mm, sewing machine foreground. The breakfast tray sits in the foreground on the sewing-machine cover. Madhavi wears the cleaned spectacles. Her right fingertips have drawn the upright milk glass close, and Vinay watches from across the tray."
   },
   {
    "n": 127,
@@ -3094,7 +3094,7 @@
     }
    ],
    "img": "img/sb-128.jpg",
-   "auteur": "[CAM 57] -> [DIAL] MADHAVI: \"बहुत भरोसा है।\""
+   "auteur": "[CAM 57] -> [DIAL] MADHAVI: \"बहुत भरोसा है।\" -> [STATE OUT] Madhavi replies; Vinay stands across the table from her."
   },
   {
    "n": 129,
@@ -3113,7 +3113,7 @@
     }
    ],
    "img": "img/sb-129.jpg",
-   "auteur": "[CAM 58] Medium, 55 mm, fixed towards the threshold -> [DIAL] VINAY: \"जाकर देख लूँ?\""
+   "auteur": "[CAM 58] Medium, 55 mm, fixed towards the threshold -> [DIAL] VINAY: \"जाकर देख लूँ?\" -> [STATE IN] Medium, 55 mm, fixed towards the threshold. Vinay stands by the sewing table facing Madhavi before he turns toward the open threshold. A sliver of her towel and shoulder borders the view. The milk glass remains upright and untouched."
   },
   {
    "n": 130,
@@ -3145,7 +3145,7 @@
     }
    ],
    "img": "img/sb-131.jpg",
-   "auteur": "[CAM 58] -> [ACT] Madhavi calls him back from the door. -> [DIAL] MADHAVI: \"विनय। पहले तो आपको रंगीन कुर्तों का बड़ा शौक़ था। वो कत्थई वाला याद है? अब जब देखो सफ़ेद। आपने किसलिए रंग पहनना छोड़ दिया?\""
+   "auteur": "[CAM 58] -> [ACT] Madhavi calls him back from the door. -> [DIAL] MADHAVI: \"विनय। पहले तो आपको रंगीन कुर्तों का बड़ा शौक़ था। वो कत्थई वाला याद है? अब जब देखो सफ़ेद। आपने किसलिए रंग पहनना छोड़ दिया?\" -> [STATE OUT] Madhavi calls Vinay back and asks about his white clothes; he has stopped in the doorway, right hand still on the jamb, head turned back toward her."
   },
   {
    "n": 132,
@@ -3157,7 +3157,7 @@
    ],
    "dial": [],
    "img": "img/sb-132.jpg",
-   "auteur": "[CAM 59] Close, 75 mm, low three-quarter angle on Vinay -> [ACT] Vinay looks down at his white sleeve and takes one step back into the room, keeping his right hand within reach of the doorframe."
+   "auteur": "[CAM 59] Close, 75 mm, low three-quarter angle on Vinay -> [ACT] Vinay looks down at his white sleeve and takes a short half-step over the threshold. His right palm slides along the same jamb, elbow bent; he stays within arm’s length through CAM 60. -> [STATE IN] Close, 75 mm, low three-quarter angle on Vinay. Vinay has stopped at the threshold with his right hand still on the jamb. From the low angle his white sleeve and attentive face share the frame as he starts to lower his eyes toward the cloth."
   },
   {
    "n": 133,
@@ -3175,7 +3175,7 @@
     }
    ],
    "img": "img/sb-133.jpg",
-   "auteur": "[CAM 59] -> [ACT] Vinay keeps his eyes on the white sleeve. -> [DIAL] VINAY: \"पहली बार वो कत्थई कुर्ता पहना था तो आपने कहा था, “अच्छा लग रहा है।” फिर एक दिन आपके सामने पहनकर आया… आप अपनी रंगीन साड़ियाँ तह करके ऊपर रख रही थीं।\""
+   "auteur": "[CAM 59] -> [ACT] Vinay keeps his eyes on the white sleeve. -> [DIAL] VINAY: \"पहली बार वो कत्थई कुर्ता पहना था तो आपने कहा था, “अच्छा लग रहा है।” फिर एक दिन आपके सामने पहनकर आया… आप अपनी रंगीन साड़ियाँ तह करके ऊपर रख रही थीं।\" -> [STATE OUT] Same close; eyes still on the white sleeve, Vinay remembers the maroon kurta aloud. Vinay is within arm’s length of the threshold, right palm on the same jamb."
   },
   {
    "n": 134,
@@ -3194,7 +3194,7 @@
     }
    ],
    "img": "img/sb-134.jpg",
-   "auteur": "[CAM 60] Over-shoulder close, 85 mm, past Madhavi to Vinay -> [DIAL] MADHAVI (O.S.): \"तो?\""
+   "auteur": "[CAM 60] Over-shoulder close, 85 mm, past Madhavi to Vinay -> [DIAL] MADHAVI (O.S.): \"तो?\" -> [STATE IN] Over-shoulder close, 85 mm, past Madhavi to Vinay. Past Madhavi's soft towel and shoulder, Vinay remains close enough to touch the jamb with his right hand. His eyes are down on his own white sleeve and his wire spectacles are still on."
   },
   {
    "n": 135,
@@ -3226,7 +3226,7 @@
    ],
    "dial": [],
    "img": "img/sb-136.jpg",
-   "auteur": "[CAM 60] -> [AUDIO] A chair scrapes downstairs. -> [ACT] Vinay takes his right hand off the doorframe."
+   "auteur": "[CAM 60] -> [AUDIO] A chair scrapes downstairs. -> [ACT] Vinay takes his right hand off the doorframe. -> [STATE OUT] A chair scrapes downstairs; Vinay has taken his right hand off the doorframe. Madhavi's shoulder stays soft at the left edge."
   },
   {
    "n": 137,
@@ -3245,7 +3245,7 @@
     }
    ],
    "img": "img/sb-137.jpg",
-   "auteur": "[CAM 61] Medium mirror shot, 55 mm, Madhavi and reflected doorway, Vinay initially at threshold -> [DIAL] VINAY: \"मैं ज़रा नीचे देख लूँ। आप दूध पी लीजिएगा।\""
+   "auteur": "[CAM 61] Medium mirror shot, 55 mm, Madhavi and reflected doorway, Vinay initially at threshold -> [DIAL] VINAY: \"मैं ज़रा नीचे देख लूँ। आप दूध पी लीजिएगा।\" -> [STATE IN] Medium mirror shot, 55 mm, Madhavi and reflected doorway, Vinay initially at threshold. Vinay has released the jamb and pauses in the open right-hand doorway. Madhavi turns toward him wearing her clean glasses. The oval mirror catches her towel and that same doorway from the side."
   },
   {
    "n": 138,
@@ -3276,7 +3276,7 @@
     }
    ],
    "img": "img/sb-139.jpg",
-   "auteur": "[CAM 61] -> [DIAL] MADHAVI: \"कमाल के आदमी हैं। इतने बरस में एक बार ख़ुद भी तो कह सकते थे।\""
+   "auteur": "[CAM 61] -> [DIAL] MADHAVI: \"कमाल के आदमी हैं। इतने बरस में एक बार ख़ुद भी तो कह सकते थे।\" -> [STATE OUT] Madhavi, facing the mirror, says to herself what a man he is; the doorway in the mirror stays empty."
   },
   {
    "n": 140,
@@ -3288,7 +3288,7 @@
    ],
    "dial": [],
    "img": "img/sb-140.jpg",
-   "auteur": "[CAM 62] Close, 75 mm, side light through glass -> [ACT] Madhavi lifts the glass with her right hand and drinks. -> [AUDIO] A quiet swallow."
+   "auteur": "[CAM 62] Close, 75 mm, side light through glass -> [ACT] Madhavi lifts the glass with her right hand and drinks. -> [AUDIO] A quiet swallow. -> [STATE IN] Close, 75 mm, side light through glass. Madhavi is alone in side light, wearing her clean spectacles and straightened bindi. Her right hand holds the full glass by the sewing table and starts to bring it up, before the first swallow. -> [STATE OUT] Close in side light: Madhavi, turned toward the window and the sewing table, lifts the glass in her right hand and drinks; daylight from frame right shines through the milk glass."
   },
   {
    "n": 141,
@@ -3297,14 +3297,14 @@
    "shot": "Medium wide, 35 mm, looking out from sitting room",
    "people": [
     "Nikhil",
-    "Varsha'S Mother",
-    "Varsha'S Father",
+    "Varsha Ki Maa",
+    "Varsha Ke Papa",
     "Tauji",
     "Taiji"
    ],
    "dial": [],
    "img": "img/sb-141.jpg",
-   "auteur": "[CAM 63] Medium wide, 35 mm, looking out from sitting room -> [AUDIO] A half-ring, then a full doorbell. -> [PROP] Nikhil frees the sticking latch with his right hand and opens the door. -> [BLOCK] Varsha's family is at the threshold, the clean sheet covers the daybed, and Maansi stands behind Kabir."
+   "auteur": "[CAM 63] Medium wide, 35 mm, looking out from sitting room -> [AUDIO] A half-ring, then a full doorbell. -> [PROP] Nikhil frees the sticking latch with his right hand and opens the door. -> [BLOCK] Varsha's family is at the threshold, the clean sheet covers the daybed, and Maansi stands behind Kabir. -> [STATE IN] Medium wide, 35 mm, looking out from sitting room. Nikhil stands inside the street door with his right hand at the sticking latch. The four guests wait in the lane beyond it. On the room side, kachoris are ready, the clean sheet covers the daybed, Maansi stands behind Kabir, and the labelled chair is folded beside Vimla."
   },
   {
    "n": 142,
@@ -3313,8 +3313,8 @@
    "shot": "Medium wide, 35 mm, looking out from sitting room",
    "people": [
     "Nikhil",
-    "Varsha'S Mother",
-    "Varsha'S Father",
+    "Varsha Ki Maa",
+    "Varsha Ke Papa",
     "Tauji",
     "Taiji"
    ],
@@ -3326,36 +3326,36 @@
     }
    ],
    "img": "img/sb-142.jpg",
-   "auteur": "[CAM 63] -> [DIAL] NIKHIL: \"नमस्ते। आइए। गली का मोड़ मिल गया था?\""
+   "auteur": "[CAM 63] -> [DIAL] NIKHIL: \"नमस्ते। आइए। गली का मोड़ मिल गया था?\" -> [STATE OUT] Same composition: Nikhil greets the four guests at the threshold; the family on the daybed and Vimla in the left foreground watch the door. The folded chair still leans at Vimla's armrest."
   },
   {
    "n": 143,
    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
    "cam": "64",
-   "shot": "Medium reverse, 50 mm, past Nikhil towards Varsha's mother",
+   "shot": "Medium reverse, 50 mm, past Nikhil towards Varsha Ki Maa",
    "people": [
     "Nikhil",
-    "Varsha'S Mother",
+    "Varsha Ki Maa",
     "Reena"
    ],
    "dial": [
     {
-     "speaker": "VARSHA’S MOTHER",
+     "speaker": "VARSHA KI MAA",
      "os": false,
      "line": "Haan beta. Tumne kaha tha jahaan rickshaw na mud paaye, wahin utar jaaiyega. Ekdum sahi bataaya."
     }
    ],
    "img": "img/sb-143.jpg",
-   "auteur": "[CAM 64] Medium reverse, 50 mm, past Nikhil towards Varsha's mother -> [ACT] Varsha’s mother smiles back at Nikhil. -> [DIAL] VARSHA’S MOTHER: \"हाँ बेटा। तुमने कहा था जहाँ रिक्शा न मुड़ पाए, वहीं उतर जाइएगा। एकदम सही बताया।\""
+   "auteur": "[CAM 64] Medium reverse, 50 mm, past Nikhil towards Varsha Ki Maa -> [ACT] Varsha Ki Maa smiles back at Nikhil. -> [DIAL] VARSHA KI MAA: \"हाँ बेटा। तुमने कहा था जहाँ रिक्शा न मुड़ पाए, वहीं उतर जाइएगा। एकदम सही बताया।\" -> [STATE IN] Medium reverse, 50 mm, past Nikhil towards Varsha Ki Maa. Beyond Nikhil's shoulder, Varsha Ki Maa and Varsha Ke Papa stand at the open street threshold with Tauji and Taiji behind them. Nikhil has just greeted them. Reena is inside, ready to come up beside him."
   },
   {
    "n": 144,
    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
    "cam": "64",
-   "shot": "Medium reverse, 50 mm, past Nikhil towards Varsha's mother",
+   "shot": "Medium reverse, 50 mm, past Nikhil towards Varsha Ki Maa",
    "people": [
     "Nikhil",
-    "Varsha'S Mother",
+    "Varsha Ki Maa",
     "Reena"
    ],
    "dial": [
@@ -3366,7 +3366,7 @@
     }
    ],
    "img": "img/sb-144.jpg",
-   "auteur": "[CAM 64] -> [DIAL] REENA: \"इधर आइए, भाभीजी। पंखे के नीचे जगह है।\""
+   "auteur": "[CAM 64] -> [DIAL] REENA: \"इधर आइए, भाभीजी। पंखे के नीचे जगह है।\" -> [STATE OUT] Reena has come up beside Nikhil inside the door and beckons the guests in; they are still on the doorstep."
   },
   {
    "n": 145,
@@ -3377,15 +3377,15 @@
     "Madhavi",
     "Reena",
     "Nikhil",
-    "Varsha'S Mother",
-    "Varsha'S Father",
+    "Varsha Ki Maa",
+    "Varsha Ke Papa",
     "Tauji",
     "Taiji",
     "Savitri"
    ],
    "dial": [],
    "img": "img/sb-145.jpg",
-   "auteur": "[CAM 65] Wide, 32 mm, courtyard-side of the room -> [ACT] Reena guides the four visiting elders in; they take their seats. -> [BLOCK] Nikhil settles on a corner of the daybed; Madhavi stands at the doorway. -> [ACT] Madhavi folds her palms to greet the guests."
+   "auteur": "[CAM 65] Wide, 32 mm, courtyard-side of the room -> [ACT] Reena guides the four visiting elders in; they take their seats. -> [BLOCK] Nikhil settles on a corner of the daybed; Madhavi stands at the interior kitchen doorway behind the visiting party. -> [ACT] Madhavi folds her palms to greet the guests. -> [STATE IN] Wide, 32 mm, courtyard-side of the room. From the courtyard side, the guests' sofa and the family daybed face each other. Reena is leading the four visitors in from the open street door toward their seats. Nikhil is beside the daybed. Madhavi waits at the interior kitchen doorway behind the sofa, ready to greet them."
   },
   {
    "n": 146,
@@ -3405,35 +3405,35 @@
     }
    ],
    "img": "img/sb-146.jpg",
-   "auteur": "[CAM 65] -> [ACT] Savitri gestures toward Madhavi, then toward Nikhil. -> [DIAL] SAVITRI: \"ये हमारी बहू माधवी है। निखिल की माँ। और ये हैं निखिल बाबू। फ़ोन पर तो कई बार बात हुई आपसे, आज शक्ल देखकर बात हो रही है।\""
+   "auteur": "[CAM 65] -> [ACT] Savitri gestures toward Madhavi, then toward Nikhil. -> [DIAL] SAVITRI: \"ये हमारी बहू माधवी है। निखिल की माँ। और ये हैं निखिल बाबू। फ़ोन पर तो कई बार बात हुई आपसे, आज शक्ल देखकर बात हो रही है।\" -> [STATE OUT] Same view. Savitri, speaking, has gestured towards Madhavi in the doorway and now holds her open right hand out towards Nikhil on the daybed's corner at the right. Reena, back in her place at the street-door end of the daybed, is just past the left edge; Maansi and Vinay, behind the daybed, are beside the camera and out of frame; Vimla's armchair is just past the right edge."
   },
   {
    "n": 147,
    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
    "cam": "66",
-   "shot": "Medium two-shot, 55 mm, across the meeting towards the doorway",
+   "shot": "Medium two-shot, 55 mm, across the visitors toward the interior kitchen doorway",
    "people": [
-    "Varsha'S Mother",
+    "Varsha Ki Maa",
     "Madhavi"
    ],
    "dial": [
     {
-     "speaker": "VARSHA’S MOTHER",
+     "speaker": "VARSHA KI MAA",
      "os": false,
      "line": "Namaste. Varsha keh rahi thi, Nikhil ki maa se meri ban jaayegi. Usko sabse zyaada fikr isi baat ki hai."
     }
    ],
    "img": "img/sb-147.jpg",
-   "auteur": "[CAM 66] Medium two-shot, 55 mm, across the meeting towards the doorway -> [ACT] Varsha’s mother turns to the woman at the kitchen door. -> [DIAL] VARSHA’S MOTHER: \"नमस्ते। वर्षा कह रही थी, निखिल की माँ से मेरी बन जाएगी। उसको सबसे ज़्यादा फ़िक्र इसी बात की है।\""
+   "auteur": "[CAM 66] Medium two-shot, 55 mm, across the visitors toward the interior kitchen doorway -> [ACT] Varsha Ki Maa turns to the woman at the kitchen door. -> [DIAL] VARSHA KI MAA: \"नमस्ते। वर्षा कह रही थी, निखिल की माँ से मेरी बन जाएगी। उसको सबसे ज़्यादा फ़िक्र इसी बात की है।\" -> [STATE IN] Medium two-shot, 55 mm, across the visitors toward the interior kitchen doorway. Varsha Ki Maa sits on the visitors' sofa. Over her shoulder, Madhavi stands at the interior kitchen opening with the utensils behind her. They can see each other as Varsha Ki Maa begins to turn. The street entrance is outside this view."
   },
   {
    "n": 148,
    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
    "cam": "66",
-   "shot": "Medium two-shot, 55 mm, across the meeting towards the doorway",
+   "shot": "Medium two-shot, 55 mm, across the visitors toward the interior kitchen doorway",
    "people": [
     "Madhavi",
-    "Varsha'S Mother"
+    "Varsha Ki Maa"
    ],
    "dial": [
     {
@@ -3443,7 +3443,7 @@
     }
    ],
    "img": "img/sb-148.jpg",
-   "auteur": "[CAM 66] -> [DIAL] MADHAVI: \"उससे कहिए, किसी दिन अकेली चली आए। आज तो आप लोगों के लिए कढ़ाई चढ़ी है। मैं बस अभी आई।\""
+   "auteur": "[CAM 66] -> [DIAL] MADHAVI: \"उससे कहिए, किसी दिन अकेली चली आए। आज तो आप लोगों के लिए कढ़ाई चढ़ी है। मैं बस अभी आई।\" -> [STATE OUT] Madhavi answers from the doorway, already half-turning towards the kitchen behind her. Tauji is just past the left edge and Varsha Ke Papa just past the right edge."
   },
   {
    "n": 149,
@@ -3456,7 +3456,7 @@
    ],
    "dial": [],
    "img": "img/sb-149.jpg",
-   "auteur": "[CAM 67] Medium low, 50 mm, eye-level with Vimla seated -> [PROP] Vimla unfolds the labelled borrowed chair beside her. -> [AUDIO] Chair hinge clicks into place. -> [ACT] Vimla beckons toward Madhavi, who is already walking toward the kitchen."
+   "auteur": "[CAM 67] Medium low, 50 mm, eye-level with Vimla seated -> [PROP] Vimla unfolds the labelled borrowed chair beside her. -> [AUDIO] Chair hinge clicks into place. -> [ACT] Vimla beckons toward Madhavi, who is already walking toward the kitchen. -> [STATE IN] Medium low, 50 mm, eye-level with Vimla seated. From Vimla's seated eye level, the labelled folding chair is still folded beside her wooden armchair, between her and Gopal. Her fingers are on its frame before the hinge opens. Madhavi is heading back into the kitchen beyond her eyeline."
   },
   {
    "n": 150,
@@ -3475,7 +3475,7 @@
     }
    ],
    "img": "img/sb-150.jpg",
-   "auteur": "[CAM 67] -> [DIAL] SAVITRI (O.S.): \"हाँ बहू, देख ले। जी, मैं ये कह रही थी कि आप लोगों को कोई एतराज़ तो…\""
+   "auteur": "[CAM 67] -> [DIAL] SAVITRI (O.S.): \"हाँ बहू, देख ले। जी, मैं ये कह रही थी कि आप लोगों को कोई एतराज़ तो…\" -> [STATE OUT] Vimla's beckoning hand drops to her lap; the opened chair stands empty between her and Gopal. Savitri speaks from off screen. Nikhil is just past the right edge."
   },
   {
    "n": 151,
@@ -3494,7 +3494,7 @@
     }
    ],
    "img": "img/sb-151.jpg",
-   "auteur": "[CAM 68] Medium two-shot, 55 mm, facing Reena and Savitri -> [ACT] Reena settles more firmly into her seat. -> [DIAL] REENA: \"अम्मा, पहले इन्हें साँस तो ले लेने दो। लड़के की बुआ भी बैठी है यहाँ। थोड़ी-सी बात मेरे हिस्से की छोड़ दो।\""
+   "auteur": "[CAM 68] Medium two-shot, 55 mm, facing Reena and Savitri -> [ACT] Reena settles more firmly into her seat. -> [DIAL] REENA: \"अम्मा, पहले इन्हें साँस तो ले लेने दो। लड़के की बुआ भी बैठी है यहाँ। थोड़ी-सी बात मेरे हिस्से की छोड़ दो।\" -> [STATE IN] Medium two-shot, 55 mm, facing Reena and Savitri. Reena and Savitri sit shoulder to shoulder on the white-covered daybed. Reena turns toward her mother before settling back. The borrowed chair has been opened beside Vimla and remains empty outside this two-shot."
   },
   {
    "n": 152,
@@ -3513,16 +3513,16 @@
     }
    ],
    "img": "img/sb-152.jpg",
-   "auteur": "[CAM 68] -> [DIAL] SAVITRI: \"लो भाई, तुम्हीं कर लो। निखिल, तुझे तो कोई एतराज़ नहीं है ना कि तेरी बुआ बात करे?\""
+   "auteur": "[CAM 68] -> [DIAL] SAVITRI: \"लो भाई, तुम्हीं कर लो। निखिल, तुझे तो कोई एतराज़ नहीं है ना कि तेरी बुआ बात करे?\" -> [STATE OUT] Savitri gives way with a wave and turns frame-left towards Nikhil, off frame. Kabir, and Maansi standing behind the daybed beside him, are just past the left edge."
   },
   {
    "n": 153,
    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
    "cam": "69",
-   "shot": "Medium reverse, 55 mm, Varsha's father in focus beyond Nikhil",
+   "shot": "Medium reverse, 55 mm, Varsha Ke Papa in focus beyond Nikhil",
    "people": [
     "Nikhil",
-    "Varsha'S Father"
+    "Varsha Ke Papa"
    ],
    "dial": [
     {
@@ -3532,23 +3532,23 @@
     }
    ],
    "img": "img/sb-153.jpg",
-   "auteur": "[CAM 69] Medium reverse, 55 mm, Varsha's father in focus beyond Nikhil -> [ACT] Nikhil looks to his aunt for the laugh. -> [DIAL] NIKHIL: \"बुआ ने कभी मेरे हाँ कहने का इंतज़ार किया है, दादी?\""
+   "auteur": "[CAM 69] Medium reverse, 55 mm, Varsha Ke Papa in focus beyond Nikhil -> [ACT] Nikhil looks to his aunt for the laugh. -> [DIAL] NIKHIL: \"बुआ ने कभी मेरे हाँ कहने का इंतज़ार किया है, दादी?\" -> [STATE IN] Medium reverse, 55 mm, Varsha Ke Papa in focus beyond Nikhil. Nikhil sits in the foreground, his clear frames catching the light as he turns toward Reena. Beyond him Varsha Ke Papa is sharp on the guests' sofa, with Varsha Ki Maa beside him. The laugh has yet to start."
   },
   {
    "n": 154,
    "scene": "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK",
    "cam": "69",
-   "shot": "Medium reverse, 55 mm, Varsha's father in focus beyond Nikhil",
+   "shot": "Medium reverse, 55 mm, Varsha Ke Papa in focus beyond Nikhil",
    "people": [
     "Nikhil",
-    "Varsha'S Father",
-    "Varsha'S Mother",
+    "Varsha Ke Papa",
+    "Varsha Ki Maa",
     "Tauji",
     "Taiji"
    ],
    "dial": [],
    "img": "img/sb-154.jpg",
-   "auteur": "[CAM 69] -> [ACT] Varsha's father laughs first. -> [ACT] The other visitors settle back in their seats; laughter spreads to the family. -> [AUDIO] one laugh spreads around the room."
+   "auteur": "[CAM 69] -> [ACT] Varsha Ke Papa laughs first. -> [ACT] The other visitors settle back in their seats; laughter spreads to the family. -> [AUDIO] one laugh spreads around the room. -> [STATE OUT] Varsha Ke Papa has laughed first and sits back laughing; his wife leans back laughing beside him; Nikhil grins."
   },
   {
    "n": 155,
@@ -3556,21 +3556,21 @@
    "cam": "70",
    "shot": "Medium wide, 40 mm, along the visitors' seats",
    "people": [
-    "Varsha'S Mother",
+    "Varsha Ki Maa",
     "Tauji",
     "Taiji",
-    "Varsha'S Father",
+    "Varsha Ke Papa",
     "Savitri"
    ],
    "dial": [
     {
-     "speaker": "VARSHA’S MOTHER",
+     "speaker": "VARSHA KI MAA",
      "os": false,
      "line": "Ye mere jeth-jethaani hain aur ye Varsha ke papa. Ghar mein hum sab saath rehte hain. Amma-Babuji ko bhi aana tha. Seedhiyaan utarne mein Babuji ko aaj zara takleef thi. Donon ne apni taraf se haan kehkar bheja hai."
     }
    ],
    "img": "img/sb-155.jpg",
-   "auteur": "[CAM 70] Medium wide, 40 mm, along the visitors' seats -> [ACT] Varsha’s mother indicates her husband and his relatives; Tauji and Taiji fold their palms. -> [DIAL] VARSHA’S MOTHER: \"ये मेरे जेठ-जेठानी हैं और ये वर्षा के पापा। घर में हम सब साथ रहते हैं। अम्मा-बाबूजी को भी आना था। सीढ़ियाँ उतरने में बाबूजी को आज ज़रा तकलीफ़ थी। दोनों ने अपनी तरफ़ से हाँ कहकर भेजा है।\""
+   "auteur": "[CAM 70] Medium wide, 40 mm, along the visitors' seats -> [ACT] Varsha Ki Maa indicates her husband and his relatives; Tauji and Taiji fold their palms. -> [DIAL] VARSHA KI MAA: \"ये मेरे जेठ-जेठानी हैं और ये वर्षा के पापा। घर में हम सब साथ रहते हैं। अम्मा-बाबूजी को भी आना था। सीढ़ियाँ उतरने में बाबूजी को आज ज़रा तकलीफ़ थी। दोनों ने अपनी तरफ़ से हाँ कहकर भेजा है।\" -> [STATE IN] Medium wide, 40 mm, along the visitors' seats. The camera looks down the sofa from Varsha Ke Papa past Varsha Ki Maa, Tauji and Taiji. The guests have just settled back after the laugh. Across from them Savitri and Reena look on. Varsha Ki Maa's hands are free for the introductions."
   },
   {
    "n": 156,
@@ -3578,8 +3578,8 @@
    "cam": "70",
    "shot": "Medium wide, 40 mm, along the visitors' seats",
    "people": [
-    "Varsha'S Mother",
-    "Varsha'S Father",
+    "Varsha Ki Maa",
+    "Varsha Ke Papa",
     "Tauji",
     "Taiji",
     "Savitri"
@@ -3592,7 +3592,7 @@
     }
    ],
    "img": "img/sb-156.jpg",
-   "auteur": "[CAM 70] -> [DIAL] SAVITRI: \"अगली बार हम उनके पास बैठ लेंगे। बच्चों की बात में बुज़ुर्गों की आवाज़ भी तो पड़नी चाहिए।\""
+   "auteur": "[CAM 70] -> [DIAL] SAVITRI: \"अगली बार हम उनके पास बैठ लेंगे। बच्चों की बात में बुज़ुर्गों की आवाज़ भी तो पड़नी चाहिए।\" -> [STATE OUT] Savitri answers across the table; the guests turn to her."
   },
   {
    "n": 157,
@@ -3602,18 +3602,18 @@
    "people": [
     "Vimla",
     "Gopal",
-    "Varsha'S Mother",
+    "Varsha Ki Maa",
     "Savitri"
    ],
    "dial": [
     {
-     "speaker": "VARSHA’S MOTHER",
+     "speaker": "VARSHA KI MAA",
      "os": false,
      "line": "Zaroor aaiyega. Bachchon ne ek-doosre ko pasand kar hi liya, ab baaki cheezein hum log aaraam se baithkar tay kar lenge."
     }
    ],
    "img": "img/sb-157.jpg",
-   "auteur": "[CAM 71] Medium group, 45 mm, across the daybed towards Vimla and Gopal -> [DIAL] VARSHA’S MOTHER: \"ज़रूर आइएगा। बच्चों ने एक-दूसरे को पसंद कर ही लिया, अब बाक़ी चीज़ें हम लोग आराम से बैठकर तय कर लेंगे।\""
+   "auteur": "[CAM 71] Medium group, 45 mm, across the daybed towards Vimla and Gopal -> [DIAL] VARSHA KI MAA: \"ज़रूर आइएगा। बच्चों ने एक-दूसरे को पसंद कर ही लिया, अब बाक़ी चीज़ें हम लोग आराम से बैठकर तय कर लेंगे।\" -> [STATE IN] Medium group, 45 mm, across the daybed towards Vimla and Gopal. Across the daybed, Gopal and Vimla sit in their wooden armchairs with the unfolded borrowed chair empty between them. Nikhil sits beside Vimla. All three are listening toward the visitors across the room."
   },
   {
    "n": 158,
@@ -3624,7 +3624,7 @@
     "Savitri",
     "Vimla",
     "Gopal",
-    "Varsha'S Mother"
+    "Varsha Ki Maa"
    ],
    "dial": [
     {
@@ -3644,7 +3644,7 @@
    "people": [
     "Vimla",
     "Gopal",
-    "Varsha'S Mother",
+    "Varsha Ki Maa",
     "Savitri"
    ],
    "dial": [
@@ -3666,12 +3666,12 @@
     "Nikhil",
     "Vimla",
     "Gopal",
-    "Varsha'S Mother",
+    "Varsha Ki Maa",
     "Savitri"
    ],
    "dial": [],
    "img": "img/sb-160.jpg",
-   "auteur": "[CAM 71] -> [ACT] Nikhil presses his shoulder to Vimla's."
+   "auteur": "[CAM 71] -> [ACT] Nikhil presses his shoulder to Vimla's. -> [STATE OUT] Nikhil has leaned over and pressed his shoulder to Vimla's; she leans into him. The borrowed chair stays empty. The frame's right edge falls just past Nikhil: Kabir, and Vinay behind the daybed, are outside it."
   },
   {
    "n": 161,
@@ -3684,7 +3684,7 @@
    ],
    "dial": [],
    "img": "img/sb-161.jpg",
-   "auteur": "[CAM 72] Medium close, 65 mm, Kabir's hand and face on one diagonal -> [ACT] Savitri catches Kabir reaching with his right hand toward a kachori; he draws his empty hand back."
+   "auteur": "[CAM 72] Medium close, 65 mm, Kabir's hand and face on one diagonal -> [ACT] Savitri catches Kabir reaching with his right hand toward a kachori; he draws his empty hand back. -> [STATE IN] Medium close, 65 mm, Kabir's hand and face on one diagonal. The diagonal runs from Kabir's empty right hand to his face. His fingers reach toward the intact stack of kachoris, just short of the first one. Savitri sits beside him watching, with Maansi standing behind him."
   },
   {
    "n": 162,
@@ -3703,7 +3703,7 @@
     }
    ],
    "img": "img/sb-162.jpg",
-   "auteur": "[CAM 72] -> [ACT] Savitri turns the room’s gaze onto Kabir. -> [DIAL] SAVITRI: \"और ये छोटा है हमारा। कबीर। अख़बार में है। अब आगे तू ही बता बेटा। पिछली बार मैंने कहा था अख़बार निकालता है, तो घर आकर पूरे रास्ते समझाता रहा।\""
+   "auteur": "[CAM 72] -> [ACT] Savitri turns the room’s gaze onto Kabir. -> [DIAL] SAVITRI: \"और ये छोटा है हमारा। कबीर। अख़बार में है। अब आगे तू ही बता बेटा। पिछली बार मैंने कहा था अख़बार निकालता है, तो घर आकर पूरे रास्ते समझाता रहा।\" -> [STATE OUT] Savitri, speaking, gestures to Kabir and turns the room's attention onto him; Kabir lowers his eyes."
   },
   {
    "n": 163,
@@ -3722,7 +3722,7 @@
     }
    ],
    "img": "img/sb-163.jpg",
-   "auteur": "[CAM 73] Medium two-shot, 55 mm, towards Kabir and his proud grandmother -> [ACT] Kabir reluctantly looks up from the pastries. -> [DIAL] KABIR: \"पत्रकार हूँ, दादी। शहर की ख़बरें लिखता हूँ।\""
+   "auteur": "[CAM 73] Medium two-shot, 55 mm, towards Kabir and his proud grandmother -> [ACT] Kabir reluctantly looks up from the pastries. -> [DIAL] KABIR: \"पत्रकार हूँ, दादी। शहर की ख़बरें लिखता हूँ।\" -> [STATE IN] Medium two-shot, 55 mm, towards Kabir and his proud grandmother. Kabir sits looking down toward the untouched pastries, his empty right hand drawn back. Savitri sits beside him and has just turned the room's attention to him. Maansi is standing behind him."
   },
   {
    "n": 164,
@@ -3760,7 +3760,7 @@
     }
    ],
    "img": "img/sb-165.jpg",
-   "auteur": "[CAM 73] -> [DIAL] KABIR: \"दादी, आज भैया का रिश्ता तय हो रहा है। मेरी नौकरी और गाने का हिसाब आज ही देना है?\""
+   "auteur": "[CAM 73] -> [DIAL] KABIR: \"दादी, आज भैया का रिश्ता तय हो रहा है। मेरी नौकरी और गाने का हिसाब आज ही देना है?\" -> [STATE OUT] Kabir protests to his grandmother."
   },
   {
    "n": 166,
@@ -3780,7 +3780,7 @@
     }
    ],
    "img": "img/sb-166.jpg",
-   "auteur": "[CAM 74] Medium, 50 mm, two brothers in foreground and Vinay beyond -> [ACT] Vinay tilts his chin towards the waiting plate. -> [DIAL] VINAY: \"आज इसे ख़स्ता खा लेने दो, मौसी। गाने लगा तो निखिल का भी इसी के हिस्से आ जाएगा।\""
+   "auteur": "[CAM 74] Medium, 50 mm, two brothers in foreground and Vinay beyond -> [ACT] Vinay tilts his chin towards the waiting plate. -> [DIAL] VINAY: \"आज इसे ख़स्ता खा लेने दो, मौसी। गाने लगा तो निखिल का भी इसी के हिस्से आ जाएगा।\" -> [STATE IN] Medium, 50 mm, two brothers in foreground and Vinay beyond. The brothers sit in the foreground with Vinay standing beyond them. Kabir's right hand is empty after his protest. The kachoris are still on the serving plate, within reach and untouched, as Vinay looks toward them."
   },
   {
    "n": 167,
@@ -3794,7 +3794,7 @@
    ],
    "dial": [],
    "img": "img/sb-167.jpg",
-   "auteur": "[CAM 74] -> [PROP] Kabir takes the first kachori from the serving plate with his right hand and places it on Nikhil’s plate. -> [AUDIO] Family laughter continues."
+   "auteur": "[CAM 74] -> [PROP] Kabir takes the first kachori from the serving plate with his right hand and places it on Nikhil’s plate. -> [AUDIO] Family laughter continues. -> [STATE OUT] Kabir has taken the first kachori from the serving plate with his right hand and set it on Nikhil's plate; his hand is drawing back as everyone laughs."
   },
   {
    "n": 168,
@@ -3812,7 +3812,7 @@
    ],
    "dial": [],
    "img": "img/sb-168.jpg",
-   "auteur": "[CAM 75] Wide, 35 mm, seated height through the empty chair towards kitchen -> [ACT] Madhavi appears from the kitchen carrying a platter of hot kachoris with both hands while the family laughs. -> [FOCUS] Shift to the empty Nafees Tailors chair beside Vimla, keeping Madhavi recognisable in depth. -> [AUDIO] Family laughter continues."
+   "auteur": "[CAM 75] Wide, 35 mm, seated height through the empty chair towards kitchen -> [ACT] Madhavi appears from the kitchen carrying a platter of hot kachoris with both hands while the family laughs. -> [FOCUS] Shift to the empty Nafees Tailors chair beside Vimla, keeping Madhavi recognisable in depth. -> [AUDIO] Family laughter continues. -> [STATE IN] Wide, 35 mm, seated height through the empty chair towards kitchen. The empty unfolded chair beside Vimla frames the route to the interior kitchen. The first kachori now rests on Nikhil's plate and Kabir's right hand is drawing back. In depth Madhavi reaches the kitchen opening with a fresh platter supported in both hands."
   },
   {
    "n": 169,
@@ -3831,7 +3831,7 @@
    ],
    "dial": [],
    "img": "img/sb-169.jpg",
-   "auteur": "[CAM 75] -> [TRANS] Fade to black."
+   "auteur": "[CAM 75] -> [TRANS] Fade to black. -> [STATE OUT] The empty stencilled folding chair is immediately beside seated Vimla. One Madhavi at the kitchen doorway holds the platter in both hands in depth as focus moves onto the chair."
   }
  ],
  "scene_blocks": {
@@ -3844,9 +3844,9 @@
   "Scene 2. INT. SAXENA HOUSE – DINING ROOM OFF THE COURTYARD – AFTERNOON": {
    "REFERENCES": "@image1 as MADHAVI, widowed mother of Nikhil, Kabir and Meethi; quietly funny.\n@image2 as VINAY, Shekhar’s childhood friend; honorary uncle who notices small things.\n@image3 as SAVITRI, Madhavi’s mother-in-law; exacting at the table and proud of her grandchildren.\n@image4 as REENA, Shekhar’s sister; quick-witted aunt with a painful memory.\n@image5 as NIKHIL, eldest son and prospective groom; affectionate mimic.\n@image6 as KABIR, younger son, city reporter and singer.\n@image7 as MEETHI, youngest daughter; curious about the Kashmir trip.\n@image8 as MAANSI, Kabir’s friend; notices the work behind lunch.",
    "INTENT": "Create an affectionate Hindi family lunch in the Saxena dining room, where Madhavi, Vinay, Savitri, Reena, Nikhil, Kabir, Meethi and Maansi share familiar jokes, briefly encounter a painful memory and return to warmth.",
-   "LOGIC": "Keep the cooking doorway to camera right and the courtyard to camera left. From the courtyard side, the children occupy the far bench; Madhavi can walk its length. The roti tin is the only object in the imitation. All conversational coverage remains on the courtyard side of the principal table axis, including the angle directed toward the kitchen. Nikhil and Kabir sit within arm’s reach. Reena sits within Madhavi’s serving reach; Meethi is adjacent to Nikhil and can address Reena. Kashmir and the sweater stay in the telling. Spoken language: Hindi. No subtitles.",
-   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: mustard, turquoise, sage, steel.\nLighting: daylight from the courtyard on camera left.\nLocation: Saxena dining room. A low daybed against one side of a four-seater table, open kitchen at the right, courtyard at the left.\nWardrobe: Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Meethi — teal embroidered kurta, long side plait; Maansi — white floral kurta and thin black-framed glasses.\nAudio: shared laughter, tin lids, steel bowls.",
-   "OPENING": "Wide, 28 mm, eye-level from courtyard threshold. A set plate at every place, rice and dal in reach. Madhavi stands in the aisle with the rice spoon in her right hand; Savitri is at the kitchen jamb and Vinay sits near her. The children, Reena and Maansi are already at lunch."
+   "LOGIC": "Keep the cooking doorway to camera right and the courtyard to camera left. From the courtyard side, the four younger diners share one far-side daybed; Madhavi can walk its length. The roti tin is the only object in the imitation. All conversational coverage remains on the courtyard side of the principal table axis, including the angle directed toward the kitchen. Nikhil and Kabir sit within arm’s reach. Reena sits within Madhavi’s serving reach; Meethi is adjacent to Nikhil and can address Reena. Kashmir and the sweater stay in the telling. Spoken language: Hindi. No subtitles.",
+   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: mustard, turquoise, sage, steel.\nLighting: daylight from the courtyard on camera left.\nLocation: Saxena dining room. A rectangular family table, open kitchen at right, courtyard at left. The children's bench is the far-side daybed: Meethi, Nikhil, Kabir and Maansi share it. Reena and Vinay take the end chairs. Six sit at the first serving; Madhavi serves and Savitri stands.\nWardrobe: Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin oval wire-rim spectacles worn on his face; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Meethi — teal embroidered kurta, long side plait; Maansi — white floral kurta and thin black-framed glasses.\nAudio: shared laughter, tin lids, steel bowls.",
+   "OPENING": "Wide, 28 mm, eye-level from courtyard threshold. A set plate at every place, rice, common dal, roti tin and fried fish in reach. The fried fish sits left of the rice pot. Savitri’s separate dal is already covered at the kitchen end with its own ladle. Madhavi stands in the aisle with the rice spoon in her right hand; Savitri is at the kitchen jamb and Vinay sits near her. The children, Reena and Maansi are already at lunch."
   },
   "Scene 3. EXT. MADHAVI’S PARENTS’ HOUSE – A LANE IN CHOWK – SAME TIME": {
    "INTENT": "Create a brief naturalistic exterior transition to Madhavi’s parents’ home in Chowk, where open green shutters and the sound of a meal inside establish a parallel household during the same Lucknow afternoon.",
@@ -3861,38 +3861,38 @@
    "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: green paint, blue cotton, golden gravy.\nLighting: soft daylight through the open green shutters.\nLocation: Chowk dining room. One window opens to the lane behind Rashmi; four places around a small wooden table.\nWardrobe: Vimla — blue sari and glasses; Gopal — pale rose shirt and wire glasses; Avinash — small-print kurta and square glasses; Rashmi — cream print sari and brick-red blouse.\nAudio: serving ladle, ordinary eating, softened street noise.",
    "OPENING": "Medium detail, 65 mm, table-height oblique on Rashmi’s ladle and Vimla’s place, Gopal and Avinash visible in depth. Rashmi holds the curry ladle in her right hand near the pot. Vimla's bowl sits beside her rice, Gopal and Avinash within arm's reach across the table."
   },
-  "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON": {
+  "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE": {
    "REFERENCES": "@image1 as MADHAVI, widowed mother of Nikhil, Kabir and Meethi; quietly funny.\n@image2 as VINAY, Shekhar’s childhood friend; honorary uncle who notices small things.\n@image3 as SAVITRI, Madhavi’s mother-in-law; exacting at the table and proud of her grandchildren.\n@image4 as REENA, Shekhar’s sister; quick-witted aunt with a painful memory.\n@image5 as NIKHIL, eldest son and prospective groom; affectionate mimic.\n@image6 as KABIR, younger son, city reporter and singer.\n@image7 as MEETHI, youngest daughter; curious about the Kashmir trip.\n@image8 as MAANSI, Kabir’s friend; notices the work behind lunch.",
    "INTENT": "Create a Hindi domestic drama in the Saxena dining room, where the family’s affectionate lunch gives way to preparations for a marriage visit and Madhavi’s first mouthful becomes the focus of a ritual disagreement.",
    "LOGIC": "Resume the dining-room axis from scene 2. The family finishes its first sitting before the women eat. Preserve Savitri’s separate dal and the damp cloth. Keep the courtyard-side table axis and the established kitchen and tap direction; Maansi remains within speaking distance. Madhavi handles rice with her right hand; Vinay’s right hand rests on the chair back at the interruption. End with Vinay's hand on the chair back and Madhavi's right fingers holding rice. Spoken language: Hindi. No subtitles.",
-   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: steel, grey, pale sage, dal yellow.\nLighting: same courtyard bounce as lunch.\nLocation: Saxena dining room. Daybed and table unchanged. The tap is on the kitchen side.\nWardrobe: Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Meethi — teal embroidered kurta, long side plait; Maansi — white floral kurta and thin black-framed glasses.\nAudio: the room gradually empties; spoons and moving chairs.",
+   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: steel, grey, pale sage, dal yellow.\nLighting: same courtyard bounce as lunch.\nLocation: Saxena dining room. Daybed and table unchanged. The tap is on the kitchen side.\nWardrobe: Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin oval wire-rim spectacles worn on his face; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Meethi — teal embroidered kurta, long side plait; Maansi — white floral kurta and thin black-framed glasses.\nAudio: the room gradually empties; spoons and moving chairs.",
    "OPENING": "Medium close, 58 mm, pot in foreground. The nearly empty serving pot is within Vinay’s reach, returning to his place. The family is still close around the table. Madhavi has no food in her hand."
   },
-  "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS": {
+  "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO": {
    "REFERENCES": "@image1 as MADHAVI, widowed mother of Nikhil, Kabir and Meethi; quietly funny.\n@image2 as VINAY, Shekhar’s childhood friend; honorary uncle who notices small things.\n@image3 as SAVITRI, Madhavi’s mother-in-law; exacting at the table and proud of her grandchildren.\n@image8 as MAANSI, Kabir’s friend; notices the work behind lunch.",
    "INTENT": "Create a continuous domestic drama in the Saxena dining room, where Madhavi, Savitri, Vinay and Maansi negotiate conflicting obligations around the interrupted meal and Madhavi quietly withdraws without eating from her plate.",
-   "LOGIC": "Pick up the terminal composition and hand positions from Part One without a time jump. Keep the bowl in Savitri's hand once lifted. Vinay stays by the chair as Madhavi carries her own plate to the tap. The meal ends uneaten. Spoken language: Hindi. No subtitles.",
-   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: steel, grey, pale sage, dal yellow.\nLighting: unchanged afternoon bounce from the courtyard.\nLocation: Saxena dining room and adjacent tap. The empty chairs leave a clear line to the kitchen.\nWardrobe: Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Maansi — white floral kurta and thin black-framed glasses.\nAudio: long silences, water against steel.",
-   "OPENING": "Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth. Madhavi seated, right fingertips holding first mouthful below lips, left hand beside plate; Vinay standing, right hand on chair back; Savitri faces Madhavi; no food enters Madhavi’s mouth."
+   "LOGIC": "Pick up the terminal composition and hand positions from Scene 5A, panel 80 without a time jump. Keep the bowl in Savitri's hand once lifted. Vinay stays by the chair as Madhavi carries her own plate to the tap. Madhavi’s meal ends uneaten. CAM 35 continues the preceding angle; the two visits to CAM 37 share one camera position. Spoken language: Hindi. No subtitles.",
+   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: steel, grey, pale sage, dal yellow.\nLighting: unchanged afternoon bounce from the courtyard.\nLocation: Saxena dining room and adjacent tap. The empty chairs leave a clear line to the kitchen.\nWardrobe: Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin oval wire-rim spectacles worn on his face; Savitri — pale sage sari, silver hair in a low bun; Maansi — white floral kurta and thin black-framed glasses.\nAudio: long silences, water against steel.",
+   "OPENING": "Close two-plane composition, 28 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth. Madhavi seated, right fingertips holding first mouthful below lips, left hand beside plate; Vinay standing, right hand on chair back; Savitri faces Madhavi; no food enters Madhavi’s mouth."
   },
-  "Scene 6. EXT. SAXENA HOUSE – COURTYARD – LATE AFTERNOON": {
-   "INTENT": "Create a quiet naturalistic courtyard transition at the Saxena house in late afternoon, where Madhavi’s wet sari and the remaining sunlight on the woven rug establish the consequence of her second bath.",
+  "Scene 6. EXT. SAXENA HOUSE – COURTYARD – MID-AFTERNOON": {
+   "INTENT": "Create a quiet naturalistic courtyard transition at the Saxena house in mid-afternoon, after the two o’clock lunch and before the four o’clock visit, where Madhavi’s wet sari and the remaining sunlight on the woven rug establish the consequence of her second bath.",
    "LOGIC": "Hold the empty courtyard. Water falls from the sari to the ground. Afternoon sunlight occupies only a small patch on the rug. Spoken language: Hindi. No subtitles.",
-   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: wet grey, sun-bleached ochre.\nLighting: a small square of low sun amid shade.\nLocation: Saxena house courtyard. Clothesline crosses above a woven rug.\nAudio: drops against the courtyard floor.",
+   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: wet grey, sun-bleached ochre.\nLighting: a small square of daylight through the courtyard opening at about three o’clock; the surrounding floor is shaded.\nLocation: Saxena house courtyard. Clothesline crosses above a woven rug.\nAudio: drops against the courtyard floor.",
    "OPENING": "Low medium wide, 40 mm, still courtyard composition. A wet sari hangs still above the rug. One small square of sunlight lies on the woven rug below."
   },
   "Scene 7. INT. SAXENA HOUSE – MADHAVI’S ROOM – A LITTLE LATER": {
    "REFERENCES": "@image1 as MADHAVI, widowed mother of Nikhil, Kabir and Meethi; quietly funny.\n@image2 as VINAY, Shekhar’s childhood friend; honorary uncle who notices small things.",
    "INTENT": "Create an intimate Hindi family drama in Madhavi’s room, where Vinay’s practical care, their shared memories and a question about his white clothes reveal the depth of a longstanding companionship.",
    "LOGIC": "Madhavi is by the mirror and sewing machine, screen-left; Vinay enters from the door screen-right. Her spectacles begin on the dressing surface; Vinay carries his own handkerchief in his kurta pocket. The mirror reflects the doorway without reflecting the camera; direct and reflected eyelines remain consistent. Vinay keeps his own glasses on; only her pair changes hands. She puts them on before straightening the bindi. Milk stays in its glass until the last shot. Spoken language: Hindi. No subtitles.",
-   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: soft grey, white cotton, tobacco wood.\nLighting: soft side light on the mirror and sewing table.\nLocation: Madhavi's room. Mirror and drawers beside the covered sewing machine; open door to the landing at right.\nWardrobe: Madhavi — clean grey sari, wet hair wrapped in a towel; her spectacles begin on the dressing surface; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses.\nAudio: quiet landing, glass, cotton, furniture moving below.",
-   "OPENING": "Medium, 50 mm, mirror angle with open door reflected. Madhavi faces the mirror without glasses, damp hair wrapped in a towel. A black bindi is poised at her right fingertips; the open bindi packet and spectacles rest on the dressing surface; the open door is visible in the reflection."
+   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: soft grey, white cotton, tobacco wood.\nLighting: soft side light on the mirror and sewing table.\nLocation: Madhavi's room. Mirror and drawers beside the covered sewing machine; an oval mirror angled toward the landing door at screen-right, a closed clothes cupboard on the solid wall beyond Vinay, and a barred side window lighting the sewing surface and lenses.\nWardrobe: Madhavi — clean grey sari, wet hair wrapped in a towel; her spectacles begin on the dressing surface; Vinay — white cotton kurta, clean-shaven, thin oval wire-rim spectacles worn on his face.\nAudio: quiet landing, glass, cotton, furniture moving below.",
+   "OPENING": "Medium, 50 mm, mirror angle with open door reflected. Madhavi faces the mirror without glasses, damp hair wrapped in a towel. A black bindi is poised at her right fingertips; the open bindi packet and spectacles rest on the dressing surface; the direct doorway is screen-right; the oval mirror reflects that doorway obliquely from Madhavi’s side, with the camera outside the reflection."
   },
   "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK": {
-   "REFERENCES": "@image1 as MADHAVI, widowed mother of Nikhil, Kabir and Meethi; quietly funny.\n@image2 as VINAY, Shekhar’s childhood friend; honorary uncle who notices small things.\n@image3 as SAVITRI, Madhavi’s mother-in-law; exacting at the table and proud of her grandchildren.\n@image4 as REENA, Shekhar’s sister; quick-witted aunt with a painful memory.\n@image5 as NIKHIL, eldest son and prospective groom; affectionate mimic.\n@image6 as KABIR, younger son, city reporter and singer.\n@image8 as MAANSI, Kabir’s friend; notices the work behind lunch.\n@image9 as VIMLA, Madhavi’s mother, alert to her daughter’s empty place.\n@image10 as GOPAL, Madhavi’s father, who understands Vimla’s refusal.\n@image13 as VARSHA’S MOTHER, prospective bride’s mother and spokesperson for her household.\n@image14 as VARSHA’S FATHER, prospective bride’s father; the first guest to laugh.\n@image15 as TAUJI, elder brother of Varsha’s father.\n@image16 as TAIJI, wife of the elder brother.",
+   "REFERENCES": "@image1 as MADHAVI, widowed mother of Nikhil, Kabir and Meethi; quietly funny.\n@image2 as VINAY, Shekhar’s childhood friend; honorary uncle who notices small things.\n@image3 as SAVITRI, Madhavi’s mother-in-law; exacting at the table and proud of her grandchildren.\n@image4 as REENA, Shekhar’s sister; quick-witted aunt with a painful memory.\n@image5 as NIKHIL, eldest son and prospective groom; affectionate mimic.\n@image6 as KABIR, younger son, city reporter and singer.\n@image8 as MAANSI, Kabir’s friend; notices the work behind lunch.\n@image9 as VIMLA, Madhavi’s mother, alert to her daughter’s empty place.\n@image10 as GOPAL, Madhavi’s father, who understands Vimla’s refusal.\n@image13 as VARSHA KI MAA, prospective bride’s mother and spokesperson for her household.\n@image14 as VARSHA KE PAPA, prospective bride’s father; the first guest to laugh.\n@image15 as TAUJI, elder brother of Varsha Ke Papa.\n@image16 as TAIJI, wife of the elder brother.",
    "INTENT": "Create a warm Hindi family marriage gathering in the Saxena sitting room, where the visiting relatives and proud family celebrate Nikhil’s prospective match while the seat offered to Madhavi remains empty.",
-   "LOGIC": "The kitchen door is beyond the visiting party, the daybed faces the sofa, Vimla and Gopal sit together. Varsha is discussed and stays off screen. Her mother, father, father's elder brother and his wife attend. The labelled folding chair is opened beside Vimla and stays empty through the fade. The first kachori travels from the serving plate to Nikhil’s plate via Kabir’s hand. Keep the guest group together and the daybed/sofa axis stable. The labelled chair arrives folded beside Vimla before she opens it; its transport from the entrance occurs in the elapsed time between scenes. Spoken language: Hindi. No subtitles.",
-   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: indigo, white, pink, ochre.\nLighting: four-o’clock light from the courtyard.\nLocation: Saxena sitting room near the entrance, courtyard and kitchen visible in depth.\nWardrobe: Madhavi — clean grey sari, dry hair in low bun, tortoiseshell glasses and straight black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Maansi — white floral kurta and thin black-framed glasses; Vimla — blue sari and glasses; Gopal — pale rose shirt and wire glasses; Varsha’S Mother — deep blue sari and small gold earrings; Varsha’S Father — ivory printed kurta, moustache, black glasses; Tauji — dusty rose kurta, rimless glasses; Taiji — cream-and-burgundy sari, hair in a bun.\nAudio: ceiling fan, doorbell, seated voices, laughter.",
+   "LOGIC": "The kitchen door is beyond the visiting party, the daybed faces the sofa, Vimla and Gopal sit together. Varsha is discussed and stays off screen. Her mother, father, father's elder brother and his wife attend. The labelled folding chair is opened beside Vimla and stays empty through the fade. The first kachori travels from the serving plate to Nikhil’s plate via Kabir’s hand. Keep the guest group together and the daybed/sofa axis stable. The second, unlabelled borrowed chair stays folded by the entrance, outside the sitting-room coverage. Meethi has no entrance, action or dialogue in this meeting and remains off camera. The labelled chair arrives folded beside Vimla before she opens it; its transport from the entrance occurs in the elapsed time between scenes. Spoken language: Hindi. No subtitles.",
+   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: indigo, white, pink, ochre.\nLighting: four-o’clock light from the courtyard.\nLocation: Saxena sitting room near the entrance, courtyard and kitchen visible in depth.\nWardrobe: Madhavi — clean grey sari, dry hair in low bun, tortoiseshell glasses and straight black bindi; Vinay — white cotton kurta, clean-shaven, thin oval wire-rim spectacles worn on his face; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Maansi — white floral kurta and thin black-framed glasses; Vimla — indigo checked sari with teal trim, silver hair and glasses; Gopal — pale rose short-sleeved shirt, white moustache and oval gold wire glasses; Varsha Ki Maa — deep indigo sari with a narrow gold border and small gold earrings; Varsha Ke Papa — ivory printed kurta, moustache, black glasses; Tauji — dusty rose striped long-sleeved kurta, rimless glasses; Taiji — cream-and-burgundy sari, hair in a bun.\nAudio: ceiling fan, doorbell, seated voices, laughter.",
    "OPENING": "Medium wide, 35 mm, looking out from sitting room. Nikhil in blue is just inside the latched door. The four visitors are outside; the latch is closed. Crisp kachoris already sit on the table. The labelled folding chair rests folded beside Vimla. Vimla and Gopal are seated; Maansi stands behind Kabir."
   }
  },
@@ -4075,7 +4075,7 @@
      "looks": [
       {
        "id": "rashmi",
-       "wear": "cream cotton sari with a small red-and-grey flower print and a red printed border, brick-red elbow-sleeve blouse, dark hair centre-parted in a low bun, a small red bindi, gold ball stud earrings, one thin gold bangle",
+       "wear": "cream cotton sari with rust-red floral motifs and a red printed border, brick-red elbow-sleeve blouse, dark hair centre-parted in a low bun, a small red bindi, gold jhumka earrings, one thin gold bangle",
        "img": "img/look-rashmi.jpg"
       }
      ]
@@ -4098,7 +4098,7 @@
     }
    ]
   },
-  "Scene 5. INT. SAXENA HOUSE – DINING ROOM – AFTERNOON": {
+  "Scene 5A. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART ONE": {
    "cast": [
     {
      "name": "Madhavi",
@@ -4206,7 +4206,7 @@
     }
    ]
   },
-  "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS": {
+  "Scene 5B. INT. SAXENA HOUSE – DINING ROOM – LUNCH, PART TWO": {
    "cast": [
     {
      "name": "Madhavi",
@@ -4270,7 +4270,7 @@
     }
    ]
   },
-  "Scene 6. EXT. SAXENA HOUSE – COURTYARD – LATE AFTERNOON": {
+  "Scene 6. EXT. SAXENA HOUSE – COURTYARD – MID-AFTERNOON": {
    "cast": [],
    "places": [
     {
@@ -4288,12 +4288,12 @@
      "looks": [
       {
        "id": "madhavi-bath-bare",
-       "wear": "clean grey handloom cotton sari with a slate-blue border, grey elbow-sleeve blouse, damp hair wrapped in a beige towel, no spectacles (bare eyes), a small round black bindi, pearl stud earrings",
+       "wear": "Panels 98–121 and the opening of 122. During 122 Madhavi receives her pair and puts it on. clean grey handloom cotton sari with a slate-blue border, grey elbow-sleeve blouse, damp hair wrapped in a beige towel, no spectacles (bare eyes), a small round black bindi, pearl stud earrings",
        "img": "img/look-madhavi-bath-bare.jpg"
       },
       {
        "id": "madhavi-bath-specs",
-       "wear": "clean grey handloom cotton sari with a slate-blue border, grey elbow-sleeve blouse, damp hair wrapped in a beige towel, dark tortoiseshell rectangular spectacles with clear lenses, a small round black bindi, pearl stud earrings",
+       "wear": "End of panel 122, then panels 123–140. Madhavi wears her own pair. clean grey handloom cotton sari with a slate-blue border, grey elbow-sleeve blouse, damp hair wrapped in a beige towel, dark tortoiseshell rectangular spectacles with clear lenses, a small round black bindi, pearl stud earrings",
        "img": "img/look-madhavi-bath-specs.jpg"
       }
      ]
@@ -5197,7 +5197,7 @@
   },
   {
    "kind": "dialogue",
-   "who": "VARSHA’S MOTHER",
+   "who": "VARSHA KI MAA",
    "text": "Haan beta. Tumne kaha tha jahaan rickshaw na mud paaye, wahin utar jaaiyega. Ekdum sahi bataaya."
   },
   {
@@ -5207,7 +5207,7 @@
   },
   {
    "kind": "action",
-   "text": "VARSHA’S MOTHER wears a blue sari. Her husband, his elder brother and his brother’s wife are with her. Once the elders have taken their seats, Nikhil settles on the corner of the daybed. Madhavi greets the visitors from the doorway, palms together."
+   "text": "VARSHA KI MAA wears a blue sari. Her husband, his elder brother and his brother’s wife are with her. Once the elders have taken their seats, Nikhil settles on the corner of the daybed. Madhavi greets the visitors from the doorway, palms together."
   },
   {
    "kind": "dialogue",
@@ -5216,7 +5216,7 @@
   },
   {
    "kind": "dialogue",
-   "who": "VARSHA’S MOTHER",
+   "who": "VARSHA KI MAA",
    "text": "Namaste. Varsha keh rahi thi, Nikhil ki maa se meri ban jaayegi. Usko sabse zyaada fikr isi baat ki hai."
   },
   {
@@ -5250,11 +5250,11 @@
   },
   {
    "kind": "action",
-   "text": "Varsha’s father is the first to laugh. The others settle back in their seats."
+   "text": "Varsha Ke Papa is the first to laugh. The others settle back in their seats."
   },
   {
    "kind": "dialogue",
-   "who": "VARSHA’S MOTHER",
+   "who": "VARSHA KI MAA",
    "text": "Ye mere jeth-jethaani hain aur ye Varsha ke papa. Ghar mein hum sab saath rehte hain. Amma-Babuji ko bhi aana tha. Seedhiyaan utarne mein Babuji ko aaj zara takleef thi. Donon ne apni taraf se haan kehkar bheja hai."
   },
   {
@@ -5264,7 +5264,7 @@
   },
   {
    "kind": "dialogue",
-   "who": "VARSHA’S MOTHER",
+   "who": "VARSHA KI MAA",
    "text": "Zaroor aaiyega. Bachchon ne ek-doosre ko pasand kar hi liya, ab baaki cheezein hum log aaraam se baithkar tay kar lenge."
   },
   {

@@ -38,7 +38,7 @@
        ],
        "head_count": 2,
        "empty_seats_visible": [],
-       "mirror_shows": "Inside the mirror, left to right: a sliver of the plain screen-right wall; then Madhavi's own face (three-quarter, bare eyes, towel-wrapped hair, the bindi just placed and slightly off-centre, right hand lowering); then the open door leaf, seen face-on, standing out into the room from the doorway's right-hand jamb; then, at the mirror's right edge beside her real head, the right half of the open doorway with Vinay standing on the threshold holding the tray, left elbow against the leaf. These are reflections of the same two people, not extra people. The camera is not reflected, and the dressing surface sits below the mirror's lower edge so nothing on it is reflected.",
+       "mirror_shows": "The open landing doorway lies screen-right. The angled mirror can catch Vinay arriving at that same doorway. The camera stands to the side of the reflected sightline.",
        "props": [
         {
          "prop": "Madhavi's spectacles (her only pair)",
@@ -157,7 +157,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium, 50 mm, mirror angle with open door reflected. The oval mirror catches Madhavi's bare-eyed face and towel-wrapped hair as her right fingertips hold a black bindi at her brow. Her spectacles and open packet are on the dressing surface. The open door at screen right is reflected obliquely. Vinay approaches it with the breakfast tray level in both hands.",
+     "state_out": "Madhavi, still facing the mirror, speaks to Vinay's reflection; in the mirror he stands in the doorway with the tray, elbow back at his side."
     },
     {
      "cam": "45",
@@ -273,7 +275,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Insert, 60 mm, side view at sewing-machine height. Vinay's white cuffs and both hands frame the steel tray immediately above the flat wooden sewing-machine cover. The full glass of milk, bowl of flattened rice and sliced banana are upright as he lowers it.",
+     "state_out": "The tray rests on the cover; Vinay's hands are lifting off its rims while Madhavi speaks off screen."
     },
     {
      "cam": "46",
@@ -409,7 +413,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 50 mm, sewing machine between the two. Across the sewing-machine cover, bare-eyed Madhavi faces Vinay. The tray now rests between them with a full milk glass, flattened rice and banana slices. His hands have released the rims and his gaze is on the food.",
+     "state_out": "Same two-shot; Madhavi answers Vinay across the tray."
     },
     {
      "cam": "47",
@@ -533,7 +539,9 @@
        "speaker": null,
        "speaker_on_screen": null
       }
-     ]
+     ],
+     "state_in": "Medium close, 65 mm, held on Madhavi over Vinay's shoulder. Vinay's soft white shoulder borders the frame as Madhavi, still in her towel and without spectacles, glances toward the breakfast tray. The banana slices are within reach of her right hand.",
+     "state_out": "Madhavi has laughed, taken one banana slice with her right hand and eaten it; she is still chewing, smiling. Vinay's shoulder stays soft at the right edge; he has looked aside, his face still not shown."
     },
     {
      "cam": "48",
@@ -649,7 +657,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Medium close, 65 mm, slightly off Vinay's eyeline. Vinay's clean-shaven face and thin oval wire spectacles fill the frame. He glances down toward the tray beyond the lower edge. Madhavi has eaten one banana slice.",
+     "state_out": "Vinay listens, eyes on Madhavi off frame left, as she answers off screen."
     },
     {
      "cam": "49",
@@ -757,7 +767,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium, 55 mm, straight across the tray on Madhavi. The breakfast tray fills the foreground, with the milk glass and chira beside the remaining banana slices. Beyond it Madhavi looks down and brings her right fingertips to the slices. Her spectacles are still on the dressing table.",
+     "state_out": "Madhavi has let the banana pieces lie and, hand withdrawn, speaks across the tray toward Vinay just off frame right."
     },
     {
      "cam": "50",
@@ -962,7 +974,9 @@
        "speaker": null,
        "speaker_on_screen": null
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 50 mm, level with the dressing table. Madhavi stands at the dressing table beside its closed drawer. Her folded spectacles and the open bindi packet rest on top. Vinay faces her from the separate covered sewing machine, where the breakfast tray remains.",
+     "state_out": "Madhavi has closed the bindi packet, put it in the top drawer and shut the drawer; her right hand is leaving the drawer handle. Vinay watches, still leaning in."
     },
     {
      "cam": "51",
@@ -1070,7 +1084,9 @@
        "speaker": "VINAY",
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Close, 85 mm, fixed on Madhavi's face. Madhavi's bare eyes are lowered toward the drawer she has just closed. Her damp hair remains wrapped and the bindi is slightly crooked. The packet is in the drawer. Her folded spectacles remain on the dressing surface.",
+     "state_out": "Same close; Madhavi keeps her eyes on the drawer while Vinay speaks off screen."
     },
     {
      "cam": "52",
@@ -1210,7 +1226,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 55 mm, her profile and his hands. In profile Madhavi begins to turn from the closed drawer toward Vinay. His hands are at the edges of the tray on the sewing-machine cover. Beyond his shoulder the cupboard is in her eyeline.",
+     "state_out": "Madhavi turns slightly away from Vinay's eyes toward the wall cupboard beyond him, speaking of Shekhar; his hands rest on the tray rim."
     },
     {
      "cam": "53",
@@ -1346,7 +1364,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium close, 65 mm, two faces on one plane. Their faces share a plane across the sewing table. Madhavi has been looking toward the cupboard beyond Vinay. His hands are at the tray rim and he is close enough to catch her gaze as he leans in.",
+     "state_out": "Same framing; Madhavi answers him, faces still level."
     },
     {
      "cam": "54",
@@ -1354,7 +1374,7 @@
      "frames": [
       {
        "n": 119,
-       "end_moment": "Madhavi laughs freely at frame edge; Vinay has picked her spectacles off the dressing surface with his left hand and holds them up toward the window light, peering over his own glasses.",
+       "end_moment": "Vinay holds Madhavi's only pair in his left hand toward the window, looking over the oval glasses on his own nose. The dressing surface is clear of spectacles.",
        "on_screen": [
         {
          "who": "MADHAVI",
@@ -1482,7 +1502,9 @@
        "speaker": "VINAY",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium close, 85 mm, Vinay in three-quarter view with Madhavi visible at frame edge. Vinay is in three-quarter view, wearing his own thin wire spectacles. At the edge Madhavi starts to laugh, still bare-eyed. Her single dark pair is on the dressing surface within reach of his left hand. The bindi packet is in the closed drawer.",
+     "state_out": "Vinay tilts the lens toward the daylight and asks if she can even see him clearly; the flour thumbprint shows on one lens. His own glasses are on. Madhavi’s single pair is in his left hand; its former place on the dressing surface is empty."
     },
     {
      "cam": "55",
@@ -1618,7 +1640,9 @@
        "speaker": null,
        "speaker_on_screen": null
       }
-     ]
+     ],
+     "state_in": "Medium close, 65 mm, side view across both hands. Vinay's left hand holds Madhavi's single pair by the bridge between them. A flour thumbprint catches the window light. Madhavi looks through the raised lens, her own face bare. His oval wire spectacles stay on his face. His handkerchief is still in his pocket.",
+     "state_out": "Madhavi wears her clean spectacles; Vinay still wears his own."
     },
     {
      "cam": "56",
@@ -1777,7 +1801,9 @@
        "speaker": null,
        "speaker_on_screen": null
       }
-     ]
+     ],
+     "state_in": "Close, 85 mm, on Madhavi through the corrected eyeline. Madhavi now wears her clean tortoiseshell spectacles and looks straight toward Vinay. Her damp hair is still wrapped. The handover is complete, Vinay's handkerchief is back in his pocket and his own spectacles remain on.",
+     "state_out": "Same close; Madhavi's right hand has drawn the milk glass closer, her forearm reaching to the lower right of frame."
     },
     {
      "cam": "57",
@@ -1978,7 +2004,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 50 mm, sewing machine foreground. The breakfast tray sits in the foreground on the sewing-machine cover. Madhavi wears the cleaned spectacles. Her right fingertips have drawn the upright milk glass close, and Vinay watches from across the tray.",
+     "state_out": "Madhavi replies; Vinay stands across the table from her."
     },
     {
      "cam": "58",
@@ -2203,7 +2231,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium, 55 mm, fixed towards the threshold. Vinay stands by the sewing table facing Madhavi before he turns toward the open threshold. A sliver of her towel and shoulder borders the view. The milk glass remains upright and untouched.",
+     "state_out": "Madhavi calls Vinay back and asks about his white clothes; he has stopped in the doorway, right hand still on the jamb, head turned back toward her."
     },
     {
      "cam": "59",
@@ -2319,7 +2349,9 @@
        "speaker": "VINAY",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Close, 75 mm, low three-quarter angle on Vinay. Vinay has stopped at the threshold with his right hand still on the jamb. From the low angle his white sleeve and attentive face share the frame as he starts to lower his eyes toward the cloth.",
+     "state_out": "Same close; eyes still on the white sleeve, Vinay remembers the maroon kurta aloud. Vinay is within arm’s length of the threshold, right palm on the same jamb."
     },
     {
      "cam": "60",
@@ -2508,7 +2540,9 @@
        "speaker": null,
        "speaker_on_screen": null
       }
-     ]
+     ],
+     "state_in": "Over-shoulder close, 85 mm, past Madhavi to Vinay. Past Madhavi's soft towel and shoulder, Vinay remains close enough to touch the jamb with his right hand. His eyes are down on his own white sleeve and his wire spectacles are still on.",
+     "state_out": "A chair scrapes downstairs; Vinay has taken his right hand off the doorframe. Madhavi's shoulder stays soft at the left edge."
     },
     {
      "cam": "61",
@@ -2701,7 +2735,9 @@
        "speaker": "MADHAVI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium mirror shot, 55 mm, Madhavi and reflected doorway, Vinay initially at threshold. Vinay has released the jamb and pauses in the open right-hand doorway. Madhavi turns toward him wearing her clean glasses. The oval mirror catches her towel and that same doorway from the side.",
+     "state_out": "Madhavi, facing the mirror, says to herself what a man he is; the doorway in the mirror stays empty."
     },
     {
      "cam": "62",
@@ -2758,7 +2794,9 @@
        "speaker": null,
        "speaker_on_screen": null
       }
-     ]
+     ],
+     "state_in": "Close, 75 mm, side light through glass. Madhavi is alone in side light, wearing her clean spectacles and straightened bindi. Her right hand holds the full glass by the sewing table and starts to bring it up, before the first swallow.",
+     "state_out": "Close in side light: Madhavi, turned toward the window and the sewing table, lifts the glass in her right hand and drinks; daylight from frame right shines through the milk glass."
     }
    ],
    "assumptions": [

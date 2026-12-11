@@ -38,7 +38,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Wide, 40 mm, low street angle on upper storey. The low street view looks up the coral Chowk facade. Both green shutters stand open and sharp against the darker room beyond. The interior stays in shadow.",
+     "state_out": "Low view up from the empty lane: in the sunlit upper storey, the two open green shutters are sharp; the room behind them is dark and nothing inside can be made out."
     }
    ],
    "assumptions": [
@@ -191,7 +193,9 @@
        "speaker": "RASHMI",
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Medium detail, 65 mm, table-height oblique on Rashmi’s ladle and Vimla’s place, Gopal and Avinash visible in depth. At table height, Rashmi's right hand holds the ladle at the curry pot. Vimla's katori sits beside the rice on her thali, her fingers within reach. Avinash and Gopal are eating in depth.",
+     "state_out": "Same frame: Rashmi's hand holds the ladle steady over Vimla's rice, the fish still in it; the bowl stays where Vimla pushed it and her finger has left it. Avinash and Gopal eat on."
     },
     {
      "cam": "18",
@@ -307,7 +311,9 @@
        "speaker": "RASHMI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 50 mm, table-height across the serving side. Rashmi stands on the window side, holding one piece of fish in the level ladle over Vimla's place. Vimla looks up from the armchair. Her katori has shifted beside her rice and her hand has withdrawn.",
+     "state_out": "Rashmi has lifted her eyes from the bowl to Vimla's face; the ladle, fish still in it, stays in her right hand just above the bowl. Vimla looks up at her."
     },
     {
      "cam": "19",
@@ -415,7 +421,9 @@
        "speaker": "VIMLA",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium two-shot, 55 mm, over the near edge. Across the near edge, Avinash sits upright facing Vimla with his spoon still in hand. She is turned toward the server. A little gravy is in her katori, while Rashmi retains the fish in the ladle.",
+     "state_out": "Vimla answers him; Avinash stays leaning forward over his plate, spoon in hand, eyes on her. Rashmi's hand and the ladle are unchanged at the left edge."
     },
     {
      "cam": "20",
@@ -487,11 +495,13 @@
        "speaker": "VIMLA",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium close, 65 mm, across Vimla's shoulder onto Gopal. Vimla's shoulder softens the near edge. Beyond it Gopal sits looking down toward the fish before looking up at her. His hand stays at his own plate.",
+     "state_out": "Vimla, her back to camera, answers Gopal; he keeps his eyes on her, hand still on his plate."
     },
     {
      "cam": "21",
-     "shot": "Medium group, 40 mm, seated side of the table",
+     "shot": "Medium group, 40 mm, from Rashmi’s serving-side half toward the seated diners",
      "frames": [
       {
        "n": 43,
@@ -700,7 +710,9 @@
        "speaker": "GOPAL",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium group, 40 mm, from Rashmi’s serving-side half toward the seated diners. From the serving side, Avinash sits near the sideboard, eyes on his plate. Vimla and Gopal sit across from him. At the serving edge Rashmi still has the ladle with the fish over Vimla's place.",
+     "state_out": "Gopal has looked up from his plate to Vimla and speaks, his hand resting on his plate; Vimla and Avinash listen. Rashmi's hand and the ladle are unchanged at the left edge."
     },
     {
      "cam": "22",
@@ -886,7 +898,9 @@
        "speaker": "RASHMI",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Medium, 50 mm, fixed serving-side diagonal with Rashmi, window and serving dish in frame. Rashmi faces the diners at the table, with the barred window to her side. She holds the fish ladle above Vimla's katori in her right hand. The shallow handled serving dish waits within reach.",
+     "state_out": "Rashmi faces Vimla (out of frame right) and talks to her in an easy, everyday way; the ladle lies at rest in the serving dish with the fish in it."
     },
     {
      "cam": "23",
@@ -1087,7 +1101,9 @@
        "speaker": "AVINASH",
        "speaker_on_screen": true
       }
-     ]
+     ],
+     "state_in": "Over-shoulder, 65 mm, Rashmi foreground facing Vimla and Avinash. Rashmi's shoulder frames Vimla seated facing her. Vimla looks through her glasses while Avinash holds his spoon. The fish is still in the ladle, now resting in the shallow serving dish.",
+     "state_out": "Avinash has set his spoon down on his plate and looks straight at Rashmi; Gopal eats; Vimla still watches Rashmi over her lenses."
     },
     {
      "cam": "24",
@@ -1139,7 +1155,9 @@
        "speaker": "AVINASH",
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Close, 85 mm, fixed on Rashmi. Rashmi's face fills the frame. Her eyes are on Avinash beyond its edge, her lips together before the answer catches. His spoon has been put down. The fish remains in the resting ladle.",
+     "state_out": "Rashmi's lips are still parted, the answer unspoken; her eyes stay on Avinash off frame right."
     },
     {
      "cam": "25",
@@ -1177,7 +1195,9 @@
        "speaker": null,
        "speaker_on_screen": false
       }
-     ]
+     ],
+     "state_in": "Insert, 85 mm, overhead detail. Directly below the lens, a thin line of gravy crosses the white rice on Vimla's steel thali. Beside her katori, the shallow serving dish supports the ladle. The single piece of fish still rests in its bowl.",
+     "state_out": "Straight down on Vimla's place: white rice with a thin line of red gravy across its edge, her steel bowl beside it holding a little gravy, and next to them the ladle resting in the shallow serving dish with the piece of fish still in it. No hands in frame."
     }
    ],
    "assumptions": [
