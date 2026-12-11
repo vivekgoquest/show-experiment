@@ -12,7 +12,7 @@ frame, place, prop, picture or file. `python3 tools/page_lock.py check` must pas
 | Scene costume look | `img/look-<look id>.jpg` | 389 × 520 |
 | Place | `img/place-<name>.jpg` | 1400 × 790 |
 | Prop | `img/prop-<name>.jpg` | 900 × 673 |
-| Storyboard frame | `img/sb-<NNN>.jpg` | new drawings 1600 wide, with the dialogue strip from `tools/caption.py` (old ones are 1200 wide) |
+| Storyboard frame | `img/sb-<NNN>.jpg` | 1600 wide, with the dialogue strip from `tools/caption.py` |
 
 ## Text fields
 
@@ -81,7 +81,6 @@ drawings, add its Higgsfield job id to `references/registry.json` too.
 ## Storyboard: 169 frames (fixed numbers)
 
 To publish a new drawing of frame n: it must pass its independent check; caption it; overwrite its picture (below).
-Page-ready copies of rebuilt frames are also kept in `storyboard/v3/frames/`.
 
 | Frame | Scene | CAM | Picture |
 |---|---|---|---|

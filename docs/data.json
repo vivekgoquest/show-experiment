@@ -25,7 +25,7 @@
     "palette": "mustard, turquoise, sage, steel.",
     "lighting": "daylight from the courtyard on camera left.",
     "location": "Saxena dining room. A low daybed against one side of a four-seater table, open kitchen at the right, courtyard at the left.",
-    "wardrobe": "Madhavi — grey cotton sari, low bun, dark glasses, black bindi; Vinay — white cotton kurta, salt-and-pepper beard and rectangular glasses; Savitri — pale sage sari, silver-streaked centre part; Reena — mustard blouse, indigo printed sari; Nikhil — mustard polo, glasses and short beard; Kabir — broad-striped casual shirt, tousled hair; Meethi — turquoise kurti, shoulder-length waves; Maansi — white floral kurta and dark glasses.",
+    "wardrobe": "Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Meethi — teal embroidered kurta, long side plait; Maansi — white floral kurta and thin black-framed glasses.",
     "audio": "shared laughter, tin lids, steel bowls."
    },
    "rows": 31,
@@ -72,7 +72,7 @@
     "palette": "steel, grey, pale sage, dal yellow.",
     "lighting": "same courtyard bounce as lunch.",
     "location": "Saxena dining room. Daybed and table unchanged. The tap is on the kitchen side.",
-    "wardrobe": "Madhavi — grey cotton sari, low bun, dark glasses, black bindi; Vinay — white cotton kurta, salt-and-pepper beard and rectangular glasses; Savitri — pale sage sari, silver-streaked centre part; Reena — mustard blouse, indigo printed sari; Nikhil — mustard polo, glasses and short beard; Kabir — broad-striped casual shirt, tousled hair; Meethi — turquoise kurti, shoulder-length waves; Maansi — white floral kurta and dark glasses.",
+    "wardrobe": "Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Meethi — teal embroidered kurta, long side plait; Maansi — white floral kurta and thin black-framed glasses.",
     "audio": "the room gradually empties; spoons and moving chairs."
    },
    "rows": 25,
@@ -88,7 +88,7 @@
     "palette": "steel, grey, pale sage, dal yellow.",
     "lighting": "unchanged afternoon bounce from the courtyard.",
     "location": "Saxena dining room and adjacent tap. The empty chairs leave a clear line to the kitchen.",
-    "wardrobe": "Madhavi — grey cotton sari, low bun, dark glasses, black bindi; Vinay — white cotton kurta, salt-and-pepper beard and rectangular glasses; Savitri — pale sage sari, silver-streaked centre part; Maansi — white floral kurta and dark glasses.",
+    "wardrobe": "Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Maansi — white floral kurta and thin black-framed glasses.",
     "audio": "long silences, water against steel."
    },
    "rows": 16,
@@ -119,7 +119,7 @@
     "palette": "soft grey, white cotton, tobacco wood.",
     "lighting": "soft side light on the mirror and sewing table.",
     "location": "Madhavi's room. Mirror and drawers beside the covered sewing machine; open door to the landing at right.",
-    "wardrobe": "Madhavi — clean grey sari, wet hair wrapped in a towel; her spectacles begin on the dressing surface; Vinay — white cotton kurta, salt-and-pepper beard and rectangular glasses.",
+    "wardrobe": "Madhavi — clean grey sari, wet hair wrapped in a towel; her spectacles begin on the dressing surface; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses.",
     "audio": "quiet landing, glass, cotton, furniture moving below."
    },
    "rows": 43,
@@ -135,7 +135,7 @@
     "palette": "indigo, white, pink, ochre.",
     "lighting": "four-o’clock light from the courtyard.",
     "location": "Saxena sitting room near the entrance, courtyard and kitchen visible in depth.",
-    "wardrobe": "Madhavi — clean grey sari, dry hair in low bun, glasses and straight black bindi; Vinay — white cotton kurta, salt-and-pepper beard and rectangular glasses; Savitri — pale sage sari, silver-streaked centre part; Reena — pink sari; Nikhil — blue kurta, short beard and glasses; Kabir — green checked shirt, tousled hair; Maansi — white floral kurta and dark glasses; Vimla — blue sari and glasses; Gopal — pale rose shirt and wire glasses; Varsha’S Mother — deep blue sari and small gold earrings; Varsha’S Father — ivory printed kurta, moustache, black glasses; Tauji — dusty rose kurta, rimless glasses; Taiji — cream-and-burgundy sari, hair in a bun.",
+    "wardrobe": "Madhavi — clean grey sari, dry hair in low bun, tortoiseshell glasses and straight black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Maansi — white floral kurta and thin black-framed glasses; Vimla — blue sari and glasses; Gopal — pale rose shirt and wire glasses; Varsha’S Mother — deep blue sari and small gold earrings; Varsha’S Father — ivory printed kurta, moustache, black glasses; Tauji — dusty rose kurta, rimless glasses; Taiji — cream-and-burgundy sari, hair in a bun.",
     "audio": "ceiling fan, doorbell, seated voices, laughter."
    },
    "rows": 29,
@@ -147,7 +147,7 @@
    "name": "Madhavi",
    "slug": "madhavi",
    "face": "img/face-madhavi.jpg",
-   "revised": true,
+   "revised": false,
    "card": {
     "one_line": "Savitri's bahu and the house's quiet engine, who feeds everyone and eats last.",
     "age": "Reads 49 (not stated)",
@@ -157,7 +157,7 @@
      "Serves everyone first and takes nothing for herself where it can be seen",
      "Keeps every keepsake, and wears none of her own colour"
     ],
-    "recognise_them_by": "Black rectangular spectacles and a small black bindi over a colourless sari: soft white at lunch, ash grey after her bath."
+    "recognise_them_by": "Dark tortoiseshell rectangular spectacles and a small black bindi, greying hair in a loose low bun, and a grey handloom sari with a slate-blue border, before her bath and after it."
    },
    "who": "Madhavi runs the Saxena kitchen and table: she serves rice to everyone, refills bowls before anyone asks, and sits down last with her mother-in-law. Her husband Shekhar 'went' years ago; since then her hand goes to the white saris by itself, her coloured saris are folded and put away up high, and the fish she once could not eat rice without she now cooks only for others. In company she is quick and dry; she laughs freely only alone with Vinay.",
    "wants": "Today: to be asked where she will sit while her son's match is fixed. She says plainly that the chair is not the point; the asking is. Underneath: to matter to someone for herself, not for what she does, which is why she imagines the family missing her only for the key.",
@@ -165,15 +165,15 @@
    "wardrobe": [
     {
      "scene": "Scene 2",
-     "wear": "grey cotton sari, low bun, dark-framed spectacles, black bindi"
+     "wear": "grey cotton sari, low bun, tortoiseshell glasses, black bindi"
     },
     {
      "scene": "Scene 5",
-     "wear": "grey cotton sari, low bun, dark-framed spectacles, black bindi"
+     "wear": "grey cotton sari, low bun, tortoiseshell glasses, black bindi"
     },
     {
      "scene": "Scene 5 (CONTINUED)",
-     "wear": "grey cotton sari, low bun, dark-framed spectacles, black bindi"
+     "wear": "grey cotton sari, low bun, tortoiseshell glasses, black bindi"
     },
     {
      "scene": "Scene 7",
@@ -181,26 +181,22 @@
     },
     {
      "scene": "Scene 8",
-     "wear": "clean grey sari, dry hair in low bun, glasses and straight black bindi"
+     "wear": "clean grey sari, dry hair in low bun, tortoiseshell glasses and straight black bindi"
     }
    ],
    "facts": [
     "Gender: female",
     "Age: 49",
-    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh; Skin tone: warm medium brown; Eye colour: dark brown, nearly black",
-    "Face: long oval face, clearly longer than it is wide, with lean, visibly hollow cheeks under high, defined cheekbones, a slim jaw with no fullness, and a narrow, pointed chin, straight, level, medium-thick black brows, almond-shaped eyes slightly downturned at the outer corners and a long, thin, straight nose with a slim bridge and narrow nostrils",
-    "Hair colour: black, with fine grey threads at both temples and a few scattered through the crown; Hair length: long, reaching mid-back when open; Hair texture: thick, straight with a slight wave; Hair styling: a clean, bare centre parting, the hair combed back into a plain low bun at the nape, a few loose strands at the temples",
-    "Facial marks: fine lines fanning from the outer corners of the eyes, faint creases from the nose to the corners of the mouth, one faint vertical line between the brows, faint shadows under the eyes, a small round black bindi, about 4 mm across, centred between the brows",
-    "Spectacles: black rectangular clear-lens spectacles: black acetate full rims of medium thickness, rectangular lenses with softly rounded corners, clear lenses",
-    "Build: slim and narrow-shouldered, about 160 cm (5 ft 3 in) tall, long forearms, thin wrists, a slight softness at the waist; hands with short plain nails and kitchen-worn knuckles",
-    "Base outfit: a soft white slub-cotton sari with a narrow ash-grey border: soft handloom cotton with a visible slub weave, in the soft, matte natural white of much-washed cotton, the body plain, a narrow woven mid ash-grey border about 2 cm wide along its edges and a plain ash-grey band about 5 cm wide at the end of the pallu, worn in the Nivi drape with the pleats tucked at the front of the waist and the pallu brought over her own left shoulder, round the back and tucked into the waist at her own right hip, kitchen style; a pale ash-grey plain cotton blouse, fitted, with a round neck and elbow-length sleeves ending at the elbow; barefoot, her feet bare; worn with: a pair of small plain round gold stud earrings and one thin plain gold bangle on her own left wrist; the cotton much washed and soft, the sari creased at the hips and lap from hours at the stove and its pleats flattened, a faint turmeric-yellow smudge on the tucked end of the pallu"
+    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh",
+    "Face, hair and build: dark brown-black hair with grey streaks, in a loose low bun at the nape, with soft strands falling at the temples and cheeks; dark tortoiseshell rectangular acetate spectacles, clear lenses; small round black bindi; small pearl stud earrings; average build, soft at the waist",
+    "Costume (every scene, one for now): grey handloom cotton sari with a slate-blue woven border and a pallu striped in slate blue and grey, with a tasselled end, pallu over the left shoulder; grey elbow-sleeve blouse with a V-neck; thin gold bangle on the right wrist; small brown-strap watch on the left wrist; brown leather sandals"
    ]
   },
   {
    "name": "Vinay",
    "slug": "vinay",
    "face": "img/face-vinay.jpg",
-   "revised": true,
+   "revised": false,
    "card": {
     "one_line": "Shekhar's childhood friend, family in all but blood, who notices everything about Madhavi.",
     "age": "Reads 56 (not stated)",
@@ -210,7 +206,7 @@
      "Serves before anyone can ask",
      "Never presses for himself"
     ],
-    "recognise_them_by": "The man in white with a short salt-and-pepper full beard and thin gold wire-rim spectacles worn low on his nose."
+    "recognise_them_by": "The clean-shaven man in a white kurta with rolled sleeves, thick wavy greying hair and thin oval wire-rim spectacles."
    },
    "who": "Vinay grew up with Shekhar. Since Shekhar went he has been the family's mainstay (inference; the development pack's Abhay): he took the family to Kashmir after two years of going nowhere, sees to Savitri's medicine and the car, and on a Sunday offers to lay the plates. Rashmi says he has his own house yet is at the Saxenas' day and night (55). He once loved coloured kurtas; he has worn only white since the day Madhavi put her coloured saris away, and nobody asked why until today.",
    "wants": "For Madhavi to keep something for herself, and to be counted apart from 'those people' who would only ask where she kept the key.",
@@ -218,43 +214,38 @@
    "wardrobe": [
     {
      "scene": "Scene 2",
-     "wear": "white cotton kurta, salt-and-pepper beard and rectangular glasses"
+     "wear": "white cotton kurta, clean-shaven, thin wire-rim glasses"
     },
     {
      "scene": "Scene 5",
-     "wear": "white cotton kurta, salt-and-pepper beard and rectangular glasses"
+     "wear": "white cotton kurta, clean-shaven, thin wire-rim glasses"
     },
     {
      "scene": "Scene 5 (CONTINUED)",
-     "wear": "white cotton kurta, salt-and-pepper beard and rectangular glasses"
+     "wear": "white cotton kurta, clean-shaven, thin wire-rim glasses"
     },
     {
      "scene": "Scene 7",
-     "wear": "white cotton kurta, salt-and-pepper beard and rectangular glasses."
+     "wear": "white cotton kurta, clean-shaven, thin wire-rim glasses."
     },
     {
      "scene": "Scene 8",
-     "wear": "white cotton kurta, salt-and-pepper beard and rectangular glasses"
+     "wear": "white cotton kurta, clean-shaven, thin wire-rim glasses"
     }
    ],
    "facts": [
     "Gender: male",
     "Age: 56",
-    "Ethnicity/origin: North Indian, from Lucknow; Skin tone: warm medium brown; Eye colour: dark brown",
-    "Face: long, lean face with a high forehead and prominent cheekbones, heavy, straight grey-and-black brows that tuft at the inner ends, deep-set eyes with heavy upper lids and a long, slightly aquiline nose with a narrow bridge",
-    "Hair colour: white and iron grey, more white than grey, white at the temples and the front and iron grey through the crown, with a softened widow's peak; Hair length: collar-length, long enough at the nape to touch the collar; Hair texture: thick, straight with a slight wave; Hair styling: swept straight back off the forehead, a little untidy",
-    "Facial hair: a short, close-trimmed full beard and moustache, about 1 cm long, salt-and-pepper with more white than black, whitest at the chin and at the corners of the moustache, a neat line on the cheeks",
-    "Facial marks: deep crow's feet, two horizontal lines across the forehead, a short crease between the brows",
-    "Spectacles: thin gold-coloured metal wire full-rim spectacles with narrow, shallow rectangular clear lenses, worn slightly low on the nose",
-    "Build: tall and lean, about 180 cm, long arms, big bony hands, a narrow chest, a flat stomach, a tall man's slight stoop at the shoulders",
-    "Base outfit: a soft white handloom khadi cotton kurta with a visible slub weave, the matte white of washed khadi, straight-cut, the hem at the knee, a band collar, a short three-button placket with small white fabric-covered buttons, full-length sleeves with the cuffs turned back once to end at mid-forearm, two side-seam pockets; a plain white cotton pyjama, loose and straight-legged, the hems at the ankle, with a drawstring waist; barefoot indoors; worn with: an old plain steel wristwatch with a round off-white dial on a steel link strap, on his own left wrist; the kurta soft and lived-in, gently creased at the elbows and across the lap, the collar soft from washing"
+    "Ethnicity/origin: North Indian, from Lucknow",
+    "Face, hair and build: thick, wavy black hair with grey strands, a little tousled, swept back; clean-shaven; thin oval wire-rim spectacles with clear lenses, worn on his face; lean to medium build",
+    "Costume (every scene, one for now): white, slightly ivory, handloom cotton-linen kurta, knee-length, with a band collar, a short button placket, sleeves rolled to the forearm and side pockets; white pyjama; brown leather sandals"
    ]
   },
   {
    "name": "Savitri",
    "slug": "savitri",
    "face": "img/face-savitri.jpg",
-   "revised": true,
+   "revised": false,
    "card": {
     "one_line": "Amma, head of the Saxena house: exacting about her thaali, proud of her grandsons.",
     "age": "Reads 75 (not stated)",
@@ -264,7 +255,7 @@
      "Laughs out loud",
      "Proud of her grandsons"
     ],
-    "recognise_them_by": "The short, heavy-set elder with silver-white hair in a tight knot, a bare forehead, a bare face, and a pale sage sari."
+    "recognise_them_by": "Silver-grey hair in a loose low bun, a bare forehead and a pale sage sari with a thin gold border."
    },
    "who": "Savitri is Amma to everyone in the Saxena house. Her food is cooked separately, with its own ladle, and whoever fried fish must bathe before serving her; she will not bend on it, because she and no one else must answer to Bhagwan. She laughs out loud at old family stories, stops short at her son's name, and at four presents her bahu and grandsons to the bride's family with open pride.",
    "wants": "Her household done properly and on time: a washed sheet in the sitting room, kachoris fried only at the last minute, her plate kept by her own rule. A say for the elders in the match.",
@@ -272,30 +263,27 @@
    "wardrobe": [
     {
      "scene": "Scene 2",
-     "wear": "pale sage sari, silver-streaked centre part"
+     "wear": "pale sage sari, silver hair in a low bun"
     },
     {
      "scene": "Scene 5",
-     "wear": "pale sage sari, silver-streaked centre part"
+     "wear": "pale sage sari, silver hair in a low bun"
     },
     {
      "scene": "Scene 5 (CONTINUED)",
-     "wear": "pale sage sari, silver-streaked centre part"
+     "wear": "pale sage sari, silver hair in a low bun"
     },
     {
      "scene": "Scene 8",
-     "wear": "pale sage sari, silver-streaked centre part"
+     "wear": "pale sage sari, silver hair in a low bun"
     }
    ],
    "facts": [
     "Gender: female",
     "Age: 75",
-    "Ethnicity/origin: North Indian, from Lucknow; Skin tone: light brown; Eye colour: dark brown, with a faint grey ring at the edge of the iris",
-    "Face: broad, square face with a wide, square jaw, heavy jowls hanging below the jawline and a double chin, sparse, thin grey brows set low, deep-set eyes with a clear upper-lid crease and heavy, drooping upper lids, a broad nose with a high, prominent, hooked bridge and a wide tip, and a wide mouth with thin lips",
-    "Hair colour: silver-white with a few iron-grey strands at the back; Hair length: medium; Hair texture: fine, thinning at the parting; Hair styling: a centre parting, the hair pulled tightly back into a small low knot at the nape, with fine wisps loose at the temples",
-    "Facial marks: fine lines over the soft skin of the face, deep folds from the nose to the corners of the mouth, deep crow's feet at the corners of the eyes, small brown age spots on the temples and on the backs of the hands",
-    "Build: short and heavy-set, about 152 cm tall, with broad shoulders, a broad, soft middle, thick wrists and slightly bowed knees",
-    "Base outfit: an ankle-length pale sage-green sari of soft, much-washed handloom cotton, a light grey-green like a dried sage leaf, with a plain body and a narrow 2 cm woven border in dark bottle green along its edges, worn in the Nivi drape, the pleats tucked at the front of the waist and the hem at the ankle, the pallu brought across the chest and over her own left shoulder, then round the back and over her own right shoulder so that it covers both shoulders, its end tucked into the waist at her own right side; a matching pale sage-green plain cotton blouse, loose, with a high round neck, sleeves to the elbow and the hem at the waist; flat dark-brown leather indoor chappals; worn with: small plain round gold stud earrings; the cotton soft and slightly faded, a few creases across the lap from sitting, neat"
+    "Ethnicity/origin: North Indian, from Lucknow",
+    "Face, hair and build: silver-grey hair swept back into a loose low bun, with fine wisps at the temples; bare forehead; small gold flower stud earrings; medium build",
+    "Costume (every scene, one for now): pale sage-green cotton sari with a thin gold border and a pallu with gold stripes and tassels; sage elbow-sleeve blouse; one thin gold bangle on the right wrist; brown sandals"
    ]
   },
   {
@@ -305,14 +293,14 @@
    "revised": false,
    "card": {
     "one_line": "Shekhar's sister, the children's Bua: quick-tongued, claims her say, guards one silence.",
-    "age": "Reads 45 (not stated)",
+    "age": "Reads 48 (not stated)",
     "role_in_family": "The children's paternal aunt (Bua); Shekhar's sister and Savitri's daughter (strong inference); Madhavi's sister-in-law. Her marital status is not stated.",
     "three_traits": [
      "Quick-witted and warm",
      "Claims her place as the groom's bua",
      "Goes still at Bablu's name"
     ],
-    "recognise_them_by": "Shoulder-length black hair worn half-up, with one broad silver streak at the left temple."
+    "recognise_them_by": "Wavy dark hair loosely pinned up with grey at the crown, small gold hoops, and a mustard blouse under an indigo block-printed sari."
    },
    "who": "The children's Bua: Shekhar's sister and Savitri's daughter by strong inference, probably the younger since she calls him 'Bhaiya'. She is quick and funny at the table and takes her standing as the groom's aunt seriously. A boy called Bablu, who was on the Kashmir trip, is a pain she does not speak about.",
    "wants": "Her share of the family's big day: a say in Nikhil's match, and to be seen at her best when Varsha's family arrives.",
@@ -328,18 +316,15 @@
     },
     {
      "scene": "Scene 8",
-     "wear": "pink sari"
+     "wear": "mustard blouse, indigo printed sari"
     }
    ],
    "facts": [
     "Gender: female",
-    "Age: 45",
-    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh; Skin tone: warm medium brown; Eye colour: dark brown",
-    "Face: round face with a wide, low forehead, full cheeks and a soft, rounded chin, thick, straight black brows set low, a short, broad nose with a rounded tip and a wide mouth with a full lower lip",
-    "Hair colour: black, with one broad silver-white streak, about 3 cm wide, rising from her own left temple; Hair length: shoulder-length; Hair texture: thick and slightly wavy; Hair styling: a bare centre parting, the hair worn half-up with the top section caught at the back of the crown in a brown tortoiseshell clip, the ends loose on her shoulders and the silver-white streak visible",
-    "Facial marks: clear laugh lines from nose to mouth, fine creases at the corners of the eyes, a small round maroon bindi between the brows",
-    "Build: about 5 ft 2 in, full-figured and softly plump, with soft rounded shoulders and arms",
-    "Base outfit: a deep indigo blue sari, dark but clearly blue, in soft hand-block-printed mul cotton with a visible weave, printed with spaced flowers about 4 cm across in rust red and mustard yellow with small leaf-green leaves, set about 10 cm apart, and a 3 cm rust-red printed vine border, worn in the Nivi drape, the pleats tucked at the front of the waist and the hem at the ankle, the pallu brought across the chest and left loose over her own left shoulder, falling to the back of the knee; a fitted plain cotton blouse in mustard ochre, a deep warm yellow with a little brown, ending just below the bust, with a round neck and sleeves to the elbow; barefoot indoors; worn with: two thin plain gold bangles on each wrist and small gold drop earrings; lived-in Sunday cotton, with soft creases across the lap from sitting"
+    "Age: 48",
+    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh",
+    "Face, hair and build: wavy dark hair, grey at the crown, loosely pinned up with curls loose around the face; small gold hoop earrings; bare forehead; medium-full build",
+    "Costume (every scene, one for now): indigo-blue cotton sari, block-printed with white leaf sprigs, with a printed border and pallu; mustard-yellow elbow-sleeve blouse; thin gold bangles on both wrists; brown sandals"
    ]
   },
   {
@@ -356,7 +341,7 @@
      "Big appetite, no embarrassment",
      "Moves the table past a silence"
     ],
-    "recognise_them_by": "Stocky frame, full short jet-black beard and thick honey-amber rectangular spectacles."
+    "recognise_them_by": "Heavy-set, with a full black beard, short curly hair and clear-framed spectacles, in a blue band-collar kurta-shirt."
    },
    "who": "Madhavi's eldest son, whose match with Varsha is settled at four. The family clown who acts out his mother's shopping with a roti tin and eats half the dal. At four, in a blue kurta, he opens the door to his future in-laws.",
    "wants": "A good day for everyone: Varsha's family welcomed, his mother laughing, his elders pleased.",
@@ -364,35 +349,30 @@
    "wardrobe": [
     {
      "scene": "Scene 2",
-     "wear": "mustard polo, glasses and short beard"
+     "wear": "blue kurta, khaki trousers, full beard and clear-framed glasses"
     },
     {
      "scene": "Scene 5",
-     "wear": "mustard polo, glasses and short beard"
+     "wear": "blue kurta, khaki trousers, full beard and clear-framed glasses"
     },
     {
      "scene": "Scene 8",
-     "wear": "blue kurta, short beard and glasses"
+     "wear": "blue kurta, khaki trousers, full beard and clear-framed glasses"
     }
    ],
    "facts": [
     "Gender: male",
     "Age: 29",
-    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh; Skin tone: warm medium brown; Eye colour: dark brown",
-    "Face: broad, squarish face with full cheeks, thick, slightly arched black brows, deep-set eyes and a broad, straight nose with a rounded tip",
-    "Hair colour: jet black; Hair length: short at the sides, about 5 cm on top; Hair texture: thick and wavy; Hair styling: pushed up and back off the forehead, a little untidy",
-    "Facial hair: a full, short jet-black beard about 1 cm long over the cheeks, jaw and chin, joined to a dense moustache, with a neat cheek line",
-    "Facial marks: none",
-    "Spectacles: spectacles with thick rectangular frames of translucent honey-amber acetate and clear lenses",
-    "Build: stocky, about 5 ft 8 in tall, broad-chested, with heavy shoulders and a soft belly",
-    "Base outfit: a plain camel-brown cotton jersey crew-neck T-shirt, a mid, warm yellow-brown, with short sleeves ending on the upper arm, in a regular fit, a little snug over the belly; loose, straight faded charcoal-grey soft cotton lounge trousers, a dark grey; barefoot indoors; the cotton soft and lived-in, clothes for a Sunday at home"
+    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh",
+    "Face, hair and build: short curly black hair; full, trimmed, dense black beard joined to the moustache; clear transparent-framed rectangular spectacles; heavy-set",
+    "Costume (every scene, one for now): blue band-collar cotton kurta-shirt, hip-length, with a button placket and sleeves rolled; khaki cotton trousers; steel kada on the right wrist; brown-strap steel watch on the left wrist; brown leather sandals"
    ]
   },
   {
    "name": "Kabir",
    "slug": "kabir",
    "face": "img/face-kabir.jpg",
-   "revised": true,
+   "revised": false,
    "card": {
     "one_line": "Madhavi's younger son: a city journalist and songwriter who hates being shown off.",
     "age": "Reads 26 (not stated)",
@@ -402,7 +382,7 @@
      "Deflects attention",
      "Writes the news, sings his own tunes"
     ],
-    "recognise_them_by": "Long, tousled wavy black hair falling over his forehead; light stubble; slim and tall."
+    "recognise_them_by": "Slim, with tousled wavy dark hair and stubble, in a green checked shirt with rolled sleeves."
    },
    "who": "Madhavi's younger son, a journalist who writes city news and sings tunes he composes himself. Teasing and generous at lunch. Put on the spot at four, he deflects and hands the moment back to his brother.",
    "wants": "To do his work and his songs without accounting for them, and today to keep the spotlight on his brother.",
@@ -410,33 +390,30 @@
    "wardrobe": [
     {
      "scene": "Scene 2",
-     "wear": "broad-striped casual shirt, tousled hair"
+     "wear": "green checked shirt, tousled hair and stubble"
     },
     {
      "scene": "Scene 5",
-     "wear": "broad-striped casual shirt, tousled hair"
+     "wear": "green checked shirt, tousled hair and stubble"
     },
     {
      "scene": "Scene 8",
-     "wear": "green checked shirt, tousled hair"
+     "wear": "green checked shirt, tousled hair and stubble"
     }
    ],
    "facts": [
     "Gender: male",
     "Age: 26",
-    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh; Skin tone: medium brown; Eye colour: dark brown",
-    "Face: long, narrow oblong face with smooth, flat cheeks, a firm, angular jaw and a blunt chin, thick, straight black brows, heavy-lidded eyes, a broad, straight nose with a rounded tip and a mouth with a thin upper lip and a full lower lip",
-    "Hair colour: black; Hair length: about 10 cm on top and falling forward across the forehead to the brows, shorter at the sides and half over the ears; Hair texture: thick, wavy; Hair styling: untidy and tousled",
-    "Facial hair: light black stubble of a few days, even over the jaw, chin and upper lip",
-    "Build: tall and slim, about 5 ft 10 in, long-limbed, with narrow shoulders",
-    "Base outfit: a faded black half-sleeve shirt of washed cotton with a visible weave, the black softened toward dark charcoal by washing, plain, collared, the half sleeves ending above the elbow, the hem at the hip, worn untucked and relaxed with the top two buttons open; plain dark charcoal grey denim jeans, slim-straight, full length with the hems at the ankle; barefoot indoors; worn with: a black leather-strap wristwatch with a round steel dial on his own left wrist; the clothes soft and a little creased"
+    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh",
+    "Face, hair and build: tousled, wavy, medium-length dark-brown hair, swept up and back, with locks at the forehead; short stubble beard; slim",
+    "Costume (every scene, one for now): green, blue and beige checked cotton shirt, open at the collar, with sleeves rolled, worn untucked; olive-brown cotton trousers; brown sandals"
    ]
   },
   {
    "name": "Meethi",
    "slug": "meethi",
    "face": "img/face-meethi.jpg",
-   "revised": true,
+   "revised": false,
    "card": {
     "one_line": "Madhavi's daughter, most likely the youngest; curious about a trip she can't remember.",
     "age": "Reads 22 (not stated)",
@@ -446,7 +423,7 @@
      "Curious about the family's past",
      "Knows when to stop asking"
     ],
-    "recognise_them_by": "Petite, with open shoulder-length dark waves swinging against oxidised silver jhumkas."
+    "recognise_them_by": "One long loose plait over her left shoulder, silver jhumkas and a teal embroidered kurta."
    },
    "who": "Madhavi's daughter and Nikhil's little sister, most likely the youngest. She was three on the Kashmir trip and knows it only through stories and a photo. She has been asking Maa to choose her sweater herself.",
    "wants": "Her share of the family memory she was too young to keep, and Maa to pick her sweater.",
@@ -454,22 +431,19 @@
    "wardrobe": [
     {
      "scene": "Scene 2",
-     "wear": "turquoise kurti, shoulder-length waves"
+     "wear": "teal embroidered kurta, long side plait"
     },
     {
      "scene": "Scene 5",
-     "wear": "turquoise kurti, shoulder-length waves"
+     "wear": "teal embroidered kurta, long side plait"
     }
    ],
    "facts": [
     "Gender: female",
     "Age: 22",
-    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh; Skin tone: light brown; Eye colour: very dark brown",
-    "Face: heart-shaped face with a broad forehead, high, rounded cheekbones and a narrow, pointed chin, thick dark brows with a soft arch, large, round, wide-set eyes, a small, straight nose with a slightly upturned tip and a small, full mouth with a bow-shaped upper lip",
-    "Hair colour: dark brown-black; Hair length: shoulder-length; Hair texture: loose waves; Hair styling: a centre parting, worn open in loose waves to the shoulders and tucked behind her own right ear",
-    "Facial marks: none",
-    "Build: petite and slim, about 5 ft 1 in",
-    "Base outfit: a rose-pink cotton cambric kurti, a soft mid pink, straight-cut, with a plain body and a band of white thread embroidery around a notched round neckline, three-quarter sleeves ending at the mid-forearm, the hem at the hip; straight light warm cream cotton pants, plain, the hems at the ankle; barefoot indoors; worn with: a pair of oxidised silver jhumka earrings about 2.5 cm long and a tiny silver nose stud in her own left nostril; the cotton fresh and soft"
+    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh",
+    "Face, hair and build: long dark hair in one loose plait over her left shoulder, with wisps around the face; silver jhumka earrings; bare forehead; slim",
+    "Costume (every scene, one for now): teal cotton kurta with white chikan embroidery and three-quarter sleeves, knee-length; cream salwar with a small teal block print; thin silver bangles on the right wrist; brown embroidered juttis"
    ]
   },
   {
@@ -486,7 +460,7 @@
      "Speaks up for the cook",
      "Playful with the family"
     ],
-    "recognise_them_by": "Thin round matte-black metal spectacles and one long black plait over her left shoulder."
+    "recognise_them_by": "Thin black rectangular spectacles, black hair in a low ponytail, and an off-white kurta printed with small pink flowers."
    },
    "who": "Kabir's friend, eating with the Saxenas on the day of the rishta and easy enough to call Madhavi Chachi and Vinay Chacha. She notices the work behind lunch, and the woman who has not eaten.",
    "wants": "That Madhavi gets her credit, and gets to eat.",
@@ -494,31 +468,27 @@
    "wardrobe": [
     {
      "scene": "Scene 2",
-     "wear": "white floral kurta and dark-framed spectacles."
+     "wear": "white floral kurta and thin black-framed glasses."
     },
     {
      "scene": "Scene 5",
-     "wear": "white floral kurta and dark-framed spectacles."
+     "wear": "white floral kurta and thin black-framed glasses."
     },
     {
      "scene": "Scene 5 (CONTINUED)",
-     "wear": "white floral kurta and dark-framed spectacles."
+     "wear": "white floral kurta and thin black-framed glasses."
     },
     {
      "scene": "Scene 8",
-     "wear": "white floral kurta and dark-framed spectacles"
+     "wear": "white floral kurta and thin black-framed glasses"
     }
    ],
    "facts": [
     "Gender: female",
     "Age: 25",
-    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh; Skin tone: medium brown; Eye colour: dark brown",
-    "Face: square face with a broad, straight jaw with clear, angular corners and a wide, square chin, thick, strong black brows curved in rounded arches over the eyes, deep-set eyes with a clear crease in each upper eyelid, and a straight nose of medium length with a high, narrow bridge rising from between the brows and a defined tip with the nostrils set close beside it",
-    "Hair colour: black; Hair length: to mid-back; Hair texture: straight and glossy; Hair styling: a centre parting, hair braided into one long loose plait brought forward over her own left shoulder, tied at the end with a black elastic",
-    "Facial marks: a small dark mole just above the corner of her upper lip on her own right side",
-    "Spectacles: round spectacles with thin matte black metal rims about 2 mm wide and clear lenses",
-    "Build: tall, about 5 ft 6 in, slim and long-necked",
-    "Base outfit: a straight-cut kurta of fine cotton mul in leaf green, a fresh mid yellow-green like a young neem leaf, knee-length with the hem at the knee, a round neck and a front placket, white chikankari embroidery in a 6 cm band around the round neck and down the front placket to mid-chest, the rest of the kurta plain, three-quarter sleeves ending halfway between the elbow and the wrist; plain straight light warm cream cotton pants, ankle-length with the hems at the ankle; barefoot indoors; worn with: small round gold stud earrings and a thin tan leather-strap watch with a small round gold dial on her own left wrist; both garments fresh"
+    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh",
+    "Face, hair and build: black hair, centre-parted, pulled back into a low ponytail, with loose strands; thin black-framed rectangular spectacles; small stud earrings; bare forehead; slim",
+    "Costume (every scene, one for now): off-white cotton kurta with a small pink flower block print, three-quarter sleeves, a notched neck and a printed hem border; off-white straight trousers; small brown-strap watch on the left wrist; brown kolhapuri sandals"
    ]
   },
   {
@@ -535,9 +505,9 @@
      "Dry and brief: her sentences close a subject",
      "Watchful of her daughter's empty place"
     ],
-    "recognise_them_by": "A small, thin, white-haired woman with small oval gunmetal spectacles worn low on her nose."
+    "recognise_them_by": "A full-figured, grey-haired woman in thin metal-rim spectacles and a dark maroon bindi, in an indigo checked sari with a teal border."
    },
-   "who": "Madhavi's mother, a slight woman in her seventies. She lives in the Chowk house with her husband Gopal, their son Avinash and his wife Rashmi. She speaks little, and sharply. She will not eat the best piece of fish: her daughter once could not eat rice without fish, and now cooks it with her own hands for everyone else (46).",
+   "who": "Madhavi's mother, a full-figured woman in her seventies. She lives in the Chowk house with her husband Gopal, their son Avinash and his wife Rashmi. She speaks little, and sharply. She will not eat the best piece of fish: her daughter once could not eat rice without fish, and now cooks it with her own hands for everyone else (46).",
    "wants": "To see her daughter given a place of her own: a share at the table and a seat in the room. She sends the wish through others: through the future bride, whom she will ask to put fish in Madhavi's plate (48), and through the chair she opens at four (156, 166).",
    "manner": "Small, exact movements. She pushes her bowl away with one finger (39), turns her palm down over the plate (R1 L37) and looks over the top of her spectacles (R1 L50). She unfolds the borrowed chair with her own hands and beckons (156). Her short sentences either close a subject ('Mere ghutnon ko chhod. Apni thaali dekh.' 44) or turn a question back on the person who asked it (54).",
    "wardrobe": [
@@ -553,20 +523,16 @@
    "facts": [
     "Gender: female",
     "Age: 73",
-    "Ethnicity/origin: North Indian, from old Lucknow, Uttar Pradesh; Skin tone: fair; Eye colour: dark brown",
-    "Face: small, narrow oval face with slightly hollow cheeks under clear cheekbones and a small, pointed chin, thin, sparse, almost straight grey brows, small, deep-set eyes under slightly hooded lids, a small, straight nose with a narrow tip and thin lips",
-    "Hair colour: almost entirely white with a few pale grey strands; Hair length: collarbone-length; Hair texture: thin, fine and straight; Hair styling: a centre parting with a thin, faded line of red sindoor at the front of the parting, the hair combed flat and pulled back into a small tight bun, about the size of a walnut, at the nape, with a few short loose strands at the temples",
-    "Facial marks: lines across the forehead, two short vertical lines between the brows, deep fan lines at the outer corners of the eyes, fine vertical lines above the upper lip, soft, loose skin under the jaw, thin, finely creased skin with a few small brown age spots on the cheekbones, a small round maroon bindi between the brows",
-    "Spectacles: small oval full-rim spectacles with a thin gunmetal-grey metal frame and clear lenses, worn low on the bridge of the nose",
-    "Build: small, slight, thin and frail, about 150 cm tall, with narrow shoulders, thin arms and wrists, a slightly rounded upper back, and thin hands with visible veins and a few small brown age spots on the backs",
-    "Base outfit: a deep ochre matte tussar silk sari with a faint natural slub, a plain body and a plain 5 cm bottle-green woven border along both edges, the pallu deep ochre with one wide bottle-green band at its end, worn in the Nivi drape, the pleats pressed flat and tucked at the front of the waist, falling to the ankles, and the pallu brought across the chest and over her own left shoulder, pinned in place there, and hanging down her back to the back of the knee; a bottle-green cotton-silk blouse matching the border, plain, with a round neck, sleeves to the elbow and its hem at the waist, in an easy fit; barefoot; worn with: small round gold stud earrings, a thin gold chain at the neck and two thin plain gold bangles on each wrist; the sari freshly unfolded, with faint pressed fold lines still showing and light creases at the lap"
+    "Ethnicity/origin: North Indian, from old Lucknow, Uttar Pradesh",
+    "Face, hair and build: grey-white hair pulled back; thin metal-rim rectangular spectacles; small round very dark maroon bindi; gold drop earrings, thin gold chain; full-figured",
+    "Costume (every scene, one for now): indigo-blue checked cotton sari with a teal printed border and a teal flowered pallu; navy elbow-sleeve blouse; gold bangle on each wrist; brown sandals"
    ]
   },
   {
    "name": "Gopal",
    "slug": "gopal",
    "face": "img/face-gopal.jpg",
-   "revised": true,
+   "revised": false,
    "card": {
     "one_line": "Nikhil's nana and Vimla's husband, who speaks twice, naming what others forget.",
     "age": "Reads 78 (not stated)",
@@ -576,9 +542,9 @@
      "A man of few words, each one pointed",
      "Stands by his wife without fuss"
     ],
-    "recognise_them_by": "A bald brown dome ringed by short white hair, large ears and a thick white moustache; he wears no spectacles."
+    "recognise_them_by": "A slim old man with thin white hair combed back, a white moustache and thin gold oval wire-rims, in a pale rose short-sleeved shirt."
    },
-   "who": "Madhavi's father (strong inference), a tall, thin man near eighty who eats beside Vimla at the Chowk table. He speaks twice, and both times says what the others avoid: whose favourite piece of fish that was, and that not even Vinay could change things in the Saxena house.",
+   "who": "Madhavi's father (strong inference), a slim man near eighty who eats beside Vimla at the Chowk table. He speaks twice, and both times says what the others avoid: whose favourite piece of fish that was, and that not even Vinay could change things in the Saxena house.",
    "wants": "For his family to remember Madhavi as she was before her marriage (45). The designer's reading: peace at his table, and his wife understood.",
    "manner": "He glances from the fish to his wife before he speaks (R1 L41). Few words, in a quiet, rueful register that he never raises. At four he sits to one side with Vimla (148). Designer's proposal: forearms on the table edge, hands loosely clasped, slow to rise.",
    "wardrobe": [
@@ -594,32 +560,28 @@
    "facts": [
     "Gender: male",
     "Age: 78",
-    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh; Skin tone: medium brown; Eye colour: dark brown",
-    "Face: long, narrow face with hollow temples and a long jaw, bushy white brows that stick out a little, deep-set, heavy-lidded eyes, a long, straight nose, slightly hooked at the tip, and large ears that stand slightly away from the head",
-    "Hair colour: white; Hair length: short, the top of the head completely bald; Hair texture: cropped close and neat; Hair styling: a high, domed head completely bald on top, the short white hair cropped close and neat around the sides and back above the ears, freshly combed",
-    "Facial hair: a thick white moustache, full and trimmed straight along the line of the upper lip, which it covers; otherwise clean-shaven",
-    "Facial marks: deep lines from the nose to the corners of the mouth, the skin crinkled at the corners of the eyes, a few dark age spots on the crown and temples, loose skin on the neck",
-    "Build: tall and thin, about 178 cm, bony shoulders, long arms, prominent wrist bones, a slight forward stoop at the neck",
-    "Base outfit: a plain pale fawn (light sand with a little brown) cotton kurta, straight-cut and easy, knee-length with the hem at the knee, a mandarin collar and full sleeves to the wrist; over it, a plain bottle green (dark green with a little black) khadi cotton sleeveless jacket with a visible hand-spun texture, hip-length with the hem at the hip, a mandarin collar, buttoned to the top with five self-fabric covered buttons, two lower welt pockets, a little loose on his thin chest; a plain off-white cotton pyjama, loose and straight, full length with the hems at the ankle; barefoot; worn with: a steel-strap wristwatch with a round white dial on his own left wrist; freshly ironed, the jacket crisp, the kurta lightly creased at the lap"
+    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh",
+    "Face, hair and build: thin white hair combed straight back from a receding hairline, longer over the ears; trimmed white moustache, clean-shaven chin; thin gold oval wire-rim spectacles; slim",
+    "Costume (every scene, one for now): pale rose (dusty pink) short-sleeved linen shirt with a chest pocket, untucked; oatmeal linen trousers; brown-strap gold watch on the left wrist; brown sandals"
    ]
   },
   {
    "name": "Avinash",
    "slug": "avinash",
    "face": "img/face-avinash.jpg",
-   "revised": true,
+   "revised": false,
    "card": {
     "one_line": "Madhavi's brother, probably the younger, protective of her name, keen that today goes smoothly.",
-    "age": "Reads 45 (not stated)",
+    "age": "Reads 48 (not stated)",
     "role_in_family": "Son of Vimla and Gopal; Madhavi's brother (inference), probably the younger (weak inference from 'Didi', 53); Rashmi's husband (strong inference)",
     "three_traits": [
      "Practical: wants the day to go to plan",
      "Protective of the family's name",
      "Blunt and brief when he shuts something down"
     ],
-    "recognise_them_by": "A stocky man with curly black hair greying at the temples, a black moustache and a short chin beard."
+    "recognise_them_by": "A heavy-set man with a thick black moustache, dark square-framed spectacles and hair greying at the temples, in a cream kurta with a small rust print."
    },
-   "who": "Vimla and Gopal's son and, by inference, Madhavi's brother, probably the younger: a stocky man in his mid-forties. He worries about his mother's eating and her knees, wants today's visit at the Saxenas' to pass without trouble, and silences his wife when she starts on Vinay.",
+   "who": "Vimla and Gopal's son and, by inference, Madhavi's brother, probably the younger: a heavy-set man in his late forties. He worries about his mother's eating and her knees, wants today's visit at the Saxenas' to pass without trouble, and silences his wife when she starts on Vinay.",
    "wants": "Nikhil's match settled without a scene. He warns his mother not to raise the fish at the Saxenas', because by two minutes past four 'samdhanji ghadi dekhne lagengi': Savitri will be looking at the clock (47). He also wants his mother fed (43, 58).",
    "manner": "He leans forward over his plate to scold (R1 L39) and looks up from it to warn (R1 L43). Then he sets his spoon down and looks straight at Rashmi (R1 L52). Short, flat questions: he never names the accusation, he just closes it ('Kisi ne poochha bhi hai tumse?' 56).",
    "wardrobe": [
@@ -630,14 +592,10 @@
    ],
    "facts": [
     "Gender: male",
-    "Age: 45",
-    "Ethnicity/origin: North Indian, from old Lucknow, Uttar Pradesh; Skin tone: medium brown; Eye colour: dark brown",
-    "Face: broad face, a little long, with full cheeks and a heavy, rounded jaw, thick, straight black brows that almost meet above the nose, a long, straight nose, slightly hooked at the tip, and large ears that stand slightly away from the head",
-    "Hair colour: black, grey at the temples, with a few grey hairs through the curls; Hair length: short at the sides, fuller on top; Hair texture: dense, springy curls; Hair styling: worn natural, the curls a little unruly on top",
-    "Facial hair: a thick black moustache with a few grey hairs at the corners, trimmed to the line of the upper lip and joined at the corners of the mouth to a short, close-trimmed black beard on the chin only, about a centimetre long, with a few grey hairs; cheeks and jawline shaved clean, with a blue-black shadow of stubble",
-    "Facial marks: two short horizontal lines on the forehead",
-    "Build: stocky, medium height (about 170 cm), with a broad chest and shoulders, thick forearms, a slight belly and a short, thick neck",
-    "Base outfit: a short, hip-length, straight-cut mid ash-grey (charcoal mixed half and half with white) handloom cotton kurta with a visible slub, plain, with a mandarin collar and a three-button placket, the hem at the hip, the sleeves rolled to just below the elbow; a loose, plain off-white cotton pyjama; barefoot indoors; worn with: a black leather-strap wristwatch with a round steel case on his own left wrist and a plain gold band ring on the ring finger of his own right hand; clean, a Sunday-at-home kurta, lightly creased at the rolled sleeves"
+    "Age: 48",
+    "Ethnicity/origin: North Indian, from old Lucknow, Uttar Pradesh",
+    "Face, hair and build: thick, dark, slightly wavy hair combed back, greying at the temples; thick black moustache, clean-shaven chin; dark square-framed acetate spectacles; heavy-set",
+    "Costume (every scene, one for now): cream cotton kurta with a small rust-brown leaf print, a band collar and sleeves rolled; white pyjama; steel kada on the right wrist; steel watch on the left wrist; brown sandals"
    ]
   },
   {
@@ -654,7 +612,7 @@
      "Outwardly helpful, inwardly pointed",
      "Worried about what outsiders will say"
     ],
-    "recognise_them_by": "A sharp, diamond-shaped face, a single long black plait down her back, a bright line of sindoor and a brick-red blouse."
+    "recognise_them_by": "Dark hair centre-parted into a low bun, a small red bindi and gold studs, and a brick-red blouse under a cream printed sari."
    },
    "who": "The bahu of the Chowk house, in her early forties, married to Avinash (strong inference). She runs its kitchen: she has the fish cut to her mother-in-law's liking and serves everyone. Helpful on the surface, she sets the ladle down to say what the neighbourhood might say about Vinay and her Didi.",
    "wants": "Credit for her work (42). The designer's reading: a firmer place in a house where her mother-in-law's loyalty runs to her own daughter.",
@@ -668,19 +626,16 @@
    "facts": [
     "Gender: female",
     "Age: 42",
-    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh; Skin tone: warm medium brown; Eye colour: dark brown",
-    "Face: diamond-shaped face with a narrow forehead, wide, high cheekbones and a narrow, pointed chin, thin, high-arched brows, almond-shaped, slightly narrow eyes, a short nose with a slight hook at the tip and thin lips",
-    "Hair colour: jet black; Hair length: long; Hair texture: thick and glossy; Hair styling: a centre parting with a bright line of vermilion sindoor along it, the hair pulled back smoothly into a single long plait that hangs straight down her back to mid-back, tied at the end with a black cotton tassel",
-    "Facial marks: faint lines at the corners of the mouth, a round red bindi between the brows, a thin line of black kajal along the lower lids",
-    "Build: short and wiry, about 155 cm tall, with narrow shoulders, thin, sinewy forearms and a narrow waist",
-    "Base outfit: a pale turmeric-yellow sari (turmeric let down with plenty of white) of soft cotton mulmul, printed all over with brick-red and burnt-orange flowers about 3 cm across with small olive-green leaves, the flowers spaced about 5 cm apart, with a narrow 2 cm brick-red border, worn in the Nivi drape, the pleats tucked at the front of the waist and the pallu brought across the chest and over her own left shoulder, then round the back and tucked firmly into the waist at her own right hip, for serving; a plain brick-red cotton blouse (fired-clay red with a little crimson), fitted, with a round neck and elbow-length sleeves, the sleeves to the elbow; barefoot indoors; worn with: small gold drop earrings, a small gold stud in her own left nostril, a gold chain with a short black-bead mangalsutra, and on each wrist a few red glass bangles between two thin gold bangles; a clean house sari, softened from washing, creased at the waist where the pallu is tucked"
+    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh",
+    "Face, hair and build: dark hair, centre-parted, smoothed back into a low bun at the nape; small red bindi; gold ball stud earrings; average build",
+    "Costume (every scene, one for now): cream cotton sari with a small red-and-grey flower print and a red printed border and pallu; brick-red elbow-sleeve blouse; one thin gold bangle on the right wrist; tan sandals"
    ]
   },
   {
    "name": "Varsha Ki Maa",
    "slug": "varsha-ki-maa",
    "face": "img/face-varsha-ki-maa.jpg",
-   "revised": true,
+   "revised": false,
    "card": {
     "one_line": "Varsha's mother, who speaks for her joint household at the Saxenas' door.",
     "age": "Reads 52 (not stated)",
@@ -690,7 +645,7 @@
      "practical: likes things settled calmly",
      "keeps the order of elders"
     ],
-    "recognise_them_by": "A deep royal-blue silk sari with a gold border, and black hair in a large bun set high at the back of the head."
+    "recognise_them_by": "A deep indigo handloom sari with a thin gold border, sindoor in the parting, a small red bindi and small gold drop earrings."
    },
    "who": "Varsha's mother. She has come with her husband, his elder brother and his elder brother's wife to settle Varsha's match with Nikhil (148, 152, 162). She has spoken to Savitri on the phone many times, and today they meet face to face (153). She is the only one of the four guests who speaks, and she speaks for all of them, including the grandparents who stayed home (162).",
    "wants": "To see for herself that Varsha will be at home here, above all with Nikhil's mother, which is Varsha's biggest worry (154). And to keep 'the remaining things' for a calm sit-down later (164).",
@@ -704,12 +659,9 @@
    "facts": [
     "Gender: female",
     "Age: 52",
-    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh; Skin tone: light brown; Eye colour: dark brown",
-    "Face: broad, big-boned, rectangular face with a high forehead, firm cheeks and a wide, strong, square, angular jaw as wide as the cheekbones, ending in a broad, square chin, straight, medium-thick black brows set level, large eyes with a clear upper-lid crease and upper lids that fold over the crease at the outer corners, a long, straight, prominent nose with a high, narrow bridge that starts between the brows, and a medium-width mouth with a thin upper lip and a fuller lower lip",
-    "Hair colour: black with a few grey strands at the temples; Hair length: long, reaching the middle of the back when open; Hair texture: thick and straight; Hair styling: a centre parting with a thin line of red sindoor along it, the hair combed smooth and wound into a large, smooth, round bun set high at the back of the head, level with the tops of the ears",
-    "Facial marks: fine crow's feet at the corners of the eyes, two soft lines across the forehead, light smile lines from the nose to the corners of the mouth, a medium round red-brown maroon bindi about 6 mm across between the brows, a thin line of kajal along the lower lid",
-    "Build: about 165 cm, tall; big-boned and broad-shouldered, with strong forearms and a full waist; solid and strong-framed",
-    "Base outfit: a deep royal-blue Banarasi katan silk sari, a clean, true, mid-dark blue (pure ultramarine with a little black added), medium weight, smooth, with a soft sheen, its body plain, with a plain gold zari border band 8 cm wide along both edges and a deep royal-blue pallu crossed by three plain gold zari bands, each 5 cm wide, worn in the Nivi drape with six pleats tucked at the front of the waist and the pallu brought across the chest and over her own left shoulder, falling to the back of the knee; a matching blouse in the same deep royal-blue katan silk, plain, with a round neck at the collarbone and sleeves to the elbow, each sleeve edged with a 1 cm gold zari band, fitted with easy room; low-heeled tan leather sandals with a slim gold-tone buckle strap; worn with: a mangalsutra of small black beads with a round gold pendant, sitting at the neckline, small plain round gold stud earrings, two plain gold bangles on each wrist and silver toe rings; fresh and pressed, put on for this visit, the sari slightly crumpled across the lap from the rickshaw ride"
+    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh",
+    "Face, hair and build: dark hair, centre-parted with sindoor, pulled back low at the nape; small red bindi; small gold drop earrings, thin gold chain; plump build",
+    "Costume (every scene, one for now): deep indigo handloom cotton sari with a thin gold zari border and a pallu with gold stripes and tassels; matching indigo blouse; gold bangle on the right wrist; gold watch on the left wrist; brown sandals"
    ]
   },
   {
@@ -726,7 +678,7 @@
      "happy to let others talk",
      "warm toward the boy"
     ],
-    "recognise_them_by": "A plain light apricot-orange kurta, dark-brown browline spectacles and a salt-and-pepper moustache on a round, paunchy man."
+    "recognise_them_by": "A heavy-set man with a broad smile under a thick black moustache and black rectangular spectacles, in a cream kurta with small multicoloured flowers."
    },
    "who": "Varsha's father and Tauji's younger brother. He has come with his wife and his elder brother to settle his daughter's match (152, 162). He says nothing all afternoon. His one beat is the laugh, after Nikhil's joke about his bua, that breaks the formality (161).",
    "wants": "For the visit to go easily and for his daughter to be happy. His laugh says he already likes the boy.",
@@ -740,14 +692,9 @@
    "facts": [
     "Gender: male",
     "Age: 56",
-    "Ethnicity/origin: North Indian, from Lucknow; Skin tone: warm medium brown; Eye colour: dark brown",
-    "Face: round, fleshy face with full cheeks, soft jowls and a double chin, gently arched black brows flecked with grey, small, heavy-lidded eyes and a broad-based, fleshy nose",
-    "Hair colour: black streaked with grey, greyer at the sides and in the sideburns; Hair length: short, receded at both temples to a high forehead, full over the crown; Hair texture: straight; Hair styling: a side parting on his own left, combed flat with a little oil",
-    "Facial hair: a medium salt-and-pepper moustache, black mixed evenly with grey, trimmed neatly along the line of the upper lip; cheeks and chin clean-shaven",
-    "Facial marks: deep laugh lines from the nose to the mouth, creases fanning from the eye corners, two horizontal lines across the forehead",
-    "Spectacles: browline frames, a dark-brown acetate upper rim with thin silver-metal lower rims, clear lenses",
-    "Build: plump, soft and paunchy, of average height (about 167 cm), with a short, thick neck, narrow, sloping shoulders, a round belly that pushes the kurta forward, thick wrists and short fingers",
-    "Base outfit: a plain, self-coloured light apricot-orange cotton-silk kurta, a clear, light-mid warm orange, with a dull sheen and a fine visible weave, cut straight and roomy, the hem at the knee, a band collar, five small matching buttons down the placket to mid-chest, full sleeves to the wrist with buttoned cuffs; a plain cream cotton pyjama with a visible weave, straight and loose in the leg, the hems at the ankle; dark-brown leather Peshawari chappals; worn with: a steel wristwatch with a brown leather strap on his own left wrist and a gold ring set with a red coral stone on his own right ring finger; the kurta and pyjama pressed this morning"
+    "Ethnicity/origin: North Indian, from Lucknow",
+    "Face, hair and build: short dark hair with a little grey, receding at the temples; thick black moustache, clean-shaven chin; black rectangular acetate spectacles; broad open smile; heavy-set",
+    "Costume (every scene, one for now): cream cotton kurta with a small multicoloured (orange, yellow, teal) flower print, a band collar and sleeves rolled; white pyjama; brown leather sandals"
    ]
   },
   {
@@ -764,7 +711,7 @@
      "reserved",
      "carries the household's standing"
     ],
-    "recognise_them_by": "A plain charcoal-grey kurta on a square-jawed, clean-shaven man with thick iron-grey hair combed straight back."
+    "recognise_them_by": "A slim, clean-shaven man with thinning hair and thin gold rimless spectacles, in a dusty rose striped kurta."
    },
    "who": "The elder brother of Varsha's father and the senior man of a family that lives as one household (152, 162). He has come to witness his niece's match and says nothing. His younger brother's wife introduces him and his wife first, as her 'jeth-jethaani' (162).",
    "wants": "That the proper forms are kept, and that his family's standing is respected in a new house.",
@@ -778,13 +725,9 @@
    "facts": [
     "Gender: male",
     "Age: 64",
-    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh; Skin tone: medium brown; Eye colour: dark brown",
-    "Face: broad, square face with a heavy jaw and full cheeks, thick, straight grey-and-black brows, slightly bushy at the inner ends, deep-set, heavy-lidded eyes, a straight, broad-based nose and a wide, thin-lipped mouth",
-    "Hair colour: iron grey, dark grey and white mixed evenly, whiter at the temples; Hair length: short at the back and sides, longer on top; Hair texture: thick and full, with a full, straight hairline, only slightly higher at the temples; Hair styling: combed straight back with oil",
-    "Facial hair: clean-shaven",
-    "Facial marks: three lines across the forehead, deep lines from the nose to the corners of the mouth, loose skin under the jaw",
-    "Build: about 175 cm tall, solid and broad-shouldered, with a deep chest, a flat stomach and big hands",
-    "Base outfit: a long, straight-cut dark charcoal grey matka raw silk kurta, matte, with a visible slubbed texture, plain, with a band collar, five small dark horn buttons down the placket to mid-chest, full sleeves to the wrist with buttoned cuffs and the hem at the knee, sitting squarely on his broad shoulders; a narrow oatmeal beige cotton churidar pyjama, plain, reaching to the ankles and gathered in folds at the ankles; plain black leather nagra slip-on shoes with closed toes; worn with: a slim gold-tone wristwatch with a metal strap on his own left wrist and a red-and-yellow cotton kalava thread on his own right wrist; crisp, the raw silk holding its shape, with sitting creases across the lap"
+    "Ethnicity/origin: North Indian, from Lucknow, Uttar Pradesh",
+    "Face, hair and build: thinning dark hair, grey at the temples, combed back from a receding hairline; clean-shaven; thin gold rimless rectangular spectacles; slim",
+    "Costume (every scene, one for now): dusty rose (muted red-pink) striped handloom kurta with a band collar and full sleeves, knee-length; white pyjama; brown sandals"
    ]
   },
   {
@@ -801,7 +744,7 @@
      "reserved",
      "steady and unhurried"
     ],
-    "recognise_them_by": "Henna-copper hair in a small low bun above a deep crimson sari, on the smallest of the guests."
+    "recognise_them_by": "A beige printed sari with a deep burgundy border, sindoor in the parting, a low bun and a black-and-red bead necklace."
    },
    "who": "Tauji's wife, introduced as Varsha Ki Maa's jethaani (152, 162). She is the senior woman of the visiting party; her mother-in-law, who stayed home today, heads the women at home (162). She says nothing all afternoon.",
    "wants": "To see the house and the women her niece will live among, and to carry a full account home to her mother-in-law and father-in-law.",
@@ -815,12 +758,9 @@
    "facts": [
     "Gender: female",
     "Age: 60",
-    "Ethnicity/origin: North Indian, from Lucknow; Skin tone: fair; Eye colour: very dark brown",
-    "Face: small, round face with full, soft cheeks and a short, square chin, high, thin, arched brows, large, round, wide-open eyes set wide apart, a small, sharp, narrow nose with a high, thin bridge, a fine pointed tip and small, narrow nostrils, and a small mouth with thin lips",
-    "Hair colour: dyed with henna to a deep copper-auburn along its length, with a band of grey-white roots about a finger wide along the parting; Hair length: waist-length; Hair texture: thin and straight; Hair styling: a centre parting with a broad stroke of bright red sindoor filling the front of the parting, the hair pulled tight into a small low bun at the nape, held with black pins",
-    "Facial marks: fine wrinkles fanning from the eye corners, a soft vertical line between the brows, faint sun spots on the cheekbones, light creases on the neck, a large round vermilion-red bindi about 12 mm across, centred between the brows, a thin line of kajal along the eyes",
-    "Build: small and slight, about 150 cm tall, narrow-shouldered, with thin wrists and a very straight back",
-    "Base outfit: a deep crimson red handloom cotton-silk sari, a dark, true red, with a close, matte weave and a low sheen, plain between a narrow plain gold zari border band 4 cm wide along both edges, its deep crimson red pallu crossed by three narrow gold zari bands, each 1.5 cm wide, worn in the Nivi drape with the pleats tucked at the front of the waist and the hem at the ankle, the pallu brought across the chest and over her own left shoulder, its end brought round the back and tucked at her own right waist, the head uncovered; a matching deep crimson red cotton-silk blouse, plain, with a high round neck, the sleeves to the elbow, the hem just below the bust and a comfortable fit; flat dark brown leather chappals; worn with: a mangalsutra-style necklace of small black, red and gold beads with a small gold pendant, medium gold jhumka earrings, on each wrist six red glass bangles between two thin gold bangles, silver toe rings and thin silver anklets; worn fresh, the pleats a little soft"
+    "Ethnicity/origin: North Indian, from Lucknow",
+    "Face, hair and build: dark hair with grey, centre-parted with sindoor, pulled into a low bun; small red bindi; gold stud earrings; black, red and gold bead necklace; medium-full build",
+    "Costume (every scene, one for now): beige cotton sari with a fine red and ochre vine print, a deep burgundy flowered border and a burgundy pallu; beige elbow-sleeve blouse; gold bangle on each wrist; brown sandals"
    ]
   }
  ],
@@ -3905,7 +3845,7 @@
    "REFERENCES": "@image1 as MADHAVI, widowed mother of Nikhil, Kabir and Meethi; quietly funny.\n@image2 as VINAY, Shekhar’s childhood friend; honorary uncle who notices small things.\n@image3 as SAVITRI, Madhavi’s mother-in-law; exacting at the table and proud of her grandchildren.\n@image4 as REENA, Shekhar’s sister; quick-witted aunt with a painful memory.\n@image5 as NIKHIL, eldest son and prospective groom; affectionate mimic.\n@image6 as KABIR, younger son, city reporter and singer.\n@image7 as MEETHI, youngest daughter; curious about the Kashmir trip.\n@image8 as MAANSI, Kabir’s friend; notices the work behind lunch.",
    "INTENT": "Create an affectionate Hindi family lunch in the Saxena dining room, where Madhavi, Vinay, Savitri, Reena, Nikhil, Kabir, Meethi and Maansi share familiar jokes, briefly encounter a painful memory and return to warmth.",
    "LOGIC": "Keep the cooking doorway to camera right and the courtyard to camera left. From the courtyard side, the children occupy the far bench; Madhavi can walk its length. The roti tin is the only object in the imitation. All conversational coverage remains on the courtyard side of the principal table axis, including the angle directed toward the kitchen. Nikhil and Kabir sit within arm’s reach. Reena sits within Madhavi’s serving reach; Meethi is adjacent to Nikhil and can address Reena. Kashmir and the sweater stay in the telling. Spoken language: Hindi. No subtitles.",
-   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: mustard, turquoise, sage, steel.\nLighting: daylight from the courtyard on camera left.\nLocation: Saxena dining room. A low daybed against one side of a four-seater table, open kitchen at the right, courtyard at the left.\nWardrobe: Madhavi — grey cotton sari, low bun, dark glasses, black bindi; Vinay — white cotton kurta, salt-and-pepper beard and rectangular glasses; Savitri — pale sage sari, silver-streaked centre part; Reena — mustard blouse, indigo printed sari; Nikhil — mustard polo, glasses and short beard; Kabir — broad-striped casual shirt, tousled hair; Meethi — turquoise kurti, shoulder-length waves; Maansi — white floral kurta and dark glasses.\nAudio: shared laughter, tin lids, steel bowls.",
+   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: mustard, turquoise, sage, steel.\nLighting: daylight from the courtyard on camera left.\nLocation: Saxena dining room. A low daybed against one side of a four-seater table, open kitchen at the right, courtyard at the left.\nWardrobe: Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Meethi — teal embroidered kurta, long side plait; Maansi — white floral kurta and thin black-framed glasses.\nAudio: shared laughter, tin lids, steel bowls.",
    "OPENING": "Wide, 28 mm, eye-level from courtyard threshold. A set plate at every place, rice and dal in reach. Madhavi stands in the aisle with the rice spoon in her right hand; Savitri is at the kitchen jamb and Vinay sits near her. The children, Reena and Maansi are already at lunch."
   },
   "Scene 3. EXT. MADHAVI’S PARENTS’ HOUSE – A LANE IN CHOWK – SAME TIME": {
@@ -3925,14 +3865,14 @@
    "REFERENCES": "@image1 as MADHAVI, widowed mother of Nikhil, Kabir and Meethi; quietly funny.\n@image2 as VINAY, Shekhar’s childhood friend; honorary uncle who notices small things.\n@image3 as SAVITRI, Madhavi’s mother-in-law; exacting at the table and proud of her grandchildren.\n@image4 as REENA, Shekhar’s sister; quick-witted aunt with a painful memory.\n@image5 as NIKHIL, eldest son and prospective groom; affectionate mimic.\n@image6 as KABIR, younger son, city reporter and singer.\n@image7 as MEETHI, youngest daughter; curious about the Kashmir trip.\n@image8 as MAANSI, Kabir’s friend; notices the work behind lunch.",
    "INTENT": "Create a Hindi domestic drama in the Saxena dining room, where the family’s affectionate lunch gives way to preparations for a marriage visit and Madhavi’s first mouthful becomes the focus of a ritual disagreement.",
    "LOGIC": "Resume the dining-room axis from scene 2. The family finishes its first sitting before the women eat. Preserve Savitri’s separate dal and the damp cloth. Keep the courtyard-side table axis and the established kitchen and tap direction; Maansi remains within speaking distance. Madhavi handles rice with her right hand; Vinay’s right hand rests on the chair back at the interruption. End with Vinay's hand on the chair back and Madhavi's right fingers holding rice. Spoken language: Hindi. No subtitles.",
-   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: steel, grey, pale sage, dal yellow.\nLighting: same courtyard bounce as lunch.\nLocation: Saxena dining room. Daybed and table unchanged. The tap is on the kitchen side.\nWardrobe: Madhavi — grey cotton sari, low bun, dark glasses, black bindi; Vinay — white cotton kurta, salt-and-pepper beard and rectangular glasses; Savitri — pale sage sari, silver-streaked centre part; Reena — mustard blouse, indigo printed sari; Nikhil — mustard polo, glasses and short beard; Kabir — broad-striped casual shirt, tousled hair; Meethi — turquoise kurti, shoulder-length waves; Maansi — white floral kurta and dark glasses.\nAudio: the room gradually empties; spoons and moving chairs.",
+   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: steel, grey, pale sage, dal yellow.\nLighting: same courtyard bounce as lunch.\nLocation: Saxena dining room. Daybed and table unchanged. The tap is on the kitchen side.\nWardrobe: Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Meethi — teal embroidered kurta, long side plait; Maansi — white floral kurta and thin black-framed glasses.\nAudio: the room gradually empties; spoons and moving chairs.",
    "OPENING": "Medium close, 58 mm, pot in foreground. The nearly empty serving pot is within Vinay’s reach, returning to his place. The family is still close around the table. Madhavi has no food in her hand."
   },
   "Scene 5 (CONTINUED). INT. SAXENA HOUSE – DINING ROOM – CONTINUOUS": {
    "REFERENCES": "@image1 as MADHAVI, widowed mother of Nikhil, Kabir and Meethi; quietly funny.\n@image2 as VINAY, Shekhar’s childhood friend; honorary uncle who notices small things.\n@image3 as SAVITRI, Madhavi’s mother-in-law; exacting at the table and proud of her grandchildren.\n@image8 as MAANSI, Kabir’s friend; notices the work behind lunch.",
    "INTENT": "Create a continuous domestic drama in the Saxena dining room, where Madhavi, Savitri, Vinay and Maansi negotiate conflicting obligations around the interrupted meal and Madhavi quietly withdraws without eating from her plate.",
    "LOGIC": "Pick up the terminal composition and hand positions from Part One without a time jump. Keep the bowl in Savitri's hand once lifted. Vinay stays by the chair as Madhavi carries her own plate to the tap. The meal ends uneaten. Spoken language: Hindi. No subtitles.",
-   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: steel, grey, pale sage, dal yellow.\nLighting: unchanged afternoon bounce from the courtyard.\nLocation: Saxena dining room and adjacent tap. The empty chairs leave a clear line to the kitchen.\nWardrobe: Madhavi — grey cotton sari, low bun, dark glasses, black bindi; Vinay — white cotton kurta, salt-and-pepper beard and rectangular glasses; Savitri — pale sage sari, silver-streaked centre part; Maansi — white floral kurta and dark glasses.\nAudio: long silences, water against steel.",
+   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: steel, grey, pale sage, dal yellow.\nLighting: unchanged afternoon bounce from the courtyard.\nLocation: Saxena dining room and adjacent tap. The empty chairs leave a clear line to the kitchen.\nWardrobe: Madhavi — grey cotton sari, low bun, tortoiseshell glasses, black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Maansi — white floral kurta and thin black-framed glasses.\nAudio: long silences, water against steel.",
    "OPENING": "Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth. Madhavi seated, right fingertips holding first mouthful below lips, left hand beside plate; Vinay standing, right hand on chair back; Savitri faces Madhavi; no food enters Madhavi’s mouth."
   },
   "Scene 6. EXT. SAXENA HOUSE – COURTYARD – LATE AFTERNOON": {
@@ -3945,14 +3885,14 @@
    "REFERENCES": "@image1 as MADHAVI, widowed mother of Nikhil, Kabir and Meethi; quietly funny.\n@image2 as VINAY, Shekhar’s childhood friend; honorary uncle who notices small things.",
    "INTENT": "Create an intimate Hindi family drama in Madhavi’s room, where Vinay’s practical care, their shared memories and a question about his white clothes reveal the depth of a longstanding companionship.",
    "LOGIC": "Madhavi is by the mirror and sewing machine, screen-left; Vinay enters from the door screen-right. Her spectacles begin on the dressing surface; Vinay carries his own handkerchief in his kurta pocket. The mirror reflects the doorway without reflecting the camera; direct and reflected eyelines remain consistent. Vinay keeps his own glasses on; only her pair changes hands. She puts them on before straightening the bindi. Milk stays in its glass until the last shot. Spoken language: Hindi. No subtitles.",
-   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: soft grey, white cotton, tobacco wood.\nLighting: soft side light on the mirror and sewing table.\nLocation: Madhavi's room. Mirror and drawers beside the covered sewing machine; open door to the landing at right.\nWardrobe: Madhavi — clean grey sari, wet hair wrapped in a towel; her spectacles begin on the dressing surface; Vinay — white cotton kurta, salt-and-pepper beard and rectangular glasses.\nAudio: quiet landing, glass, cotton, furniture moving below.",
+   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: soft grey, white cotton, tobacco wood.\nLighting: soft side light on the mirror and sewing table.\nLocation: Madhavi's room. Mirror and drawers beside the covered sewing machine; open door to the landing at right.\nWardrobe: Madhavi — clean grey sari, wet hair wrapped in a towel; her spectacles begin on the dressing surface; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses.\nAudio: quiet landing, glass, cotton, furniture moving below.",
    "OPENING": "Medium, 50 mm, mirror angle with open door reflected. Madhavi faces the mirror without glasses, damp hair wrapped in a towel. A black bindi is poised at her right fingertips; the open bindi packet and spectacles rest on the dressing surface; the open door is visible in the reflection."
   },
   "Scene 8. INT. SAXENA HOUSE – SITTING ROOM – FOUR O’CLOCK": {
    "REFERENCES": "@image1 as MADHAVI, widowed mother of Nikhil, Kabir and Meethi; quietly funny.\n@image2 as VINAY, Shekhar’s childhood friend; honorary uncle who notices small things.\n@image3 as SAVITRI, Madhavi’s mother-in-law; exacting at the table and proud of her grandchildren.\n@image4 as REENA, Shekhar’s sister; quick-witted aunt with a painful memory.\n@image5 as NIKHIL, eldest son and prospective groom; affectionate mimic.\n@image6 as KABIR, younger son, city reporter and singer.\n@image8 as MAANSI, Kabir’s friend; notices the work behind lunch.\n@image9 as VIMLA, Madhavi’s mother, alert to her daughter’s empty place.\n@image10 as GOPAL, Madhavi’s father, who understands Vimla’s refusal.\n@image13 as VARSHA’S MOTHER, prospective bride’s mother and spokesperson for her household.\n@image14 as VARSHA’S FATHER, prospective bride’s father; the first guest to laugh.\n@image15 as TAUJI, elder brother of Varsha’s father.\n@image16 as TAIJI, wife of the elder brother.",
    "INTENT": "Create a warm Hindi family marriage gathering in the Saxena sitting room, where the visiting relatives and proud family celebrate Nikhil’s prospective match while the seat offered to Madhavi remains empty.",
    "LOGIC": "The kitchen door is beyond the visiting party, the daybed faces the sofa, Vimla and Gopal sit together. Varsha is discussed and stays off screen. Her mother, father, father's elder brother and his wife attend. The labelled folding chair is opened beside Vimla and stays empty through the fade. The first kachori travels from the serving plate to Nikhil’s plate via Kabir’s hand. Keep the guest group together and the daybed/sofa axis stable. The labelled chair arrives folded beside Vimla before she opens it; its transport from the entrance occurs in the elapsed time between scenes. Spoken language: Hindi. No subtitles.",
-   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: indigo, white, pink, ochre.\nLighting: four-o’clock light from the courtyard.\nLocation: Saxena sitting room near the entrance, courtyard and kitchen visible in depth.\nWardrobe: Madhavi — clean grey sari, dry hair in low bun, glasses and straight black bindi; Vinay — white cotton kurta, salt-and-pepper beard and rectangular glasses; Savitri — pale sage sari, silver-streaked centre part; Reena — pink sari; Nikhil — blue kurta, short beard and glasses; Kabir — green checked shirt, tousled hair; Maansi — white floral kurta and dark glasses; Vimla — blue sari and glasses; Gopal — pale rose shirt and wire glasses; Varsha’S Mother — deep blue sari and small gold earrings; Varsha’S Father — ivory printed kurta, moustache, black glasses; Tauji — dusty rose kurta, rimless glasses; Taiji — cream-and-burgundy sari, hair in a bun.\nAudio: ceiling fan, doorbell, seated voices, laughter.",
+   "AESTHETIC": "Medium: Naturalistic single-camera family drama, 16:9.\nPalette: indigo, white, pink, ochre.\nLighting: four-o’clock light from the courtyard.\nLocation: Saxena sitting room near the entrance, courtyard and kitchen visible in depth.\nWardrobe: Madhavi — clean grey sari, dry hair in low bun, tortoiseshell glasses and straight black bindi; Vinay — white cotton kurta, clean-shaven, thin wire-rim glasses; Savitri — pale sage sari, silver hair in a low bun; Reena — mustard blouse, indigo printed sari; Nikhil — blue kurta, khaki trousers, full beard and clear-framed glasses; Kabir — green checked shirt, tousled hair and stubble; Maansi — white floral kurta and thin black-framed glasses; Vimla — blue sari and glasses; Gopal — pale rose shirt and wire glasses; Varsha’S Mother — deep blue sari and small gold earrings; Varsha’S Father — ivory printed kurta, moustache, black glasses; Tauji — dusty rose kurta, rimless glasses; Taiji — cream-and-burgundy sari, hair in a bun.\nAudio: ceiling fan, doorbell, seated voices, laughter.",
    "OPENING": "Medium wide, 35 mm, looking out from sitting room. Nikhil in blue is just inside the latched door. The four visitors are outside; the latch is closed. Crisp kachoris already sit on the table. The labelled folding chair rests folded beside Vimla. Vimla and Gopal are seated; Maansi stands behind Kabir."
   }
  },
@@ -3984,7 +3924,7 @@
      "looks": [
       {
        "id": "madhavi-lunch",
-       "wear": "grey cotton sari, hair in a low bun, dark-framed rectangular spectacles with clear lenses, a small black bindi",
+       "wear": "grey handloom cotton sari with a slate-blue border and blue-striped pallu, grey elbow-sleeve blouse, dark hair streaked with grey in a loose low bun, dark tortoiseshell rectangular spectacles with clear lenses, a small round black bindi, pearl stud earrings",
        "img": "img/look-madhavi-lunch.jpg"
       }
      ]
@@ -3995,7 +3935,7 @@
      "looks": [
       {
        "id": "vinay",
-       "wear": "white cotton kurta and white pyjama, salt-and-pepper beard, rectangular spectacles with clear lenses",
+       "wear": "white handloom cotton kurta with a band collar and sleeves rolled to the forearm, white pyjama, clean-shaven, thick wavy black hair with grey strands, thin oval wire-rim spectacles with clear lenses worn on his face",
        "img": "img/look-vinay.jpg"
       }
      ]
@@ -4006,7 +3946,7 @@
      "looks": [
       {
        "id": "savitri",
-       "wear": "pale sage sari, silver hair with a centre parting in a low knot",
+       "wear": "pale sage-green cotton sari with a thin gold border and gold-striped pallu, sage elbow-sleeve blouse, silver-grey hair swept back into a loose low bun, bare forehead, small gold stud earrings, one thin gold bangle",
        "img": "img/look-savitri.jpg"
       }
      ]
@@ -4017,7 +3957,7 @@
      "looks": [
       {
        "id": "reena-lunch",
-       "wear": "mustard blouse, indigo printed sari",
+       "wear": "indigo cotton sari block-printed with white leaf sprigs, mustard-yellow elbow-sleeve blouse, wavy dark hair with grey at the crown pinned loosely up, small gold hoop earrings, thin gold bangles",
        "img": "img/look-reena-lunch.jpg"
       }
      ]
@@ -4028,7 +3968,7 @@
      "looks": [
       {
        "id": "nikhil-lunch",
-       "wear": "mustard polo shirt, spectacles, short beard",
+       "wear": "blue band-collar cotton kurta-shirt with sleeves rolled, khaki cotton trousers, full trimmed black beard and moustache, short curly black hair, clear transparent-framed rectangular spectacles, steel kada on the right wrist",
        "img": "img/look-nikhil-lunch.jpg"
       }
      ]
@@ -4039,7 +3979,7 @@
      "looks": [
       {
        "id": "kabir-lunch",
-       "wear": "broad-striped casual shirt, tousled hair",
+       "wear": "green-and-blue checked cotton shirt with open collar and sleeves rolled, olive-brown cotton trousers, tousled wavy dark hair, short stubble beard",
        "img": "img/look-kabir-lunch.jpg"
       }
      ]
@@ -4050,7 +3990,7 @@
      "looks": [
       {
        "id": "meethi",
-       "wear": "turquoise kurti, shoulder-length wavy hair",
+       "wear": "teal cotton kurta with white chikan embroidery and three-quarter sleeves, cream salwar with a small teal block print, long dark hair in one loose plait over her left shoulder, silver jhumka earrings, thin silver bangles",
        "img": "img/look-meethi.jpg"
       }
      ]
@@ -4061,7 +4001,7 @@
      "looks": [
       {
        "id": "maansi",
-       "wear": "white floral kurta, dark-framed spectacles with clear lenses",
+       "wear": "off-white cotton kurta with a small pink flower print and three-quarter sleeves, off-white straight trousers, thin black-framed rectangular spectacles with clear lenses, black hair centre-parted in a low ponytail, small stud earrings, brown-strap wristwatch",
        "img": "img/look-maansi.jpg"
       }
      ]
@@ -4102,7 +4042,7 @@
      "looks": [
       {
        "id": "vimla",
-       "wear": "blue sari, spectacles",
+       "wear": "indigo-blue checked cotton sari with a teal printed border and pallu, navy elbow-sleeve blouse, grey-white hair pulled back, thin metal-rim spectacles with clear lenses, a small dark maroon bindi, gold drop earrings, thin gold chain, gold bangles",
        "img": "img/look-vimla.jpg"
       }
      ]
@@ -4113,7 +4053,7 @@
      "looks": [
       {
        "id": "gopal",
-       "wear": "pale rose shirt, wire-rimmed spectacles",
+       "wear": "pale rose short-sleeved linen shirt with a chest pocket, oatmeal linen trousers, thin gold oval wire-rim spectacles with clear lenses, trimmed white moustache, thin white hair combed straight back from a receding hairline, brown-strap wristwatch",
        "img": "img/look-gopal.jpg"
       }
      ]
@@ -4124,7 +4064,7 @@
      "looks": [
       {
        "id": "avinash",
-       "wear": "small-print kurta, square spectacles",
+       "wear": "cream cotton kurta with a small rust-brown leaf print and rolled sleeves, white pyjama, dark square-framed spectacles with clear lenses, thick black moustache, dark hair greying at the temples, steel kada on the right wrist",
        "img": "img/look-avinash.jpg"
       }
      ]
@@ -4135,7 +4075,7 @@
      "looks": [
       {
        "id": "rashmi",
-       "wear": "cream printed sari, brick-red blouse",
+       "wear": "cream cotton sari with a small red-and-grey flower print and a red printed border, brick-red elbow-sleeve blouse, dark hair centre-parted in a low bun, a small red bindi, gold ball stud earrings, one thin gold bangle",
        "img": "img/look-rashmi.jpg"
       }
      ]
@@ -4166,7 +4106,7 @@
      "looks": [
       {
        "id": "madhavi-lunch",
-       "wear": "grey cotton sari, hair in a low bun, dark-framed rectangular spectacles with clear lenses, a small black bindi",
+       "wear": "grey handloom cotton sari with a slate-blue border and blue-striped pallu, grey elbow-sleeve blouse, dark hair streaked with grey in a loose low bun, dark tortoiseshell rectangular spectacles with clear lenses, a small round black bindi, pearl stud earrings",
        "img": "img/look-madhavi-lunch.jpg"
       }
      ]
@@ -4177,7 +4117,7 @@
      "looks": [
       {
        "id": "vinay",
-       "wear": "white cotton kurta and white pyjama, salt-and-pepper beard, rectangular spectacles with clear lenses",
+       "wear": "white handloom cotton kurta with a band collar and sleeves rolled to the forearm, white pyjama, clean-shaven, thick wavy black hair with grey strands, thin oval wire-rim spectacles with clear lenses worn on his face",
        "img": "img/look-vinay.jpg"
       }
      ]
@@ -4188,7 +4128,7 @@
      "looks": [
       {
        "id": "savitri",
-       "wear": "pale sage sari, silver hair with a centre parting in a low knot",
+       "wear": "pale sage-green cotton sari with a thin gold border and gold-striped pallu, sage elbow-sleeve blouse, silver-grey hair swept back into a loose low bun, bare forehead, small gold stud earrings, one thin gold bangle",
        "img": "img/look-savitri.jpg"
       }
      ]
@@ -4199,7 +4139,7 @@
      "looks": [
       {
        "id": "reena-lunch",
-       "wear": "mustard blouse, indigo printed sari",
+       "wear": "indigo cotton sari block-printed with white leaf sprigs, mustard-yellow elbow-sleeve blouse, wavy dark hair with grey at the crown pinned loosely up, small gold hoop earrings, thin gold bangles",
        "img": "img/look-reena-lunch.jpg"
       }
      ]
@@ -4210,7 +4150,7 @@
      "looks": [
       {
        "id": "nikhil-lunch",
-       "wear": "mustard polo shirt, spectacles, short beard",
+       "wear": "blue band-collar cotton kurta-shirt with sleeves rolled, khaki cotton trousers, full trimmed black beard and moustache, short curly black hair, clear transparent-framed rectangular spectacles, steel kada on the right wrist",
        "img": "img/look-nikhil-lunch.jpg"
       }
      ]
@@ -4221,7 +4161,7 @@
      "looks": [
       {
        "id": "kabir-lunch",
-       "wear": "broad-striped casual shirt, tousled hair",
+       "wear": "green-and-blue checked cotton shirt with open collar and sleeves rolled, olive-brown cotton trousers, tousled wavy dark hair, short stubble beard",
        "img": "img/look-kabir-lunch.jpg"
       }
      ]
@@ -4232,7 +4172,7 @@
      "looks": [
       {
        "id": "meethi",
-       "wear": "turquoise kurti, shoulder-length wavy hair",
+       "wear": "teal cotton kurta with white chikan embroidery and three-quarter sleeves, cream salwar with a small teal block print, long dark hair in one loose plait over her left shoulder, silver jhumka earrings, thin silver bangles",
        "img": "img/look-meethi.jpg"
       }
      ]
@@ -4243,7 +4183,7 @@
      "looks": [
       {
        "id": "maansi",
-       "wear": "white floral kurta, dark-framed spectacles with clear lenses",
+       "wear": "off-white cotton kurta with a small pink flower print and three-quarter sleeves, off-white straight trousers, thin black-framed rectangular spectacles with clear lenses, black hair centre-parted in a low ponytail, small stud earrings, brown-strap wristwatch",
        "img": "img/look-maansi.jpg"
       }
      ]
@@ -4274,7 +4214,7 @@
      "looks": [
       {
        "id": "madhavi-lunch",
-       "wear": "grey cotton sari, hair in a low bun, dark-framed rectangular spectacles with clear lenses, a small black bindi",
+       "wear": "grey handloom cotton sari with a slate-blue border and blue-striped pallu, grey elbow-sleeve blouse, dark hair streaked with grey in a loose low bun, dark tortoiseshell rectangular spectacles with clear lenses, a small round black bindi, pearl stud earrings",
        "img": "img/look-madhavi-lunch.jpg"
       }
      ]
@@ -4285,7 +4225,7 @@
      "looks": [
       {
        "id": "vinay",
-       "wear": "white cotton kurta and white pyjama, salt-and-pepper beard, rectangular spectacles with clear lenses",
+       "wear": "white handloom cotton kurta with a band collar and sleeves rolled to the forearm, white pyjama, clean-shaven, thick wavy black hair with grey strands, thin oval wire-rim spectacles with clear lenses worn on his face",
        "img": "img/look-vinay.jpg"
       }
      ]
@@ -4296,7 +4236,7 @@
      "looks": [
       {
        "id": "savitri",
-       "wear": "pale sage sari, silver hair with a centre parting in a low knot",
+       "wear": "pale sage-green cotton sari with a thin gold border and gold-striped pallu, sage elbow-sleeve blouse, silver-grey hair swept back into a loose low bun, bare forehead, small gold stud earrings, one thin gold bangle",
        "img": "img/look-savitri.jpg"
       }
      ]
@@ -4307,7 +4247,7 @@
      "looks": [
       {
        "id": "maansi",
-       "wear": "white floral kurta, dark-framed spectacles with clear lenses",
+       "wear": "off-white cotton kurta with a small pink flower print and three-quarter sleeves, off-white straight trousers, thin black-framed rectangular spectacles with clear lenses, black hair centre-parted in a low ponytail, small stud earrings, brown-strap wristwatch",
        "img": "img/look-maansi.jpg"
       }
      ]
@@ -4348,12 +4288,12 @@
      "looks": [
       {
        "id": "madhavi-bath-bare",
-       "wear": "clean grey sari, damp hair wrapped in a towel, no spectacles (bare eyes), a small black bindi",
+       "wear": "clean grey handloom cotton sari with a slate-blue border, grey elbow-sleeve blouse, damp hair wrapped in a beige towel, no spectacles (bare eyes), a small round black bindi, pearl stud earrings",
        "img": "img/look-madhavi-bath-bare.jpg"
       },
       {
        "id": "madhavi-bath-specs",
-       "wear": "clean grey sari, damp hair wrapped in a towel, black rectangular spectacles on, a small black bindi",
+       "wear": "clean grey handloom cotton sari with a slate-blue border, grey elbow-sleeve blouse, damp hair wrapped in a beige towel, dark tortoiseshell rectangular spectacles with clear lenses, a small round black bindi, pearl stud earrings",
        "img": "img/look-madhavi-bath-specs.jpg"
       }
      ]
@@ -4364,7 +4304,7 @@
      "looks": [
       {
        "id": "vinay",
-       "wear": "white cotton kurta and white pyjama, salt-and-pepper beard, rectangular spectacles with clear lenses",
+       "wear": "white handloom cotton kurta with a band collar and sleeves rolled to the forearm, white pyjama, clean-shaven, thick wavy black hair with grey strands, thin oval wire-rim spectacles with clear lenses worn on his face",
        "img": "img/look-vinay.jpg"
       }
      ]
@@ -4399,7 +4339,7 @@
      "looks": [
       {
        "id": "madhavi-four",
-       "wear": "clean grey sari, dry hair in a low bun, black rectangular spectacles, a straight small black bindi",
+       "wear": "clean grey handloom cotton sari with a slate-blue border and blue-striped pallu, grey elbow-sleeve blouse, dry dark hair streaked with grey in a loose low bun, dark tortoiseshell rectangular spectacles with clear lenses, a straight small round black bindi, pearl stud earrings",
        "img": "img/look-madhavi-four.jpg"
       }
      ]
@@ -4410,7 +4350,7 @@
      "looks": [
       {
        "id": "vinay",
-       "wear": "white cotton kurta and white pyjama, salt-and-pepper beard, rectangular spectacles with clear lenses",
+       "wear": "white handloom cotton kurta with a band collar and sleeves rolled to the forearm, white pyjama, clean-shaven, thick wavy black hair with grey strands, thin oval wire-rim spectacles with clear lenses worn on his face",
        "img": "img/look-vinay.jpg"
       }
      ]
@@ -4421,7 +4361,7 @@
      "looks": [
       {
        "id": "savitri",
-       "wear": "pale sage sari, silver hair with a centre parting in a low knot",
+       "wear": "pale sage-green cotton sari with a thin gold border and gold-striped pallu, sage elbow-sleeve blouse, silver-grey hair swept back into a loose low bun, bare forehead, small gold stud earrings, one thin gold bangle",
        "img": "img/look-savitri.jpg"
       }
      ]
@@ -4432,7 +4372,7 @@
      "looks": [
       {
        "id": "reena-four",
-       "wear": "pink sari",
+       "wear": "indigo cotton sari block-printed with white leaf sprigs, mustard-yellow elbow-sleeve blouse, wavy dark hair with grey at the crown pinned loosely up, small gold hoop earrings, thin gold bangles",
        "img": "img/look-reena-four.jpg"
       }
      ]
@@ -4443,7 +4383,7 @@
      "looks": [
       {
        "id": "nikhil-four",
-       "wear": "blue kurta, short beard, spectacles",
+       "wear": "blue band-collar cotton kurta-shirt with sleeves rolled, khaki cotton trousers, full trimmed black beard and moustache, short curly black hair, clear transparent-framed rectangular spectacles, steel kada on the right wrist",
        "img": "img/look-nikhil-four.jpg"
       }
      ]
@@ -4454,7 +4394,7 @@
      "looks": [
       {
        "id": "kabir-four",
-       "wear": "green checked shirt, tousled hair",
+       "wear": "green-and-blue checked cotton shirt with open collar and sleeves rolled, olive-brown cotton trousers, tousled wavy dark hair, short stubble beard",
        "img": "img/look-kabir-four.jpg"
       }
      ]
@@ -4465,7 +4405,7 @@
      "looks": [
       {
        "id": "maansi",
-       "wear": "white floral kurta, dark-framed spectacles with clear lenses",
+       "wear": "off-white cotton kurta with a small pink flower print and three-quarter sleeves, off-white straight trousers, thin black-framed rectangular spectacles with clear lenses, black hair centre-parted in a low ponytail, small stud earrings, brown-strap wristwatch",
        "img": "img/look-maansi.jpg"
       }
      ]
@@ -4476,7 +4416,7 @@
      "looks": [
       {
        "id": "vimla",
-       "wear": "blue sari, spectacles",
+       "wear": "indigo-blue checked cotton sari with a teal printed border and pallu, navy elbow-sleeve blouse, grey-white hair pulled back, thin metal-rim spectacles with clear lenses, a small dark maroon bindi, gold drop earrings, thin gold chain, gold bangles",
        "img": "img/look-vimla.jpg"
       }
      ]
@@ -4487,7 +4427,7 @@
      "looks": [
       {
        "id": "gopal",
-       "wear": "pale rose shirt, wire-rimmed spectacles",
+       "wear": "pale rose short-sleeved linen shirt with a chest pocket, oatmeal linen trousers, thin gold oval wire-rim spectacles with clear lenses, trimmed white moustache, thin white hair combed straight back from a receding hairline, brown-strap wristwatch",
        "img": "img/look-gopal.jpg"
       }
      ]
@@ -4498,7 +4438,7 @@
      "looks": [
       {
        "id": "varsha-mother",
-       "wear": "deep blue sari, small gold earrings",
+       "wear": "deep indigo handloom cotton sari with a thin gold border and gold-striped pallu, matching indigo blouse, dark hair centre-parted with sindoor and pulled back low, a small red bindi, small gold drop earrings, thin gold chain, gold bangle",
        "img": "img/look-varsha-mother.jpg"
       }
      ]
@@ -4509,7 +4449,7 @@
      "looks": [
       {
        "id": "varsha-father",
-       "wear": "ivory printed kurta, moustache, black-framed spectacles with clear lenses",
+       "wear": "cream cotton kurta with a small orange-and-teal flower print and rolled sleeves, white pyjama, black-framed rectangular spectacles with clear lenses, thick black moustache, short dark hair",
        "img": "img/look-varsha-father.jpg"
       }
      ]
@@ -4520,7 +4460,7 @@
      "looks": [
       {
        "id": "tauji",
-       "wear": "dusty rose kurta, rimless spectacles",
+       "wear": "dusty rose striped handloom kurta with a band collar and full sleeves, white pyjama, thin gold rimless spectacles with clear lenses, clean-shaven, thinning dark hair grey at the temples combed back",
        "img": "img/look-tauji.jpg"
       }
      ]
@@ -4531,7 +4471,7 @@
      "looks": [
       {
        "id": "taiji",
-       "wear": "cream-and-burgundy sari, hair in a bun",
+       "wear": "beige cotton sari with a fine red-and-ochre vine print and a deep burgundy floral border, beige elbow-sleeve blouse, greying dark hair centre-parted with sindoor in a low bun, a small red bindi, gold stud earrings, black-and-red bead necklace, gold bangles",
        "img": "img/look-taiji.jpg"
       }
      ]

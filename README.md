@@ -26,13 +26,13 @@ It is the one dashboard the whole team aligns on: the five deliverables, with th
 
 ## 1. The five deliverables and where each stands
 
-| # | Deliverable | What it means | State on 9 Dec |
+| # | Deliverable | What it means | State on 11 Dec |
 |---|---|---|---|
-| 1 | Casting | A face, costume and profile for every character, chosen so the viewer feels the character | 16 characters done; 8 faces revised after review |
+| 1 | Casting | A face, costume and profile for every character, chosen so the viewer feels the character | 16 characters: Jimmy's faces, final (founder, 11 Dec) |
 | 2 | Story world | Who these people are, how the two houses live, what the episode is about | On the page |
-| 3 | Look and feel | The palette, light and mood of the episode and of each scene | On the page; 22 scene costume looks done |
-| 4 | Production design | Locations and hero props | 8 hero props; clean room pictures for every room (`references/plates/`); the sitting room's are to be redrawn |
-| 5 | Storyboard | One frame per line of the script (169 frames, 76 camera setups), dialogue written under each frame in Roman script, no speech balloons | 21 rebuilt frames on the page (Scene 7); the rest show the old drawings until rebuilt. See `notes/handoff.md` |
+| 3 | Look and feel | The palette, light and mood of the episode and of each scene | On the page; one costume per person for now: Jimmy's full-length pictures (Madhavi's two after-bath cards to come) |
+| 4 | Production design | Locations and hero props | Jimmy's room pictures for every scene (`docs/img/place-*`); the 8 hero prop pictures are to be remade in his rooms |
+| 5 | Storyboard | One frame per line of the script (169 frames, 76 camera setups), dialogue written under each frame in Roman script, no speech balloons | Internal reference only (founder, 11 Dec). Each frame shows a 'being redrawn' card with the dialogue under it until Jimmy's redraw replaces it |
 
 ## 2. Where things are (folder map)
 
@@ -40,11 +40,11 @@ Folders are split by the part each plays in the work: source, decisions as data,
 
 | Folder | What is in it | Who changes it |
 |---|---|---|
-| `script/` | The 9 auteur scripts, `r1-01.txt` … `r1-09.txt`. **The only source of truth.** | Nobody. Read only |
+| `script/` | The 9 auteur scripts, `r1-01.txt` … `r1-09.txt` (Taruma's script). **The only source of truth**, and the contract every tool's prompts come from. Dialogue is in Devanagari | Nobody, except the cases in AGENTS.md §8 |
 | `plans/` | Shot plans, one file per block of scenes, named by scene number: `plan_s1_s2.json` (scripts 01–02), `plan_s3_s4.json` (03–04), `plan_s5_s6.json` (05–07), `plan_s7.json` (08), `plan_s8.json` (09). For every frame: who is on screen and where, which seats are empty, what the mirror shows, and each prop's state. `SHOTPLAN_BRIEF.md` defines the format. Camera specs sit beside their plan as `cameras_s7.json` and so on. Check reports are in `plans/checks/` | The plan writer for that scene, then a separate checker |
-| `references/` | `registry.json`: the Higgsfield job id of every face, costume look, room picture and prop. Preview JPGs of each. Cast profiles and casting prompts | Whoever makes a new reference picture adds its id |
+| `references/` | `registry.json`: the Higgsfield id of every reference picture (empty until uploaded) and where each picture came from. `cast/<slug>/`: Jimmy's face and full-length picture for each person, and a character sheet for the first takes. `characters.json`: the cast profiles | Whoever makes a new reference picture adds its id |
 | `tools/` | `make_sheets.py` builds the image prompts from the plans. `crop.py` splits a sheet into frames. `caption.py` writes the dialogue from `storyboard/dialogue.json` under a frame. Needs Python 3 and ImageMagick 7. `build_site.py` is a record of how `docs/data.json` was first built and does not run as is: to change the page, edit `docs/data.json` | Anyone, with care: every scene depends on it |
-| `storyboard/` | Contact sheets, cropped frames, request files, and checker reports | The person working that scene |
+| `storyboard/` | `dialogue.json`, the captions written under each frame; the redraw's request files, sheets, frames and checker reports as it makes them | The person working that scene |
 | `docs/` | The public page: `index.html` reads `data.json` and `img/` | Whoever publishes finished frames |
 | `notes/` | Goals, thinking, decisions, and the work board | Anyone adding a decision or claiming work |
 

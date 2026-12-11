@@ -1,23 +1,22 @@
 {
- "_how": "Higgsfield job ids. Pass one as a reference image (role image_references) to Seedream 5.5. 'preview' gives, for every key, the JPG in references/ that shows exactly what that id draws.",
+ "_how": "Higgsfield ids (generation job or upload ids). Pass one as a reference image (role image_references) to Seedream 5.5. 'preview' gives, for every key, the JPG in references/ that shows exactly what that id draws; 'source' says where it came from. A null id is a picture not uploaded yet: tools/make_sheets.py stops and names it. The ids of the earlier cast and rooms were cleared on 11 Dec 2026, when the repo was matched to Jimmy's cast book.",
  "faces": {
-  "MADHAVI": "3ad89007-89bd-4145-83fb-9623f93d7d72",
-  "MADHAVI_BATH": "7264e2ac-9482-4ba3-9d5f-5c1e89aa6c26",
-  "VINAY": "f09c6e60-b48f-40e9-a1cd-72ff2fed8a09",
-  "SAVITRI": "2fd11f3d-4c46-4033-ab97-1ed3c3da707d",
-  "REENA": "329342e3-031f-47ce-b3cf-acbd8a3549ce",
-  "NIKHIL": "c28f036a-5f53-4259-9903-b2a75b499d54",
-  "KABIR": "f61ec472-a050-439f-8da8-53758980be8c",
-  "MEETHI": "9306a4ea-325e-43a4-980e-ef0bab72ae72",
-  "MAANSI": "507d57e4-a9d4-483d-8d3c-c2f640f38adf",
-  "VIMLA": "5d4c73bb-fca6-4eb8-b3bc-1f7aae29fe85",
-  "GOPAL": "4c9f3728-9a29-4e61-9989-8c57bf50bc77",
-  "AVINASH": "3e082b0b-abe3-4671-8c65-fba4e532151e",
-  "RASHMI": "d3bdfb87-5a0d-49ab-9ca1-eed3292ccc6c",
-  "VARSHA'S MOTHER": "f80d2590-37ae-4e4b-af69-c882dab2aa9b",
-  "VARSHA'S FATHER": "c7b28764-ac30-422a-87d2-c8ea86aa2129",
-  "TAUJI": "2985f2e6-3aec-4ada-96fb-1fa906b6bfa2",
-  "TAIJI": "ecb01f87-534c-4d01-9d18-49a8f8636ed8"
+  "MADHAVI": null,
+  "VINAY": null,
+  "SAVITRI": null,
+  "REENA": null,
+  "NIKHIL": null,
+  "KABIR": null,
+  "MEETHI": null,
+  "MAANSI": null,
+  "VIMLA": null,
+  "GOPAL": null,
+  "AVINASH": null,
+  "RASHMI": null,
+  "VARSHA'S MOTHER": null,
+  "VARSHA'S FATHER": null,
+  "TAUJI": null,
+  "TAIJI": null
  },
  "looks": {
   "madhavi-lunch": {
@@ -27,32 +26,32 @@
     "05",
     "06"
    ],
-   "wear": "grey cotton sari, hair in a low bun, dark-framed rectangular spectacles with clear lenses, a small black bindi",
-   "job": "33640f11-4f7f-471e-8f80-b9f09e260fbc"
+   "wear": "grey handloom cotton sari with a slate-blue border and blue-striped pallu, grey elbow-sleeve blouse, dark hair streaked with grey in a loose low bun, dark tortoiseshell rectangular spectacles with clear lenses, a small round black bindi, pearl stud earrings",
+   "job": null
   },
   "madhavi-bath-bare": {
    "who": "MADHAVI",
    "scenes": [
     "08 before the CAM 55 handover"
    ],
-   "wear": "clean grey sari, damp hair wrapped in a beige towel, no spectacles (bare eyes), a small black bindi",
-   "job": "7d62d123-d7c2-4da1-a3ff-34933d15710f"
+   "wear": "clean grey handloom cotton sari with a slate-blue border, grey elbow-sleeve blouse, damp hair wrapped in a beige towel, no spectacles (bare eyes), a small round black bindi, pearl stud earrings",
+   "job": null
   },
   "madhavi-bath-specs": {
    "who": "MADHAVI",
    "scenes": [
     "08 from the CAM 55 handover on"
    ],
-   "wear": "clean grey sari, damp hair wrapped in a beige towel, black rectangular spectacles on, a small black bindi",
-   "job": "a83a9e9d-f709-470f-9a8a-726ca0af04bd"
+   "wear": "clean grey handloom cotton sari with a slate-blue border, grey elbow-sleeve blouse, damp hair wrapped in a beige towel, dark tortoiseshell rectangular spectacles with clear lenses, a small round black bindi, pearl stud earrings",
+   "job": null
   },
   "madhavi-four": {
    "who": "MADHAVI",
    "scenes": [
     "09"
    ],
-   "wear": "clean grey sari, dry hair in a low bun, black rectangular spectacles, a straight small black bindi",
-   "job": "90c0df67-509b-4d85-a35c-0954d20d613f"
+   "wear": "clean grey handloom cotton sari with a slate-blue border and blue-striped pallu, grey elbow-sleeve blouse, dry dark hair streaked with grey in a loose low bun, dark tortoiseshell rectangular spectacles with clear lenses, a straight small round black bindi, pearl stud earrings",
+   "job": null
   },
   "vinay": {
    "who": "VINAY",
@@ -63,8 +62,8 @@
     "08",
     "09"
    ],
-   "wear": "white cotton kurta and white pyjama, salt-and-pepper beard, rectangular spectacles with clear lenses",
-   "job": "b7fb0ac7-76de-4a74-abda-cd84798b4349"
+   "wear": "white handloom cotton kurta with a band collar and sleeves rolled to the forearm, white pyjama, clean-shaven, thick wavy black hair with grey strands, thin oval wire-rim spectacles with clear lenses worn on his face",
+   "job": null
   },
   "savitri": {
    "who": "SAVITRI",
@@ -74,8 +73,8 @@
     "06",
     "09"
    ],
-   "wear": "pale sage sari, silver hair with a centre parting in a low knot",
-   "job": "35a8ff5b-5133-41ba-b82c-3f6bc9d42d49"
+   "wear": "pale sage-green cotton sari with a thin gold border and gold-striped pallu, sage elbow-sleeve blouse, silver-grey hair swept back into a loose low bun, bare forehead, small gold stud earrings, one thin gold bangle",
+   "job": null
   },
   "reena-lunch": {
    "who": "REENA",
@@ -83,16 +82,16 @@
     "02",
     "05"
    ],
-   "wear": "mustard blouse, indigo printed sari",
-   "job": "3ac92323-8def-432c-ad5b-af0c20227a36"
+   "wear": "indigo cotton sari block-printed with white leaf sprigs, mustard-yellow elbow-sleeve blouse, wavy dark hair with grey at the crown pinned loosely up, small gold hoop earrings, thin gold bangles",
+   "job": null
   },
   "reena-four": {
    "who": "REENA",
    "scenes": [
     "09"
    ],
-   "wear": "pink sari",
-   "job": "44bc14c2-dc5f-4414-be59-d71331e32fcf"
+   "wear": "indigo cotton sari block-printed with white leaf sprigs, mustard-yellow elbow-sleeve blouse, wavy dark hair with grey at the crown pinned loosely up, small gold hoop earrings, thin gold bangles",
+   "job": null
   },
   "nikhil-lunch": {
    "who": "NIKHIL",
@@ -100,16 +99,16 @@
     "02",
     "05"
    ],
-   "wear": "mustard polo shirt, spectacles, short beard",
-   "job": "8e82957e-0272-4029-a19b-4e5115044a9b"
+   "wear": "blue band-collar cotton kurta-shirt with sleeves rolled, khaki cotton trousers, full trimmed black beard and moustache, short curly black hair, clear transparent-framed rectangular spectacles, steel kada on the right wrist",
+   "job": null
   },
   "nikhil-four": {
    "who": "NIKHIL",
    "scenes": [
     "09"
    ],
-   "wear": "blue kurta, short beard, spectacles",
-   "job": "6bc391dc-a066-4a4d-ba36-646d8e16b669"
+   "wear": "blue band-collar cotton kurta-shirt with sleeves rolled, khaki cotton trousers, full trimmed black beard and moustache, short curly black hair, clear transparent-framed rectangular spectacles, steel kada on the right wrist",
+   "job": null
   },
   "kabir-lunch": {
    "who": "KABIR",
@@ -117,16 +116,16 @@
     "02",
     "05"
    ],
-   "wear": "broad-striped casual shirt, tousled hair",
-   "job": "d22b2d50-fb74-4bb9-a87d-2861c798705d"
+   "wear": "green-and-blue checked cotton shirt with open collar and sleeves rolled, olive-brown cotton trousers, tousled wavy dark hair, short stubble beard",
+   "job": null
   },
   "kabir-four": {
    "who": "KABIR",
    "scenes": [
     "09"
    ],
-   "wear": "green checked shirt, tousled hair",
-   "job": "03fe4783-d494-4d7a-8825-fb442574cac9"
+   "wear": "green-and-blue checked cotton shirt with open collar and sleeves rolled, olive-brown cotton trousers, tousled wavy dark hair, short stubble beard",
+   "job": null
   },
   "meethi": {
    "who": "MEETHI",
@@ -134,8 +133,8 @@
     "02",
     "05"
    ],
-   "wear": "turquoise kurti, shoulder-length wavy hair",
-   "job": "2182413e-262d-4f14-a66d-15cb47ffff3b"
+   "wear": "teal cotton kurta with white chikan embroidery and three-quarter sleeves, cream salwar with a small teal block print, long dark hair in one loose plait over her left shoulder, silver jhumka earrings, thin silver bangles",
+   "job": null
   },
   "maansi": {
    "who": "MAANSI",
@@ -145,8 +144,8 @@
     "06",
     "09"
    ],
-   "wear": "white floral kurta, dark-framed spectacles with clear lenses",
-   "job": "153d6620-f5a6-454e-9f7d-fe31c5564567"
+   "wear": "off-white cotton kurta with a small pink flower print and three-quarter sleeves, off-white straight trousers, thin black-framed rectangular spectacles with clear lenses, black hair centre-parted in a low ponytail, small stud earrings, brown-strap wristwatch",
+   "job": null
   },
   "vimla": {
    "who": "VIMLA",
@@ -154,8 +153,8 @@
     "04",
     "09"
    ],
-   "wear": "blue sari, spectacles",
-   "job": "bf11ae19-ecc7-4613-aa99-f3d2f19d490d"
+   "wear": "indigo-blue checked cotton sari with a teal printed border and pallu, navy elbow-sleeve blouse, grey-white hair pulled back, thin metal-rim spectacles with clear lenses, a small dark maroon bindi, gold drop earrings, thin gold chain, gold bangles",
+   "job": "a7878f57-a6f3-46e3-9c9b-636f19aa2387"
   },
   "gopal": {
    "who": "GOPAL",
@@ -163,338 +162,168 @@
     "04",
     "09"
    ],
-   "wear": "pale rose shirt, wire-rimmed spectacles",
-   "job": "bd06acd9-87b4-4e6f-a550-51f8c5d37f1d"
+   "wear": "pale rose short-sleeved linen shirt with a chest pocket, oatmeal linen trousers, thin gold oval wire-rim spectacles with clear lenses, trimmed white moustache, thin white hair combed straight back from a receding hairline, brown-strap wristwatch",
+   "job": "a06a4217-c1d0-4ebb-a31c-ddf5338857c3"
   },
   "avinash": {
    "who": "AVINASH",
    "scenes": [
     "04"
    ],
-   "wear": "small-print kurta, square spectacles",
-   "job": "dd521192-a0e1-4431-a3e8-f6a6331828db"
+   "wear": "cream cotton kurta with a small rust-brown leaf print and rolled sleeves, white pyjama, dark square-framed spectacles with clear lenses, thick black moustache, dark hair greying at the temples, steel kada on the right wrist",
+   "job": "c4871e9f-19cf-4bea-ba3b-90035ff8ac58"
   },
   "rashmi": {
    "who": "RASHMI",
    "scenes": [
     "04"
    ],
-   "wear": "cream printed sari, brick-red blouse",
-   "job": "dc6fb1e6-8ef4-4906-85df-5af80f4e1a92"
+   "wear": "cream cotton sari with a small red-and-grey flower print and a red printed border, brick-red elbow-sleeve blouse, dark hair centre-parted in a low bun, a small red bindi, gold ball stud earrings, one thin gold bangle",
+   "job": "dc4f17a8-af30-409c-994b-393da8d32f1d"
   },
   "varsha-mother": {
    "who": "VARSHA'S MOTHER",
    "scenes": [
     "09"
    ],
-   "wear": "deep blue sari, small gold earrings",
-   "job": "9228cb10-c6b5-48cd-93ed-25ad290f156c"
+   "wear": "deep indigo handloom cotton sari with a thin gold border and gold-striped pallu, matching indigo blouse, dark hair centre-parted with sindoor and pulled back low, a small red bindi, small gold drop earrings, thin gold chain, gold bangle",
+   "job": null
   },
   "varsha-father": {
    "who": "VARSHA'S FATHER",
    "scenes": [
     "09"
    ],
-   "wear": "ivory printed kurta, moustache, black-framed spectacles with clear lenses",
-   "job": "c328b8ca-b174-4d93-9216-1f51320f14a9"
+   "wear": "cream cotton kurta with a small orange-and-teal flower print and rolled sleeves, white pyjama, black-framed rectangular spectacles with clear lenses, thick black moustache, short dark hair",
+   "job": null
   },
   "tauji": {
    "who": "TAUJI",
    "scenes": [
     "09"
    ],
-   "wear": "dusty rose kurta, rimless spectacles",
-   "job": "a6c08a63-da95-49b6-a3a0-419abc59f3c8"
+   "wear": "dusty rose striped handloom kurta with a band collar and full sleeves, white pyjama, thin gold rimless spectacles with clear lenses, clean-shaven, thinning dark hair grey at the temples combed back",
+   "job": null
   },
   "taiji": {
    "who": "TAIJI",
    "scenes": [
     "09"
    ],
-   "wear": "cream-and-burgundy sari, hair in a bun",
-   "job": "21da7b63-7c4b-4aae-925f-d89d676a2089"
+   "wear": "beige cotton sari with a fine red-and-ochre vine print and a deep burgundy floral border, beige elbow-sleeve blouse, greying dark hair centre-parted with sindoor in a low bun, a small red bindi, gold stud earrings, black-and-red bead necklace, gold bangles",
+   "job": null
   }
  },
  "plates": {
-  "chowk-front": "80748dc1-74da-4e3f-806b-e26e2cc45244",
-  "madhavi-front": "cfff5980-9238-4ea3-9d99-4918f8cf12eb",
-  "madhavi-mirror": "c5e962ea-069d-4fcb-a5bb-bd88a3dbdd3b",
-  "lane": "3add3677-34dc-4083-80c3-31624259d01a",
-  "courtyard": "6bf1475f-2ea3-416f-8fa9-fc4cbd028fef",
-  "saxena-front": "21f33b18-564d-4929-a291-a662c7ddef4f",
-  "sitting-courtyard": "a20aef89-e8dc-485e-8302-6330b808ed0a",
-  "sitting-kitchen": "9dd61492-7b94-43a4-8d91-da24b5d39b0b",
-  "chowklane": "57acb8b1-0997-4ce1-83d0-c58f77503e58"
+  "chowk-front": null,
+  "madhavi-front": null,
+  "madhavi-mirror": null,
+  "lane": null,
+  "courtyard": null,
+  "saxena-front": null,
+  "sitting-courtyard": null,
+  "sitting-kitchen": null,
+  "chowklane": null
  },
- "props": {
-  "tray": "1caceecf-3999-454e-9507-697d69f2ed63",
-  "spectacles": "8a39fbc0-71bc-44e6-b9c5-0d6d055d9b70",
-  "roti tin": "313970a5-f208-4810-b6b5-5355908004bc",
-  "nafees": "682c644c-fdab-45ad-a907-5a4ca8d2b5ae",
-  "ladle": "0c6894cc-91eb-4304-ab1e-94788aba1681",
-  "kachori": "63cfcad1-3234-44ef-bd77-1ce3e2dd990a",
-  "savitri's dal": "1800aa4c-332f-42cd-9997-f064483d63c9",
-  "bell": "faec0807-0bfa-4717-a995-b0dc342ef6bc"
- },
+ "props": {},
  "preview": {
   "faces": {
-   "MADHAVI": "cast-revised/madhavi.jpg",
-   "MADHAVI_BATH": "cast-revised/madhavi-after-bath.jpg",
-   "VINAY": "cast-revised/vinay.jpg",
-   "SAVITRI": "cast-revised/savitri.jpg",
+   "MADHAVI": "cast/madhavi/face.jpg",
+   "VINAY": "cast/vinay/face.jpg",
+   "SAVITRI": "cast/savitri/face.jpg",
    "REENA": "cast/reena/face.jpg",
    "NIKHIL": "cast/nikhil/face.jpg",
-   "KABIR": "cast-revised/kabir.jpg",
-   "MEETHI": "cast-revised/meethi.jpg",
+   "KABIR": "cast/kabir/face.jpg",
+   "MEETHI": "cast/meethi/face.jpg",
    "MAANSI": "cast/maansi/face.jpg",
    "VIMLA": "cast/vimla/face.jpg",
-   "GOPAL": "cast-revised/gopal.jpg",
-   "AVINASH": "cast-revised/avinash.jpg",
+   "GOPAL": "cast/gopal/face.jpg",
+   "AVINASH": "cast/avinash/face.jpg",
    "RASHMI": "cast/rashmi/face.jpg",
-   "VARSHA'S MOTHER": "cast-revised/varsha-ki-maa.jpg",
+   "VARSHA'S MOTHER": "cast/varsha-ki-maa/face.jpg",
    "VARSHA'S FATHER": "cast/varsha-ke-papa/face.jpg",
    "TAUJI": "cast/tauji/face.jpg",
    "TAIJI": "cast/taiji/face.jpg"
   },
   "looks": {
-   "madhavi-lunch": "looks/madhavi-lunch.jpg",
-   "madhavi-bath-bare": "looks/madhavi-bath-bare.jpg",
-   "madhavi-bath-specs": "looks/madhavi-bath-specs.jpg",
-   "madhavi-four": "looks/madhavi-four.jpg",
-   "vinay": "looks/vinay.jpg",
-   "savitri": "looks/savitri.jpg",
-   "reena-lunch": "looks/reena-lunch.jpg",
-   "reena-four": "looks/reena-four.jpg",
-   "nikhil-lunch": "looks/nikhil-lunch.jpg",
-   "nikhil-four": "looks/nikhil-four.jpg",
-   "kabir-lunch": "looks/kabir-lunch.jpg",
-   "kabir-four": "looks/kabir-four.jpg",
-   "meethi": "looks/meethi.jpg",
-   "maansi": "looks/maansi.jpg",
-   "vimla": "looks/vimla.jpg",
-   "gopal": "looks/gopal.jpg",
-   "avinash": "looks/avinash.jpg",
-   "rashmi": "looks/rashmi.jpg",
-   "varsha-mother": "looks/varsha-mother.jpg",
-   "varsha-father": "looks/varsha-father.jpg",
-   "tauji": "looks/tauji.jpg",
-   "taiji": "looks/taiji.jpg"
-  },
-  "plates": {
-   "chowk-front": "plates/chowk-front.jpg",
-   "madhavi-front": "plates/madhavi-front.jpg",
-   "madhavi-mirror": "plates/madhavi-mirror.jpg",
-   "lane": "places-old/lane.jpg",
-   "courtyard": "places-old/courtyard.jpg",
-   "saxena-front": "plates/saxena-front.jpg",
-   "sitting-courtyard": "plates/sitting-courtyard.jpg",
-   "sitting-kitchen": "plates/sitting-kitchen.jpg",
-   "chowklane": "plates/chowklane.jpg"
-  },
-  "props": {
-   "tray": "props/milk-tray.jpg",
-   "spectacles": "props/spectacles-bindi.jpg",
-   "roti tin": "props/roti-tin.jpg",
-   "nafees": "props/nafees-chair.jpg",
-   "ladle": "props/fish-ladle.jpg",
-   "kachori": "props/kachori-platter.jpg",
-   "savitri's dal": "props/savitri-dal-cloth.jpg",
-   "bell": "props/bell-note.jpg"
-  },
-  "setup_plates": {
-   "08:44": "setup-plates/08-44.jpg",
-   "08:46": "setup-plates/08-46.jpg",
-   "08:47": "setup-plates/08-47.jpg",
-   "08:49": "setup-plates/08-47.jpg",
-   "08:50": "setup-plates/08-50-crop.jpg",
-   "08:52": "setup-plates/08-52-crop.jpg",
-   "08:53": "setup-plates/08-55-crop.jpg",
-   "08:55": "setup-plates/08-55-crop.jpg",
-   "08:56": "setup-plates/08-56.jpg",
-   "08:57": "setup-plates/08-50-crop.jpg",
-   "08:58": "setup-plates/08-58.jpg",
-   "08:61": "setup-plates/08-61.jpg",
-   "08:62": "setup-plates/08-56.jpg",
-   "08:48": "setup-plates/08-48.jpg",
-   "08:51": "setup-plates/08-51.jpg",
-   "08:45": "setup-plates/08-45-crop.jpg",
-   "08:60": "setup-plates/08-60-crop.jpg",
-   "08:59": "setup-plates/08-59-crop.jpg",
-   "08:54": "setup-plates/08-48.jpg",
-   "03:16": "setup-plates/03-16.jpg",
-   "04:17": "setup-plates/04-17.jpg",
-   "04:18": "setup-plates/04-18.jpg",
-   "04:19": "setup-plates/04-19.jpg",
-   "04:20": "setup-plates/04-20.jpg",
-   "04:21": "setup-plates/04-21.jpg",
-   "04:22": "setup-plates/04-22.jpg",
-   "04:23": "setup-plates/04-23.jpg",
-   "04:24": "setup-plates/04-18.jpg",
-   "04:25": "setup-plates/04-25-crop.jpg",
-   "01:01": "setup-plates/01-01.jpg",
-   "01:02": "setup-plates/01-02.jpg",
-   "02:03": "setup-plates/02-03.jpg",
-   "02:04": "setup-plates/02-04.jpg",
-   "02:05": "setup-plates/02-05.jpg",
-   "02:06": "setup-plates/02-06.jpg",
-   "02:07": "setup-plates/02-07.jpg",
-   "02:08": "setup-plates/02-08.jpg",
-   "02:09": "setup-plates/02-09.jpg",
-   "02:10": "setup-plates/02-10.jpg",
-   "02:11": "setup-plates/02-11.jpg",
-   "02:12": "setup-plates/02-12.jpg",
-   "02:13": "setup-plates/02-13.jpg",
-   "02:14": "setup-plates/02-14.jpg",
-   "02:15": "setup-plates/02-15.jpg",
-   "05:26": "setup-plates/05-26.jpg",
-   "05:27": "setup-plates/05-27.jpg",
-   "05:28": "setup-plates/05-28.jpg",
-   "05:29": "setup-plates/05-29.jpg",
-   "05:30": "setup-plates/05-30.jpg",
-   "05:31": "setup-plates/05-31.jpg",
-   "05:32": "setup-plates/05-32.jpg",
-   "05:33": "setup-plates/05-33.jpg",
-   "05:34": "setup-plates/05-34.jpg",
-   "05:35": "setup-plates/05-35.jpg",
-   "06:35": "setup-plates/06-35.jpg",
-   "06:36": "setup-plates/06-36.jpg",
-   "06:37": "setup-plates/06-37.jpg",
-   "06:38": "setup-plates/06-38.jpg",
-   "06:39": "setup-plates/06-39.jpg",
-   "06:40": "setup-plates/06-40.jpg",
-   "06:41": "setup-plates/06-41.jpg",
-   "06:42": "setup-plates/06-42.jpg",
-   "07:43": "setup-plates/07-43.jpg"
-  },
-  "look_faces": {
-   "madhavi-bath-bare": "looks/madhavi-bath-bare-head.jpg",
-   "madhavi-bath-specs": "looks/madhavi-bath-specs-head.jpg"
-  },
-  "lineups": {
-   "02": "lineups/lineup-02.jpg",
-   "05": "lineups/lineup-05.jpg",
-   "09": "lineups/lineup-09.jpg"
+   "madhavi-lunch": "cast/madhavi/outfit.jpg",
+   "madhavi-four": "cast/madhavi/outfit.jpg",
+   "vinay": "cast/vinay/outfit.jpg",
+   "savitri": "cast/savitri/outfit.jpg",
+   "reena-lunch": "cast/reena/outfit.jpg",
+   "reena-four": "cast/reena/outfit.jpg",
+   "nikhil-lunch": "cast/nikhil/outfit.jpg",
+   "nikhil-four": "cast/nikhil/outfit.jpg",
+   "kabir-lunch": "cast/kabir/outfit.jpg",
+   "kabir-four": "cast/kabir/outfit.jpg",
+   "meethi": "cast/meethi/outfit.jpg",
+   "maansi": "cast/maansi/outfit.jpg",
+   "vimla": "cast/vimla/sheet.jpg",
+   "gopal": "cast/gopal/sheet.jpg",
+   "avinash": "cast/avinash/sheet.jpg",
+   "rashmi": "cast/rashmi/sheet.jpg",
+   "varsha-mother": "cast/varsha-ki-maa/outfit.jpg",
+   "varsha-father": "cast/varsha-ke-papa/outfit.jpg",
+   "tauji": "cast/tauji/outfit.jpg",
+   "taiji": "cast/taiji/outfit.jpg"
   }
  },
- "setup_plates": {
-  "08:44": "cfa38855-5ba9-4f86-b360-3d6e2e94ddc2",
-  "08:46": "9aa8f713-527b-47c6-9e3e-2c588643bd00",
-  "08:47": "91f72348-880b-4e38-a371-4671152ee9d4",
-  "08:49": "91f72348-880b-4e38-a371-4671152ee9d4",
-  "08:50": "dd5826a5-5e77-406f-9506-ef26be143aa6",
-  "08:52": "f1afd152-4583-4c34-b47d-e2cb4f391d6a",
-  "08:53": "a8265470-77c6-4ae8-9889-40fe0c97895e",
-  "08:55": "a8265470-77c6-4ae8-9889-40fe0c97895e",
-  "08:56": "77337f2e-a09c-4585-853b-e18b0ee470b3",
-  "08:57": "dd5826a5-5e77-406f-9506-ef26be143aa6",
-  "08:58": "e34a8115-988b-45dc-8c57-b30ff28ef4bf",
-  "08:61": "8b821849-87e2-4212-b292-89eff10064a2",
-  "08:62": "77337f2e-a09c-4585-853b-e18b0ee470b3",
-  "08:48": "978c7b6f-1ec8-42a0-bd47-0a5c88a2b410",
-  "08:51": "8db157e9-8669-459d-91b6-62f6d14c14c2",
-  "08:45": "33fe0d03-b727-4eba-94e2-215be17aea22",
-  "08:60": "401ea995-40d4-4430-9678-71263c047454",
-  "08:59": "07798e9f-dde5-46c5-8177-d53a203bb2b8",
-  "08:54": "978c7b6f-1ec8-42a0-bd47-0a5c88a2b410",
-  "03:16": "3b8465a1-0926-460b-b01b-e48b74b3d97e",
-  "04:17": "5ef8c317-f64f-4817-aca9-acd5945240fa",
-  "04:18": "1b66e150-beb7-4a4a-bb6f-0d68d116fe72",
-  "04:19": "bfa065e1-5e92-4987-ba09-a2d82524c51b",
-  "04:20": "feae7ba8-aef2-4def-90ff-65176030384d",
-  "04:21": "8ef5c70a-bea7-4963-b7e9-b0082b602b7e",
-  "04:22": "693b0614-2fef-4c84-a6e0-5e33816ce25a",
-  "04:23": "ba9b1b3e-0dee-4555-a2a1-3327209b8aa0",
-  "04:24": "1b66e150-beb7-4a4a-bb6f-0d68d116fe72",
-  "04:25": "c93eb570-b26c-4ace-b921-d0b253b0e558",
-  "01:01": "a40dfd6c-b814-4fce-b7bd-e75c363c2c7a",
-  "01:02": "36004648-b8a1-4071-9221-d6c25196053e",
-  "02:03": "46df320e-8933-4210-a321-951f36188c32",
-  "02:04": "cc631e30-00b6-4466-b53d-82adb1794bf0",
-  "02:05": "8be3120e-5b57-4a23-8a17-6630827c17f2",
-  "02:06": "768f15ad-e057-4327-8dd1-cf8627c29c6b",
-  "02:07": "95c0b1fe-38b5-4de0-9a5c-ffcf7aeb6076",
-  "02:08": "0689e788-70e1-4f1c-9ddf-03fa0f34ec4c",
-  "02:09": "9c99c298-922c-4ce9-a1db-759ee8364483",
-  "02:10": "397d03e5-e759-4e4a-a396-7a072e29724a",
-  "02:11": "1e912aa2-94ef-40aa-99ee-ad9da4b00566",
-  "02:12": "c6d86924-da81-463b-aa95-c008d2c4bda8",
-  "02:13": "9095d4de-09bf-47bb-9226-a055ae1c1b58",
-  "02:14": "319e2a75-9e05-42b3-baf6-92018c2088e4",
-  "02:15": "a96abae4-c64c-4220-a220-1c35c4d6dd62",
-  "05:26": "47b1dad8-64c7-42c4-9d3c-b8d88bdb378b",
-  "05:27": "f413f80e-51f5-4f0d-a14c-9f0c76c9e0af",
-  "05:28": "530c8fd0-019a-4add-af0a-6f90b3e49f30",
-  "05:29": "24d7c1c9-9782-4692-8dcd-69e843646df2",
-  "05:30": "fce4161b-8959-4fdf-a099-838bda4cc3f2",
-  "05:31": "67b19bee-72ec-455d-b7b3-f0ede1acfff1",
-  "05:32": "c8f87cbb-330a-4d67-9bbc-8dff4ef664b7",
-  "05:33": "4914cb4f-2f2d-4418-b6bf-37d6acf1b43b",
-  "05:34": "c793321c-c112-4d12-a305-f50d5d29e250",
-  "05:35": "94918560-9d56-4bb7-9667-6d7ef5417e74",
-  "06:35": "18918319-3518-4d0f-a4b6-ca7828b8a055",
-  "06:36": "77470eca-89d6-4f44-bf74-d69543a1ed76",
-  "06:37": "38bb7add-21ac-484c-9cbc-b09150e5e7d2",
-  "06:38": "f98c3923-00fa-4e1e-bb4b-9274c99512e4",
-  "06:39": "9d12f1aa-7489-420b-960c-4404642a7b56",
-  "06:40": "4c53e217-3759-46b0-8ebe-f7aafb627d14",
-  "06:41": "ea037c4f-fbcd-43e0-96a4-f24f65dee3b9",
-  "06:42": "aa147edd-a155-4e07-b3f0-46bd026cfb07",
-  "07:43": "9f52552a-5e8f-458c-8936-92599cb6d807"
- },
- "look_faces": {
-  "madhavi-bath-bare": "95bb7c1c-dff7-4b0c-a2a2-ae572d8d6443",
-  "madhavi-bath-specs": "a9f183e1-1d29-4702-9c3a-6ee56b1b37dc"
- },
- "lineups": {
-  "02": {
-   "job": "dd1e567c-aa2b-43c3-93f6-e556ba6f4025",
-   "top": [
-    "Reena",
-    "Madhavi",
-    "Meethi",
-    "Nikhil"
-   ],
-   "bottom": [
-    "Kabir",
-    "Maansi",
-    "Savitri",
-    "Vinay"
-   ]
+ "setup_plates": {},
+ "look_faces": {},
+ "lineups": {},
+ "source": {
+  "faces": {
+   "MADHAVI": "Jimmy's cast book, 01-madhavi-portrait.jpg (his photograph, not generated)",
+   "VINAY": "Jimmy's cast book, 02-vinay-portrait.jpg (his photograph, not generated)",
+   "SAVITRI": "Jimmy's cast book, 03-savitri-portrait.jpg (his photograph, not generated)",
+   "REENA": "Jimmy's cast book, 04-reena-portrait.jpg (his photograph, not generated)",
+   "NIKHIL": "Jimmy's cast book, 05-nikhil-portrait.jpg, upscaled by Higgsfield job 92d4fe51-9d6e-4e57-b2ef-bf859b15d990 (same face, checked 11 Dec 2026)",
+   "KABIR": "Jimmy's cast book, 06-kabir-portrait.jpg, upscaled by Higgsfield job b108441e-0236-49dd-af8b-fd0c32cd2d51 (same face, checked 11 Dec 2026)",
+   "MEETHI": "Jimmy's cast book, 07-meethi-portrait.jpg (his photograph, not generated)",
+   "MAANSI": "Jimmy's cast book, 08-maansi-portrait.jpg (his photograph, not generated)",
+   "VIMLA": "Jimmy's cast book, 09-vimla-portrait.jpg (his photograph, not generated)",
+   "GOPAL": "Jimmy's cast book, 10-gopal-portrait.jpg (his photograph, not generated)",
+   "AVINASH": "Jimmy's cast book, 11-avinash-portrait.jpg (his photograph, not generated)",
+   "RASHMI": "Jimmy's cast book, 12-rashmi-portrait.jpg (his photograph, not generated)",
+   "VARSHA'S MOTHER": "Jimmy's cast book, 13-varsha-ki-maa-portrait.jpg (his photograph, not generated)",
+   "VARSHA'S FATHER": "Jimmy's cast book, 14-varsha-ke-papa-portrait.jpg, upscaled by Higgsfield job 6a3c6d4d-49a2-46ae-9cf0-d57b159091e9 (same face, checked 11 Dec 2026)",
+   "TAUJI": "Jimmy's cast book, 15-tauji-portrait.jpg (his photograph, not generated)",
+   "TAIJI": "Jimmy's cast book, 16-taiji-portrait.jpg, upscaled by Higgsfield job 31b7f2b4-5a5b-4fcc-ab58-3fbe180d0591 (same face, checked 11 Dec 2026)"
   },
-  "05": {
-   "job": "1714b022-3f06-4eda-8bce-e1a4a38562d7",
-   "top": [
-    "Maansi",
-    "Vinay",
-    "Nikhil",
-    "Kabir"
-   ],
-   "bottom": [
-    "Madhavi",
-    "Savitri",
-    "Reena",
-    "Meethi"
-   ]
+  "looks": {
+   "madhavi-lunch": "Jimmy's cast book, 01-madhavi-fulllength.jpg (his photograph, not generated)",
+   "madhavi-bath-bare": "no picture yet: Jimmy's cast book has no picture of Madhavi with a towel",
+   "madhavi-bath-specs": "no picture yet: Jimmy's cast book has no picture of Madhavi with a towel",
+   "madhavi-four": "Jimmy's cast book, 01-madhavi-fulllength.jpg (his photograph, not generated)",
+   "vinay": "Jimmy's cast book, 02-vinay-fulllength.jpg (his photograph, not generated)",
+   "savitri": "Jimmy's cast book, 03-savitri-fulllength.jpg (his photograph, not generated)",
+   "reena-lunch": "Jimmy's cast book, 04-reena-fulllength.jpg (his photograph, not generated)",
+   "reena-four": "Jimmy's cast book, 04-reena-fulllength.jpg (his photograph, not generated)",
+   "nikhil-lunch": "Jimmy's cast book, 05-nikhil-fulllength.jpg (his photograph, not generated)",
+   "nikhil-four": "Jimmy's cast book, 05-nikhil-fulllength.jpg (his photograph, not generated)",
+   "kabir-lunch": "Jimmy's cast book, 06-kabir-fulllength.jpg (his photograph, not generated)",
+   "kabir-four": "Jimmy's cast book, 06-kabir-fulllength.jpg (his photograph, not generated)",
+   "meethi": "Jimmy's cast book, 07-meethi-fulllength.jpg (his photograph, not generated)",
+   "maansi": "Jimmy's cast book, 08-maansi-fulllength.jpg (his photograph, not generated)",
+   "vimla": "character sheet cast/vimla/sheet.jpg, made on Higgsfield from Jimmy's face and full-length (Higgsfield job a7878f57-a6f3-46e3-9c9b-636f19aa2387); it passed its face check on 11 Dec 2026",
+   "gopal": "character sheet cast/gopal/sheet.jpg, made on Higgsfield from Jimmy's face and full-length (Higgsfield job a06a4217-c1d0-4ebb-a31c-ddf5338857c3); it passed its face check on 11 Dec 2026",
+   "avinash": "character sheet cast/avinash/sheet.jpg, made on Higgsfield from Jimmy's face and full-length (Higgsfield job c4871e9f-19cf-4bea-ba3b-90035ff8ac58); it passed its face check on 11 Dec 2026",
+   "rashmi": "character sheet cast/rashmi/sheet.jpg, made on Higgsfield from Jimmy's face and full-length (Higgsfield job dc4f17a8-af30-409c-994b-393da8d32f1d); it passed its face check on 11 Dec 2026",
+   "varsha-mother": "Jimmy's cast book, 13-varsha-ki-maa-fulllength.jpg (his photograph, not generated)",
+   "varsha-father": "Jimmy's cast book, 14-varsha-ke-papa-fulllength.jpg (his photograph, not generated)",
+   "tauji": "Jimmy's cast book, 15-tauji-fulllength.jpg (his photograph, not generated)",
+   "taiji": "Jimmy's cast book, 16-taiji-fulllength.jpg (his photograph, not generated)"
   },
-  "09": {
-   "job": "30c10145-5663-4709-b433-3c73da5573f4",
-   "top": [
-    "Vimla",
-    "Maansi",
-    "Kabir",
-    "Savitri",
-    "Reena",
-    "Nikhil",
-    "Varsha's Mother"
-   ],
-   "bottom": [
-    "Varsha's Father",
-    "Tauji",
-    "Taiji",
-    "Madhavi",
-    "Gopal",
-    "Vinay"
-   ]
+  "plates": {
+   "chowk-front": "to come from Jimmy's room picture s4-chowk-dining.jpg (docs/img/place-chowk-dining_a.jpg)",
+   "madhavi-front": "to come from Jimmy's room picture s7-madhavi-room.jpg (docs/img/place-madhavi-room_a.jpg)",
+   "madhavi-mirror": "no picture yet: Jimmy's room has one view",
+   "lane": "to come from Jimmy's room picture s1-lane-aminabad.jpg (on the page as docs/img/place-lane.jpg)",
+   "courtyard": "to come from Jimmy's room picture s6-saxena-courtyard.jpg (docs/img/place-courtyard.jpg)",
+   "saxena-front": "to come from Jimmy's room picture s2-saxena-dining.jpg (docs/img/place-saxena-dining_a.jpg)",
+   "sitting-courtyard": "to come from Jimmy's room picture s8-sitting-room.jpg (docs/img/place-sitting-room_a.jpg)",
+   "sitting-kitchen": "no picture yet: Jimmy's room has one view",
+   "chowklane": "to come from Jimmy's room picture s3-chowk-lane.jpg (docs/img/place-chowk-exterior.jpg)"
   }
  }
 }

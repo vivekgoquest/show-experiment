@@ -74,7 +74,7 @@ Both ways save to the exact same `main` branch. Check **Way A** first whenever y
 **Never:**
 - `git branch`, `git checkout -b`, `git switch -c` or `git worktree`;
 - force-push, `git push --delete`, `git reset --hard` on work that is already pushed, or rebasing pushed commits;
-- deleting or renaming files you did not create;
+- deleting or renaming files you did not create, unless the founder asks;
 - editing another person's claimed task;
 - committing secrets, `.env` files or full-size image masters (see §2).
 
@@ -85,7 +85,7 @@ Your person will ask in plain words (see `TEAM_GUIDE.md` §3 for the kinds of re
 
 | They ask | You do |
 |---|---|
-| **Change a casting face** ("replace Savitri's photo") | Get the photo from them (attachment or a path such as `~/Downloads/...`). Crop to a portrait and make it a JPG of exactly 524 × 700: `magick in.jpg -resize 524x700^ -gravity center -extent 524x700 -quality 85 out.jpg`. Overwrite `docs/img/face-<slug>.jpg`; the slug is in `docs/COMPONENTS.md` |
+| **Change a casting face** ("replace Savitri's photo") | Only with the founder's yes: Jimmy's 16 faces are final (founder, 11 Dec). Then get the photo from them (attachment or a path such as `~/Downloads/...`). Crop to a portrait and make it a JPG of exactly 524 × 700: `magick in.jpg -resize 524x700^ -gravity center -extent 524x700 -quality 85 out.jpg`. Overwrite `docs/img/face-<slug>.jpg`; the slug is in `docs/COMPONENTS.md` |
 | **Change a character's text** ("change what Kabir wants") | Edit that one field in `docs/data.json` → `cast[]`, found by `name`: `who`, `wants`, `manner`, `card`, `facts` (add or remove lines), `wardrobe` (add or remove lines). Change only that line |
 | **Change a costume picture** ("Reena's costume for lunch") | Make it a JPG of 389 × 520 and overwrite `docs/img/look-<look id>.jpg`; the look ids are in `docs/data.json` → `scene_assets` |
 | **Change a location or prop picture** | Location: a 1400 × 790 JPG over `docs/img/place-<name>.jpg`. Prop: a 900 × 673 JPG over `docs/img/prop-<name>.jpg` |
@@ -100,13 +100,13 @@ Your person will ask in plain words (see `TEAM_GUIDE.md` §3 for the kinds of re
 `python3 -c 'from PIL import Image, ImageOps; ImageOps.fit(Image.open("in.jpg").convert("RGB"), (524, 700), method=Image.Resampling.LANCZOS).save("out.jpg", "JPEG", quality=85)'` (swap `(524, 700)` for `(389, 520)` costumes, `(1400, 790)` locations, or `(900, 673)` props). On a local Mac, if you need `magick` (for `tools/caption.py` or `tools/crop.py`), install it yourself (`brew install imagemagick`) and tell your person in one plain line what you installed and why.
 
 ## 1. The one rule above the others
-**The auteur script in `script/` is the only source.** Where anything disagrees with the script (a plan, a room picture, a costume, an older storyboard), the script wins. On clothes the founder has ruled explicitly: the script beats the cast book.
+**The auteur script in `script/` (Taruma's script) is the only source, and the core contract for every tool: prompts for Induce, Higgsfield or any other tool are derived from it.** Where anything disagrees with the script (a plan, a room picture, a costume, an older storyboard), the script wins. Jimmy's cast book is final for every face and costume (founder, 11 Dec): never change a face, and the scripts' Wardrobe lines describe his pictures. Where a scene changes a look (a towel, spectacles on or off, a bindi), the script's words say how.
 The page's Screenplay tab is the supplied screenplay, for reading and editing. Drawing follows the auteur script; where the two disagree, the auteur script wins. People may now edit the auteur script from the page (§0b, "Changes sent from the dashboard").
 
 ## 2. Before you add anything (this repo is public)
 - No passwords, API keys, tokens, cookies or login links. No `.env` files.
 - No personal data about real people.
-- No full-size image masters: commit JPG previews (about 1600 px on the long side for references, 2400 px for contact sheets). Every picture can be rebuilt from its job id in `references/registry.json`.
+- No full-size image masters: commit JPG previews (about 1600 px on the long side for references, 2400 px for contact sheets). Every generated picture can be rebuilt from its job id in `references/registry.json`; Jimmy's own pictures are kept as JPGs in `references/cast/`.
 - Before every commit, run `git diff --cached --stat` and read what you are about to publish.
 
 ## 3. Tasks, decisions and helpers
@@ -190,7 +190,7 @@ Why it looks like this is in `notes/thinking.md`.
 - **A structure change** (a new character, scene or frame, a new layout): ask the founder first. Then run `python3 tools/page_lock.py write` and save.
 
 ## 8. Files you must not edit
-- `script/`: read only, except one case: a person's change to the auteur script sent from the dashboard (§0b), made word for word.
+- `script/`: read only, except two cases: a person's change to the auteur script sent from the dashboard (§0b), made word for word; and the founder's 11 Dec instruction to write dialogue in Devanagari. Dialogue in `script/` is in Devanagari, with English words in Latin letters; storyboard captions and the page's Screenplay tab stay in Roman script as the reading copy.
 - Another person's claimed task in `notes/status.md`.
 - `docs/data.json` entries for scenes you have not claimed.
 - `docs/index.html`, `docs/structure.lock.json` and `.github/`, unless the founder asks.

@@ -3,7 +3,8 @@
 usage:
   python3 tools/make_sheets.py plates 08:44 08:45   -> storyboard/v3/requests/plates.json  (empty room from each setup's camera)
   python3 tools/make_sheets.py sheets 08:44 08:45   -> storyboard/v3/requests/sheets.json  (the contact sheets)
-  python3 tools/make_sheets.py check                -> warnings only (missing plates, looks, camera specs)
+  python3 tools/make_sheets.py check                -> warnings only (missing pictures, looks, camera specs)
+plates and sheets stop, writing nothing, if a picture they need has no id yet in references/registry.json.
 A setup is <script number>:<CAM number>, e.g. 08:44 = script r1-08, CAM 44. A CAM that returns later gets a letter: 06:37b.
 """
 import json, re, sys
@@ -13,6 +14,13 @@ ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = {"draft-chiroshokha-" + f.stem: f.read_text() for f in (ROOT / "script").glob("r1-*.txt")}
 REG = json.load(open(ROOT / "references" / "registry.json"))
 OUT = ROOT / "storyboard" / "v3" / "requests"
+MISSING = {}  # (mode, setup) -> the pictures it needs whose id is still null
+def need(mode, key, group, k):  # a null id is a picture not uploaded yet: name it, send nothing
+    v = REG.get(group, {}).get(k); v = v.get("job") if isinstance(v, dict) else v
+    if not v:
+        p = REG.get("preview", {}).get(group, {}).get(k)
+        MISSING.setdefault((mode, key), []).append(f"{group} '{k}' " + "(" + (f"references/{p}" if p else REG.get("source", {}).get(group, {}).get(k) or "no picture yet") + ")")
+    return v
 
 # prop pictures are matched on the NAME of a prop the camera can see, never on state text ("fish curry" must not pull in the ladle)
 PROP_RE = {"tray": r"^tray$", "spectacles": r"^madhavi's spectacles", "roti tin": r"^roti tin$", "nafees": r"folding (metal )?chairs?|nafees",
@@ -136,23 +144,25 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
             # 1) the empty setup plate: this camera's view of the room, before anyone is in it
             if rk in REG["plates"]:
                 plates.append({"key": key, "params": {"model": "seedream_5_5", "aspect_ratio": "16:9", "resolution": "2k",
-                    "medias": [{"role": "image", "value": REG["plates"][k]} for k in [rk] + [k for k in REG["plates"] if k != rk and k.rsplit("-", 1)[0] == rk.rsplit("-", 1)[0]]],
+                    "medias": [{"role": "image", "value": m} for m in (need("plates", key, "plates", k) for k in [rk] + [k for k in REG["plates"] if k != rk and k.rsplit("-", 1)[0] == rk.rsplit("-", 1)[0]]) if m],
                     "prompt": "An empty-room location plate for a naturalistic family drama, 16:9, for one camera setup. The attached reference images show this one room" + (" from different angles" if sum(k.rsplit("-", 1)[0] == rk.rsplit("-", 1)[0] for k in REG["plates"]) > 1 else "") + ": keep its architecture, furniture, materials, colours and light, and change the camera to the one described here.\n\n"
                               f"CAMERA. {empty_room(cam_text)}\n\n"  # the front-view ROOM text fought other cameras; the spec's frame list carries the layout
                               + (f"MIRROR. {empty_room(positive(spec['mirror']), strict=True)}\n\n" if empty_room(positive(spec.get("mirror", "")), strict=True) else "")
                               + (f"TABLE TOP. {empty_room(positive(spec['tray_surface']))}\n\n" if empty_room(positive(spec.get("tray_surface", ""))) else "")
                               + "The room is empty and still, every surface bare, the furniture exactly the reference images', one of each piece. Clean photography from edge to edge."}})
-            else: warn.append(f"{key} no room plate for {rk}")
+            else: warn.append(f"{key} no room plate for {rk}"); need("plates", key, "plates", rk)
 
             # 2) the contact sheet, drawn into this setup's own plate
             medias, refs = [], []
             def add(mid, text):
+                if not mid: return  # need() has already named the missing picture
                 if len(medias) >= 10: warn.append(f"{key} reference cap, dropped: {text[:50]}"); return
                 medias.append(mid); refs.append(f"The {ORD[len(medias)-1]} attached reference image {text}")
             sp = REG.get("setup_plates", {}).get(key)
             if sp: add(sp, "is this shot's exact camera view of the empty room: keep its camera position, angle, lens, framing, architecture, furniture and light exactly, and place the people and props into it.")
             elif rk in REG["plates"]:
-                warn.append(f"{key} no setup plate yet, using the room plate"); add(REG["plates"][rk], "is the room: keep its architecture, furniture, materials and light.")
+                warn.append(f"{key} no setup plate yet, using the room plate"); add(need("sheets", key, "plates", rk), "is the room: keep its architecture, furniture, materials and light.")
+            else: need("sheets", key, "plates", rk)  # no room picture at all: the sheet would have no room
             people, partial = [], {}
             for fr in frames:
                 for o in fr["on_screen"]:
@@ -165,12 +175,12 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
                 add(lineup["job"], "is a lineup of this scene's people in their costumes, top row left to right: " + ", ".join(lineup["top"])
                     + "; bottom row left to right: " + ", ".join(lineup["bottom"]) + ". Match each person's face, clothes, hair and build to it; only the people named under WHO APPEARS are in this image.")
             for who, look in ([] if lineup else people):
-                if look not in REG["looks"] or not REG["looks"][look].get("job"): warn.append(f"{key} unknown look {look}"); continue
-                add(REG["looks"][look]["job"], f"is {title(who)}'s costume for this scene, for the sleeves and hands: only {title(who)}'s hands, forearms and cuffs are in this shot, entering from the frame edge." if partial[who]
+                if look not in REG["looks"]: warn.append(f"{key} unknown look {look}"); continue
+                add(need("sheets", key, "looks", look), f"is {title(who)}'s costume for this scene, for the sleeves and hands: only {title(who)}'s hands, forearms and cuffs are in this shot, entering from the frame edge." if partial[who]
                     else f"is {title(who)} in this scene's costume: {wear(look)}. Match the clothes, hair and build.")
             names = {p["prop"].lower() for fr in frames for p in fr["props"] if shown(p)}
             for k, rx in PROP_RE.items():
-                if any(re.search(rx, n) for n in names) and k in REG["props"]: add(REG["props"][k], f"is a prop in this shot ({k}): match that exact object.")
+                if any(re.search(rx, n) for n in names) and k in REG["props"]: add(need("sheets", key, "props", k), f"is a prop in this shot ({k}): match that exact object.")
             def prominence(w):
                 o = [x for fr in frames for x in fr["on_screen"] if x["who"] == w]
                 return (-sum(fr.get("speaker") == w for fr in frames), -sum(bool(re.search(r"\b(near|foreground|close)\b", x["position"], re.I)) for x in o))
@@ -178,11 +188,11 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
                 if partial[who]: continue
                 if len(medias) >= 10: warn.append(f"{key} no room for {title(who)}'s face close-up (costume picture kept)"); continue
                 if look in REG.get("look_faces", {}):  # a head crop of this scene's costume look: keeps hair, towel or spectacles with the face
-                    add(REG["look_faces"][look], f"is {title(who)}'s head and face close up in this scene's costume: match it exactly in every frame, seen from the front or from behind.")
+                    add(need("sheets", key, "look_faces", look), f"is {title(who)}'s head and face close up in this scene's costume: match it exactly in every frame, seen from the front or from behind.")
                     continue
                 fk = who.upper()
                 if fk not in REG["faces"]: warn.append(f"{key} no face for {who}"); continue
-                add(REG["faces"][fk], f"is {title(who)}'s face, close up: match this face exactly, its age, shape and features.")
+                add(need("sheets", key, "faces", fk), f"is {title(who)}'s face, close up: match this face exactly, its age, shape and features.")
             shot_text = " ".join([u["shot"]] + [spec.get(k, "") for k in ("camera", "frame", "mirror", "tray_surface")] + [fr["end_moment"] + " " + (fr.get("mirror_shows") or "") for fr in frames]
                                  + [o["who"] for fr in frames for o in fr["on_screen"]]
                                  + [p["prop"] + " " + p["state"] for fr in frames for p in fr["props"] if shown(p)]).lower()
@@ -231,9 +241,12 @@ for pf in sorted((ROOT / "plans").glob("plan_s*.json")):
                            "medias": [{"role": "image", "value": m} for m in medias], "prompt": seatify(prompt, seats)}})
 
 assert all("subtitle" not in s["params"]["prompt"].lower() for s in sheets), "subtitle wording leaked into a prompt"
+warn += [f"{k} {m}: no id yet for " + "; ".join(v) for (m, k), v in sorted(MISSING.items())]
 print("\n".join("WARN " + w for w in warn) or "no warnings")
 mode, sel = (sys.argv[1] if len(sys.argv) > 1 else "check"), {a for a in sys.argv[2:] if not a.startswith("--")}
 if mode in ("plates", "sheets"):
+    gap = [f"  {k}: " + "; ".join(v) for (m, k), v in sorted(MISSING.items()) if m == mode and k in sel]
+    if gap: sys.exit("Stopped, nothing written. These pictures have no Higgsfield id in references/registry.json yet:\n" + "\n".join(gap) + "\nUpload each one, put its id in the registry, then run this again.")
     pick = [x for x in (plates if mode == "plates" else sheets) if x["key"] in sel]
     OUT.mkdir(parents=True, exist_ok=True)
     json.dump(pick, open(OUT / f"{mode}{'' if VARIANT == 'full' else '_' + VARIANT}.json", "w"), ensure_ascii=False, indent=1)

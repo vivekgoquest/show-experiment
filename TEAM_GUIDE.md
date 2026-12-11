@@ -21,7 +21,6 @@
 ## 2. What you can change, and what stays fixed
 
 **You can change any single picture or piece of text:**
-- a casting face (a character's photo);
 - a character's description: who they are, what they want, how they behave, their facts, their wardrobe;
 - a character's costume picture for a scene;
 - a location picture or a prop picture;
@@ -31,6 +30,7 @@
 - any picture, with the pencil on it, and the screenplay and the auteur script, by typing, straight on the dashboard (see "Edit text on the dashboard itself" below).
 
 **These stay fixed. Ask the founder first if you think one must change:**
+- the 16 casting faces: Jimmy's, final (founder, 11 Dec);
 - the page's layout and tabs;
 - the list of 16 characters (no adding, removing or renaming);
 - the 9 scenes and the 169 storyboard frames (no adding or removing);
@@ -45,7 +45,7 @@ Say what you want, which character, scene or frame it is, and give the picture i
 **Change a casting face**
 > "Replace Savitri's casting photo with this one." *(attach the photo or say where it is, e.g. in Downloads)*
 
-Your agent will crop it to the right shape (a portrait, 524 × 700), put it on the dashboard in place of the old one, and show you the new casting card.
+Jimmy's 16 faces are final (founder, 11 Dec), so your agent will change one only with the founder's yes. Then it crops the photo to the right shape (a portrait, 524 × 700), puts it on the dashboard in place of the old one, and shows you the new casting card.
 
 **Change a character's description**
 > "In Kabir's profile, change what he wants to: 'to be taken seriously by his grandmother'."

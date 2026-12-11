@@ -1,5 +1,7 @@
 # Handoff: where everything stands (9 Dec 2026)
 
+**11 Dec: partly out of date.** The repo now matches Jimmy's cast book: his faces are final, and the old cast's and old rooms' pictures, plates, sheets, frames and checks named below were removed (git keeps them). For the current state read `notes/status.md` and `notes/decisions.md`.
+
 **This repo is the source of truth.** A fresh session, or any teammate's agent, starts here: read `README.md`, `AGENTS.md`, then this file, then `notes/status.md` (the work board). Everything needed to continue is in the repo. Pictures not stored here can be rebuilt from their Higgsfield job ids in `references/registry.json`.
 
 ## 1. The five deliverables
