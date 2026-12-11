@@ -29,7 +29,7 @@ Medium detail, 65 mm, table-height oblique on Rashmi’s ladle and Vimla’s pla
 [CAM 19] Medium two-shot, 55 mm, over the near edge -> [ACT] Avinash leans forward over his plate. -> [DIAL] AVINASH: "अम्मा, थोड़ा ढंग से खा लिया करो। फिर कहोगी सीढ़ी चढ़ते घुटने काँपते हैं।"
 [CAM 19] -> [DIAL] VIMLA: "मेरे घुटनों को छोड़। अपनी थाली देख।"
 [CAM 20] Medium close, 65 mm, across Vimla's shoulder onto Gopal -> [ACT] Gopal glances from the fish to his wife. -> [DIAL] GOPAL: "इस टुकड़े का किसको शौक़ था, वो भूल गए तुम लोग। ये कैसे खा ले?"
-[CAM 20] -> [DIAL] VIMLA: "माधवी को तो मछली के बिना चावल ही नहीं सुहाते थे। अब सबके लिए अपने हाथ से बनाती है। अपनी कटोरी में डाल।"
+[CAM 20] -> [DIAL] VIMLA: "माधवी को तो मछली के बिना चावल ही नहीं सुहाते थे। अब सबके लिए अपने हाथ से बनाती है। अपनी कटोरी में दाल।"
 [CAM 21] Medium group, 40 mm, seated side of the table -> [ACT] Avinash looks up from his plate toward Vimla. -> [DIAL] AVINASH: "आज वहाँ पहुँचकर ये बात मत छेड़ देना। निखिल का रिश्ता तय करने लोग आ रहे हैं। चार बजे बुलाया है। चार बजकर दो मिनट हुए कि समधनजी घड़ी देखने लगेंगी।"
 [CAM 21] -> [DIAL] VIMLA: "आने दे निखिल की बहू को। कहूँगी, किसी दिन अपनी सास की थाली में एक टुकड़ा रख देना। शायद तेरे हाथ से खा ले।"
 [CAM 21] -> [DIAL] GOPAL: "विनय की नहीं चली उस घर में, नई बच्ची की क्या चलेगी?"

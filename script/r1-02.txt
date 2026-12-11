@@ -28,7 +28,7 @@ Wide, 28 mm, eye-level from courtyard threshold. A set plate at every place, ric
 [EXECUTION]
 [CAM 03] Wide, 28 mm, eye-level from courtyard threshold -> [ACT] Madhavi serves rice with her right hand beside the daybed, moving within reach of the seated diners. -> [AUDIO] soft overlap of steel dishes.
 [CAM 04] Medium group, 50 mm, courtyard-side diagonal along the children's bench, Nikhil and Meethi prominent with Kabir, Reena and Maansi in depth -> [ACT] Nikhil leans towards Meethi. -> [ACT] Kabir tears off a piece of roti beside Maansi and Reena.
-[CAM 04] -> [ACT] Nikhil tilts towards his little sister. -> [DIAL] NIKHIL: "मीठी, अभी तुम माँ से कह रही थी ना कि वही तुम्हारा स्वेटर ख़रीदेंगी? पहले इनसे कश्मीर वाला क़िस्सा सुन लो।" -> [AUDIO] roti tears.
+[CAM 04] -> [ACT] Nikhil tilts towards his little sister. -> [DIAL] NIKHIL: "मीठी, अभी तुम माँ से कह रही थीं ना कि वही तुम्हारा स्वेटर ख़रीदेंगी? पहले इनसे कश्मीर वाला क़िस्सा सुन लो।" -> [AUDIO] roti tears.
 [CAM 05] Medium close, 65 mm, over Nikhil's soft shoulder -> [ACT] Madhavi glances at Nikhil’s roti, gives him a brief smile and continues serving with the spoon in her right hand. -> [DIAL] MADHAVI: "हाँ, सुनाओ। पहली रोटी ठंडी हो गई तुम्हारी, दूसरी भी हो जाने दो।"
 [CAM 06] Medium, 50 mm, seated eye-level on Nikhil, Reena at edge of composition -> [ACT] Nikhil extends his left hand like his mother. -> [ACT] He lifts the roti tin with his right hand as the sweater. -> [STATE OUT] Tin held in Nikhil’s right hand, left hand extended.
 [CAM 06] -> [ACT] He changes his posture from customer to shopkeeper, keeping the tin in his right hand. -> [DIAL] NIKHIL: "माँ ने हरे वाले पर हाथ रखा। बोलीं, “भैया, ये रख दीजिए।” उसने तह की, वापस अलमारी में रख दिया। माँ बोलीं, “अरे, वही तो चाहिए था!” बेचारा फिर से उतार लाया।"
@@ -40,7 +40,7 @@ Wide, 28 mm, eye-level from courtyard threshold. A set plate at every place, ric
 [CAM 08] -> [DIAL] MADHAVI: "कहीं नहीं। मेरी संदूक़ची में है। कुहनी वाला छेद भी वैसा ही है।"
 [CAM 09] Medium two-shot, 50 mm, Meethi foreground and Savitri behind -> [ACT] Meethi steadies her water glass. -> [DIAL] MEETHI: "और मुझे कुछ याद क्यों नहीं है उस दुकान का?"
 [CAM 09] -> [ACT] Savitri looks at her granddaughter. -> [DIAL] SAVITRI: "तू तीन साल की थी, बिटिया। कश्मीर ले गया था विनय हम सबको। तेरे जन्मदिन पर वहाँ बर्फ़ पड़ी थी।"
-[CAM 09] -> [DIAL] MADHAVI (O.S.): "तीन मोमबत्तियाँ थी। फूँक मारने की जगह इसने एक को चुटकी से बुझा दिया था।"
+[CAM 09] -> [DIAL] MADHAVI (O.S.): "तीन मोमबत्तियाँ थीं। फूँक मारने की जगह इसने एक को चुटकी से बुझा दिया था।"
 [CAM 10] Medium close, 65 mm, seated profile on Reena -> [ACT] Reena’s smile softens as she mentions her brother; she continues without stopping the conversation. -> [DIAL] REENA: "भैया के जाने के बाद पहली बार घर से निकले थे हम। भाभी ने तो कपड़े भी नहीं बाँधे थे। विनय ने गाड़ी बुला ली, तब जाके मानीं।"
 [CAM 10] -> [DIAL] SAVITRI (O.S.): "दो बरस से बक्से के ऊपर बिस्तर रखे थे। कहीं जाना ही किसे था?"
 [CAM 11] Tight two-shot, 85 mm, shoulder and hands in frame -> [ACT] Meethi leans towards her aunt. -> [DIAL] MEETHI: "बुआ, बबलू भैया से वहीं मेरी लड़ाई हुई थी ना? उनकी टोपी पहने मेरी एक तस्वीर है।"
@@ -55,5 +55,5 @@ Wide, 28 mm, eye-level from courtyard threshold. A set plate at every place, ric
 [CAM 14] Medium two-shot, 55 mm, down the line of bowls -> [ACT] Vinay tips his chin towards the emptied pot. -> [DIAL] VINAY: "निखिल बाबू? आधी देगची तुम्हारी तरफ़ गई है। कुछ कहोगे?"
 [CAM 14] -> [ACT] Nikhil slides his bowl closer. -> [DIAL] NIKHIL: "इतना तो मैं बाहर पैसे देकर भी नहीं खाता। माँ, कटोरी इधर कर देना ज़रा।" -> [AUDIO] steel bowl slides.
 [CAM 15] Medium two-shot, 50 mm, courtyard-side diagonal toward the kitchen doorway -> [ACT] Savitri and Madhavi catch each other’s eye. -> [DIAL] SAVITRI: "अब बड़ी अच्छी बनाती है। पहले दिन की दाल याद है, बहू? पानी ऊपर तैर रहा था, दाल नीचे बैठी थी।"
-[CAM 15] -> [DIAL] MADHAVI: "और आपने कहा था, “अपने ससुर को मत देना अभी। पहले मुझे सँभाल लेने दे।” मेरे मायके में तो माँ आँच के पास भी नहीं फटकने देती थी।"
+[CAM 15] -> [DIAL] MADHAVI: "और आपने कहा था, “अपने ससुर को मत देना अभी। पहले मुझे सँभाल लेने दे।” मेरे मायके में तो माँ आँच के पास भी नहीं फटकने देती थीं।"
 [CAM 15] -> [ACT] Savitri bursts out laughing. -> [ACT] Madhavi takes the dal ladle from its rest and quietly refills Nikhil’s bowl. -> [AUDIO] Savitri's open laugh.

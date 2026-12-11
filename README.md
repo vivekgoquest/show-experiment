@@ -32,7 +32,7 @@ It is the one dashboard the whole team aligns on: the five deliverables, with th
 | 2 | Story world | Who these people are, how the two houses live, what the episode is about | On the page |
 | 3 | Look and feel | The palette, light and mood of the episode and of each scene | On the page; one costume per person for now: Jimmy's full-length pictures (Madhavi's two after-bath cards to come) |
 | 4 | Production design | Locations and hero props | Jimmy's room pictures for every scene (`docs/img/place-*`); the 8 hero prop pictures are to be remade in his rooms |
-| 5 | Storyboard | One frame per line of the script (169 frames, 76 camera setups), dialogue written under each frame in Roman script, no speech balloons | Internal reference only (founder, 11 Dec). Each frame shows a 'being redrawn' card with the dialogue under it until Jimmy's redraw replaces it |
+| 5 | Storyboard | One frame per line of the script (169 frames, 76 camera setups), dialogue written under each frame in Roman script, no speech balloons | Internal reference only (founder, 11 Dec). All 169 frames are Jimmy's redraw with his cast and rooms, with the dialogue under each |
 
 ## 2. Where things are (folder map)
 

@@ -24,7 +24,7 @@ Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s 
 [EXECUTION]
 [CAM 35] Tight two-plane close, 85 mm, seated-height courtyard-side oblique, Madhavi’s right fingertips and plate in foreground, Savitri and Vinay’s chair back in depth -> [STATE IN] Madhavi seated, right fingertips holding first mouthful below lips, left hand beside plate; Vinay standing, right hand on chair back; Savitri faces Madhavi; no food enters Madhavi’s mouth. -> [PROP] A drop of dal falls from Madhavi’s right fingertips to the same plate. -> [AUDIO] Faint wet tap on steel.
 [CAM 35] -> [DIAL] MADHAVI (O.S.): "सुबह नहाकर ही रसोई में गई थी, अम्मा। आपकी दाल पहले उतारकर ढक दी थी। मछली के बाद चौका भी धोया, गंगाजल भी छिड़का।"
-[CAM 36] Medium close, 65 mm, across Madhavi towards Savitri -> [ACT] Savitri waits until Madhavi looks at her. -> [DIAL] SAVITRI: "मैं चौके की नहीं पूछ रही, बहू। तुम नहाई थी?"
+[CAM 36] Medium close, 65 mm, across Madhavi towards Savitri -> [ACT] Savitri waits until Madhavi looks at her. -> [DIAL] SAVITRI: "मैं चौके की नहीं पूछ रही, बहू। तुम नहाई थीं?"
 [CAM 36] -> [DIAL] MADHAVI (O.S.): "नहीं। हाथ-मुँह धो लिए थे। सोचा मेहमानों के आने से पहले कपड़े बदलूँगी, तब नहा लूँगी।"
 [CAM 36] -> [ACT] Savitri lifts her bowl in her left hand and wipes a drop from its base with her right fingertips. -> [STATE OUT] Savitri retains bowl in left hand; Madhavi’s right fingertips remain raised with rice.
 [CAM 37] Medium group, 50 mm, courtyard-side diagonal across the seated women toward Vinay and the route to the tap -> [ACT] Vinay leans slightly forward, right hand still on chair back; Madhavi’s raised hand remains below her lips. -> [DIAL] VINAY: "मौसी, भाभी को सुबह से ज़ुकाम है। परसों आपको अस्पताल कौन ले जाएगा अगर इनका भी गला बैठ गया?"
