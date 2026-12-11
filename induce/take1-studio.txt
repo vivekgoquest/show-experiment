@@ -25,7 +25,7 @@ Create a naturalistic present-day Hindi family drama scene at lunch in the Chowk
 @vimla-face @vimla-full as Vimla, 73, her face, and her full length in the clothes she wears here: full-figured, grey hair, thin metal-rim glasses, a small dark maroon bindi; quietly defiant, she protests with a pushed-away bowl, not a speech, and her few words close the subject
 @gopal-face @gopal-full as Gopal, 78, his face, and his full length in the clothes he wears here: slim, thin white hair combed back, a white moustache, thin gold oval wire glasses; a man of few words who sees clearly, expects little, and stands by his wife without fuss
 @avinash-face @avinash-full as Avinash, 48, his face, and his full length in the clothes he wears here: heavy-set, a thick black moustache, wavy hair greying at the temples, dark square glasses; practical and protective, he wants lunch to pass without trouble
-@rashmi-face @rashmi-full as Rashmi, 42, her face, and her full length in the clothes she wears here: dark hair centre-parted into a low bun, a small red bindi, gold studs; hardworking and keeps score of it, helpful on the surface, pointed underneath, and stung when her care is refused
+@rashmi-face @rashmi-full as Rashmi, 42, her face, and her full length in the clothes she wears here: dark hair centre-parted into a low bun, a small red bindi, small gold jhumka earrings; hardworking and keeps score of it, helpful on the surface, pointed underneath, and stung when her care is refused
 @chowk-dining-room as the dining room, its walls, window, shutters, furniture, the table as laid, and its daylight
 
 [LOGIC]
