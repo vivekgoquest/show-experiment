@@ -24,6 +24,7 @@ Its lines: `r1-04:L26:1` Rashmi, `r1-04:L27:1` Vimla, `r1-04:L28:1` Rashmi.
 5. The assistant runs `tools/take-pictures.sh`. Jimmy checks the 9 pictures in its folder are his.
 
 **Studio (tab 1): fill once, in this order**
+
 6. A fresh STUDIO screen. Never the rehearsal's "New Project": if the strip shows the old room picture (fish in the dish), leave it.
 7. Switch to **Video**.
 8. Model: **Seedance 2.5**.
@@ -35,8 +36,10 @@ Its lines: `r1-04:L26:1` Rashmi, `r1-04:L27:1` Vimla, `r1-04:L28:1` Rashmi.
 14. "+": upload the 9 pictures **one at a time, in this order**. Check the bottom strip:
     vimla-face, vimla-full, gopal-face, gopal-full, avinash-face, avinash-full,
     rashmi-face, rashmi-full, chowk-dining-room.
+
 15. The assistant copies the prompt again (appendix C) and pastes it with Cmd+V.
     **Generate is now live. Never press Enter or Return in the box.**
+
 16. Check the box ends "…as Vimla sits still over her rice".
 17. The tags, top to bottom, in the step 14 order. The 5 lines under [REFERENCES] start with "as".
     On each: click just before "as", **type a space**, then "@" and the name; click the match.
@@ -52,6 +55,7 @@ Its lines: `r1-04:L26:1` Rashmi, `r1-04:L27:1` Vimla, `r1-04:L28:1` Rashmi.
 20. Vivek says "200" and presses **Generate**, once. The assistant logs the time.
 
 **Story (tab 2), while Studio renders**
+
 21. On STORY, the quality menu reads **Cinematic**. Leave it.
 22. "+": the same 9 pictures, in the same order. If it will not take all 9: stop. Nothing is sent; Vivek decides.
 23. The assistant runs the Story copy command (appendix D) and pastes with Cmd+V. Never Enter.
@@ -64,10 +68,12 @@ Its lines: `r1-04:L26:1` Rashmi, `r1-04:L27:1` Vimla, `r1-04:L28:1` Rashmi.
 30. Vivek repeats the price aloud, types `Film only clip 1.` (or the Director's own name for the clip) and presses Send. The assistant logs the time.
 
 **When a take lands**
+
 31. Download it, Vivek watching. Judge it against the pass test (appendix E). Log one row.
 32. Keep it, agree one retake (one change; at most 3 takes a format), or stop.
 
 **After**
+
 33. When "Held for running jobs" reads 0, read the balance (appendix G).
 34. If wanted, delete the rehearsal's extra "New Project".
 

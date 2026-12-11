@@ -147,7 +147,7 @@ The assistant filled the boxes, read the prices and pressed nothing. The balance
   - Both take 1 prompts are derived from the converted script.
   - Take (a) passes checks 2 and 3. Take (b) passes check 3 and the Taruma linter, and Nishant compares its spoken lines with the Hindi sheet (section 2).
   - Before take (b) is pressed, an independent checker re-tests its staging against room fix 3 and Taruma's check 29 ("plausible kinetic transitions"); the result goes in checklist item 15.
-- **1.5 The repo:** everything for the session is in the GitHub repo (checklist item 19): plan, checklist, cut list, the two take 1 prompts, checks, the 9 source pictures in `references/`, and the run sheet (`SESSION.md`). `takes-log.csv` exists.
+- **1.5 The repo:** everything for the session is in the GitHub repo (checklist item 19): plan, checklist, cut list, the two take 1 prompts, the 9 source pictures in `references/`, and the run sheet (`SESSION.md`). `takes-log.csv` exists. Checks 2 and 3 stay on Vivek's Mac, because they hold Induce's private guide.
 - **1.6 The takes folder:** the assistant makes the folder for clip 11's videos outside the repo, on Vivek's Mac (`SESSION.md`, appendix C). Videos and stills never go into the repo.
 
 ### Phase 2. The live session: take 1 in both formats, then the gate (at most about 1,200 credits)
@@ -202,10 +202,10 @@ Who: the assistant fills; Jimmy reads each price aloud; Vivek presses (`SESSION.
 | Extend probe: a person presses Extend once on one of Jimmy's existing clips | Before take 2 | 0 if it fails (credits are released); at most 64 | We learn whether Seedance 2.5 extension works at the provider today |
 | [Studio] SOURCE VIDEO rehearsal: which slot takes video, Induce's length cap, and whether the input video is billed | Before take 2 | 0 | All three are noted |
 | [Studio] P2, clip 12a, the join test: the last 8 s of clip 11 as a video reference, Vimla's voice sample as a sound reference, each tagged by its file name | Take 2 | About 104, plus the video price | The seam doesn't jump after trimming. The voice test is partial: Vimla has only about 3 s of sample from take 1. Clip 12b completes it |
-| Costume pictures 3, 4 and 5: Nikhil's mustard polo, Kabir's broad-striped shirt, Vinay wearing his glasses (white kurta) | Before clip 02, lunch's first take | About 9 each in Studio; 0 Induce credits if made on Higgsfield | Jimmy approves each |
+| Costume picture 5: Vinay wearing his thin wire-rim glasses, in his white kurta | Before clip 02, lunch's first take | About 9 in Studio; 0 Induce credits if made on Higgsfield | Jimmy approves |
 | P3, clip 02, the crowd test: 8 people at lunch | Lunch's first take | About 240 | At least 7 of the 8 faces are right, and the clothes are right. It is lunch's first take only if all 8 faces are right |
 | Costume picture 1 (Madhavi after the bath: towel, no spectacles, no bindi) and room fix 1 (Madhavi's room) | Before clip 27 | About 9 each | Jimmy approves |
-| Costume picture 2 (Reena, pink sari) and room fix 2 (the sitting room) | Before clip 39 | About 9 each | Jimmy approves |
+| Room fix 2 (the sitting room) | Before clip 39 | About 9 | Jimmy approves |
 | P4, clip 39, 13 people | The sitting room's first take, with the chain's credits held back | One take | Every face is right; if not, craft decision 5's crowd fallbacks |
 
 Each picture goes the same way: Jimmy writes one line on what it must show; the assistant fills the image box; a person presses; Jimmy approves.
@@ -283,7 +283,7 @@ Always: every seam cuts to a new camera. Each of the 14 joins where R1 keeps one
 **5. Pictures per take: for each person seen or heard, pictures that show only what the take allows, plus the room.**
 - **The rule covers every attached picture:** no attached picture may show clothes, props or a look the take's Wardrobe row does not allow. Jimmy's own complaint: "The male actor's outfit matched the reference photo I had supplied, rather than the intended outfit from the clip." (22 Nov)
 - **Normally:** Jimmy's face picture and full-length picture. For Nikhil, Kabir, Varsha Ke Papa and Taiji, the face picture is the upscale. Take 1's four people match their scripts, so take 1 needs no costume picture.
-- **Where they clash (39 takes; the cut list's `costume_refs` column):** the costume pictures in phase 3, made before the first take that needs them. The head crops (on Vivek's Mac) stay for those takes. Nikhil's and Kabir's crops were cut from 380 × 449 portraits, so they are re-cut from the upscales before lunch (PROPOSED).
+- **Where the script needs a look Jimmy's pictures don't show (32 takes; the cut list's `costume_refs` column):** two costume pictures, made before the first take that needs them (phase 3). Vinay wears his glasses in all 32 of his takes, and both of Jimmy's pictures show them in his hand: costume picture 5, before clip 02. Madhavi is just out of the bath in clips 27 to 38: costume picture 1, before clip 27. Everyone else matches Jimmy's pictures in every take, apart from Madhavi's bindi (next line).
 - **Kept on purpose:** Madhavi's face picture shows a maroon bindi where the script says black. It stays attached: she is the lead, and her face is the likeness to protect. The text says "black bindi" and Jimmy checks it.
 - **[Studio] Tags (decided 11 Dec, after the rehearsal):** Induce links each picture by its file name. Each take's pictures are copies named so the tags read plainly, for example `vimla-face`. One line at the top of the prompt introduces each person with their tags, inserted by clicking; the rest of the prompt uses names.
 - **Crowds:** stability may drop with more than 4 people in the references (the BytePlus guide, through a summary). P3 and P4 test it. Fallbacks, in order: faces only; group pictures of at most 4 people; re-staging so no shot needs more than 4 sharp faces.
@@ -296,7 +296,7 @@ Always: every seam cuts to a new camera. Each of the 14 joins where R1 keeps one
 **7. Tests:**
 - Take 1 tests the faces, the Devanagari Hindi at 720p, the room, the price and the format.
 - The Extend probe and P2 test the join.
-- P3 tests the 8-person crowd and the costume pictures; P4 tests 13 people.
+- P3 tests the 8-person crowd and costume picture 5 (Vinay); P4 tests 13 people.
 - Each test is a real take, so a pass costs nothing extra.
 
 **8. Judging: one pass test, judged live, at most 3 takes a clip (DECIDED 11 Dec: aim for 1, stop at 3).**
@@ -315,7 +315,7 @@ Always: every seam cuts to a new camera. Each of the 14 joins where R1 keeps one
 | One pass: 1,283 s at 8 a second (Studio 720p; Story films at about the same rate) | 10,264 |
 | Take 1's second format, plus Story's drawings at 4.6 each | about 250 |
 | Extend probe | at most 64 |
-| Costume pictures 1 to 5 and room fixes 1 and 2: 7 at 9, with retries; 0 if made on Higgsfield | about 150 |
+| Costume pictures 1 and 5 and room fixes 1 and 2: 4 at 9, with retries; 0 if made on Higgsfield | about 150 |
 | Upscale to 1080p | about 900 |
 | Reserve for paid fixes and voice tests | 1,000 |
 | [Studio] Video fed into each join | UNKNOWN until the SOURCE VIDEO rehearsal. If billed like output: 55 × 8 s × 8 = 3,520 a pass |
@@ -352,7 +352,7 @@ Always: every seam cuts to a new camera. Each of the 14 joins where R1 keeps one
 - **Rooms and cameras:** from Jimmy's pictures, not `room_sheets.json`. So rule 30 (copy the sheets' room words), rule 12 (the sheets' camera lists) and rule 9's room-sheet fixed sentences are dropped. The sheets' parents' room is cream; Jimmy's and R1's is green.
 - **The take (b) cameras (PROPOSED, 11 Dec, the first assistant director's call):** R1's own CAM 17 and CAM 18, with R1's shot sizes, lenses, order and voice sources. Only where each camera stands is added, to fit Jimmy's room: CAM 17 sees Rashmi from behind her right shoulder, her hand and the ladle in frame, so her first line is on screen as R1 has it, though her lips may not show; CAM 18 stands low at the near corner, so Vimla and Rashmi are both seen for the next two lines. The layout is the mirror image of the checked shot plan's. The old pilot card's added CAM 01 wide master and its replacements for CAM 17 and CAM 18 are dropped, because the Taruma script is the contract and take 1 tests whether each format carries it as written.
 - **Wardrobe wording:**
-  - "dark glasses" is written "dark-framed spectacles" (Madhavi, Maansi), so it cannot become sunglasses.
+  - "dark glasses" is written as the frames in Jimmy's pictures: "tortoiseshell glasses" (Madhavi) and "thin black-framed glasses" (Maansi), so it cannot become sunglasses.
   - Vinay's beard and Meethi's shoulder-length waves are dropped, because Jimmy's faces are final.
 - **The era:** present-day (agreed 11 Dec).
 - **Places:** treated as approved on relayed words (section 1).
@@ -361,17 +361,13 @@ Always: every seam cuts to a new camera. Each of the 14 joins where R1 keeps one
 
 **The text decides clothes and actions. Jimmy's pictures decide faces and rooms. No attached picture may contradict the text.** For now, everyone wears Jimmy's one costume. The rows below say which costume picture is made, and before which take.
 
-*Split check: one row per person per costume, by R1 file; each row covers face and full-length pictures together. The two most alike are Nikhil at lunch and Nikhil at four o'clock; only the lunch row clashes. Nothing is left out: every person not listed matches in every file.*
+*Split check: one row per person per costume, by R1 file; each row covers face and full-length pictures together. The two most alike are Madhavi by day and Madhavi after the bath; of the two, only the after-bath row needs a new picture. Nothing is left out: every person not listed matches in every file.*
 
 - **Vimla, Gopal, Avinash, Rashmi (take 1):** match. Attach face and full-length.
-- **Madhavi, day:** grey sari, tortoiseshell spectacles. Every prompt writes "black bindi" (her face picture shows maroon) and "dark-framed spectacles". Attach face and full-length.
+- **Madhavi, day:** grey sari, tortoiseshell glasses. Every prompt writes "black bindi" (her face picture shows maroon). Attach face and full-length.
 - **Madhavi, after the bath (r1-08):** wet hair in a towel, no spectacles until Vinay hands them over, and no bindi until she places the black one. Costume picture 1 alone, before clip 27. Her face picture is not attached, because it shows spectacles and a dry bun.
-- **Vinay (32 takes):** no beard; he wears his own glasses (r1-08: "Vinay keeps his own glasses on; only her pair changes hands"). Costume picture 5 alone, before clip 02: Jimmy's Vinay wearing rectangular glasses, in his white kurta. Neither of Jimmy's two Vinay pictures is attached, because he holds his glasses in both.
-- **Reena, four o'clock (r1-09):** pink sari, not Jimmy's indigo. Head crop 04 and costume picture 2, before clip 39.
-- **Nikhil, lunch:** mustard polo, not Jimmy's blue band-collar shirt. Head crop 05 and costume picture 3, before clip 02. At four o'clock Jimmy's pictures stand.
-- **Kabir, lunch:** broad-striped shirt, not Jimmy's green check. Head crop 06 and costume picture 4, before clip 02. At four o'clock Jimmy's pictures stand.
+- **Vinay (32 takes):** no beard; he wears his own glasses (r1-08: "Vinay keeps his own glasses on; only her pair changes hands"). Costume picture 5 alone, before clip 02: Jimmy's Vinay wearing his thin wire-rim glasses, in his white kurta. Neither of Jimmy's two Vinay pictures is attached, because he holds his glasses in both.
 - **Meethi:** Jimmy's long plait wins. Attach.
-- **Maansi:** write "dark-framed spectacles". Attach.
 - **Everyone else, in every file:** matches. Attach.
 
 *Split check for places: one row per Jimmy picture, judged against R1's [OPENING] rows and props. The two most alike are s2 and s5, which are the same file. Three pictures need a fix (s4, s7, s8) and one needs words (s2). All 8 pictures are covered.*
@@ -435,7 +431,7 @@ Always: every seam cuts to a new camera. Each of the 14 joins where R1 keeps one
 *Split check: by where the harm lands: picture, sound, money, time, process. The two most alike are drift (builds over takes) and seam jumps (one seam). Nothing known is missing.*
 
 - **Story rewrites our words, clothes or cast.** The Scenes tab is checked word for word before filming; cast only from Jimmy's pictures; one clip at a time by chat.
-- **Clothes leak in from the pictures.** No attached picture may contradict the take's Wardrobe row; head crops and costume pictures before the takes that need them.
+- **Clothes leak in from the pictures.** No attached picture may contradict the take's Wardrobe row; costume pictures 1 and 5 before the takes that need them.
 - **The room changes on reverse angles.** The room picture is on every take. [Studio] One set of room words and one camera list per room.
 - **Bodies do impossible things.** The independent re-test against Taruma's check 29 gates take (b).
 - **Jumps at the seams.** Trim 6 frames and 1 frame; the join's fallback order.
@@ -460,13 +456,14 @@ Always: every seam cuts to a new camera. Each of the 14 joins where R1 keeps one
 - The questions to Jimmy about his login and turnaround are gone: the three sit together. The face-source question stays (unknown 16).
 - Every money figure other than credits is gone; credits stay.
 - `check-take.mjs` (step 1.6) is replaced by checks 2 and 3, kept on Vivek's Mac.
+- Reena's, Nikhil's and Kabir's costume pictures (2, 3 and 4) and the head crops are gone: the scripts' Wardrobe lines now describe Jimmy's pictures.
 
 **Shrunk:**
-- The five costume pictures become one costume each (Jimmy's full-length) for now.
+- The five costume pictures become one costume each (Jimmy's full-length) for now. Only two remain: 1 (Madhavi after the bath) and 5 (Vinay wearing his glasses).
 - Prep before take 1 is room fix 3 and the 9 named picture copies. The 4 reference sheets are not attached to take 1.
 
 **Moved later:**
-- The after-bath Madhavi and Vinay-with-spectacles pictures, with Reena's, Nikhil's and Kabir's costumes: each before its person's first take that needs it.
+- Costume pictures 1 and 5: picture 5 before clip 02, picture 1 before clip 27.
 - Room fixes 1 and 2: before their chains.
 - The Extend probe, the SOURCE VIDEO rehearsal and P2: before take 2.
 - P3: lunch's first take.

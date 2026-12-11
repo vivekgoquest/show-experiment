@@ -20,7 +20,7 @@ Status words: **ASSISTANT**, **VIVEK**, **JIMMY**, **NISHANT** (who must act nex
 
 ### B. Pictures for take 1
 - [x] 7. Jimmy's own 8 pictures for the four people are in the repo: `references/cast/<name>/face.jpg` and `outfit.jpg` for Vimla, Gopal, Avinash and Rashmi (the repo's latest local commit, 11 Dec). They are re-saved copies, so not byte-identical to Jimmy's files; all 8 were compared side by side with his files by eye (11 Dec) and are the same pictures. Jimmy's own look at step 5 is the final check.
-- [ ] 8. Room fix 3 is in the repo at `references/places/s4-chowk-dining-fix3.jpg`: Jimmy's Chowk dining room with the fish taken out of the steel dish, because the scene starts with the fish in the curry pot. Made on Higgsfield; passed an independent check (only the dish and its reflection in the curry bowl changed). Added when the package is assembled. ASSISTANT.
+- [x] 8. Room fix 3 is in the repo at `references/places/s4-chowk-dining-fix3.jpg`: Jimmy's Chowk dining room with the fish taken out of the steel dish, because the scene starts with the fish in the curry pot. Made on Higgsfield; passed an independent check (only the dish and its reflection in the curry bowl changed). Added 11 Dec. ASSISTANT.
 - [ ] 9. Jimmy approves room fix 3 (`SESSION.md`, step 2). JIMMY. If he does not, stop: both takes start with the fish in the curry pot, so the assistant rewrites both openings and runs the checks again before anything is pressed.
 - [ ] 10. `tools/take-pictures.sh` has made the 9 named copies (`vimla-face`, `vimla-full`, `gopal-face`, `gopal-full`, `avinash-face`, `avinash-full`, `rashmi-face`, `rashmi-full`, `chowk-dining-room`), and Jimmy has looked at all 9 (`SESSION.md`, step 5). ASSISTANT, JIMMY.
 
@@ -49,7 +49,7 @@ Status words: **ASSISTANT**, **VIVEK**, **JIMMY**, **NISHANT** (who must act nex
 
 ### E. The repo
 Vivek: "We consolidate everything in the GitHub repo and then Jimmy, me, and Nishant later in the day will sit together and do the generation together."
-- [ ] 19. Everything for the session is in the GitHub repo: in `induce/`, the plan, this checklist, the run sheet, the cut list, the Hindi sheets, both take 1 prompts and the picture script (checks 2 and 3 stay on Vivek's Mac, because they hold Induce's private guide); in `references/`, the 8 cast pictures and room fix 3. The check in `SESSION.md`, appendix G, prints nothing. ASSISTANT.
+- [x] 19. Everything for the session is in the GitHub repo: in `induce/`, the plan, this checklist, the run sheet, the cut list, the Hindi sheets, both take 1 prompts and the picture script (checks 2 and 3 stay on Vivek's Mac, because they hold Induce's private guide); in `references/`, the 8 cast pictures and room fix 3. The check in `SESSION.md`, appendix G, prints nothing. ASSISTANT.
 
 ## During the session (after the first press; not ticked beforehand)
 - Nishant corrects any Hindi live, contract first (`SESSION.md`, appendix B).
